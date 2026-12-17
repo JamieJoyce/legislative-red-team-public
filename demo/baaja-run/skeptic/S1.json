@@ -1,0 +1,298 @@
+{
+ "verdicts": [
+  {
+   "id": "A1",
+   "verdict": "confirmed",
+   "why": "New section 3(18)(B)(i)(III) excludes any action tied to a non-Federal project whose only Federal involvement is a loan or loan guarantee, with no control test and no dollar ceiling, while current 42 U.S.C. 4336e(10)(B)(iii) (quote verified) conditions the loan exclusion on lack of sufficient control.",
+   "where": "Sec. 1102(a), new NEPA sec. 3(18)(B)(i)(III)",
+   "fix": "Title overstates: it says every federal loan or loan guarantee to a non-federal project leaves review. Add the condition in the text: only where the loan or guarantee is the only federal involvement in the project."
+  },
+  {
+   "id": "A2",
+   "verdict": "confirmed",
+   "why": "Clause (ix) excludes repair or replacement of lifeline infrastructure on the agency head's own determination that it is in the 'immediate vicinity', a term the bill does not define, with no damage or disaster trigger and up to 20 percent added capacity.",
+   "where": "Sec. 1102(a), new NEPA sec. 3(18)(B)(ix)",
+   "fix": ""
+  },
+  {
+   "id": "A3",
+   "verdict": "confirmed",
+   "why": "Clause (xiii) excludes any action whose effects were 'previously evaluated by another agency', with none of the age limit or new-information conditions that section 108 (as amended by sec. 1107) attaches to reliance on programmatic documents.",
+   "where": "Sec. 1102(a), new NEPA sec. 3(18)(B)(xiii); sec. 1107",
+   "fix": ""
+  },
+  {
+   "id": "A4",
+   "verdict": "confirmed",
+   "why": "New section 106(a)(5) lets the lead agency skip any environmental document when the action 'relates to' a project reviewed under State or Tribal law that it finds 'serves a similar function', with no stated elements for that finding; current 4336(a) has no such ground.",
+   "where": "Sec. 1105(1)(D), new NEPA sec. 106(a)(5) and (6)",
+   "fix": ""
+  },
+  {
+   "id": "A5",
+   "verdict": "confirmed",
+   "why": "Section 1102(b)(1) strikes section 111, which holds the only definition of 'proposal', and section 1104 replaces the word only in clause (ii) and the sentence after clause (v); the bill nowhere amends 'on proposals for legislation and other major Federal actions' in 102(2)(C) or 'purpose and need of the proposal' in clause (iii).",
+   "where": "Sec. 1102(b)(1); sec. 1104(2)",
+   "fix": ""
+  },
+  {
+   "id": "A6",
+   "verdict": "confirmed",
+   "why": "New section 3(11)(B)(xlii) lets the Secretary of the Army add any 'similar' program by determination, and clause (xiv) of the major Federal action definition excludes projects under such programs with a Federal share of $50,000,000 or less.",
+   "where": "Sec. 1102(a), new NEPA sec. 3(11)(B)(xlii) and 3(18)(B)(xiv)",
+   "fix": ""
+  },
+  {
+   "id": "A7",
+   "verdict": "confirmed",
+   "why": "New section 106(c) says that once the lead agency finds no document is required, 'no agency shall prepare an environmental document', which bars other agencies rather than only relieving them.",
+   "where": "Sec. 1105(3), new NEPA sec. 106(c)",
+   "fix": "In 'use', the second sentence (an opponent suing the permitting agency for effects it was barred from studying) is speculative and should be marked as inference."
+  },
+  {
+   "id": "A8",
+   "verdict": "confirmed",
+   "why": "New section 106(b)(1)(B) says the lead agency 'shall discontinue' an environmental assessment and prepare an impact statement at the project sponsor's request, with no significance finding.",
+   "where": "Sec. 1105(2)(B)(iii), new NEPA sec. 106(b)(1)(B)",
+   "fix": "Plain states as fact that the long study 'can be harder to overturn in court', while tech says that is 'not established by the bill'. Rewrite the plain sentence as a hedge that the bill does not settle, or cut it. The 'use' sentence about other applicants waiting longer is an inference and should be marked so."
+  },
+  {
+   "id": "A9",
+   "verdict": "confirmed",
+   "why": "New section 2(b) and (c) state that NEPA prescribes a procedure resulting in an informational document and that nothing in the Act mandates a particular outcome, which tracks Robertson v. Methow Valley (quote checks).",
+   "where": "Sec. 1101, new NEPA sec. 2(b) and (c)",
+   "fix": ""
+  },
+  {
+   "id": "A10",
+   "verdict": "confirmed",
+   "why": "Section 1105 replaces 'one of the agency's categorical exclusions' with a combination of exclusions, excluding repeated use of 'the same or similar' size-based exclusions; 'similar' is undefined and dissimilar size-based exclusions are not barred.",
+   "where": "Sec. 1105(1)(A)(i) and (2)(B)(ii)(I)(aa)",
+   "fix": ""
+  },
+  {
+   "id": "B1",
+   "verdict": "confirmed",
+   "why": "Clause (iv) makes the Chairman's order final, unreviewable and 'full compliance with and satisfaction of any requirement for interagency consultation ... concurrence' that is the subject of a sponsor-noticed dispute or anticipated delay; 'authorization' in new section 3(2) includes interagency consultation. The finding already hedges the Endangered Species Act reading.",
+   "where": "Sec. 1106(4)(A), new NEPA sec. 107(g)(1)(C)(i) to (iv); new sec. 3(2)",
+   "fix": "Plain should state that the dispute must be between two or more federal agencies, as clause (i) requires ('involving more than 1 Federal agency'). Plain's 'That could include the checks that protect endangered species' is properly hedged; keep the hedge."
+  },
+  {
+   "id": "B2",
+   "verdict": "confirmed",
+   "why": "New section 111(c)(5)(A) limits the remedy for a NEPA violation to remand 'without vacatur or issuance of an injunction', (c)(6) keeps the authorization in effect and lets the activity proceed, and (c)(5)(B) allows a preliminary injunction only for other laws, excluding NEPA and the historic preservation division of title 54.",
+   "where": "Sec. 1110, new NEPA sec. 111(c)(5) and (c)(6)",
+   "fix": "The Earthjustice source (earthjustice.org/?p=57771) is a bare post-ID URL; confirm it resolves to the named October 29, 2026 article before publishing."
+  },
+  {
+   "id": "B3",
+   "verdict": "confirmed",
+   "why": "New section 107(b)(3)(A) says 'No Federal agency shall be required to consider' later research, without 'under this Act', and its own carve-out in (b)(3)(C) is headed 'Applicability to other law', which supports the concern that it reaches beyond NEPA. The finding hedges the Endangered Species Act reading as inference.",
+   "where": "Sec. 1106(1), new NEPA sec. 107(b)(3)",
+   "fix": ""
+  },
+  {
+   "id": "B4",
+   "verdict": "confirmed",
+   "why": "New section 111(c)(1) gives exclusive jurisdiction to 'the circuit in which a project ... will be constructed, expanded, or operated', with no rule for multi-circuit projects or authorizations without a site, while (b)(1) sets a 150-day bar.",
+   "where": "Sec. 1110, new NEPA sec. 111(b)(1) and (c)(1)",
+   "fix": ""
+  },
+  {
+   "id": "B5",
+   "verdict": "confirmed",
+   "why": "New section 111(b)(3) adds 'amounting to a direct harm' to the injury-in-fact requirement and does not define it; the Lujan quotes are accurate and the finding hedges both readings.",
+   "where": "Sec. 1110, new NEPA sec. 111(b)(3)",
+   "fix": ""
+  },
+  {
+   "id": "B6",
+   "verdict": "downgraded",
+   "why": "The deadline triggers do turn on the completeness notice and new section 110(a)(1)(B)(ii) sets no limit on requests, but the same completeness trigger exists in current 4336a(g)(1)(A)(ii) and (B)(ii) with no limit either, and the bill adds a new 60-day duty to respond to every application. The surviving change is loss of the notice-of-intent trigger, and new section 110(a)(2)(A)(iii) already ties the notice of intent to follow completeness, so that loss matters less than stated.",
+   "where": "Sec. 1109, new NEPA sec. 110(a); sec. 1106(4)(A), new 107(g)(1)",
+   "fix": "Title should say the bill keeps, rather than creates, the open-ended completeness step and add that it newly requires a 60-day first response. Plain should add that the agency-determination trigger (agency decides an assessment or impact statement is required) remains as a second start date. Tech should note that current law also has no limit on information requests.",
+   "severity": "minor"
+  },
+  {
+   "id": "B7",
+   "verdict": "confirmed",
+   "why": "Section 1106(4)(B)(ii) replaces 'in consultation with the applicant' (quote verified in current 4336a(g)(2)) with 'with the approval of the project sponsor', and new 107(g)(4) gives only the sponsor a deadline suit ending in a 60-day decision order.",
+   "where": "Sec. 1106(4)(B)(ii); new NEPA sec. 107(g)(2) and (g)(4)",
+   "fix": ""
+  },
+  {
+   "id": "B8",
+   "verdict": "confirmed",
+   "why": "New section 107(g)(4)(E)(iii) orders 'a decision on the covered application', a term defined in the bill only in sections 1402(b)(1) and 1403(a)(1) for those sections; NEPA section 3 has no such definition, and several 107(g)(1) deadlines are for documents rather than application decisions.",
+   "where": "Sec. 1106(4)(C), new NEPA sec. 107(g)(4)(E)(iii); secs. 1402(b)(1), 1403(a)(1)",
+   "fix": ""
+  },
+  {
+   "id": "B9",
+   "verdict": "confirmed",
+   "why": "New section 111(d) says a court 'shall afford substantial deference to the agency relating to the scope and contents of an environmental document', tracking Seven County.",
+   "where": "Sec. 1110, new NEPA sec. 111(d)",
+   "fix": "Plain's 'A later court could not move away from it without Congress acting' states a legal consequence as fact; soften to say a court would be bound by the statute's words rather than case law alone."
+  },
+  {
+   "id": "B10",
+   "verdict": "confirmed",
+   "why": "Section 1107 strikes '5 years' and inserts '10 years' in both paragraphs of section 108, leaving the new-information condition in place (current text verified).",
+   "where": "Sec. 1107",
+   "fix": ""
+  },
+  {
+   "id": "B11",
+   "verdict": "confirmed",
+   "why": "New section 109(c)(2) keeps identify, consult and 'publicly document adoption' but its identification step no longer runs to the public, unlike current 4336c, which requires identifying to the public the exclusion an agency 'plans to use'; it adds exclusions 'established by Congress'.",
+   "where": "Sec. 1108, new NEPA sec. 109(c)",
+   "fix": "Plain should mention that the Council must keep a public online record of every adopted exclusion under new section 109(b)(3), so the public learns of an adoption after it occurs."
+  },
+  {
+   "id": "C1",
+   "verdict": "downgraded",
+   "why": "The data standards are due at 60 days under new section 209(b)(1)(A), before the 90-day comparison, and the nine minimum functional requirements are written out in the statute at (b)(2)(A)(ii), so agencies have the content to compare against at day 90; only the how-to guidance comes 30 days later. The sequencing is awkward but not the gap the title describes.",
+   "where": "Sec. 1121(a), new NEPA sec. 209(b)(1)(A), (b)(2)(A), (c)(1)(A)",
+   "fix": "Title should say the plans are due before the implementation guidance, not before the guidance 'those plans follow', and the finding should state that the data standards are due at 60 days. Kind 'defect' overstates a sequencing question.",
+   "severity": "minor"
+  },
+  {
+   "id": "C2",
+   "verdict": "downgraded",
+   "why": "The text does require only that agencies 'begin implementing' at 180 days and qualifies the 2028 ePermit date by 'To the maximum extent practicable', but that qualifier and open-ended start duties are standard in federal IT modernization mandates, and the bill does add twice-yearly progress reports and a public noncompliance list.",
+   "where": "Sec. 1121(a), new NEPA sec. 209(c)(1)(B), (c)(2), (d)(3)(B)",
+   "fix": "Use's 'The Council on Environmental Quality can treat the 2028 date as not practicable without a further finding' is fair, but 'An agency that prefers its existing system' assigns motive; rewrite as what the text permits.",
+   "severity": "minor"
+  },
+  {
+   "id": "C3",
+   "verdict": "downgraded",
+   "why": "No agency is named as the sender of Tracker information, but the plain statement that a slow agency 'can stay off the tracker' is wrong: section 1132(c)(1) requires the Chairman to create each entry by fixed dates tied to the notice of intent or the assessment deadline, (d)(1)(D) requires compliance status 'to be updated quarterly', and new NEPA section 107(a)(1)(C)(vii) requires the lead agency to notify the Chairman of an expected schedule failure. The FAST-41 comparison (4370m-2(b)(3)(A), mitigation status) checks.",
+   "where": "Sec. 1132(c)(1), (d)(1)(D), (d)(2); sec. 1106, new NEPA sec. 107(a)(1)(C)(vii)",
+   "fix": "Replace plain's 'A slow agency can stay off the tracker by not reporting' with: the project's entry must appear, but its details can go stale because no agency must send updates. Tech should cite the quarterly update rule and 107(a)(1)(C)(vii).",
+   "severity": "minor"
+  },
+  {
+   "id": "C4",
+   "verdict": "confirmed",
+   "why": "Section 1132(d)(1)(D)(i) and (iii) require the explanation of each schedule change to say whether it is due to 'a delay on the part of an agency or the project sponsor', offer no other cause, and do not say who assigns it.",
+   "where": "Sec. 1132(d)(1)(D)",
+   "fix": ""
+  },
+  {
+   "id": "C5",
+   "verdict": "confirmed",
+   "why": "Section 1133(d)(6) allows 'any other use, as determined by the Chairman', and 1133(c) lets the Chairman transfer with no budget office approval; the FAST-41 fund requires approval of the OMB Director (42 U.S.C. 4370m-8(d)(3), verified) and enforces impartiality through regulations (4370m-8(e), verified), which section 1133(e) lacks.",
+   "where": "Sec. 1133(c), (d)(6), (e); new NEPA sec. 209(e)(2)(B)(iv)",
+   "fix": "Use's 'steer Fund money to the agencies or offices that score best' slightly overstates: new 209(e)(2)(B)(iv) speaks of facilitating 'higher performance', which can mean funding poor performers. Say the Chairman designs the measures and also controls the transfers."
+  },
+  {
+   "id": "C6",
+   "verdict": "downgraded",
+   "why": "The one-way condition on automated screening is in the text, but the requirement is one of nine items in implementation guidance, the screening is 'to assist frontline staff', and new section 209(b)(2)(A)(ii)(III) requires public screening criteria and decision models; the categorical exclusion decision itself stays with the agency under section 106.",
+   "where": "Sec. 1121(a), new NEPA sec. 209(b)(2)(A)(ii)(II) and (III)",
+   "fix": "Plain's 'Nothing says a person must check the result' should note that the tools are to 'assist frontline staff', which places the decision with staff even though it does not require a separate check.",
+   "severity": "minor"
+  },
+  {
+   "id": "C7",
+   "verdict": "dropped",
+   "why": "Raising the general NEPA authorization of appropriations from $1,000,000 to $5,000,000 is an ordinary authorization ceiling that bills of this kind routinely set, and the finding identifies no weakness in the wording; its point that eNEPA deadlines are not conditioned on appropriations is a general feature of unfunded mandates rather than a flaw in this text.",
+   "where": "Sec. 1121(a), new NEPA sec. 210",
+   "fix": "Tech says the old section is 'section 209' and new is 'section 210': correct. Use's first sentence (an agency can point to lack of appropriations) contradicts tech's point that the deadlines carry no appropriations condition."
+  },
+  {
+   "id": "C8",
+   "verdict": "confirmed",
+   "why": "Section 1131(5)(B) adds an environmental assessment to the Tracker only if it is incomplete 13 months after its 107(g)(1)(A) deadline, and 1132(c)(1)(B) allows 14 more days, about 25 months after the trigger.",
+   "where": "Sec. 1131(5)(B); sec. 1132(c)(1)(B), (c)(3)",
+   "fix": "Plain's 'Most permit actions use the shorter study or skip study entirely' is a fact outside the bill text; mark it unverified or cut it. Plain's 'Every project that needs a full environmental impact study goes on the new tracker' omits the rulemaking exclusion in section 1132(c)(3)."
+  },
+  {
+   "id": "C9",
+   "verdict": "dropped",
+   "why": "The data standards in new section 209(b)(1)(A) govern 'the collection and curation of authorization data by Federal agencies' and the portal only 'allow[s]' sponsors to submit, so nothing in the section requires sponsors to file in a format and there is no conflict with the savings clause for a court to resolve. The finding is low-confidence speculation about a requirement the bill does not impose.",
+   "where": "Sec. 1121(a), new NEPA sec. 209(b)(1)(A), (d)(2)(B)(i)(V), (h)(1)",
+   "fix": ""
+  },
+  {
+   "id": "D1",
+   "verdict": "confirmed",
+   "why": "New section 404(t)(3)(B) and (C) bar vacating, enjoining or limiting a section 404 permit or verification unless the court finds an 'imminent and substantial danger ... for which there is no other equitable remedy', and (t)(4) allows up to 180 days on remand.",
+   "where": "Sec. 1205, new CWA sec. 404(t)(3) and (4)",
+   "fix": "Plain should say the bar also covers permits issued by a State running its own program, since (t)(3) applies to 'the Secretary or a State'."
+  },
+  {
+   "id": "D2",
+   "verdict": "confirmed",
+   "why": "Section 1204(a) limits EPA's 404(c) authority to the period from submission of 'a complete application' to the date 'the Secretary issues the permit', with completeness undefined and issuance controlled by the Corps; the finding hedges the general-permit reading.",
+   "where": "Sec. 1204(a), amended CWA sec. 404(c)(1) and (2)",
+   "fix": "The count of '14 final 404(c) determinations since 1981' rests on an EPA web page outside the bill; mark it unverified unless re-checked."
+  },
+  {
+   "id": "D3",
+   "verdict": "confirmed",
+   "why": "New section 404(e)(3)(A) limits the Secretary to 'only the effects on compliance with water quality requirements', which section 401(h)(3) confines to sections 301, 302, 303, 306 and 307, and (3)(B) deems any discharge 'into less than 2 acres' minimal without a counting unit.",
+   "where": "Sec. 1204(b)(3), new CWA sec. 404(e)(3) and (4); new sec. 401(h)(3)",
+   "fix": "Tech should note that new 404(e)(4)(B)(ii) does give a counting unit for the listed nationwide permits ('for each single and complete project'), so the ambiguity is in (3)(B) only."
+  },
+  {
+   "id": "D4",
+   "verdict": "confirmed",
+   "why": "New section 401(e)(5)(B) bars judicial review of 'a waiver of the requirement for a certification under this section', which by its words reaches the deemed waiver in (e)(4)(B) as well as the affirmative waiver in (e)(5)(A).",
+   "where": "Sec. 1202, new CWA sec. 401(e)(4)(B), (e)(5)",
+   "fix": ""
+  },
+  {
+   "id": "D5",
+   "verdict": "downgraded",
+   "why": "The agency-level test says 'no modification to or reasonable condition' and the court test in new 401(f)(1) says 'no reasonable modifications to or reasonable conditions', so the wording differs, but the reviewing court applies (f)(1), which limits the practical reach of the broader reading to the State's own file and to arguments on appeal.",
+   "where": "Sec. 1202, new CWA sec. 401(e)(2)(B)(i) and (f)(1)",
+   "fix": "Plain's 'A State cannot know which test it must meet' overstates; say the court will judge a denial by the narrower 'reasonable' test while the State's own standard reads more broadly. Tech's reading that 'reasonable' modifies only 'condition' is one grammatical reading and should be hedged.",
+   "severity": "minor"
+  },
+  {
+   "id": "D6",
+   "verdict": "confirmed",
+   "why": "New section 401(g)(2) limits certification for Natural Gas Act section 7 projects and interstate transmission lines to projects that 'may result in a direct point source discharge', a phrase the bill does not define, displacing 'any discharge' in the first sentence of 401(a)(1).",
+   "where": "Sec. 1202, new CWA sec. 401(g)(2)",
+   "fix": ""
+  },
+  {
+   "id": "D7",
+   "verdict": "confirmed",
+   "why": "Section 1201(b) adds '(I) in defining the scope of the term waters of the United States' to section 509(b)(1), which carries the 120-day filing period and, through 509(b)(2), bars review in enforcement proceedings; this reverses the forum holding in National Association of Manufacturers v. Department of Defense.",
+   "where": "Sec. 1201(b), amended CWA sec. 509(b)(1)",
+   "fix": ""
+  },
+  {
+   "id": "D8",
+   "verdict": "downgraded",
+   "why": "The 9-month period in new 401(g)(6) is not 'established under subparagraph (A)' of (e)(4), so the waiver and extension rules do not reach it by their terms; but (g)(6) expressly sets aside the (e)(4) period 'notwithstanding', a court would likely read the 9 months into the (e)(4) machinery, and new (e)(5)(B) bars review of any waiver the licensing agency finds, so the State's argument has little forum.",
+   "where": "Sec. 1202, new CWA sec. 401(e)(4), (e)(5)(B), (g)(6)",
+   "fix": "Plain should add that because no court may review a waiver, the licensing agency's reading that the State waived at 9 months is likely to control in practice.",
+   "severity": "minor"
+  },
+  {
+   "id": "D9",
+   "verdict": "confirmed",
+   "why": "New section 401(e)(4)(B) restarts the period when the application is 'voluntarily withdrawn by the applicant' and a new one submitted, and 'voluntarily' is not defined.",
+   "where": "Sec. 1202, new CWA sec. 401(e)(4)(B)",
+   "fix": ""
+  },
+  {
+   "id": "D10",
+   "verdict": "confirmed",
+   "why": "Section 1203 changes 'five years' to '10 years' in 402(b)(1)(B), and the bill does not direct EPA to revise 40 CFR 122.46(a), which states the 5-year limit.",
+   "where": "Sec. 1203; sec. 1204(b)(2)",
+   "fix": ""
+  },
+  {
+   "id": "D11",
+   "verdict": "confirmed",
+   "why": "New section 404(t)(2)(B) applies the commenter limit only where 'a draft of the action was published in the Federal Register' with at least 30 days for comment, and Corps rules for individual permit notices do not use the Federal Register.",
+   "where": "Sec. 1205, new CWA sec. 404(t)(2)",
+   "fix": "Plain should say the commenter limit also reaches challenges to EPA approval of a State permit program under (t)(1)(A), not only nationwide permits. Plain's 'often for less than 30 days' should be hedged, since 33 CFR 325.2(d)(2) sets a 15 to 30 day range without saying how often each is used."
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{"unit": "D",
+ "findings": [
+  {
+   "id": "D1",
+   "kind": "risk", "sev": "critical", "conf": "high",
+   "fam": "enforcement",
+   "pat": "Remedy limited to remand",
+   "det": "word",
+   "a": {"q": "the court may not vacate, revoke, enjoin, or otherwise limit the permit unless the court finds that activities authorized under the permit would present an imminent and substantial danger to human health or the environment for which there is no other equitable remedy available under the law",
+         "ctx": "with respect to a determination regarding the issuance of an individual or general permit under this section, the court may not vacate, revoke, enjoin, or otherwise limit the permit unless the court finds that activities authorized under the permit would present an imminent and substantial danger to human health or the environment for which there is no other equitable remedy available under the law"},
+   "title": "Section 1205 bars courts from canceling or pausing an unlawfully issued dredge and fill permit unless the permitted work poses an imminent and substantial danger with no other remedy.",
+   "plain": "Builders need a permit from the Army Corps of Engineers to fill wetlands and streams. If a court finds the permit was issued unlawfully, the bill says the court must send it back to the Corps. The court cannot cancel or pause the permit unless the work poses an \"imminent and substantial danger\" to health or the environment. So filling can go on while the Corps redoes its review.",
+   "tech": "Section 1205 adds new section 404(t)(3) to the Clean Water Act (33 U.S.C. 1344). When a court finds that the Secretary of the Army or a State \"did not comply with the requirements of this section\" or acted arbitrarily and capriciously, new paragraph (3)(A) requires remand, and new (3)(B) and (C) bar vacatur, injunction or any other limit on the permit or the verified discharge unless the court finds an \"imminent and substantial danger to human health or the environment for which there is no other equitable remedy available under the law.\" The two conditions are joined, so both must be shown. Under the default rule of the Administrative Procedure Act, the reviewing court \"shall ... hold unlawful and set aside agency action, findings, and conclusions found to be ... arbitrary, capricious, an abuse of discretion, or otherwise not in accordance with law\" (5 U.S.C. 706(2)). New 404(t)(3) displaces that remedy for section 404 permits and general permit verifications. New 404(t)(4) gives the agency up to 180 days on remand. It is an inference, not stated in the bill, that a discharge of fill authorized by the permit may be complete before the remand ends, and that the remand may then decide little. The limit applies to any challenger, but in practice the party seeking to stop a permit is the one who needs vacatur.",
+   "use": "A permit holder whose wetland or stream fill permit a court has found unlawful can keep working under it during the remand. A group or neighbor that wins the case gets a remand order but no halt unless it proves an imminent and substantial danger.",
+   "s": [
+    {"l": "5 U.S.C. 706 (scope of review), LII", "u": "https://www.law.cornell.edu/uscode/text/5/706"},
+    {"l": "33 U.S.C. 1344 (Clean Water Act section 404), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1344"}
+   ],
+   "am": [
+    {"id": "D1a", "label": "Restore equitable discretion",
+     "instr": "In section 1205, in new section 404(t)(3)(B) of the Federal Water Pollution Control Act, strike \"the court may not vacate, revoke, enjoin, or otherwise limit the permit unless the court finds that activities authorized under the permit would present an imminent and substantial danger to human health or the environment for which there is no other equitable remedy available under the law\" and insert \"the court may vacate, revoke, enjoin, or otherwise limit the permit if the court determines, under traditional principles of equity, that such relief is warranted, taking into account the seriousness of the deficiency and any harm to waters of the United States that would occur during the remand\".",
+     "ops": [{"t": "replace",
+              "q": "the court may not vacate, revoke, enjoin, or otherwise limit the permit unless the court finds that activities authorized under the permit would present an imminent and substantial danger to human health or the environment for which there is no other equitable remedy available under the law",
+              "w": "the court may vacate, revoke, enjoin, or otherwise limit the permit if the court determines, under traditional principles of equity, that such relief is warranted, taking into account the seriousness of the deficiency and any harm to waters of the United States that would occur during the remand"}],
+     "cost": "Permit holders would again face the chance that a court stops work while the Corps redoes its review, which adds delay and financing risk to projects that lose in court. Remand without vacatur would remain available."}
+   ]
+  },
+  {
+   "id": "D2",
+   "kind": "risk", "sev": "significant", "conf": "medium",
+   "fam": "timing",
+   "pat": "Window controlled by the checked agency",
+   "det": "word",
+   "a": {"q": "begins on the date on which an applicant submits a complete application under this section",
+         "ctx": "begins on the date on which an applicant submits a complete application under this section; and"},
+   "title": "Section 1204(a) lets EPA block a wetland fill site only between a complete Corps application and permit issuance, a window the Army Corps controls.",
+   "plain": "The Environmental Protection Agency guards the nation's water quality. Today it can block a wetland or stream fill site that would badly harm water supplies, fisheries or wildlife. The bill lets EPA act only after a complete permit application and before the Army Corps issues the permit. The Corps decides when an application is complete and when to issue. Fill done under a nationwide permit, with no permit application, may never open the window at all.",
+   "tech": "Section 1204(a) amends Clean Water Act section 404(c) (33 U.S.C. 1344(c)). Current law authorizes the EPA Administrator to prohibit or restrict a disposal site \"whenever he determines, after notice and opportunity for public hearings, that the discharge of such materials into such area will have an unacceptable adverse effect on municipal water supplies, shellfish beds and fishery areas (including spawning and breeding areas), wildlife, or recreational areas.\" The bill inserts \"during the period described in paragraph (2) and\" and defines that period as running from the date \"an applicant submits a complete application under this section\" to the date \"the Secretary issues the permit.\" The bill does not define a complete application or say who decides completeness, and the Secretary of the Army, acting through the Corps, issues the permit. Activities authorized by a general permit under section 404(e) usually involve no application for an individual permit, so on a literal reading the period never begins for them. That reading is an inference. EPA's regulation now says that once EPA notifies the Corps it is considering 404(c) action on a site \"for which a permit application is pending but for which no permit has been issued, the District Engineer, in accordance with 33 CFR 325.8, shall not issue the permit until final action is taken under this part\" (40 CFR 231.3(a)(2)). That hold is a regulation and applies only after EPA's notice, so the statute would let the Corps close the window by issuing before EPA sends one. EPA lists 14 final 404(c) determinations since 1981, including the Pebble Deposit Area in 2023 and the Spruce No. 1 Surface Mine in 2011. The change applies only to applications submitted after enactment (section 1204(a)(2)).",
+   "use": "A project sponsor gains certainty that EPA cannot block a site before it applies or after it holds a permit. The Army Corps, by its timing on completeness and issuance, decides how long EPA has to act.",
+   "s": [
+    {"l": "33 U.S.C. 1344 (Clean Water Act section 404), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1344"},
+    {"l": "40 CFR 231.3 (EPA 404(c) procedures), LII", "u": "https://www.law.cornell.edu/cfr/text/40/231.3"},
+    {"l": "EPA, Chronology of CWA Section 404(c) Actions", "u": "https://www.epa.gov/cwa-404/chronology-cwa-section-404c-actions"}
+   ],
+   "am": [
+    {"id": "D2a", "label": "Give EPA notice before issuance",
+     "instr": "In section 1204(a)(1)(C), in new section 404(c)(2)(B) of the Federal Water Pollution Control Act, after \"ends on the date on which the Secretary issues the permit\" insert \", except that the Secretary shall not issue the permit earlier than 30 days after notifying the Administrator in writing of the intent to issue the permit\".",
+     "ops": [{"t": "insert", "after": "ends on the date on which the Secretary issues the permit",
+              "w": ", except that the Secretary shall not issue the permit earlier than 30 days after notifying the Administrator in writing of the intent to issue the permit"}],
+     "cost": "Every individual dredge and fill permit could take up to 30 more days to issue. The fix does not reopen EPA's power before an application or after a permit, which the bill closes deliberately."}
+   ]
+  },
+  {
+   "id": "D3",
+   "kind": "risk", "sev": "significant", "conf": "medium",
+   "fam": "definitions",
+   "pat": "Narrowed factors for agency finding",
+   "det": "word",
+   "a": {"q": "shall consider only the effects on compliance with water quality requirements (as defined in section 401(h)) of",
+         "ctx": "shall consider only the effects on compliance with water quality requirements (as defined in section 401(h)) of any discharge of dredged or fill material resulting from the activity; and"},
+   "title": "Section 1204(b) limits the Army Corps to water quality effects when judging nationwide fill permits and deems any fill under 2 acres a minimal effect.",
+   "plain": "Nationwide permits let builders fill small areas of wetlands and streams without their own permit. The law says these permits must cause only minimal harm, alone and added together. The bill says the Army Corps may look only at effects on meeting water quality rules. It also says any fill under 2 acres counts as minimal. Today the pipeline and power line permits cap most projects at half an acre.",
+   "tech": "Section 1204(b)(3) adds new section 404(e)(3) to the Clean Water Act (33 U.S.C. 1344(e)). Current section 404(e)(1) allows general permits only if the activities \"will cause only minimal adverse environmental effects when performed separately, and will have only minimal cumulative adverse effect on the environment,\" and requires each general permit to \"be based on the guidelines described in subsection (b)(1).\" Section 404(e)(2) allows revocation if \"the activities authorized by such general permit have an adverse impact on the environment.\" New (3)(A) says that in determining environmental effects under paragraph (1) or (2) the Secretary \"shall consider only the effects on compliance with water quality requirements (as defined in section 401(h)).\" New section 401(h)(3) defines those as sections 301, 302, 303, 306 and 307 and the laws implementing them. Effects on wildlife habitat, flood storage or wetland acreage would count only to the extent they bear on those requirements; State water quality standards under section 303 may carry some of them in through designated uses, which is an inference. New (3)(B) deems a discharge \"into less than 2 acres\" a minimal effect, and does not say whether the 2 acres is counted per discharge, per crossing or per project. The 2026 nationwide permits authorize pipeline and utility line work only if it \"does not result in the loss of greater than 1/2-acre of waters of the United States for each single and complete project,\" and for linear projects the Corps counts each \"single and complete crossing\" separately (33 CFR 330.2(i)). New 404(e)(4)(B) requires both that an activity be \"authorized under\" those permits and that it fill less than 2 acres, so it is unclear whether the half-acre cap survives. The cumulative effects test in 404(e)(1) is unchanged but must now be applied through (3)(A) and (B).",
+   "use": "The Army Corps can issue or keep nationwide permits covering fills up to 2 acres per discharge without weighing effects outside water quality rules. Pipeline, power line and road builders gain wider coverage, and challengers lose habitat and cumulative harm arguments.",
+   "s": [
+    {"l": "33 U.S.C. 1344 (Clean Water Act section 404), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1344"},
+    {"l": "33 CFR 330.2 (nationwide permit definitions), LII", "u": "https://www.law.cornell.edu/cfr/text/33/330.2"},
+    {"l": "Army Corps, Reissuance and Modification of Nationwide Permits, 91 FR 768 (January 8, 2026), full text", "u": "https://www.federalregister.gov/documents/full_text/text/2026/01/08/2026-00121.txt"}
+   ],
+   "am": [
+    {"id": "D3a", "label": "Make water quality one factor, not the only one",
+     "instr": "In section 1204(b)(3), in new section 404(e)(3)(A) of the Federal Water Pollution Control Act, strike \"shall consider only the effects on compliance with water quality requirements (as defined in section 401(h)) of\" and insert \"shall consider, in addition to the other effects described in paragraph (1), the effects on compliance with water quality requirements (as defined in section 401(h)) of\".",
+     "ops": [{"t": "replace",
+              "q": "shall consider only the effects on compliance with water quality requirements (as defined in section 401(h)) of",
+              "w": "shall consider, in addition to the other effects described in paragraph (1), the effects on compliance with water quality requirements (as defined in section 401(h)) of"}],
+     "cost": "The Corps would keep weighing habitat and other effects, so nationwide permit renewals would stay open to challenge on those grounds."},
+    {"id": "D3b", "label": "Keep the cumulative test for small fills",
+     "instr": "In section 1204(b)(3), in new section 404(e)(3)(B) of the Federal Water Pollution Control Act, strike \"shall consider any effects of a discharge of dredged or fill material into less than 2 acres of navigable waters to be a minimal adverse environmental effect\" and insert \"may consider the effects of a discharge of dredged or fill material into less than 2 acres of navigable waters for each single and complete project to be a minimal adverse environmental effect when performed separately, subject to the determination of cumulative effects required under paragraph (1)\".",
+     "ops": [{"t": "replace",
+              "q": "shall consider any effects of a discharge of dredged or fill material into less than 2 acres of navigable waters to be a minimal adverse environmental effect",
+              "w": "may consider the effects of a discharge of dredged or fill material into less than 2 acres of navigable waters for each single and complete project to be a minimal adverse environmental effect when performed separately, subject to the determination of cumulative effects required under paragraph (1)"}],
+     "cost": "The Corps could still set lower acreage caps in a region or nationwide, so builders would have less certainty about which fills qualify."}
+   ]
+  },
+  {
+   "id": "D4",
+   "kind": "risk", "sev": "significant", "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Bar on judicial review",
+   "det": "word",
+   "a": {"q": "a waiver of the requirement for a certification under this section shall not be subject to judicial review",
+         "ctx": "Notwithstanding any other provision of Federal law, including any provision of this section, a waiver of the requirement for a certification under this section shall not be subject to judicial review."},
+   "title": "Section 1202 bars court review of any waiver of State water quality certification, including a waiver a federal agency finds because the deadline passed.",
+   "plain": "States and some Tribes must certify that a federal project will meet water quality rules. If they miss the deadline, the bill treats their review as given up, which is called a waiver. The bill says no court may review a waiver. So if a federal agency wrongly says a State missed its deadline, the State cannot ask a court to fix it.",
+   "tech": "Section 1202 adds new section 401(e)(5)(B) to the Clean Water Act (33 U.S.C. 1341): \"Notwithstanding any other provision of Federal law, including any provision of this section, a waiver of the requirement for a certification under this section shall not be subject to judicial review.\" The words \"a waiver ... under this section\" are not limited to the affirmative waiver in new (e)(5)(A). They also reach the waiver by operation of law in new (e)(4)(B), which occurs when the certifying authority \"fails or refuses to issue a final action\" within the period, and the existing waiver in 401(a)(1), which applies when a State \"fails or refuses to act on a request for certification, within a reasonable period of time (which shall not exceed one year) after receipt of such request.\" Whether a deemed waiver occurred can turn on disputed facts: the date of receipt, whether a written extension under (e)(4)(C) was agreed, and whether an action was a final action under (e)(6). The bill does not say who decides those facts; the federal licensing agency acts on them when it issues the license, which is an inference. Read literally, the bar is one sided: an applicant can still challenge a finding that no waiver occurred, but a State, Tribe or project opponent cannot challenge a finding that one did.",
+   "use": "A federal licensing agency, such as the one approving a dam or pipeline, can treat a State's review as waived and go ahead, with no court able to check the call. An applicant can still sue when the agency finds no waiver.",
+   "s": [
+    {"l": "33 U.S.C. 1341 (Clean Water Act section 401), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1341"}
+   ],
+   "am": [
+    {"id": "D4a", "label": "Limit the bar to voluntary waivers",
+     "instr": "In section 1202, in new section 401(e)(5)(B) of the Federal Water Pollution Control Act, strike \"a waiver of the requirement for a certification under this section shall not be subject to judicial review\" and insert \"a waiver by a certifying authority under subparagraph (A) shall not be subject to judicial review\".",
+     "ops": [{"t": "replace",
+              "q": "a waiver of the requirement for a certification under this section shall not be subject to judicial review",
+              "w": "a waiver by a certifying authority under subparagraph (A) shall not be subject to judicial review"}],
+     "cost": "Disputes over whether a deadline was missed could go to court, which could delay licenses while the dispute is decided."}
+   ]
+  },
+  {
+   "id": "D5",
+   "kind": "risk", "sev": "significant", "conf": "high",
+   "fam": "definitions",
+   "pat": "Inconsistent standard between agency and court",
+   "det": "word",
+   "a": {"q": "no modification to or reasonable condition",
+         "ctx": "deny certification for any reason other than making a determination by clear and convincing evidence that no modification to or reasonable condition on the certification would make it possible to grant the certification"},
+   "title": "Section 1202 requires a State denying water quality certification to rule out any modification, while the court test it faces covers only reasonable modifications.",
+   "plain": "A State can deny water quality approval for a federal project only with strong proof. It must show that no change to the project would let it meet water quality rules. The bill says \"no modification,\" with no limit to reasonable changes. Later, a court asks only about reasonable changes. A State cannot know which test it must meet.",
+   "tech": "New section 401(e)(2)(B)(i) of the Clean Water Act, added by section 1202, bars a certifying authority from denying certification \"for any reason other than making a determination by clear and convincing evidence that no modification to or reasonable condition on the certification would make it possible to grant the certification without violating water quality requirements.\" \"Reasonable\" modifies only \"condition.\" New 401(f)(1) tells a reviewing court to place the burden on the certifying authority to show \"that no reasonable modifications to or reasonable conditions on the certification would make it possible to grant the certification.\" Read literally, the agency-level test requires a State to rule out every modification, including a redesign or reroute that the applicant has not proposed. The court-level test is narrower. Current section 401 states no standard of proof for a denial (33 U.S.C. 1341(a)(1)). The same clear and convincing standard applies to each condition under new (e)(2)(B)(ii), including a finding that the condition is \"the least burdensome.\" That the mismatch is a drafting difference rather than a choice is an inference.",
+   "use": "An applicant appealing a denial can argue the State failed to rule out some change to the project, even one the applicant would not accept. A State can argue it needed to address only reasonable changes, as the court test says.",
+   "s": [
+    {"l": "33 U.S.C. 1341 (Clean Water Act section 401), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1341"}
+   ],
+   "am": [
+    {"id": "D5a", "label": "Match the court test",
+     "instr": "In section 1202, in new section 401(e)(2)(B)(i) of the Federal Water Pollution Control Act, strike \"no modification to or reasonable condition\" and insert \"no reasonable modification to or reasonable condition\".",
+     "ops": [{"t": "replace", "q": "no modification to or reasonable condition", "w": "no reasonable modification to or reasonable condition"}],
+     "cost": "The fix keeps the clear and convincing standard. It removes only the mismatch, so States would still carry a heavy burden to deny."}
+   ]
+  },
+  {
+   "id": "D6",
+   "kind": "risk", "sev": "significant", "conf": "medium",
+   "fam": "definitions",
+   "pat": "Open ended key terms",
+   "det": "word",
+   "a": {"q": "direct point source discharge into the waters of the United States shall provide",
+         "ctx": "may result in a direct point source discharge into the waters of the United States shall provide"},
+   "title": "Section 1202 requires State certification for gas pipelines and interstate power lines only for a \"direct point source discharge,\" a term the bill never defines.",
+   "plain": "Today a State must certify any federal project that may cause \"any discharge\" into waters. For gas pipelines and big power lines, the bill limits this to a \"direct point source discharge.\" That means a release straight from a pipe or similar source. The bill does not define \"direct.\" Builders and States can fight over whether runoff and trench fill count.",
+   "tech": "New section 401(g)(2) of the Clean Water Act, added by section 1202, applies \"Notwithstanding the first sentence of subsection (a)(1)\" to applicants for a certificate under section 7 of the Natural Gas Act and for a federal authorization for an \"interstate transmission line project.\" Such an applicant must provide certification only for a project \"that may result in a direct point source discharge into the waters of the United States,\" and the certification covers only \"that such direct point source discharge complies with water quality requirements.\" Current section 401(a)(1) reaches any federal license for an activity \"which may result in any discharge into the navigable waters\" (33 U.S.C. 1341(a)(1)). The bill does not define \"direct point source discharge,\" and \"direct\" does not appear in current 401(a)(1). Whether \"direct\" excludes releases that reach waters through runoff or groundwater, and whether fill placed in a stream during trenching counts, is not settled by the text; those readings are inferences. If a project has no such discharge, no certification is required at all.",
+   "use": "A pipeline or power line developer can argue that its project causes no \"direct\" discharge and so needs no State certification. A State or opponent can argue for a broad reading, which invites litigation either way.",
+   "s": [
+    {"l": "33 U.S.C. 1341 (Clean Water Act section 401), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1341"}
+   ],
+   "am": [
+    {"id": "D6a", "label": "Define the term",
+     "instr": "In section 1202, in new section 401(g)(1) of the Federal Water Pollution Control Act, at the end insert \"In this subsection, the term `direct point source discharge' means a discharge of a pollutant, including dredged or fill material, from a point source into the waters of the United States.\".",
+     "ops": [{"t": "insert", "after": "bulk- power system (as defined in section 215(a) of the Federal Power Act (16 U.S.C. 824o(a))).",
+              "w": " In this subsection, the term `direct point source discharge' means a discharge of a pollutant, including dredged or fill material, from a point source into the waters of the United States."}],
+     "cost": "The definition settles the dispute in favor of wider coverage, so more pipeline and power line projects would need State certification. A narrower definition is also possible and would settle it the other way."}
+   ]
+  },
+  {
+   "id": "D7",
+   "kind": "risk", "sev": "significant", "conf": "high",
+   "fam": "enforcement",
+   "pat": "Review channel with enforcement preclusion",
+   "det": "word",
+   "a": {"q": "(I) in defining the scope of the term `waters of the United States' for purposes of this Act,",
+         "ctx": "(I) in defining the scope of the term `waters of the United States' for purposes of this Act,\" after \"section 304(l),\"."},
+   "title": "Section 1201 sends challenges to EPA's waters of the United States rule to appeals courts within 120 days, which can bar landowners raising them later in enforcement.",
+   "plain": "The \"waters of the United States\" rule decides which streams and wetlands the Clean Water Act covers. Today challengers go to a trial court. The bill sends them straight to an appeals court and gives them 120 days. After that, a landowner charged with filling a wetland may not be able to argue the rule itself is invalid.",
+   "tech": "Section 1201(b) adds to Clean Water Act section 509(b)(1) (33 U.S.C. 1369(b)(1)) review of the Administrator's action \"(I) in defining the scope of the term `waters of the United States' for purposes of this Act,\" and \"(H) in finalizing any criteria under section 304(a).\" Section 509(b)(1) provides that \"Any such application shall be made within 120 days from the date of such determination, approval, promulgation, issuance or denial, or after such date only if such application is based solely on grounds which arose after such 120th day.\" Section 509(b)(2) provides that action reviewable under paragraph (1) \"shall not be subject to judicial review in any civil or criminal proceeding for enforcement.\" In National Association of Manufacturers v. Department of Defense (2018), the Supreme Court held that \"Because the WOTUS Rule falls outside the ambit of §1369(b)(1), challenges to the Rule must be filed in federal district courts.\" The bill reverses that result. \"Defining the scope\" is not defined; whether it reaches guidance or case-by-case jurisdictional decisions, and not only a rule, is an inference either way. Section 509(b)(1) reviews only \"the Administrator's action,\" while the definition has been issued jointly with the Army; whether the Army's part is covered is unstated.",
+   "use": "A landowner, farmer or builder who did not sue within 120 days may lose the defense that the rule is invalid when charged with an unpermitted fill. Environmental groups and States face the same 120-day limit for challenging a narrow definition.",
+   "s": [
+    {"l": "33 U.S.C. 1369 (Clean Water Act section 509), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1369"},
+    {"l": "National Association of Manufacturers v. Department of Defense, 583 U.S. 109 (2018), LII", "u": "https://www.law.cornell.edu/supremecourt/text/16-299"}
+   ],
+   "am": [
+    {"id": "D7a", "label": "Keep the enforcement defense",
+     "instr": "In section 1201(b), in paragraph (1), strike \"; and\" at the end and insert a semicolon; in paragraph (2), strike the period at the end and insert \"; and\"; and add at the end: \"(3) in paragraph (2), by inserting `(other than an action described in subparagraph (I) of paragraph (1))' after `under paragraph (1) of this subsection'.\".",
+     "ops": [{"t": "replace", "q": "inserting \"402, (G)\"; and", "w": "inserting \"402, (G)\";"},
+             {"t": "replace", "q": "after \"section 304(l),\".", "w": "after \"section 304(l),\"; and (3) in paragraph (2), by inserting \"(other than an action described in subparagraph (I) of paragraph (1))\" after \"under paragraph (1) of this subsection\"."}],
+     "cost": "The rule's validity could be raised years later in individual enforcement cases, so the definition would stay less settled than the bill intends."}
+   ]
+  },
+  {
+   "id": "D8",
+   "kind": "defect", "sev": "significant", "conf": "medium",
+   "fam": "interaction",
+   "pat": "Cross reference gap",
+   "det": "structure",
+   "a": {"q": "Notwithstanding the periods of time in subsections (a)(1) and (e)(4)",
+         "ctx": "Notwithstanding the periods of time in subsections (a)(1) and (e)(4), a licensing or permitting agency shall"},
+   "title": "Section 1202 sets a 9-month certification clock for pipelines and power lines but ties the missed-deadline waiver and extension rules only to the general 1-year clock.",
+   "plain": "For gas pipelines and big power lines, the bill gives States at most 9 months to act on water quality approval. But the rule that treats a missed deadline as giving up the review points only to the general clock. So a State could argue that missing the 9-month deadline has no effect. A builder would argue the opposite.",
+   "tech": "New section 401(g)(6) of the Clean Water Act, added by section 1202, says that \"Notwithstanding the periods of time in subsections (a)(1) and (e)(4),\" the licensing agency shall establish a period \"not to exceed 9 months\" for a certification \"under this subsection.\" The waiver in new (e)(4)(B) applies when a certifying authority fails to act \"by the end of the reasonable period of time established under subparagraph (A).\" The extension rule in (e)(4)(C) applies to \"the reasonable period of time established under subparagraph (A),\" and the final action rule in (e)(6) refers to \"the reasonable period of time established under paragraph (4).\" A period set under (g)(6) is not established under (e)(4)(A). The fallback waiver in current 401(a)(1) is tied to \"a reasonable period of time (which shall not exceed one year),\" and (g)(6) displaces \"the periods of time\" in (a)(1). A court may well read (g)(6) as substituting its 9 months into the (e)(4) machinery, which is an inference. Because new (e)(5)(B) bars review of any waiver, the federal licensing agency's reading may be final.",
+   "use": "A State or Tribe reviewing a pipeline or power line could claim that passing the 9-month mark does not waive its review. The developer and the federal licensing agency could claim a waiver at 9 months.",
+   "s": [
+    {"l": "33 U.S.C. 1341 (Clean Water Act section 401), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1341"}
+   ],
+   "am": [
+    {"id": "D8a", "label": "Link the 9-month clock to the waiver rules",
+     "instr": "In section 1202, in new section 401(g)(6) of the Federal Water Pollution Control Act, at the end insert \"A period established under this paragraph shall be treated as the reasonable period of time established under subsection (e)(4)(A) for purposes of subsections (e)(4)(B), (e)(4)(C), and (e)(6).\".",
+     "ops": [{"t": "insert", "after": "comment periods.",
+              "w": " A period established under this paragraph shall be treated as the reasonable period of time established under subsection (e)(4)(A) for purposes of subsections (e)(4)(B), (e)(4)(C), and (e)(6)."}],
+     "cost": "States would face a firm 9-month waiver for these projects, with extensions only by written agreement with the applicant."}
+   ]
+  },
+  {
+   "id": "D9",
+   "kind": "notice", "sev": "minor", "conf": "high",
+   "fam": "timing",
+   "pat": "Clock restart on resubmission",
+   "det": "word",
+   "a": {"q": "voluntarily withdrawn by the applicant",
+         "ctx": "the reasonable period of time shall restart in the event that the certification application is voluntarily withdrawn by the applicant"},
+   "title": "Section 1202 restarts the State certification clock when an applicant voluntarily withdraws and refiles, without defining when a withdrawal is voluntary.",
+   "plain": "States get at most a year to act on water quality approval for a federal project. The bill restarts that clock if the builder pulls the request and files a new one. A State facing a deadline could ask a builder to refile instead of being denied. The bill does not say when that choice stops being \"voluntary.\"",
+   "tech": "New section 401(e)(4)(B) of the Clean Water Act, added by section 1202, provides that the period \"shall restart in the event that the certification application is voluntarily withdrawn by the applicant and the applicant submits a new certification application.\" Current 401(a)(1) runs the period from \"receipt of such request\" and contains no restart (33 U.S.C. 1341(a)(1)). Extensions under new (e)(4)(C) need the applicant's written request and the certifying authority's written agreement, so the restart is a second way to get more time. \"Voluntarily\" is not defined. Whether a withdrawal made after a State says it will otherwise deny counts as voluntary is left open, which is an inference about how the term may be argued.",
+   "use": "A State or Tribe can gain time on a contested project by asking the builder to refile. A builder can choose to refile rather than accept a denial.",
+   "s": [
+    {"l": "33 U.S.C. 1341 (Clean Water Act section 401), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1341"}
+   ],
+   "am": []
+  },
+  {
+   "id": "D10",
+   "kind": "notice", "sev": "minor", "conf": "high",
+   "fam": "interaction",
+   "pat": "Statute outruns regulation",
+   "det": "external",
+   "a": {"q": "by striking \"five years\" and inserting \"10 years\"",
+         "ctx": "Section 402(b)(1)(B) of the Federal Water Pollution Control Act (33 U.S.C. 1342(b)(1)(B)) is amended by striking \"five years\" and inserting \"10 years\"."},
+   "title": "Section 1203 doubles the maximum term of Clean Water Act discharge permits to 10 years, but EPA's regulation still caps them at 5 years.",
+   "plain": "Factories and sewage plants need a permit to release pollution into water. The bill raises the longest term of these permits from 5 to 10 years. EPA's own rule still says 5 years. Until EPA changes that rule, permits may still be capped at 5 years.",
+   "tech": "Section 1203 amends Clean Water Act section 402(b)(1)(B), which now requires State programs to issue permits that \"are for fixed terms not exceeding five years\" (33 U.S.C. 1342(b)(1)(B)). EPA-issued permits follow because section 402(a)(3) makes them \"subject to the same terms, conditions, and requirements as apply to a State permit program.\" EPA's regulation provides: \"NPDES permits shall be effective for a fixed term not to exceed 5 years\" (40 CFR 122.46(a)). The bill does not direct EPA to revise that rule. The 10-year figure is a maximum, and permit writers may still set shorter terms. Section 1204(b) makes the same change for general dredge and fill permits under section 404(e)(2).",
+   "use": "Permit holders gain fewer renewals once EPA revises its rule. Each renewal is the point where limits are updated, so updates come less often.",
+   "s": [
+    {"l": "33 U.S.C. 1342 (Clean Water Act section 402), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1342"},
+    {"l": "40 CFR 122.46 (duration of NPDES permits), LII", "u": "https://www.law.cornell.edu/cfr/text/40/122.46"}
+   ],
+   "am": []
+  },
+  {
+   "id": "D11",
+   "kind": "notice", "sev": "minor", "conf": "medium",
+   "fam": "process",
+   "pat": "Condition that rarely applies",
+   "det": "word",
+   "a": {"q": "a draft of the action was published in the Federal Register",
+         "ctx": "a draft of the action was published in the Federal Register; and"},
+   "title": "Section 1205 limits lawsuits to prior commenters only where a draft appeared in the Federal Register, which Army Corps individual wetland permits usually do not.",
+   "plain": "The bill says only people who commented first can sue over a wetland fill permit. But that rule applies only if a draft was printed in the Federal Register with 30 days for comment. The Federal Register is the government's daily journal. The Army Corps posts notices for single permits locally, often for less than 30 days. So the rule mostly reaches nationwide permits, not single project permits.",
+   "tech": "New section 404(t)(2)(A) of the Clean Water Act, added by section 1205, bars actions under new (t)(1)(A) or (B) unless filed by a party that commented and the claim relates to that comment. New (t)(2)(B) applies that limit only where \"a draft of the action was published in the Federal Register\" and the agency gave at least 30 days for comment. Corps public notices for individual permits \"will be distributed for posting in post offices or other appropriate public places in the vicinity of the site\" and sent to listed parties, a list that does not include the Federal Register (33 CFR 325.3(d)(1)). The Corps rule says \"The comment period should not be more than 30 days nor less than 15 days from the date of the notice\" (33 CFR 325.2(d)(2)). Nationwide permits are reissued through Federal Register rulemaking, such as 91 FR 768 (January 8, 2026). Verifications under new (t)(1)(C) are outside the commenter limit entirely. The 150-day filing limit in (t)(1) replaces the general six-year limit, under which a civil action against the United States is barred \"unless the complaint is filed within six years after the right of action first accrues\" (28 U.S.C. 2401(a)).",
+   "use": "Challengers to a single project permit can raise issues no one commented on. Challengers to a nationwide permit must have commented on the draft themselves.",
+   "s": [
+    {"l": "33 CFR 325.3 (public notice), LII", "u": "https://www.law.cornell.edu/cfr/text/33/325.3"},
+    {"l": "33 CFR 325.2 (processing of applications), LII", "u": "https://www.law.cornell.edu/cfr/text/33/325.2"},
+    {"l": "28 U.S.C. 2401 (time for commencing action against United States), LII", "u": "https://www.law.cornell.edu/uscode/text/28/2401"},
+    {"l": "Army Corps, Reissuance and Modification of Nationwide Permits, 91 FR 768 (January 8, 2026), full text", "u": "https://www.federalregister.gov/documents/full_text/text/2026/01/08/2026-00121.txt"}
+   ],
+   "am": []
+  }
+ ],
+ "notes": [
+  {"with": "Clean Water Act section 401(d), 33 U.S.C. 1341(d) (conditions of State certification)", "effect": "conflicts",
+   "note": "Section 1202 adds new section 401(e)(2)(A), which limits the scope of a certification to \"ensuring compliance with water quality requirements,\" defined in new 401(h)(3) as sections 301, 302, 303, 306 and 307 and the laws implementing them. The bill leaves section 401(d) unchanged, and it still requires a certification to set forth limits needed to assure compliance with listed sections \"and with any other appropriate requirement of State law set forth in such certification,\" which \"shall become a condition on any Federal license or permit.\" The two provisions now point in different directions on State-law conditions. A court would likely apply the newer and more specific text, but that is an inference, and conforming 401(d) would remove the question.",
+   "s": [{"l": "33 U.S.C. 1341 (Clean Water Act section 401), LII", "u": "https://www.law.cornell.edu/uscode/text/33/1341"}]},
+  {"with": "Army Corps 2026 nationwide permit reissuance, 91 FR 768, and the Endangered Species Act, NEPA and NHPA reviews for it", "effect": "overlaps",
+   "note": "New section 404(e)(5) says no Endangered Species Act consultation and no historic preservation consultation is required to reissue a nationwide permit, and that a programmatic environmental assessment satisfies NEPA, if the reissued permit does not narrow or raise the threshold for preconstruction notification. The 2026 reissuance already rested on a Corps finding that it \"will have ``no effect'' on listed species\" so that \"no programmatic consultation on the issuance of these NWP is required,\" and on a national decision document that \"includes an environmental assessment (EA) with a finding of no significant impact.\" The bill turns that agency practice into a statutory rule for future reissuances, so a later Corps could not choose to consult programmatically as a legal duty. Project-level consultation for activities that need preconstruction notification is not addressed by the bill.",
+   "s": [{"l": "Army Corps, Reissuance and Modification of Nationwide Permits, 91 FR 768 (January 8, 2026), full text", "u": "https://www.federalregister.gov/documents/full_text/text/2026/01/08/2026-00121.txt"}]},
+  {"with": "EPA section 404(c) procedures, 40 CFR part 231", "effect": "depends_on",
+   "note": "The new 404(c) window in section 1204(a) closes when the Army Corps issues the permit. EPA's regulation at 40 CFR 231.3(a)(2) now says that once EPA notifies the Corps, \"the District Engineer, in accordance with 33 CFR 325.8, shall not issue the permit until final action is taken under this part.\" Whether EPA keeps a real chance to act therefore depends on that regulation staying in place and on EPA sending its notice before the Corps issues.",
+   "s": [{"l": "40 CFR 231.3 (EPA 404(c) procedures), LII", "u": "https://www.law.cornell.edu/cfr/text/40/231.3"}]},
+  {"with": "Tribal treatment as a State for section 401 certification, 40 CFR 131.4(c) and 131.8", "effect": "depends_on",
+   "note": "New section 401(h)(2)(A) counts as a certifying authority an Indian Tribe \"treated as a State for purposes of this section pursuant to section 131.8 of title 40.\" Section 131.8 sets requirements for Tribes to run a water quality standards program, and the link to section 401 is made by 40 CFR 131.4(c): \"the Tribe likewise is eligible to the same extent as a State for purposes of certifications conducted under Clean Water Act section 401.\" The bill's cross reference works only through that second regulation, which the bill does not name.",
+   "s": [{"l": "40 CFR 131.4 (State authority), LII", "u": "https://www.law.cornell.edu/cfr/text/40/131.4"}]}
+ ],
+ "summary": "Unit D is Title II of Division A, sections 1201 to 1205, which amend the Clean Water Act. Section 1201 requires notice and comment rulemaking for EPA water quality criteria and moves challenges to those criteria and to the waters of the United States definition into the courts of appeals under the 120-day limit and enforcement bar of section 509(b). Section 1202 rewrites State and Tribal water quality certification under section 401: a clear and convincing evidence burden on States for denials and conditions, application and completeness deadlines, a 1-year clock (9 months for gas pipelines and interstate power lines) with waiver that no court may review, and a narrower trigger for pipelines and power lines. Sections 1203 and 1204 double NPDES and general dredge and fill permit terms to 10 years, confine EPA's 404(c) veto to the time between a complete application and permit issuance, narrow general permit review to water quality effects with a 2-acre minimal-effect rule, mandate nationwide permits 12, 14, 43, 57 and 58, and waive ESA, NHPA and full NEPA review for their reissuance; section 1205 sets a 150-day limit, a commenter requirement and a strong bar on vacatur for section 404 suits. Smaller drafting slips not carried as findings: in new 401(e)(3)(C)(vi)(II), \"under this subclause\" should read \"under this clause\" and (vi)(II)(bb) lacks \"the\" before \"certifying authority\"; (vi)(III) omits clause (iii) from the clauses a court may enforce; and new 404(t)(4) names the Administrator although new 404(t)(3) remands only to the Secretary or a State."
+}

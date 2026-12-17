@@ -1,0 +1,5 @@
+{"name": "baseline-sonnet",
+ "note": "The demo pipeline exactly as the page runs it, with every stage on Sonnet 5.5 at its default effort.",
+ "default": {"model": "claude-sonnet-5-5", "max_tokens": 20000},
+ "stages": {},
+ "judge": {"model": "claude-opus-5-5"}}

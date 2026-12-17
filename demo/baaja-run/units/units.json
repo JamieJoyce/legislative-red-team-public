@@ -1,0 +1,65 @@
+{
+ "A": {
+  "from": "b95",
+  "to": "b300",
+  "desc": "Division A, Title I, Subtitle A, sections 1101 to 1105 (NEPA purposes, definitions, implementing procedures, cooperation, level of review)",
+  "blocks": 206,
+  "chars": 24968
+ },
+ "B": {
+  "from": "b301",
+  "to": "b557",
+  "desc": "Division A, Title I, Subtitle A, sections 1106 to 1110 (NEPA timely and unified reviews, programmatic documents, categorical exclusions, applications, judicial review)",
+  "blocks": 257,
+  "chars": 39830
+ },
+ "C": {
+  "from": "b558",
+  "to": "b736",
+  "desc": "Division A, Title I, Subtitles B and C, sections 1121 and 1131 to 1133 (Council on Environmental Quality, permitting tracker, Permitting Improvement Fund)",
+  "blocks": 179,
+  "chars": 24900
+ },
+ "D": {
+  "from": "b737",
+  "to": "b914",
+  "desc": "Division A, Title II, sections 1201 to 1205 (Clean Water Act)",
+  "blocks": 178,
+  "chars": 29099
+ },
+ "F": {
+  "from": "b915",
+  "to": "b1098",
+  "desc": "Division A, Title III, sections 1301 to 1308 (Endangered Species Act)",
+  "blocks": 184,
+  "chars": 24938
+ },
+ "G": {
+  "from": "b1099",
+  "to": "b1265",
+  "desc": "Division A, Title IV, sections 1401 to 1403 (Project certainty)",
+  "blocks": 167,
+  "chars": 24704
+ },
+ "H": {
+  "from": "b1266",
+  "to": "b1893",
+  "desc": "Division B, Title I, sections 2101 to 2115 (Electric transmission)",
+  "blocks": 628,
+  "chars": 96556
+ },
+ "J": {
+  "from": "b1894",
+  "to": "b2420",
+  "desc": "Division B, Title II, Subtitles A to C, sections 2201 to 2229 (accelerating claims, onshore leasing, Indian land rights-of-way, renewables, mill sites, geothermal)",
+  "blocks": 527,
+  "chars": 67284
+ },
+ "K": {
+  "from": "b2421",
+  "to": "b2820",
+  "desc": "Division B, Title II, Subtitles D to F, and Title III, sections 2231 to 2302 (hydropower, FERC staffing, offshore energy, historic preservation)",
+  "blocks": 400,
+  "chars": 62369
+ }
+}

@@ -1,0 +1,32 @@
+A BILL To impose a fee on acquisitions of single-family homes by large institutional investors, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Homes for Families Act of 2027".
+SEC. 2. PURPOSE.
+The purpose of this Act is to reduce competition between large institutional investors and families for single-family homes by placing a fee on every acquisition of the economic ownership of a single-family residence by a large institutional investor.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Affiliate.--The term "affiliate" means, with respect to a person, any other person that directly or indirectly controls, is controlled by, or is under common control with that person.
+(2) Covered investor.--The term "covered investor" means any person that, together with its affiliates, owns or controls 100 or more single-family residences in the United States on the date of a covered acquisition.
+(3) Single-family residence.--The term "single-family residence" means a residential structure containing one to four dwelling units.
+(4) Covered acquisition.--The term "covered acquisition" means the acquisition by a covered investor of fee simple title to a single-family residence by deed.
+(5) Consideration.--The term "consideration" means the total amount paid or payable, in money or other property, for a covered acquisition.
+(6) Secretary.--The term "Secretary" means the Secretary of the Treasury.
+SEC. 4. INSTITUTIONAL ACQUISITION FEE.
+(a) Imposition.--There is imposed on each covered acquisition a fee equal to 10 percent of the consideration.
+(b) Payment.--The covered investor shall pay the fee to the Secretary not later than 30 days after the date of the covered acquisition.
+SEC. 5. REPORTING.
+(a) Annual Report.--Each covered investor shall file with the Secretary, not later than March 31 of each year, a report listing each single-family residence it owned or controlled and each covered acquisition it made during the preceding calendar year.
+(b) Public Data.--The Secretary shall publish aggregate data from such reports, by State, not later than June 30 of each year.
+SEC. 6. FIRST-TIME HOMEBUYER ASSISTANCE FUND.
+(a) Establishment.--There is established in the Treasury the "First-Time Homebuyer Assistance Fund".
+(b) Deposits.--All fees collected under section 4 shall be deposited in the Fund.
+(c) Use.--Amounts in the Fund shall be available to the Secretary of Housing and Urban Development, subject to appropriations, for down payment assistance grants to first-time homebuyers with household income not exceeding 120 percent of area median income.
+SEC. 7. ENFORCEMENT.
+(a) Civil Penalty.--A covered investor that fails to pay a fee when due under section 4 or fails to file a report required under section 5 shall be liable for a civil penalty of not more than the greater of $50,000 or 3 times the amount of any unpaid fee.
+(b) Assessment.--The Secretary may assess and collect the fee and any penalty under this section in the same manner as an assessable penalty under chapter 68 of the Internal Revenue Code of 1986.
+(c) Regulations.--The Secretary shall issue regulations to carry out this Act.
+SEC. 8. GAO STUDY.
+Not later than 2 years after the date of enactment of this Act, the Comptroller General of the United States shall report to Congress on the effect of this Act on home prices, rents and homeownership rates.
+SEC. 9. EFFECTIVE DATE.
+This Act shall apply to covered acquisitions occurring 1 year or more after the date of enactment of this Act.

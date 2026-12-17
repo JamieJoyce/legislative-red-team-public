@@ -1,0 +1,34 @@
+A BILL To provide rebates for residential heat pumps, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Household Heat Pump Rebate Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to make heat pump rebates available to eligible households in every State.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Eligible household.--The term "eligible household" means a household with an annual income not exceeding 150 percent of the area median income for the area in which it resides.
+(2) Qualified heat pump.--The term "qualified heat pump" means an electric heat pump for residential space heating that meets efficiency criteria published by the Secretary.
+(3) Qualified contractor.--The term "qualified contractor" means a contractor licensed in the State where the installation occurs.
+(4) Secretary.--The term "Secretary" means the Secretary of Energy.
+(5) State.--The term "State" means each of the several States, the District of Columbia, and each territory of the United States.
+SEC. 4. REBATE PROGRAMS.
+(a) State Programs.--Each State may establish a rebate program that meets the requirements of this Act by notifying the Secretary not later than 180 days after the date of enactment of this Act.
+(b) Federal Programs.--If a State does not elect to establish a rebate program under subsection (a), the Secretary shall establish and operate a rebate program in that State.
+(c) Uniform Requirements.--Each rebate program under subsection (a) or (b) shall use the application form and income verification procedures prescribed by the Secretary.
+SEC. 5. REBATES.
+(a) In General.--An eligible household that purchases a qualified heat pump installed by a qualified contractor through a rebate program administered by a State under section 4(a) or by the Secretary under section 4(b) shall receive a rebate equal to the lesser of $8,000 or 50 percent of the cost of the heat pump and its installation.
+(b) Limitation.--Not more than one rebate may be paid under this section for any dwelling unit.
+(c) Timing.--Each rebate program shall pay an approved rebate not later than 60 days after receiving a complete application.
+SEC. 6. ALLOCATION OF FUNDS.
+(a) Allocation.--The Secretary shall allocate amounts appropriated under section 9 among the States in proportion to the number of eligible households in each State.
+(b) Federal Program States.--The Secretary shall use the allocation for a State in which the Secretary operates a rebate program under section 4(b) to pay rebates and administrative costs in that State.
+SEC. 7. CONTRACTOR OBLIGATIONS.
+(a) Invoices.--A qualified contractor that installs a qualified heat pump for which a rebate is claimed shall provide the household an itemized invoice and apply the full rebate to the price charged.
+(b) Pricing.--A qualified contractor may not charge an eligible household more for a qualified heat pump or its installation than it charges other customers for the same work.
+SEC. 8. ENFORCEMENT.
+(a) Civil Penalty.--Any person who knowingly submits a false claim for a rebate under this Act, or who violates section 7, shall be liable to the United States for a civil penalty of not more than $10,000 for each violation.
+(b) Enforcement.--The Secretary shall enforce this Act and may recover any rebate paid on a false claim.
+SEC. 9. AUTHORIZATION OF APPROPRIATIONS.
+There are authorized to be appropriated $4,500,000,000 for fiscal years 2027 through 2031 to carry out this Act.
+SEC. 10. EFFECTIVE DATE.
+Section 5 applies to heat pumps installed on or after the date that is 180 days after the date of enactment of this Act.

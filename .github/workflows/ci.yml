@@ -1,0 +1,32 @@
+# Continuous integration. Every push, main included, runs the same checks as
+# `python3 tools/check.py` on a developer machine. A failure blocks the change.
+# Main is included because decision D18 sends finished work straight to main with no pull
+# request, so a run on a working branch is no longer the last check before main.
+# See CLAUDE.md, "Checks".
+name: checks
+on:
+  pull_request:
+  push:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # The API's routes need FastAPI and the web app needs Node (D104). Both are
+      # installed before the checks, which then run exactly as on a developer machine.
+      - name: Install the API packages
+        run: python3 -m pip install -r api/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Install the web app packages
+        run: npm ci
+        working-directory: app
+      - name: Run every check
+        run: python3 tools/check.py

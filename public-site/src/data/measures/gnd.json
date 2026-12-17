@@ -1,0 +1,3129 @@
+{
+ "text": {
+  "blocks": [
+   {
+    "id": "b1",
+    "indent": 0,
+    "kind": "text",
+    "text": "RESOLUTION Recognizing the duty of the Federal Government to create a Green New Deal."
+   },
+   {
+    "id": "b2",
+    "indent": 0,
+    "kind": "heading",
+    "text": "Preamble"
+   },
+   {
+    "id": "b3",
+    "indent": 1,
+    "kind": "text",
+    "text": "Whereas the October 2018 report entitled \"Special Report on Global Warming of 1.5 °C\" by the Intergovernmental Panel on Climate Change and the November 2018 Fourth National Climate Assessment report found that--"
+   },
+   {
+    "id": "b4",
+    "indent": 2,
+    "kind": "text",
+    "text": "(1) human activity is the dominant cause of observed climate change over the past century;"
+   },
+   {
+    "id": "b5",
+    "indent": 2,
+    "kind": "text",
+    "text": "(2) a changing climate is causing sea levels to rise and an increase in wildfires, severe storms, droughts, and other extreme weather events that threaten human life, healthy communities, and critical infrastructure;"
+   },
+   {
+    "id": "b6",
+    "indent": 2,
+    "kind": "text",
+    "text": "(3) global warming at or above 2 degrees Celsius beyond preindustrialized levels will cause--"
+   },
+   {
+    "id": "b7",
+    "indent": 3,
+    "kind": "text",
+    "text": "(A) mass migration from the regions most affected by climate change;"
+   },
+   {
+    "id": "b8",
+    "indent": 3,
+    "kind": "text",
+    "text": "(B) more than $500,000,000,000 in lost annual economic output in the United States by the year 2100;"
+   },
+   {
+    "id": "b9",
+    "indent": 3,
+    "kind": "text",
+    "text": "(C) wildfires that, by 2050, will annually burn at least twice as much forest area in the western United States than was typically burned by wildfires in the years preceding 2019;"
+   },
+   {
+    "id": "b10",
+    "indent": 3,
+    "kind": "text",
+    "text": "(D) a loss of more than 99 percent of all coral reefs on Earth;"
+   },
+   {
+    "id": "b11",
+    "indent": 3,
+    "kind": "text",
+    "text": "(E) more than 350,000,000 more people to be exposed globally to deadly heat stress by 2050; and"
+   },
+   {
+    "id": "b12",
+    "indent": 3,
+    "kind": "text",
+    "text": "(F) a risk of damage to $1,000,000,000,000 of public infrastructure and coastal real estate in the United States; and"
+   },
+   {
+    "id": "b13",
+    "indent": 2,
+    "kind": "text",
+    "text": "(4) global temperatures must be kept below 1.5 degrees Celsius above preindustrialized levels to avoid the most severe impacts of a changing climate, which will require--"
+   },
+   {
+    "id": "b14",
+    "indent": 3,
+    "kind": "text",
+    "text": "(A) global reductions in greenhouse gas emissions from human sources of 40 to 60 percent from 2010 levels by 2030; and"
+   },
+   {
+    "id": "b15",
+    "indent": 3,
+    "kind": "text",
+    "text": "(B) net-zero global emissions by 2050;"
+   },
+   {
+    "id": "b16",
+    "indent": 1,
+    "kind": "text",
+    "text": "Whereas, because the United States has historically been responsible for a disproportionate amount of greenhouse gas emissions, having emitted 20 percent of global greenhouse gas emissions through 2014, and has a high technological capacity, the United States must take a leading role in reducing emissions through economic transformation;"
+   },
+   {
+    "id": "b17",
+    "indent": 1,
+    "kind": "text",
+    "text": "Whereas the United States is currently experiencing several related crises, with--"
+   },
+   {
+    "id": "b18",
+    "indent": 2,
+    "kind": "text",
+    "text": "(1) life expectancy declining while basic needs, such as clean air, clean water, healthy food, and adequate health care, housing, transportation, and education, are inaccessible to a significant portion of the United States population;"
+   },
+   {
+    "id": "b19",
+    "indent": 2,
+    "kind": "text",
+    "text": "(2) a 4-decade trend of wage stagnation, deindustrialization, and antilabor policies that has led to--"
+   },
+   {
+    "id": "b20",
+    "indent": 3,
+    "kind": "text",
+    "text": "(A) hourly wages overall stagnating since the 1970s despite increased worker productivity;"
+   },
+   {
+    "id": "b21",
+    "indent": 3,
+    "kind": "text",
+    "text": "(B) the third-worst level of socioeconomic mobility in the developed world before the Great Recession;"
+   },
+   {
+    "id": "b22",
+    "indent": 3,
+    "kind": "text",
+    "text": "(C) the erosion of the earning and bargaining power of workers in the United States; and"
+   },
+   {
+    "id": "b23",
+    "indent": 3,
+    "kind": "text",
+    "text": "(D) inadequate resources for public sector workers to confront the challenges of climate change at local, State, and Federal levels; and"
+   },
+   {
+    "id": "b24",
+    "indent": 2,
+    "kind": "text",
+    "text": "(3) the greatest income inequality since the 1920s, with--"
+   },
+   {
+    "id": "b25",
+    "indent": 3,
+    "kind": "text",
+    "text": "(A) the top 1 percent of earners accruing 91 percent of gains in the first few years of economic recovery after the Great Recession;"
+   },
+   {
+    "id": "b26",
+    "indent": 3,
+    "kind": "text",
+    "text": "(B) a large racial wealth divide amounting to a difference of 20 times more wealth between the average white family and the average black family; and"
+   },
+   {
+    "id": "b27",
+    "indent": 3,
+    "kind": "text",
+    "text": "(C) a gender earnings gap that results in women earning approximately 80 percent as much as men, at the median;"
+   },
+   {
+    "id": "b28",
+    "indent": 1,
+    "kind": "text",
+    "text": "Whereas climate change, pollution, and environmental destruction have exacerbated systemic racial, regional, social, environmental, and economic injustices (referred to in this preamble as \"systemic injustices\") by disproportionately affecting indigenous peoples, communities of color, migrant communities, deindustrialized communities, depopulated rural communities, the poor, low-income workers, women, the elderly, the unhoused, people with disabilities, and youth (referred to in this preamble as \"frontline and vulnerable communities\");"
+   },
+   {
+    "id": "b29",
+    "indent": 1,
+    "kind": "text",
+    "text": "Whereas, climate change constitutes a direct threat to the national security of the United States--"
+   },
+   {
+    "id": "b30",
+    "indent": 2,
+    "kind": "text",
+    "text": "(1) by impacting the economic, environmental, and social stability of countries and communities around the world; and"
+   },
+   {
+    "id": "b31",
+    "indent": 2,
+    "kind": "text",
+    "text": "(2) by acting as a threat multiplier;"
+   },
+   {
+    "id": "b32",
+    "indent": 1,
+    "kind": "text",
+    "text": "Whereas the Federal Government-led mobilizations during World War II and the New Deal created the greatest middle class that the United States has ever seen, but many members of frontline and vulnerable communities were excluded from many of the economic and societal benefits of those mobilizations; and"
+   },
+   {
+    "id": "b33",
+    "indent": 1,
+    "kind": "text",
+    "text": "Whereas the House of Representatives recognizes that a new national, social, industrial, and economic mobilization on a scale not seen since World War II and the New Deal era is a historic opportunity--"
+   },
+   {
+    "id": "b34",
+    "indent": 2,
+    "kind": "text",
+    "text": "(1) to create millions of good, high-wage jobs in the United States;"
+   },
+   {
+    "id": "b35",
+    "indent": 2,
+    "kind": "text",
+    "text": "(2) to provide unprecedented levels of prosperity and economic security for all people of the United States; and"
+   },
+   {
+    "id": "b36",
+    "indent": 2,
+    "kind": "text",
+    "text": "(3) to counteract systemic injustices: Now, therefore, be it"
+   },
+   {
+    "id": "b37",
+    "indent": 0,
+    "kind": "heading",
+    "text": "Resolving clause"
+   },
+   {
+    "id": "b38",
+    "indent": 1,
+    "kind": "text",
+    "text": "Resolved, That it is the sense of the House of Representatives that--"
+   },
+   {
+    "id": "b39",
+    "indent": 2,
+    "kind": "text",
+    "text": "(1) it is the duty of the Federal Government to create a Green New Deal--"
+   },
+   {
+    "id": "b40",
+    "indent": 3,
+    "kind": "text",
+    "text": "(A) to achieve net-zero greenhouse gas emissions through a fair and just transition for all communities and workers;"
+   },
+   {
+    "id": "b41",
+    "indent": 3,
+    "kind": "text",
+    "text": "(B) to create millions of good, high-wage jobs and ensure prosperity and economic security for all people of the United States;"
+   },
+   {
+    "id": "b42",
+    "indent": 3,
+    "kind": "text",
+    "text": "(C) to invest in the infrastructure and industry of the United States to sustainably meet the challenges of the 21st century;"
+   },
+   {
+    "id": "b43",
+    "indent": 3,
+    "kind": "text",
+    "text": "(D) to secure for all people of the United States for generations to come--"
+   },
+   {
+    "id": "b44",
+    "indent": 4,
+    "kind": "text",
+    "text": "(i) clean air and water;"
+   },
+   {
+    "id": "b45",
+    "indent": 4,
+    "kind": "text",
+    "text": "(ii) climate and community resiliency;"
+   },
+   {
+    "id": "b46",
+    "indent": 4,
+    "kind": "text",
+    "text": "(iii) healthy food;"
+   },
+   {
+    "id": "b47",
+    "indent": 4,
+    "kind": "text",
+    "text": "(iv) access to nature; and"
+   },
+   {
+    "id": "b48",
+    "indent": 4,
+    "kind": "text",
+    "text": "(v) a sustainable environment; and"
+   },
+   {
+    "id": "b49",
+    "indent": 3,
+    "kind": "text",
+    "text": "(E) to promote justice and equity by stopping current, preventing future, and repairing historic oppression of indigenous peoples, communities of color, migrant communities, deindustrialized communities, depopulated rural communities, the poor, low-income workers, women, the elderly, the unhoused, people with disabilities, and youth (referred to in this resolution as \"frontline and vulnerable communities\");"
+   },
+   {
+    "id": "b50",
+    "indent": 2,
+    "kind": "text",
+    "text": "(2) the goals described in subparagraphs (A) through (E) of paragraph (1) (referred to in this resolution as the \"Green New Deal goals\") should be accomplished through a 10-year national mobilization (referred to in this resolution as the \"Green New Deal mobilization\") that will require the following goals and projects--"
+   },
+   {
+    "id": "b51",
+    "indent": 3,
+    "kind": "text",
+    "text": "(A) building resiliency against climate change-related disasters, such as extreme weather, including by leveraging funding and providing investments for community-defined projects and strategies;"
+   },
+   {
+    "id": "b52",
+    "indent": 3,
+    "kind": "text",
+    "text": "(B) repairing and upgrading the infrastructure in the United States, including--"
+   },
+   {
+    "id": "b53",
+    "indent": 4,
+    "kind": "text",
+    "text": "(i) by eliminating pollution and greenhouse gas emissions as much as technologically feasible;"
+   },
+   {
+    "id": "b54",
+    "indent": 4,
+    "kind": "text",
+    "text": "(ii) by guaranteeing universal access to clean water;"
+   },
+   {
+    "id": "b55",
+    "indent": 4,
+    "kind": "text",
+    "text": "(iii) by reducing the risks posed by climate impacts; and"
+   },
+   {
+    "id": "b56",
+    "indent": 4,
+    "kind": "text",
+    "text": "(iv) by ensuring that any infrastructure bill considered by Congress addresses climate change;"
+   },
+   {
+    "id": "b57",
+    "indent": 3,
+    "kind": "text",
+    "text": "(C) meeting 100 percent of the power demand in the United States through clean, renewable, and zero-emission energy sources, including--"
+   },
+   {
+    "id": "b58",
+    "indent": 4,
+    "kind": "text",
+    "text": "(i) by dramatically expanding and upgrading renewable power sources; and"
+   },
+   {
+    "id": "b59",
+    "indent": 4,
+    "kind": "text",
+    "text": "(ii) by deploying new capacity;"
+   },
+   {
+    "id": "b60",
+    "indent": 3,
+    "kind": "text",
+    "text": "(D) building or upgrading to energy-efficient, distributed, and \"smart\" power grids, and ensuring affordable access to electricity;"
+   },
+   {
+    "id": "b61",
+    "indent": 3,
+    "kind": "text",
+    "text": "(E) upgrading all existing buildings in the United States and building new buildings to achieve maximum energy efficiency, water efficiency, safety, affordability, comfort, and durability, including through electrification;"
+   },
+   {
+    "id": "b62",
+    "indent": 3,
+    "kind": "text",
+    "text": "(F) spurring massive growth in clean manufacturing in the United States and removing pollution and greenhouse gas emissions from manufacturing and industry as much as is technologically feasible, including by expanding renewable energy manufacturing and investing in existing manufacturing and industry;"
+   },
+   {
+    "id": "b63",
+    "indent": 3,
+    "kind": "text",
+    "text": "(G) working collaboratively with farmers and ranchers in the United States to remove pollution and greenhouse gas emissions from the agricultural sector as much as is technologically feasible, including--"
+   },
+   {
+    "id": "b64",
+    "indent": 4,
+    "kind": "text",
+    "text": "(i) by supporting family farming;"
+   },
+   {
+    "id": "b65",
+    "indent": 4,
+    "kind": "text",
+    "text": "(ii) by investing in sustainable farming and land use practices that increase soil health; and"
+   },
+   {
+    "id": "b66",
+    "indent": 4,
+    "kind": "text",
+    "text": "(iii) by building a more sustainable food system that ensures universal access to healthy food;"
+   },
+   {
+    "id": "b67",
+    "indent": 3,
+    "kind": "text",
+    "text": "(H) overhauling transportation systems in the United States to remove pollution and greenhouse gas emissions from the transportation sector as much as is technologically feasible, including through investment in--"
+   },
+   {
+    "id": "b68",
+    "indent": 4,
+    "kind": "text",
+    "text": "(i) zero-emission vehicle infrastructure and manufacturing;"
+   },
+   {
+    "id": "b69",
+    "indent": 4,
+    "kind": "text",
+    "text": "(ii) clean, affordable, and accessible public transit; and"
+   },
+   {
+    "id": "b70",
+    "indent": 4,
+    "kind": "text",
+    "text": "(iii) high-speed rail;"
+   },
+   {
+    "id": "b71",
+    "indent": 3,
+    "kind": "text",
+    "text": "(I) mitigating and managing the long-term adverse health, economic, and other effects of pollution and climate change, including by providing funding for community-defined projects and strategies;"
+   },
+   {
+    "id": "b72",
+    "indent": 3,
+    "kind": "text",
+    "text": "(J) removing greenhouse gases from the atmosphere and reducing pollution by restoring natural ecosystems through proven low-tech solutions that increase soil carbon storage, such as land preservation and afforestation;"
+   },
+   {
+    "id": "b73",
+    "indent": 3,
+    "kind": "text",
+    "text": "(K) restoring and protecting threatened, endangered, and fragile ecosystems through locally appropriate and science-based projects that enhance biodiversity and support climate resiliency;"
+   },
+   {
+    "id": "b74",
+    "indent": 3,
+    "kind": "text",
+    "text": "(L) cleaning up existing hazardous waste and abandoned sites, ensuring economic development and sustainability on those sites;"
+   },
+   {
+    "id": "b75",
+    "indent": 3,
+    "kind": "text",
+    "text": "(M) identifying other emission and pollution sources and creating solutions to remove them; and"
+   },
+   {
+    "id": "b76",
+    "indent": 3,
+    "kind": "text",
+    "text": "(N) promoting the international exchange of technology, expertise, products, funding, and services, with the aim of making the United States the international leader on climate action, and to help other countries achieve a Green New Deal;"
+   },
+   {
+    "id": "b77",
+    "indent": 2,
+    "kind": "text",
+    "text": "(3) a Green New Deal must be developed through transparent and inclusive consultation, collaboration, and partnership with frontline and vulnerable communities, labor unions, worker cooperatives, civil society groups, academia, and businesses; and"
+   },
+   {
+    "id": "b78",
+    "indent": 2,
+    "kind": "text",
+    "text": "(4) to achieve the Green New Deal goals and mobilization, a Green New Deal will require the following goals and projects--"
+   },
+   {
+    "id": "b79",
+    "indent": 3,
+    "kind": "text",
+    "text": "(A) providing and leveraging, in a way that ensures that the public receives appropriate ownership stakes and returns on investment, adequate capital (including through community grants, public banks, and other public financing), technical expertise, supporting policies, and other forms of assistance to communities, organizations, Federal, State, and local government agencies, and businesses working on the Green New Deal mobilization;"
+   },
+   {
+    "id": "b80",
+    "indent": 3,
+    "kind": "text",
+    "text": "(B) ensuring that the Federal Government takes into account the complete environmental and social costs and impacts of emissions through--"
+   },
+   {
+    "id": "b81",
+    "indent": 4,
+    "kind": "text",
+    "text": "(i) existing laws;"
+   },
+   {
+    "id": "b82",
+    "indent": 4,
+    "kind": "text",
+    "text": "(ii) new policies and programs; and"
+   },
+   {
+    "id": "b83",
+    "indent": 4,
+    "kind": "text",
+    "text": "(iii) ensuring that frontline and vulnerable communities shall not be adversely affected;"
+   },
+   {
+    "id": "b84",
+    "indent": 3,
+    "kind": "text",
+    "text": "(C) providing resources, training, and high-quality education, including higher education, to all people of the United States, with a focus on frontline and vulnerable communities, so that all people of the United States may be full and equal participants in the Green New Deal mobilization;"
+   },
+   {
+    "id": "b85",
+    "indent": 3,
+    "kind": "text",
+    "text": "(D) making public investments in the research and development of new clean and renewable energy technologies and industries;"
+   },
+   {
+    "id": "b86",
+    "indent": 3,
+    "kind": "text",
+    "text": "(E) directing investments to spur economic development, deepen and diversify industry and business in local and regional economies, and build wealth and community ownership, while prioritizing high-quality job creation and economic, social, and environmental benefits in frontline and vulnerable communities, and deindustrialized communities, that may otherwise struggle with the transition away from greenhouse gas intensive industries;"
+   },
+   {
+    "id": "b87",
+    "indent": 3,
+    "kind": "text",
+    "text": "(F) ensuring the use of democratic and participatory processes that are inclusive of and led by frontline and vulnerable communities and workers to plan, implement, and administer the Green New Deal mobilization at the local level;"
+   },
+   {
+    "id": "b88",
+    "indent": 3,
+    "kind": "text",
+    "text": "(G) ensuring that the Green New Deal mobilization creates high-quality union jobs that pay prevailing wages, hires local workers, offers training and advancement opportunities, and guarantees wage and benefit parity for workers affected by the transition;"
+   },
+   {
+    "id": "b89",
+    "indent": 3,
+    "kind": "text",
+    "text": "(H) guaranteeing a job with a family-sustaining wage, adequate family and medical leave, paid vacations, and retirement security to all people of the United States;"
+   },
+   {
+    "id": "b90",
+    "indent": 3,
+    "kind": "text",
+    "text": "(I) strengthening and protecting the right of all workers to organize, unionize, and collectively bargain free of coercion, intimidation, and harassment;"
+   },
+   {
+    "id": "b91",
+    "indent": 3,
+    "kind": "text",
+    "text": "(J) strengthening and enforcing labor, workplace health and safety, antidiscrimination, and wage and hour standards across all employers, industries, and sectors;"
+   },
+   {
+    "id": "b92",
+    "indent": 3,
+    "kind": "text",
+    "text": "(K) enacting and enforcing trade rules, procurement standards, and border adjustments with strong labor and environmental protections--"
+   },
+   {
+    "id": "b93",
+    "indent": 4,
+    "kind": "text",
+    "text": "(i) to stop the transfer of jobs and pollution overseas; and"
+   },
+   {
+    "id": "b94",
+    "indent": 4,
+    "kind": "text",
+    "text": "(ii) to grow domestic manufacturing in the United States;"
+   },
+   {
+    "id": "b95",
+    "indent": 3,
+    "kind": "text",
+    "text": "(L) ensuring that public lands, waters, and oceans are protected and that eminent domain is not abused;"
+   },
+   {
+    "id": "b96",
+    "indent": 3,
+    "kind": "text",
+    "text": "(M) obtaining the free, prior, and informed consent of indigenous peoples for all decisions that affect indigenous peoples and their traditional territories, honoring all treaties and agreements with indigenous peoples, and protecting and enforcing the sovereignty and land rights of indigenous peoples;"
+   },
+   {
+    "id": "b97",
+    "indent": 3,
+    "kind": "text",
+    "text": "(N) ensuring a commercial environment where every businessperson is free from unfair competition and domination by domestic or international monopolies; and"
+   },
+   {
+    "id": "b98",
+    "indent": 3,
+    "kind": "text",
+    "text": "(O) providing all people of the United States with--"
+   },
+   {
+    "id": "b99",
+    "indent": 4,
+    "kind": "text",
+    "text": "(i) high-quality health care;"
+   },
+   {
+    "id": "b100",
+    "indent": 4,
+    "kind": "text",
+    "text": "(ii) affordable, safe, and adequate housing;"
+   },
+   {
+    "id": "b101",
+    "indent": 4,
+    "kind": "text",
+    "text": "(iii) economic security; and"
+   },
+   {
+    "id": "b102",
+    "indent": 4,
+    "kind": "text",
+    "text": "(iv) clean water, clean air, healthy and affordable food, and access to nature."
+   }
+  ]
+ },
+ "professional": {
+  "id": "gnd",
+  "short": "Green New Deal resolution",
+  "cite": "H. Res. 109, 116th Congress",
+  "sponsor": "Rep. Alexandria Ocasio-Cortez and 67 original cosponsors",
+  "status": "Introduced February 7, 2019. Referred to eleven committees. Not voted on in the House",
+  "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-116hres109ih/html/BILLS-116hres109ih.htm",
+  "cls": {
+   "vehicle": "Simple resolution (H. Res.)",
+   "function": "Sense of the House resolution",
+   "stage": "Introduced in House",
+   "force": "none",
+   "banner": "The Green New Deal resolution states an opinion of the House of Representatives. Even if adopted, it would not change federal law, direct any agency or spend any money, and it would not be sent to the Senate or the President.",
+   "checks": "This analysis does not run its loophole, enforcement and funding checks on the Green New Deal resolution, because the resolution imposes no obligation that could be enforced. The analysis instead compares the resolution's stated goals to its legal effect and sets out what a binding version would have to contain.",
+   "card": "Even if adopted, it would not change federal law, direct any agency or spend any money."
+  },
+  "purpose": {
+   "stated": [
+    {
+     "t": "Recognizing the duty of the Federal Government to create a Green New Deal.",
+     "w": "Title"
+    },
+    {
+     "t": "A new national, social, industrial, and economic mobilization on a scale not seen since World War II and the New Deal era is a historic opportunity to create millions of good, high-wage jobs, provide unprecedented levels of prosperity and economic security, and counteract systemic injustices.",
+     "w": "Preamble, final clause"
+    }
+   ],
+   "marketed": [
+    {
+     "t": "The nonbinding resolution seeks to eliminate U.S. greenhouse gas emissions within a decade and transition the economy away from fossil fuels.",
+     "l": "Reuters, via The Japan Times",
+     "u": "https://www.japantimes.co.jp/news/2021/04/21/world/politics-diplomacy-world/us-green-new-deal"
+    },
+    {
+     "t": "A release on the 2023 Senate reintroduction says the resolution \"directs Congress to act urgently to protect the planet\".",
+     "l": "Sen. Wyden press release",
+     "u": "https://www.wyden.senate.gov/news/press-releases/wyden-merkley-colleagues-reintroduce-green-new-deal-resolution"
+    },
+    {
+     "t": "The resolution is \"not a law but a nonbinding symbol of congressional sentiment\".",
+     "l": "National Review",
+     "u": "https://www.nationalreview.com/news/markey-aoc-reintroduce-green-new-deal/amp/"
+    }
+   ],
+   "ladder": {
+    "mechanism": "The resolution would put the House on record that the federal government has a duty to create a Green New Deal.",
+    "outcome": "The resolution would establish a shared framework of climate and economic goals against which later bills can be measured.",
+    "aim": "The resolution's stated aim is net-zero greenhouse gas emissions, millions of jobs and greater economic security, achieved through a ten-year national mobilization."
+   }
+  },
+  "promises": [
+   {
+    "p": "The title of the Green New Deal resolution states that it recognizes a duty of the federal government to create a Green New Deal.",
+    "src": "Title",
+    "v": "paper",
+    "prov": "Resolved clause, paragraph (1)",
+    "why": "Adoption would record the House's opinion that a federal duty to create a Green New Deal exists. A simple resolution has no power to create a legal duty.",
+    "f": [
+     "G1",
+     "G3"
+    ]
+   },
+   {
+    "p": "Paragraph (1)(A) of the Green New Deal resolution states net-zero greenhouse gas emissions as the resolution's first goal.",
+    "src": "Paragraph (1)(A)",
+    "v": "absent",
+    "prov": "None",
+    "why": "Net-zero emissions is stated only as a goal. No provision of the resolution caps, prices or regulates greenhouse gas emissions, and the resolving clause gives no date for reaching net-zero.",
+    "f": [
+     "G1",
+     "G6"
+    ]
+   },
+   {
+    "p": "News coverage described the Green New Deal resolution as seeking to eliminate U.S. greenhouse gas emissions within a decade.",
+    "src": "News coverage",
+    "v": "partly",
+    "prov": "Paragraph (2)",
+    "why": "Paragraph (2) of the resolving clause states that the goals \"should be accomplished through a 10-year national mobilization\". The resolution does not say when the ten years begin or that net-zero emissions must be reached by their end.",
+    "f": [
+     "G4",
+     "G6"
+    ]
+   },
+   {
+    "p": "A 2023 Senate press release described the Green New Deal resolution as directing Congress to act.",
+    "src": "2023 Senate press release",
+    "v": "absent",
+    "prov": "None",
+    "why": "A resolution expressing the sense of a chamber states an opinion. It cannot direct Congress, a committee or an agency to do anything.",
+    "f": [
+     "G1",
+     "G10"
+    ]
+   },
+   {
+    "p": "Paragraphs (1)(B) and (4)(H) of the Green New Deal resolution call for millions of good, high-wage jobs and for guaranteeing a job to all people of the United States.",
+    "src": "Paragraphs (1)(B) and (4)(H)",
+    "v": "absent",
+    "prov": "None",
+    "why": "The resolution creates no program, agency, eligibility rule or funding for the jobs it describes or for the job guarantee.",
+    "f": [
+     "G8",
+     "G9"
+    ]
+   },
+   {
+    "p": "Paragraph (2)(C) of the Green New Deal resolution calls for meeting 100 percent of U.S. power demand through clean, renewable and zero-emission energy sources.",
+    "src": "Paragraph (2)(C)",
+    "v": "absent",
+    "prov": "None",
+    "why": "The 100 percent clean power goal has no standard, no deadline and no definition of which energy sources qualify.",
+    "f": [
+     "G7"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "ty": "Purpose",
+    "q": "What would be legally different the day after the House adopted the Green New Deal resolution?",
+    "a": "Nothing would be legally different. A simple resolution speaks for one chamber, is not sent to the Senate or the President, and has no force of law. The Congressional Research Service notes that agencies may still watch such measures as a signal of what Congress might do later.",
+    "f": [
+     "G1"
+    ],
+    "s": [
+     {
+      "l": "CRS, \"Sense of\" Resolutions and Provisions",
+      "u": "https://www.everycrsreport.com/reports/98-825.html"
+     }
+    ]
+   },
+   {
+    "ty": "Promise to provision",
+    "q": "For each goal in the Green New Deal resolution, which words in the resolution would deliver it?",
+    "a": "None of the goals is paired with an operative provision. The verbs are mostly \"it is the duty\", \"should be accomplished\" and \"will require\". The one \"shall\", in the clause on frontline and vulnerable communities, sits inside a statement of the sense of the House and binds no one. The resolution creates no agency, makes no appropriation and amends no statute.",
+    "f": [
+     "G3",
+     "G4",
+     "G9"
+    ]
+   },
+   {
+    "ty": "Language",
+    "q": "Even read only as a statement of goals, where does the wording of the Green New Deal resolution leave room for differing interpretations?",
+    "a": "Four of the resolution's emissions goals are qualified by as far as is \"technologically feasible\". The net-zero goal has no date in the resolving clause. The phrase \"clean, renewable, and zero-emission\" energy is not defined, so the resolution does not settle whether nuclear power or fossil generation with carbon capture counts.",
+    "f": [
+     "G5",
+     "G6",
+     "G7"
+    ]
+   },
+   {
+    "ty": "Actors",
+    "q": "Which agency or official does the Green New Deal resolution assign to carry out its goals?",
+    "a": "The resolution assigns its duty only to \"the Federal Government\" as a whole. It names no department, agency, official or committee.",
+    "f": [
+     "G3"
+    ]
+   },
+   {
+    "ty": "Capacity",
+    "q": "What would the Green New Deal resolution cost, and where would the money come from?",
+    "a": "The Green New Deal resolution contains no cost figure and provides no funding. Because it has no budgetary effect, no official cost estimate would be prepared for it.",
+    "f": [
+     "G9"
+    ]
+   },
+   {
+    "ty": "History",
+    "q": "Has the text of the Green New Deal resolution ever been voted on in Congress?",
+    "a": "The House has not voted on the resolution. The Senate majority leader introduced the same text as a joint resolution, and on March 26, 2019 a motion to take it up failed with 0 votes in favor, 57 against and 43 senators voting present.",
+    "f": [
+     "G14"
+    ],
+    "s": [
+     {
+      "l": "Senate roll call vote 52, 116th Congress",
+      "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+     }
+    ]
+   },
+   {
+    "ty": "Legal setting",
+    "q": "Do binding bills exist that would carry out parts of the Green New Deal resolution's framework?",
+    "a": "Binding bills of that kind exist. Sponsors have introduced separate bills, including a Green New Deal for Public Housing Act and Civilian Climate Corps legislation, and a bill to establish a Green New Deal for public schools was introduced in July 2026. Those bills, not the resolution, are the vehicles to which loophole analysis applies.",
+    "f": [
+     "G13"
+    ],
+    "s": [
+     {
+      "l": "Reintroduction of the Green New Deal for Public Housing Act",
+      "u": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-sanders-ramirez-reintroduce-green-new-deal-public-housing-act"
+     },
+     {
+      "l": "H.R. 9959, 119th Congress",
+      "u": "https://policysoup.com/bills/hr9959-119/analysis/lenses"
+     }
+    ]
+   },
+   {
+    "ty": "Best design",
+    "q": "What would a binding version of the Green New Deal resolution's first goal, net-zero greenhouse gas emissions, need to contain?",
+    "a": "A binding net-zero measure would need a statutory emissions target with dates, a named agency with authority to set and enforce limits, a funding source, and a way to enforce the target against the government itself. The \"binding version\" table in the bigger picture panel sets out these requirements goal by goal.",
+    "f": [
+     "G6"
+    ]
+   },
+   {
+    "ty": "Internal consistency",
+    "q": "How does the ten-year buildout fit with the consent, land-protection and local-leadership clauses?",
+    "a": "Paragraph (2) calls for a 10-year mobilization that includes high-speed rail, new power capacity, grid upgrades and upgrading all existing buildings. Paragraph (4) also calls for consent of indigenous peoples for all decisions affecting them (4)(M). It calls for processes \"led by frontline and vulnerable communities\" at the local level (4)(F). It calls for protection of public lands, waters and oceans with eminent domain \"not abused\" (4)(L), and for no adverse effect on frontline and vulnerable communities (4)(B)(iii). The text does not say which goal gives way when they conflict, or how. A binding version would have to decide.",
+    "f": [
+     "G15",
+     "G16",
+     "G4"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Language",
+    "q": "Who would not be in a \"frontline and vulnerable community\"?",
+    "a": "Paragraph (1)(E) defines the term as a list that includes indigenous peoples, communities of color, migrant communities, deindustrialized and depopulated rural communities, the poor, low-income workers, women, the elderly, the unhoused, people with disabilities and youth. No income, place or other limit narrows the list. Because women, youth and the elderly are all included, the group is very large, so the clauses that give it priority or focus, (4)(C) and (4)(E), do not by themselves say who comes first.",
+    "f": [
+     "G16"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Language",
+    "q": "Who counts as \"all people of the United States\"?",
+    "a": "The phrase is used for the jobs, health care, housing, education and economic security goals, in paragraphs (1)(B), (1)(D), (4)(C), (4)(H) and (4)(O). The text does not say whether it means citizens, lawful residents or everyone living in the country. A binding program would need an eligibility rule.",
+    "f": [
+     "G8"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Language",
+    "q": "Which other key terms does the resolution leave undefined?",
+    "a": "Beyond the terms in G5 to G7, the text leaves several terms undefined. These are \"fair and just transition\" (1)(A), \"community-defined projects and strategies\" (2)(A) and (2)(I), and \"smart\" grids (2)(D). They also include \"appropriate ownership stakes and returns on investment\" and \"adequate capital\" (4)(A), \"community ownership\" (4)(E), and \"family-sustaining wage\" (4)(H). The list continues with \"abused\" for eminent domain (4)(L), \"unfair competition\" (4)(N), and \"high-quality\" health care and \"affordable\" housing (4)(O). The text does not say whether public ownership stakes would apply to private projects that receive public capital; the plain review suggests this could discourage private investment, a possibility the text neither confirms nor rules out. Any binding version would need definitions.",
+    "f": [
+     "G26",
+     "G9"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Actors",
+    "q": "Who speaks for a community in the processes \"led by frontline and vulnerable communities\"?",
+    "a": "The text does not say. Paragraph (4)(F) calls for \"democratic and participatory processes that are inclusive of and led by frontline and vulnerable communities and workers to plan, implement, and administer the Green New Deal mobilization at the local level\". It does not say how representatives are chosen, who certifies them, or who is accountable if funds administered locally are misspent.",
+    "f": [
+     "G28"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Capacity",
+    "q": "Would the labor standards in (4)(G) raise costs or lengthen the ten-year timeline?",
+    "a": "The text does not say. It sets union, prevailing-wage, local-hire and wage-parity goals in (4)(G) and a 10-year mobilization in paragraph (2), but it gives no budget or schedule against which to measure the effect. The plain review suggests the labor terms could conflict with cost and speed; that is a prediction this analysis has not verified.",
+    "f": [
+     "G30",
+     "G4",
+     "G9"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Legal setting",
+    "q": "Would the border adjustments in (4)(K) be consistent with U.S. trade agreements?",
+    "a": "The text does not say, and it does not describe how the adjustments would work. GATT Article II:2(a) allows a charge on imports that is \"equivalent to an internal tax imposed consistently with the provisions of paragraph 2 of Article III\" on the like domestic product. Whether a particular adjustment fits that rule would depend on its design, which the resolution leaves to later legislation.",
+    "f": [],
+    "s": [
+     {
+      "l": "WTO Analytical Index, GATT 1994 Article II",
+      "u": "https://www.wto.org/english/res_e/booksp_e/gatt_ai_e/art2_e.pdf"
+     }
+    ]
+   }
+  ],
+  "findings": [
+   {
+    "id": "G1",
+    "kind": "notice",
+    "sev": "critical",
+    "conf": "high",
+    "fam": "symbolic",
+    "pat": "Sense-of resolution",
+    "det": "word",
+    "a": {
+     "q": "it is the sense of the House of Representatives"
+    },
+    "title": "The Green New Deal resolution expresses the sense of the House of Representatives and, if adopted, would have no force of law.",
+    "plain": "The resolving clause of the Green New Deal resolution begins with the words \"it is the sense of the House of Representatives\", which mean the House is stating a view. Nothing that follows those words can require any person or agency to act, whatever the language says.",
+    "tech": "The Green New Deal resolution is a simple resolution, which is adopted by one chamber and is not presented to the President. The Congressional Research Service describes sense-of measures as not legally binding. Every paragraph of the resolving clause depends grammatically on the sense-of-the-House clause.",
+    "use": "A member of Congress can cite a vote for, or cosponsorship of, the Green New Deal resolution as action on climate even though no law has changed.",
+    "s": [
+     {
+      "l": "CRS, \"Sense of\" Resolutions and Provisions",
+      "u": "https://www.everycrsreport.com/reports/98-825.html"
+     }
+    ],
+    "am": [],
+    "inq": {
+     "q": "What happened to the Green New Deal resolution in Congress, and what does that history show about the resolution's function?",
+     "items": [
+      {
+       "h": "The Green New Deal resolution was introduced in the House three times and never received a House vote.",
+       "d": "The resolution was introduced as House Resolution 109 in 2019 with 101 cosponsors, as House Resolution 332 in 2021 with 104, and as House Resolution 319 in 2023 with 96. Each version was referred to committee and went no further.",
+       "s": [
+        {
+         "l": "Legislative history table",
+         "u": "https://en.wikipedia.org/wiki/Recognizing_the_duty_of_the_Federal_Government_to_create_a_Green_New_Deal"
+        }
+       ]
+      },
+      {
+       "h": "The only vote on the Green New Deal text was arranged by the resolution's opponents in the Senate.",
+       "d": "The Senate majority leader introduced the same text as S.J.Res. 8, and the motion to take it up failed 0 to 57, with 43 senators voting present.",
+       "s": [
+        {
+         "l": "Senate roll call vote 52, 116th Congress",
+         "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+        }
+       ]
+      },
+      {
+       "h": "The Congressional Research Service describes sense-of resolutions such as the Green New Deal resolution as not legally binding.",
+       "d": "The Congressional Research Service describes sense-of measures as not legally binding because they are never presented to the President. The Service also notes that agencies may watch such measures as a signal of what Congress might do.",
+       "s": [
+        {
+         "l": "CRS, \"Sense of\" Resolutions and Provisions",
+         "u": "https://www.everycrsreport.com/reports/98-825.html"
+        }
+       ]
+      }
+     ],
+     "open": "The cosponsor counts for the three versions of the resolution come from a secondary table and should be confirmed against Congress.gov."
+    },
+    "two": {
+     "m": "symbolic",
+     "keep": [],
+     "close": [],
+     "dec": "Will members of Congress introduce binding legislation to carry out the Green New Deal resolution's climate and economic goals?",
+     "views": [
+      {
+       "r": "clim",
+       "pos": "keep",
+       "why": "Climate movement organizations treat the Green New Deal resolution as an organizing framework and a commitment to which later legislation can return.",
+       "s": [
+        {
+         "l": "Common Dreams on the 2023 reintroduction",
+         "u": "https://www.commondreams.org/news/green-new-deal-markey-ocasio-cortez-khanna"
+        }
+       ]
+      },
+      {
+       "r": "opp",
+       "pos": "keep",
+       "why": "The resolution's sponsors can use a resolution to gather cosponsors without a cost estimate or a filibuster.",
+       "s": [
+        {
+         "l": "Senate roll call vote 52",
+         "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+        }
+       ]
+      },
+      {
+       "r": "crs",
+       "pos": "depends",
+       "why": "Opponents in Congress can bring a non-binding text such as the Green New Deal resolution up for a vote to put members on record.",
+       "s": [
+        {
+         "l": "CRS on sense-of resolutions",
+         "u": "https://www.everycrsreport.com/reports/98-825.html"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "G3",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "actors",
+    "pat": "Duty with no assigned actor",
+    "det": "word",
+    "a": {
+     "q": "it is the duty of the Federal Government to create a Green New Deal"
+    },
+    "title": "Paragraph (1) of the Green New Deal resolution declares a federal duty to create a Green New Deal but assigns that duty to no agency or official.",
+    "plain": "The resolution states that the federal government has a duty to create a Green New Deal. It names no department, official or deadline, so no particular entity would be responsible for carrying out the duty.",
+    "tech": "Binding mandates name an officer, as in \"the Administrator shall\". The phrase \"the Federal Government\" in paragraph (1) does not identify an entity that can be ordered, sued or funded as such.",
+    "use": "",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G4",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "obligation",
+    "pat": "Aspirational verb",
+    "det": "word",
+    "a": {
+     "q": "should be accomplished through a 10-year national mobilization"
+    },
+    "title": "Paragraph (2) frames the Green New Deal resolution's ten-year national mobilization with \"should\" and states no start date for the ten years.",
+    "plain": "Paragraph (2) states that the resolution's goals \"should be accomplished\" through a ten-year national mobilization. \"Should\" expresses a recommendation, and the resolution does not say when the ten years begin.",
+    "tech": "In drafting practice, \"should\" is hortatory. The phrase \"10-year national mobilization\" in paragraph (2) has no start date, and the 2021 and 2023 reintroductions carried the same ten-year language forward.",
+    "use": "Because the resolution sets no start date, a speaker can describe the ten-year timeline as beginning at any point the speaker chooses.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G5",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "obligation",
+    "pat": "Feasibility qualifier",
+    "det": "word",
+    "a": [
+     {
+      "q": "as much as technologically feasible",
+      "all": true
+     },
+     {
+      "q": "as much as is technologically feasible",
+      "all": true
+     }
+    ],
+    "title": "Four emissions goals in paragraph (2) of the Green New Deal resolution are qualified by the words \"technologically feasible\", with no designated decision-maker.",
+    "plain": "For infrastructure, manufacturing, agriculture and transportation, the resolution sets a goal of removing greenhouse gas emissions \"as much as technologically feasible\". The resolution does not say who decides what is technologically feasible.",
+    "tech": "In a binding statute, this qualifier hands the standard to whoever judges feasibility, and that judgment usually rests on the regulated industry's own evidence. The qualifier appears four times in the resolution, in subparagraphs (B)(i), (F), (G) and (H) of paragraph (2).",
+    "use": "If the qualifier were carried unchanged into a binding bill, each sector's emissions goal would be only as strong as the finding of what is technologically feasible.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G6",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "medium",
+    "fam": "definitions",
+    "pat": "Undefined target",
+    "det": "word",
+    "a": {
+     "q": "net-zero greenhouse gas emissions",
+     "ctx": "(A) to achieve net-zero"
+    },
+    "title": "Paragraph (1)(A) of the Green New Deal resolution sets a net-zero greenhouse gas emissions goal with no date, baseline or accounting method in the resolving clause.",
+    "plain": "The first goal in the resolution is net-zero greenhouse gas emissions. The resolution does not say by when the goal is to be reached, how emissions are measured, or what counts as an offset.",
+    "tech": "The preamble cites a need for net-zero global emissions by 2050. The resolving clause links the goals to a ten-year mobilization in paragraph (2) but sets no net-zero date. The word \"net\" implies removals or offsets, which the resolution does not define.",
+    "use": "Supporters and critics can each describe the net-zero target differently, and both can point to the resolution's text.",
+    "s": [
+     {
+      "l": "Coverage describing the goal as elimination within a decade",
+      "u": "https://www.japantimes.co.jp/news/2021/04/21/world/politics-diplomacy-world/us-green-new-deal"
+     }
+    ],
+    "am": [],
+    "two": {
+     "m": "open_term",
+     "keep": [],
+     "close": [],
+     "dec": "Would binding legislation carrying out the Green New Deal resolution set a date for reaching net-zero greenhouse gas emissions?",
+     "views": [
+      {
+       "r": "opp",
+       "pos": "keep",
+       "why": "Climate movement organizations would want a date for reaching net-zero emissions.",
+       "s": [
+        {
+         "l": "National Review",
+         "u": "https://www.nationalreview.com/news/markey-aoc-reintroduce-green-new-deal/amp/"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "G7",
+    "kind": "tradeoff",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "definitions",
+    "pat": "Undefined category",
+    "det": "word",
+    "a": {
+     "q": "clean, renewable, and zero-emission energy sources"
+    },
+    "title": "Paragraph (2)(C) of the Green New Deal resolution does not specify which energy sources qualify as \"clean, renewable, and zero-emission\".",
+    "plain": "Paragraph (2)(C) calls for meeting 100 percent of the power demand in the United States from \"clean, renewable, and zero-emission\" energy sources. The resolution does not say whether a source must meet all three criteria or any one of them, which determines whether nuclear power qualifies.",
+    "tech": "Nuclear generation is zero-emission but not renewable, and fossil generation with carbon capture is arguably neither. Leaving the list of qualifying sources open can keep supporters with differing views in one coalition, which is why this finding is classified as a trade-off.",
+    "use": "The undefined category moves the decision about which energy sources qualify to whatever binding bill comes later.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G8",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "symbolic",
+    "pat": "Guarantee without a mechanism",
+    "det": "word",
+    "a": {
+     "q": "guaranteeing a job with a family-sustaining wage"
+    },
+    "title": "Paragraph (4)(H) of the Green New Deal resolution refers to guaranteeing employment but establishes no program, eligibility rule or funding.",
+    "plain": "Paragraph (4)(H) of the resolution speaks of \"guaranteeing a job\" to all people of the United States. A guarantee of employment requires a program, an employer of last resort, eligibility rules and funding, and the resolution contains none of these.",
+    "tech": "The same is true of \"guaranteeing universal access to clean water\" in paragraph (2)(B)(ii) and of \"providing all people of the United States with\" \"high-quality health care\" in paragraph (4)(O). In a non-binding text, these phrases are statements of aim.",
+    "use": "A speaker can quote the word \"guaranteeing\" from the resolution as if a job guarantee had been enacted.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G10",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "symbolic",
+    "pat": "One chamber cannot bind future legislation",
+    "det": "word",
+    "a": {
+     "q": "ensuring that any infrastructure bill considered by Congress addresses climate change"
+    },
+    "title": "Paragraph (2)(B)(iv) of the Green New Deal resolution calls for conditions on future infrastructure legislation that a simple resolution cannot impose.",
+    "plain": "Paragraph (2)(B)(iv) calls for ensuring that any infrastructure bill considered by Congress addresses climate change. A statement of opinion by one chamber cannot control the content of later bills.",
+    "tech": "A chamber can bind its own proceedings through its rules, for example by creating a point of order. A sense-of-the-House resolution is not a rule of the House.",
+    "use": "",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G12",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "symbolic",
+    "pat": "Preamble carries the detail",
+    "det": "structure",
+    "a": {
+     "q": "Whereas the October 2018 report"
+    },
+    "title": "The Green New Deal resolution's quantitative climate targets, such as the 1.5 degree Celsius warming limit, appear in the preamble, which has no operative effect.",
+    "plain": "The resolution's specific numerical targets, such as the 1.5 degree limit and the 2050 date, appear in the \"Whereas\" clauses. Those clauses explain why the House is speaking and are not part of what the House resolves.",
+    "tech": "Preambles and findings can inform interpretation but create no rights or duties. In the Green New Deal resolution, the most concrete targets appear outside the resolving clause.",
+    "use": "Figures from the Green New Deal resolution's preamble are often quoted as if they were commitments.",
+    "s": [],
+    "am": [],
+    "aud": "pro"
+   },
+   {
+    "id": "G9",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "money",
+    "pat": "No funding",
+    "det": "absence",
+    "where": "Whole resolution",
+    "title": "The Green New Deal resolution contains no cost estimate and no authorization or appropriation of funds for its goals.",
+    "plain": "The resolution names goals that would require very large public investment. It contains no cost figure and provides no funding, and a resolution could not provide funding.",
+    "tech": "Only a bill or joint resolution that becomes law can authorize or appropriate funds. Paragraph (4)(A) refers to \"adequate capital\" through community grants, public banks and other public financing, without stating amounts.",
+    "use": "Cost estimates for the Green New Deal from supporters and opponents cannot be checked against the resolution, because the resolution contains none.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G14",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "process",
+    "pat": "Vote taken on a different vehicle",
+    "det": "external",
+    "where": "Outside the text",
+    "title": "The House did not vote on the Green New Deal resolution, and the Senate vote on a companion joint resolution failed 0 to 57.",
+    "plain": "The House never voted on the Green New Deal resolution. The Senate held a procedural vote on the same text, introduced by the majority leader, and it failed 0 to 57, with 43 senators voting present.",
+    "tech": "Senate Joint Resolution 8 carried the same text as a joint resolution. Supporters of the House resolution called the vote a tactic and voted present. The episode shows how a non-binding text can be used to put members on record.",
+    "use": "Either side can cite the Senate vote on the Green New Deal text, one as proof of no support and the other as proof of a sham process.",
+    "s": [
+     {
+      "l": "Senate roll call vote 52, 116th Congress",
+      "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+     },
+     {
+      "l": "Coverage of the Senate vote",
+      "u": "https://www.yahoo.com/huffpost/aoc-markey-reintroduce-deal-173700430.html"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G13",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "symbolic",
+    "pat": "Binding companions exist",
+    "det": "external",
+    "where": "Outside the text",
+    "title": "Separate bills introduced under the Green New Deal name, unlike House Resolution 109 itself, would carry binding provisions if enacted.",
+    "plain": "Readers looking for measures that would change federal law should look to the separate bills introduced under the Green New Deal name, such as those on public housing and a Civilian Climate Corps.",
+    "tech": "Those companion measures are bills (H.R. and S.), which would be binding if enacted and can be red-teamed for loopholes in the ordinary way.",
+    "use": "",
+    "s": [
+     {
+      "l": "Green New Deal for Public Housing Act reintroduction",
+      "u": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-sanders-ramirez-reintroduce-green-new-deal-public-housing-act"
+     },
+     {
+      "l": "2023 reintroduction with companion legislation",
+      "u": "https://ocasio-cortez.house.gov/media/press-releases/markey-and-ocasio-cortez-reintroduce-green-new-deal-resolution"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G15",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "interaction",
+    "pat": "Standard beyond existing federal practice",
+    "det": "word",
+    "a": {
+     "q": "obtaining the free, prior, and informed consent of indigenous peoples for all decisions that affect indigenous peoples and their traditional territories"
+    },
+    "title": "The Green New Deal resolution calls for indigenous consent to all affecting decisions, a stronger standard than the consultation the federal government has committed to.",
+    "plain": "Paragraph (4)(M) says a Green New Deal will require getting the consent of indigenous peoples for every decision that affects them or their traditional lands. Current federal practice asks agencies to consult tribes and get their input. When the United States endorsed the United Nations declaration on indigenous rights in 2010, it said it read consent to mean meaningful consultation, not necessarily agreement. The resolution does not say which of these two meanings it uses.",
+    "tech": "Paragraph (4)(M) of the resolved clause lists \"obtaining the free, prior, and informed consent of indigenous peoples for all decisions that affect indigenous peoples and their traditional territories\" among the things a Green New Deal \"will require\". Section 5(a) of Executive Order 13175 requires that \"Each agency shall have an accountable process to ensure meaningful and timely input by tribal officials in the development of regulatory policies that have tribal implications\". The 2010 State Department announcement of United States support for the UN Declaration on the Rights of Indigenous Peoples states that the United States \"recognizes the significance of the Declaration's provisions on free, prior and informed consent\". It adds that it understands them \"to call for a process of meaningful consultation with tribal leaders, but not necessarily the agreement of those leaders, before the actions addressed in those consultations are taken\". The resolution uses the Declaration's phrase without adopting or rejecting that reading. It applies the phrase to \"all decisions\", not only regulatory policies. Being a sense-of resolution, it changes neither the order nor the United States interpretation. The gap matters for any binding bill that carries the phrase forward.",
+    "use": "Supporters can cite the phrase as a commitment to a consent standard, while an agency could treat the same phrase as satisfied by the consultation it already conducts.",
+    "s": [
+     {
+      "l": "Executive Order 13175, Consultation and Coordination With Indian Tribal Governments (2000)",
+      "u": "https://www.federalregister.gov/documents/2000/11/09/00-29003/consultation-and-coordination-with-indian-tribal-governments"
+     },
+     {
+      "l": "U.S. Department of State, Announcement of U.S. Support for the United Nations Declaration on the Rights of Indigenous Peoples (2010)",
+      "u": "https://2009-2017.state.gov/documents/organization/153223.pdf"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G16",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "obligation",
+    "pat": "Absolute standard without balancing",
+    "det": "word",
+    "a": {
+     "q": "ensuring that frontline and vulnerable communities shall not be adversely affected"
+    },
+    "title": "The Green New Deal resolution states that frontline and vulnerable communities \"shall not be adversely affected\", the only \"shall\" in the resolved clause, with no balancing test.",
+    "plain": "Paragraph (4)(B)(iii) says frontline and vulnerable communities \"shall not be adversely affected\". This is an all-or-nothing standard: it does not say how much harm is acceptable or how harm is weighed against benefits. It is also the only place in the resolved clause that uses \"shall\", but because the whole clause is the House's opinion, the word does not make it binding.",
+    "tech": "Clause (4)(B)(iii) reads \"ensuring that frontline and vulnerable communities shall not be adversely affected\". It is the only occurrence of \"shall\" in the text. It sits under \"it is the sense of the House of Representatives that\", so it carries no force (see G1). The standard is unqualified: no threshold of harm, no net-benefit test and no decision-maker. Read with paragraph (1)(E), the protected class is the full list of groups in the definition of \"frontline and vulnerable communities\", so taken literally the standard would reach any project with a local adverse effect on any member of those groups.",
+    "use": "If carried into a binding bill unchanged, the clause could be cited against nearly any project with a local cost; a drafter would need to add a threshold or a balancing test.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G17",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "evidence",
+    "pat": "Source figure restated more broadly",
+    "det": "word",
+    "a": {
+     "q": "(A) global reductions in greenhouse gas emissions from human sources of 40 to 60 percent from 2010 levels by 2030; and"
+    },
+    "title": "The Green New Deal preamble presents IPCC carbon dioxide figures, a 40 to 60 percent cut by 2030 and net zero by 2050, as figures for all greenhouse gases.",
+    "plain": "The preamble says the world must cut greenhouse gas emissions 40 to 60 percent from 2010 levels by 2030 and reach net-zero emissions by 2050. The IPCC report it cites gives those numbers for carbon dioxide only, with a central estimate of about 45 percent. For other gases such as methane, the report describes deep cuts, not net zero by 2050.",
+    "tech": "Preamble paragraph (4) cites the IPCC Special Report on Global Warming of 1.5 °C for \"global reductions in greenhouse gas emissions from human sources of 40 to 60 percent from 2010 levels by 2030\" and \"net-zero global emissions by 2050\". SPM paragraph C.1 states that in pathways with no or limited overshoot \"global net anthropogenic CO2 emissions decline by about 45% from 2010 levels by 2030\", with an interquartile range of 40 to 60 percent. It adds \"reaching net zero around 2050\", with an interquartile range of 2045 to 2055. For other gases it states the following. \"Non-CO2 emissions in pathways that limit global warming to 1.5°C show deep reductions that are similar to those in pathways limiting warming to 2°C\". C.1.2 gives methane and black carbon reductions of \"35% or more of both by 2050 relative to 2010\". The preamble therefore reports the CO2 interquartile range as a greenhouse gas range and drops the 45 percent central estimate. The preamble has no operative effect (G12), so this affects how the case is framed, not what the resolution does.",
+    "use": "Critics can point out the mismatch with the cited report; supporters can cite the same report for the CO2 figures as stated there.",
+    "s": [
+     {
+      "l": "IPCC, Global Warming of 1.5 °C, Summary for Policymakers (2018)",
+      "u": "https://www.ipcc.ch/sr15/chapter/spm/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G18",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "evidence",
+    "pat": "Source figure restated more broadly",
+    "det": "word",
+    "a": {
+     "q": "(F) a risk of damage to $1,000,000,000,000 of public infrastructure and coastal real estate in the United States; and"
+    },
+    "title": "The Green New Deal preamble treats $1 trillion of coastal property risk as a result of 2 degrees of warming, though the cited assessment calls it a present risk.",
+    "plain": "The preamble lists a risk of damage to $1 trillion of public infrastructure and coastal real estate among the effects of warming at or above 2 degrees Celsius. The Fourth National Climate Assessment, which the preamble cites, says rising seas \"now threaten\" about $1 trillion in coastal real estate. It describes a current risk, not one tied to 2 degrees of warming.",
+    "tech": "Preamble paragraph (3) attributes items (A) to (F) to \"global warming at or above 2 degrees Celsius beyond preindustrialized levels\". NCA4 Volume II, Chapter 8, states: \"Although storms, floods, and erosion have always been hazards, in combination with rising sea levels they now threaten approximately $1 trillion in national wealth held in coastal real estate\". The chapter summary refers to \"America's trillion-dollar coastal property market and public infrastructure\" as threatened. Neither passage ties the figure to a warming level, scenario or date. The companion figure in item (B), more than $500 billion in lost annual output by 2100, could not be located in the NCA4 text read (see rejected points), so it is not addressed here.",
+    "use": "The figure can be cited accurately as a present-day exposure; citing it as a consequence of 2 degrees of warming goes beyond the source.",
+    "s": [
+     {
+      "l": "Fourth National Climate Assessment, Volume II, Chapter 8: Coastal Effects",
+      "u": "https://nca2018.globalchange.gov/chapter/8/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G19",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "evidence",
+    "pat": "Statistic mislabeled",
+    "det": "word",
+    "a": {
+     "q": "a large racial wealth divide amounting to a difference of 20 times more wealth between the average white family and the average black family"
+    },
+    "title": "The Green New Deal preamble describes the 20 times racial wealth gap as a gap between average families, while the known source for that figure measured median household wealth.",
+    "plain": "The preamble says the average white family has 20 times more wealth than the average black family. The Pew Research Center study that reported a 20 times gap compared median wealth, the wealth of the household in the middle, using 2009 data. An average and a median can give very different ratios.",
+    "tech": "Preamble clause on income inequality, item (B): \"a difference of 20 times more wealth between the average white family and the average black family\". The resolution gives no source for this item. Pew Research Center (July 26, 2011) states: \"The median wealth of white households is 20 times that of black households\", based on \"newly available government data from 2009.\" The ratio is a median ratio; the preamble's \"average\" wording does not match it. The resolution's own next item uses \"at the median\" for the gender earnings gap, so the text distinguishes the two terms elsewhere.",
+    "use": "A critic can cite the wording as inaccurate; the underlying Pew figure supports the claim when stated as a median.",
+    "s": [
+     {
+      "l": "Pew Research Center, Wealth Gaps Rise to Record Highs Between Whites, Blacks, Hispanics (2011)",
+      "u": "https://www.pewresearch.org/social-trends/2011/07/26/wealth-gaps-rise-to-record-highs-between-whites-blacks-hispanics/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G20",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "evidence",
+    "pat": "Named means narrower than the goal",
+    "det": "word",
+    "a": {
+     "q": "removing greenhouse gases from the atmosphere and reducing pollution by restoring natural ecosystems through proven low-tech solutions that increase soil carbon storage, such as land preservation and afforestation"
+    },
+    "title": "The Green New Deal resolution names only low-tech natural methods for removing greenhouse gases, while the IPCC report it cites lists engineered removal methods as well.",
+    "plain": "The net-zero goal depends on removing some greenhouse gases from the air. The only removal methods the resolution names are natural ones, such as protecting land and planting forests. The IPCC report cited in the preamble says all of its 1.5 degree pathways with little or no overshoot use carbon dioxide removal, and lists engineered methods alongside forests. The resolution neither includes nor rules out those methods.",
+    "tech": "Paragraph (2)(J) refers to \"proven low-tech solutions that increase soil carbon storage, such as land preservation and afforestation\". Paragraph (2)(M) (\"identifying other emission and pollution sources and creating solutions to remove them\") addresses sources, not atmospheric removal. IPCC SR1.5 SPM C.3: \"All pathways that limit global warming to 1.5°C with limited or no overshoot project the use of carbon dioxide removal (CDR)\" on the order of 100 to 1000 GtCO2 over the 21st century. C.3.1: \"Existing and potential CDR measures include afforestation and reforestation,\" and the same paragraph goes on to list bioenergy with carbon capture and storage (BECCS), direct air carbon capture and storage, enhanced weathering and ocean alkalinization. Together with G6 (no rule on what counts toward \"net\"), the text leaves the role of engineered removal open.",
+    "use": "Advocates for and against engineered removal can each read the resolution as consistent with their position.",
+    "s": [
+     {
+      "l": "IPCC, Global Warming of 1.5 °C, Summary for Policymakers (2018)",
+      "u": "https://www.ipcc.ch/sr15/chapter/spm/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G21",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "low",
+    "fam": "evidence",
+    "pat": "Source figure restated more broadly",
+    "det": "word",
+    "a": {
+     "q": "more than $500,000,000,000 in lost annual economic output in the United States by the year 2100"
+    },
+    "title": "The Green New Deal preamble ties $500 billion in yearly U.S. losses by 2100 to 2 degrees of warming; the cited assessment links large losses to high emissions.",
+    "plain": "The preamble lists more than $500 billion in lost yearly economic output by 2100 among the effects of warming at or above 2 degrees Celsius. The Fourth National Climate Assessment, which the preamble cites, says losses in some sectors could reach hundreds of billions of dollars a year by the end of the century if warming continues without significant cuts in emissions. The plain review states that losses of this size come mainly from a high-emissions scenario rather than from 2 degrees of warming. The exact $500 billion figure was not found in the assessment pages read.",
+    "tech": "Preamble paragraph (3) attributes items (A) to (F) to \"global warming at or above 2 degrees Celsius beyond preindustrialized levels\"; item (B) is \"more than $500,000,000,000 in lost annual economic output in the United States by the year 2100\". NCA4 Volume II Summary Findings refer to \"the continued warming that is projected to occur without significant reductions in global greenhouse gas emissions\". They state: \"The potential for losses in some sectors could reach hundreds of billions of dollars per year by the end of this century.\" Contemporary reporting on the assessment (TechCrunch) quotes it as saying: \"Under scenarios with high emissions and limited or no adaptation, annual losses in some sectors are estimated\" to grow to \"hundreds of billions of dollars by the end of the century\". The same reporting summarizes the total as \"nearly half a trillion dollars annually by 2090\". Chapter 29 gives sector figures (for example \"$155 billion in lost wages per year by 2090\") but no cross-sector total on the page read. So the assessment frames large losses as a high-emissions, end-of-century result, not as a 2 degree threshold. The $500 billion number and its scenario were not located in the primary text. This point has not been verified against a primary source.",
+    "use": "Critics can say the preamble attaches a high-emissions figure to a 2 degree threshold; supporters can cite the assessment's own language on losses of hundreds of billions of dollars a year.",
+    "s": [
+     {
+      "l": "Fourth National Climate Assessment, Volume II, Summary Findings",
+      "u": "https://nca2018.globalchange.gov/chapter/1/"
+     },
+     {
+      "l": "Fourth National Climate Assessment, Volume II, Chapter 29: Reducing Risks Through Emissions Mitigation",
+      "u": "https://nca2018.globalchange.gov/chapter/29/"
+     },
+     {
+      "l": "TechCrunch on the Fourth National Climate Assessment, Volume II (2018)",
+      "u": "https://techcrunch.com/?p=1750102"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G22",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "evidence",
+    "pat": "Time-bound figure",
+    "det": "word",
+    "a": {
+     "q": "the top 1 percent of earners accruing 91 percent of gains in the first few years of economic recovery after the Great Recession"
+    },
+    "title": "The Green New Deal preamble's 91 percent figure for top earners covers the first three recovery years; the same source later put the six-year share at 52 percent.",
+    "plain": "The preamble says the top 1 percent of earners received 91 percent of income gains in the first few years after the Great Recession. That matches economist Emmanuel Saez's estimate for 2009 to 2012. His later update, covering 2009 to 2015, found the top 1 percent received 52 percent of the gains over the first six years. The preamble's figure is accurate for the period it names, but the share shrank as the recovery went on.",
+    "tech": "The preamble clause on income inequality, item (A), draws on Saez, updated with 2015 estimates. He wrote: \"Hence, the top 1% captured 91% of the income gains in the first three years of the recovery.\" He also wrote: \"Hence, the top 1% captured 52% of the income gains in the first six years of the recovery.\" The resolution's wording (\"the first few years\") is consistent with the three-year figure. The plain review describes the figure as later revised; the source shows instead that the longer period gives a lower share. The preamble has no operative effect (G12).",
+    "use": "Both sides can cite the same source: the three-year figure supports the preamble, and the six-year figure shows the share declined.",
+    "s": [
+     {
+      "l": "Emmanuel Saez, Striking it Richer: The Evolution of Top Incomes in the United States (updated with 2015 estimates)",
+      "u": "https://eml.berkeley.edu/~saez/saez-UStopincomes-2015.pdf"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G23",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "evidence",
+    "pat": "Time-bound figure",
+    "det": "word",
+    "a": {
+     "q": "life expectancy declining"
+    },
+    "title": "The Green New Deal preamble describes U.S. life expectancy as declining, which matched data through 2017; the CDC later reported a small increase for 2018.",
+    "plain": "The preamble lists declining life expectancy among current crises. When the resolution was introduced in February 2019, the latest final data showed life expectancy falling to 78.6 years in 2017. The CDC later reported that it rose to 78.7 years in 2018. The statement was accurate when written but describes a condition that changed.",
+    "tech": "Preamble, crises clause, paragraph (1): \"life expectancy declining\". CDC Data Brief 328: \"Life expectancy for the U.S. population declined to 78.6 years in 2017\". CDC Data Brief 355: \"Life expectancy for the U.S. population in 2018 was 78.7 years, an increase of 0.1 year from 2017.\" The resolution states a dated condition in the present tense; later reintroductions would need current figures. The preamble has no operative effect (G12).",
+    "use": "Anyone quoting the preamble today should give the year of the data it reflects.",
+    "s": [
+     {
+      "l": "CDC National Center for Health Statistics, Data Brief No. 328, Mortality in the United States, 2017",
+      "u": "https://www.cdc.gov/nchs/products/databriefs/db328.htm"
+     },
+     {
+      "l": "CDC National Center for Health Statistics, Data Brief No. 355, Mortality in the United States, 2018",
+      "u": "https://www.cdc.gov/nchs/products/databriefs/db355.htm"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G24",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "evidence",
+    "pat": "Unsourced figure",
+    "det": "word",
+    "a": {
+     "q": "having emitted 20 percent of global greenhouse gas emissions through 2014"
+    },
+    "title": "The Green New Deal preamble says the United States emitted 20 percent of global greenhouse gas emissions through 2014 without naming a source, start year or which gases count.",
+    "plain": "The preamble says the United States has emitted 20 percent of global greenhouse gas emissions through 2014. It does not say where the number comes from, what year the count starts, or whether it covers only carbon dioxide or all gases and land use. Published estimates of historical responsibility differ depending on those choices. One widely reported study put the U.S. share of warming at about 20 percent from 1750 to 2005, counting several gases and land use.",
+    "tech": "Preamble: \"having emitted 20 percent of global greenhouse gas emissions through 2014\". No source, baseline year, gas coverage or land-use treatment is given. Carbon Brief reports a 2014 study. It states \"The United States is responsible for a whopping 20 per cent of the warming\" and that the study \"examined each country's greenhouse gas emissions between 1750 and 2005\". The study counted \"carbon dioxide from fossil fuel burning and land use change, they included methane, nitrous oxide and sulphate aerosol emissions.\" That figure is a share of warming over a different period, not a share of emissions through 2014, so the preamble's exact metric could not be matched. The preamble has no operative effect (G12).",
+    "use": "Critics and supporters can each cite estimates with different metrics; the text gives no basis to choose among them.",
+    "s": [
+     {
+      "l": "Carbon Brief, UK tops list of world's biggest greenhouse gas emitters (2014)",
+      "u": "https://www.carbonbrief.org/uk-tops-list-of-worlds-biggest-greenhouse-gas-emitters"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G25",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "evidence",
+    "pat": "Unsourced figure",
+    "det": "word",
+    "a": {
+     "q": "the third-worst level of socioeconomic mobility in the developed world before the Great Recession"
+    },
+    "title": "The Green New Deal preamble ranks the United States third-worst in socioeconomic mobility in the developed world without naming the study or the countries compared.",
+    "plain": "The preamble says the United States had the third-worst socioeconomic mobility in the developed world before the Great Recession. It names no source. Fact-checkers have traced a similar claim to a 2010 OECD study that placed the United States 10th of 12 developed countries, which fits \"third-worst\". They also note that the exact ranking depends on which countries are included.",
+    "tech": "Preamble, crises clause, paragraph (2)(B). PolitiFact (2013), on a comparable claim, states the research \"did find the U.S. to be 10th among the 12 examined countries\", that \"those 12 were all developed countries\", and that \"America's exact ranking in those studies depends on which countries are surveyed.\" The measure it describes is the share of fathers' earnings advantage passed to sons: \"at least 40 percent of the economic advantage that high-earning fathers have over low-earning fathers\". The plain review says the ranking also depends on the measure used; the source read addresses only the choice of countries. The preamble has no operative effect (G12).",
+    "use": "The ranking can be cited with its source and sample; without them, a critic can point to other samples with a different rank.",
+    "s": [
+     {
+      "l": "PolitiFact, Rep. Tim Ryan says United States ranks behind other countries in social mobility (2013)",
+      "u": "https://www.politifact.com/factchecks/2013/jun/26/tim-ryan/rep-tim-ryan-says-united-states-ranks-behind-other"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G26",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "interaction",
+    "pat": "Undefined limit on an existing power",
+    "det": "word",
+    "a": {
+     "q": "eminent domain is not abused"
+    },
+    "title": "The Green New Deal resolution says eminent domain should not be \"abused\" without defining abuse, while federal law lets approved transmission lines take land by eminent domain.",
+    "plain": "Paragraph (4)(L) says a Green New Deal will require that eminent domain is not abused. It does not say what counts as abuse. The resolution also calls for new transmission, grid and rail projects over ten years. Under existing federal law, the holder of a federal permit for certain transmission lines may take the right-of-way by eminent domain when it cannot reach agreement with the owner, so a binding version would have to say how the two fit together.",
+    "tech": "(4)(L): \"ensuring that public lands, waters, and oceans are protected and that eminent domain is not abused\". \"Abused\" is undefined and no standard or decision-maker is named. Federal Power Act section 216(e)(1), 16 U.S.C. 824p(e)(1), provides that for permits under subsection (b) \"the permit holder may acquire the right-of-way by the exercise of the right of eminent domain\" when it cannot acquire it by contract or agree on compensation. The Natural Gas Act, 15 U.S.C. 717f(h), gives a similar power to pipeline certificate holders: \"it may acquire the same by the exercise of the right of eminent domain in the district court of the United States\". Paragraph (2)(D) calls for \"building or upgrading to energy-efficient, distributed, and \\\"smart\\\" power grids\" and (2)(H)(iii) for \"high-speed rail\". The resolution does not say whether use of these existing powers for Green New Deal projects would be a permitted use or an abuse. Being a sense-of resolution, it changes neither statute.",
+    "use": "Landowners and project opponents could read \"not abused\" as a limit on condemnation for new lines; developers could read it as consistent with condemnation under existing procedures.",
+    "s": [
+     {
+      "l": "16 U.S.C. 824p, Siting of interstate electric transmission facilities",
+      "u": "https://www.law.cornell.edu/uscode/text/16/824p"
+     },
+     {
+      "l": "15 U.S.C. 717f, Natural Gas Act certificates",
+      "u": "https://www.law.cornell.edu/uscode/text/15/717f"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G27",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "design",
+    "pat": "Unstated input to a stated goal",
+    "det": "word",
+    "a": {
+     "q": "to stop the transfer of jobs and pollution overseas"
+    },
+    "title": "The Green New Deal resolution does not address the minerals its clean power and vehicle goals would require, though its trade, land and consent clauses bear on their sourcing.",
+    "plain": "The resolution calls for 100 percent clean power and zero-emission vehicle infrastructure, but it never mentions mining or minerals. The International Energy Agency reports that a typical electric car needs six times the mineral inputs of a conventional car. Mining at home could run into the clauses on protecting public lands and on indigenous consent, while importing could run into the goal of stopping the transfer of jobs and pollution overseas. The text does not say how to weigh these.",
+    "tech": "Goals: (2)(C) \"meeting 100 percent of the power demand in the United States through clean, renewable, and zero-emission energy sources\"; (2)(H)(i) \"zero-emission vehicle infrastructure and manufacturing\". Constraints: (4)(K)(i) \"to stop the transfer of jobs and pollution overseas\"; (4)(L) protection of \"public lands, waters, and oceans\"; (4)(M) consent of indigenous peoples. The words \"mining\" and \"mineral\" do not appear. The IEA (2021) states: \"A typical electric car requires six times the mineral inputs of a conventional car\"; \"an onshore wind plant requires nine times more mineral resources than a similarly sized gas-fired power plant\". It also states that energy-sector mineral needs \"could increase by as much as six times by 2040\" in climate-driven scenarios. Whether domestic mining or imports would in fact conflict with (4)(K) to (4)(M) depends on project facts the text does not reach. The conflict is stated here as a possibility.",
+    "use": "Opponents can point to the missing supply plan; supporters can argue (4)(K) and (4)(L) set conditions on sourcing rather than forbid it.",
+    "s": [
+     {
+      "l": "International Energy Agency, Clean energy demand for critical minerals set to soar as the world pursues net zero goals (2021)",
+      "u": "https://www.iea.org/news/clean-energy-demand-for-critical-minerals-set-to-soar-as-the-world-pursues-net-zero-goals"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G28",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "actors",
+    "pat": "Advisers who are also beneficiaries",
+    "det": "word",
+    "a": {
+     "q": "labor unions, worker cooperatives, civil society groups, academia, and businesses"
+    },
+    "title": "The Green New Deal resolution names development partners who would also benefit from its terms and sets no conflict-of-interest, audit or bidding rules for its envisioned funds.",
+    "plain": "Paragraph (3) says a Green New Deal must be developed in partnership with groups including labor unions, worker cooperatives, civil society groups and businesses. Several of these would also benefit from other paragraphs, such as the union-job terms in (4)(G) and the capital and grants in (4)(A). The resolution has no rule separating advisory roles from receiving money, and no provision on audits, inspectors general, competitive bidding or fraud. Because it is non-binding and spends nothing, these gaps have no effect now, but any implementing law would need to address them.",
+    "tech": "(3): \"a Green New Deal must be developed through transparent and inclusive consultation, collaboration, and partnership with frontline and vulnerable communities, labor unions, worker cooperatives, civil society groups, academia, and businesses\". (4)(A): \"adequate capital (including through community grants, public banks, and other public financing)\" to \"communities, organizations, Federal, State, and local government agencies, and businesses working on the Green New Deal mobilization\". (4)(G): \"high-quality union jobs\". (2)(A) and (2)(I): \"community-defined projects and strategies\". The only process value stated is \"transparent and inclusive\". No text addresses recusal, conflicts of interest, audits, competitive award or recovery of misspent funds. The analysis notes elsewhere that no funds or duties exist to misuse, in its description of the checks applied; this finding records what the text would carry into a binding version.",
+    "use": "Critics can cite the overlap of partners and recipients; drafters of binding bills can treat the list as the set of parties needing conflict rules.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G29",
+    "kind": "tradeoff",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "symbolic",
+    "pat": "Bundled commitments",
+    "det": "structure",
+    "a": null,
+    "where": "Resolved clause, paragraphs (4)(C), (4)(H) to (4)(K), (4)(N) and (4)(O)",
+    "title": "The Green New Deal resolution combines climate goals with commitments on jobs, health care, housing, education, labor law, trade and monopolies in one statement.",
+    "plain": "Alongside its climate goals, the resolution includes a job guarantee, high-quality health care and housing for all, education including higher education, stronger labor rights, trade rules and freedom from monopolies. Each is a large policy area in its own right. Because they are in one text, a vote for or against the resolution does not show a position on any single item, and the climate parts cannot be weighed on their own.",
+    "tech": "Paragraph (4) holds these non-climate items. Item (C) reads \"high-quality education, including higher education, to all people of the United States\". Item (H) reads \"guaranteeing a job with a family-sustaining wage, adequate family and medical leave, paid vacations, and retirement security\". Item (I) names the right \"to organize, unionize, and collectively bargain\". Item (J) covers labor, safety, antidiscrimination and wage standards \"across all employers, industries, and sectors\". Item (K) reads \"trade rules, procurement standards, and border adjustments\". Item (N) names freedom \"from unfair competition and domination by domestic or international monopolies\". Item (O) names \"high-quality health care\", \"affordable, safe, and adequate housing\" and \"economic security\". The preamble links them to the climate goals through \"systemic injustices\". Combining them is a deliberate choice that builds a coalition around one framework, so it is labeled a trade-off. G8 addresses the job guarantee alone.",
+    "use": "Supporters can present the whole agenda as one program; opponents can cite any single item as a reason to oppose the whole.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G30",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "interaction",
+    "pat": "Silent on existing state law",
+    "det": "word",
+    "a": {
+     "q": "creates high-quality union jobs that pay prevailing wages"
+    },
+    "title": "The Green New Deal resolution calls for union jobs without saying how this applies to non-union contractors or in states that bar union-membership requirements.",
+    "plain": "Paragraph (4)(G) says the mobilization should create high-quality union jobs paying prevailing wages. It does not say whether non-union contractors could do the work. Federal labor law lets states prohibit agreements that make union membership a condition of employment, which is what right-to-work laws do. The resolution does not say how its union-jobs goal would work in those states.",
+    "tech": "(4)(G): \"ensuring that the Green New Deal mobilization creates high-quality union jobs that pay prevailing wages, hires local workers, offers training and advancement opportunities, and guarantees wage and benefit parity for workers affected by the transition\". National Labor Relations Act section 14(b), 29 U.S.C. 164(b), provides the following. \"Nothing in this subchapter shall be construed as authorizing the execution or application of agreements requiring membership in a labor organization as a condition of employment in any State or Territory in which such execution or application is prohibited by State or Territorial law.\" The resolution does not say whether \"union jobs\" means work under a collective bargaining agreement, a project labor agreement, or union membership by each worker. It also says nothing about non-union contractors. (4)(I) separately calls for \"strengthening and protecting the right of all workers to organize\", which a binding bill could pursue by amending federal law.",
+    "use": "Unions can read (4)(G) as favoring union contractors; non-union contractors and right-to-work states can read it as compatible with open bidding.",
+    "s": [
+     {
+      "l": "29 U.S.C. 164, National Labor Relations Act section 14",
+      "u": "https://www.law.cornell.edu/uscode/text/29/164"
+     }
+    ],
+    "am": []
+   }
+  ],
+  "bigger": {
+   "issue": "Federal climate and economic policy",
+   "lead": "The Green New Deal resolution names nearly every part of the federal climate and economic agenda. Because the resolution has no legal effect, it changes none of them. The first table shows what the resolution names, and the second table shows what a binding measure would need for each goal.",
+   "map": [
+    {
+     "part": "Greenhouse gas emissions limits",
+     "reach": "named",
+     "note": "The resolution states net-zero emissions as a goal and sets no cap, price or standard for greenhouse gas emissions."
+    },
+    {
+     "part": "Electric power",
+     "reach": "named",
+     "note": "The resolution calls for 100 percent clean, renewable and zero-emission power and does not define which sources qualify."
+    },
+    {
+     "part": "Infrastructure, manufacturing, agriculture and transportation",
+     "reach": "named",
+     "note": "The goals for infrastructure, industry, agriculture and transportation are qualified by technological feasibility. The goal for upgrading buildings is not."
+    },
+    {
+     "part": "Public investment and financing",
+     "reach": "named",
+     "note": "The resolution states no amounts or sources for public investment and financing."
+    },
+    {
+     "part": "Jobs, wages and labor rights",
+     "reach": "named",
+     "note": "The resolution states guarantees for jobs, wages and labor rights without creating programs to deliver them."
+    },
+    {
+     "part": "Health care, housing and economic security",
+     "reach": "named",
+     "note": "The resolution lists health care, housing and economic security as things a Green New Deal will require."
+    },
+    {
+     "part": "Enacted climate law",
+     "reach": "untouched",
+     "note": "Later spending and tax law on clean energy was enacted through separate bills, which sponsors of the 2023 reintroduction of the resolution cited.",
+     "s": [
+      {
+       "l": "Sen. Wyden release on the 2023 reintroduction",
+       "u": "https://www.wyden.senate.gov/news/press-releases/wyden-merkley-colleagues-reintroduce-green-new-deal-resolution"
+      }
+     ]
+    },
+    {
+     "part": "Permitting and environmental review",
+     "reach": "untouched",
+     "note": "The resolution has no permitting or environmental review provision. Clause (4)(L) only says eminent domain should not be abused."
+    },
+    {
+     "part": "Mineral supply for clean energy",
+     "reach": "untouched",
+     "note": "The resolution does not mention mining or minerals."
+    },
+    {
+     "part": "International climate agreements",
+     "reach": "partly",
+     "note": "Paragraph (2)(N) promotes international exchange and leadership. The resolution does not name the Paris Agreement."
+    },
+    {
+     "part": "Trade and border adjustments",
+     "reach": "named",
+     "note": "Clause (4)(K) calls for trade rules and border adjustments without saying how they would work."
+    },
+    {
+     "part": "Indigenous consultation and consent",
+     "reach": "named",
+     "note": "Clause (4)(M) uses a consent standard, while current executive practice is consultation (finding G15)."
+    },
+    {
+     "part": "Grid reliability and interconnection",
+     "reach": "partly",
+     "note": "(2)(D) calls for building or upgrading grids and affordable access to electricity; reliability during the transition and interconnection backlogs are not mentioned."
+    },
+    {
+     "part": "Natural gas as a transition fuel",
+     "reach": "untouched",
+     "note": "Natural gas is not mentioned; G7 covers nuclear power and carbon capture."
+    },
+    {
+     "part": "Fossil-fuel revenue of states, tribes and localities",
+     "reach": "untouched",
+     "note": "No provision on the loss of fossil-fuel taxes or royalties; (4)(E) prioritizes investment in communities that may struggle with the transition."
+    },
+    {
+     "part": "Workforce supply",
+     "reach": "partly",
+     "note": "(4)(C) calls for resources, training and education; the text does not address whether enough trained workers exist for a ten-year timeline."
+    },
+    {
+     "part": "Clean energy supply chains",
+     "reach": "partly",
+     "note": "(2)(F) and (4)(K)(ii) call for growing domestic and renewable energy manufacturing; dependence on foreign solar panels and batteries is not mentioned."
+    },
+    {
+     "part": "Relocation of communities that cannot be protected in place",
+     "reach": "untouched",
+     "note": "(2)(A) and (2)(B)(iii) address resiliency and climate risk; relocation is not mentioned."
+    },
+    {
+     "part": "Emissions of other countries",
+     "reach": "partly",
+     "note": "The preamble's targets are global and (2)(N) aims to help other countries achieve a Green New Deal; the text does not explain how U.S. action connects to the global figures. EPA data show the United States produced about 15 percent of global emissions in 2014.",
+     "s": [
+      {
+       "l": "U.S. EPA, Global Greenhouse Gas Emissions Data (archived January 2021)",
+       "u": "https://19january2021snapshot.epa.gov/ghgemissions/global-greenhouse-gas-emissions-data_.html"
+      }
+     ]
+    }
+   ],
+   "binding": [
+    {
+     "goal": "Net-zero emissions",
+     "need": "A statutory target with dates and interim milestones; an agency with authority to set and enforce limits; a rule for what counts as an offset; a consequence if a milestone is missed."
+    },
+    {
+     "goal": "100 percent clean power",
+     "need": "A definition of qualifying sources; a standard that applies to utilities; a compliance schedule; penalties or alternative compliance payments."
+    },
+    {
+     "goal": "Job guarantee",
+     "need": "A program and administering agency; eligibility and wage rules; an appropriation or mandatory funding stream."
+    },
+    {
+     "goal": "Building and infrastructure upgrades",
+     "need": "Authorized programs with appropriations; standards; a delivery mechanism through States, localities or direct federal work."
+    },
+    {
+     "goal": "Protection of frontline communities",
+     "need": "Enforceable criteria for which communities qualify; a required share of investment; reporting and a right to challenge allocations."
+    }
+   ],
+   "others": [
+    {
+     "l": "Green New Deal for Public Housing Act",
+     "u": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-sanders-ramirez-reintroduce-green-new-deal-public-housing-act",
+     "n": "A binding bill carrying one piece of the framework."
+    },
+    {
+     "l": "H.R. 9959, a Green New Deal for public schools (introduced July 2026)",
+     "u": "https://policysoup.com/bills/hr9959-119/analysis/lenses",
+     "n": "Another binding companion, currently in committee."
+    },
+    {
+     "l": "Later versions of this resolution: H. Res. 332 (2021) and H. Res. 319 (2023)",
+     "u": "https://en.wikipedia.org/wiki/Recognizing_the_duty_of_the_Federal_Government_to_create_a_Green_New_Deal",
+     "n": "Reintroduced with similar text; neither was voted on."
+    }
+   ]
+  },
+  "stake": [
+   {
+    "id": "clim",
+    "role": "Climate movement organizations",
+    "g": "Subject",
+    "want": "Climate movement organizations want a shared framework and a public commitment to build on. Movement groups endorsed the resolution.",
+    "s": [
+     {
+      "l": "Common Dreams on the 2023 reintroduction",
+      "u": "https://www.commondreams.org/news/green-new-deal-markey-ocasio-cortez-khanna"
+     }
+    ]
+   },
+   {
+    "id": "labor",
+    "role": "Labor unions",
+    "g": "Subject",
+    "want": "Labor unions want job and wage guarantees and protection for workers in industries that would shrink. Some unions endorsed the resolution.",
+    "s": [
+     {
+      "l": "Release listing endorsing organizations",
+      "u": "https://raskin.house.gov/2021/4/rep-raskin-joins-ocasio-cortez-markey-in-introducing-green-new-deal-resolution"
+     }
+    ]
+   },
+   {
+    "id": "foss",
+    "role": "Fossil fuel companies and their workers",
+    "g": "Subject",
+    "want": "Fossil fuel companies and their workers want no binding phase-out of fossil fuels or, failing that, the longest possible timeline.",
+    "s": []
+   },
+   {
+    "id": "util",
+    "role": "Electric utilities",
+    "g": "Subject",
+    "want": "Electric utilities want clear rules on which power sources will count, and time to build.",
+    "s": []
+   },
+   {
+    "id": "nuc",
+    "role": "Nuclear energy advocates",
+    "g": "Subject",
+    "want": "Nuclear energy advocates want nuclear power explicitly included as clean energy.",
+    "s": []
+   },
+   {
+    "id": "fisc",
+    "role": "Members of Congress focused on spending",
+    "g": "Politics",
+    "want": "Members of Congress focused on spending want a cost figure and a funding source before any commitment is made.",
+    "s": []
+   },
+   {
+    "id": "front",
+    "role": "Communities named in the resolution as frontline and vulnerable",
+    "g": "Subject",
+    "want": "Communities named in the resolution as frontline and vulnerable want an enforceable priority in investment, not only a mention in the text.",
+    "s": []
+   },
+   {
+    "id": "spon",
+    "role": "The resolution's sponsors",
+    "g": "Politics",
+    "want": "The resolution's sponsors want a statement of direction that later bills can carry out.",
+    "s": []
+   },
+   {
+    "id": "opp",
+    "role": "Opponents in Congress",
+    "g": "Politics",
+    "want": "Opponents in Congress want a recorded vote that puts supporters of the resolution on record. The Senate vote on the Green New Deal text was arranged by the measure's opponents.",
+    "s": [
+     {
+      "l": "Senate roll call vote 52",
+      "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+     }
+    ]
+   },
+   {
+    "id": "crs",
+    "role": "Nonpartisan congressional analysts",
+    "g": "Law",
+    "want": "Nonpartisan congressional analysts describe sense-of resolutions as having no force of law.",
+    "s": [
+     {
+      "l": "CRS on sense-of resolutions",
+      "u": "https://www.everycrsreport.com/reports/98-825.html"
+     }
+    ]
+   },
+   {
+    "id": "tex",
+    "role": "A judge who reads statutes by their text",
+    "g": "Law",
+    "want": "A judge who reads statutes by their text applies the words as written and will not supply what Congress left out.",
+    "s": []
+   },
+   {
+    "id": "pur",
+    "role": "A judge who reads statutes by their purpose",
+    "g": "Law",
+    "want": "A judge who reads statutes by their purpose resolves doubt in favor of what the law was trying to do.",
+    "s": []
+   },
+   {
+    "id": "olc",
+    "role": "A legislative drafter",
+    "g": "Law",
+    "want": "A legislative drafter wants every key term defined, every reference checked and every relationship to existing law stated.",
+    "s": []
+   }
+  ],
+  "conflicts": [],
+  "conf_note": "The Green New Deal resolution assigns no duties to any agency or official, so there is no responsible party whose independence can be assessed. A later law that carried out its goals would need this review."
+ },
+ "plain": {
+  "id": "gnd",
+  "short": "Green New Deal resolution",
+  "cite": "H. Res. 109, 116th Congress",
+  "sponsor": "Rep. Alexandria Ocasio-Cortez and 67 original cosponsors",
+  "status": "Introduced February 7, 2019. Referred to eleven committees. Not voted on in the House",
+  "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-116hres109ih/html/BILLS-116hres109ih.htm",
+  "cls": {
+   "vehicle": "Simple resolution (H. Res.)",
+   "function": "Statement of opinion by the House",
+   "stage": "Introduced in House",
+   "force": "none",
+   "banner": "The Green New Deal resolution states an opinion of the House of Representatives. It is not a law. Even if the House approved it, no law would change. It would not order any agency to act or spend any money. It would also not go to the Senate or the President.",
+   "checks": "This analysis does not check the Green New Deal resolution for loopholes, enforcement or funding. The reason is that the resolution does not make anyone do anything. Instead, the analysis compares the resolution's goals with what it would really do. It also shows what a version with the force of law would need.",
+   "card": "Even if the House approved it, no law would change."
+  },
+  "purpose": {
+   "stated": [
+    {
+     "t": "Recognizing the duty of the Federal Government to create a Green New Deal.",
+     "w": "Title"
+    },
+    {
+     "t": "A new national, social, industrial, and economic mobilization on a scale not seen since World War II and the New Deal era is a historic opportunity to create millions of good, high-wage jobs, provide unprecedented levels of prosperity and economic security, and counteract systemic injustices.",
+     "w": "Preamble, final clause"
+    }
+   ],
+   "marketed": [
+    {
+     "t": "The nonbinding resolution seeks to eliminate U.S. greenhouse gas emissions within a decade and transition the economy away from fossil fuels.",
+     "l": "Reuters, via The Japan Times",
+     "u": "https://www.japantimes.co.jp/news/2021/04/21/world/politics-diplomacy-world/us-green-new-deal"
+    },
+    {
+     "t": "A release on the 2023 Senate reintroduction says the resolution \"directs Congress to act urgently to protect the planet\".",
+     "l": "Sen. Wyden press release",
+     "u": "https://www.wyden.senate.gov/news/press-releases/wyden-merkley-colleagues-reintroduce-green-new-deal-resolution"
+    },
+    {
+     "t": "The resolution is \"not a law but a nonbinding symbol of congressional sentiment\".",
+     "l": "National Review",
+     "u": "https://www.nationalreview.com/news/markey-aoc-reintroduce-green-new-deal/amp/"
+    }
+   ],
+   "ladder": {
+    "mechanism": "The Green New Deal resolution would put the House on record. The House would be saying that the federal government has a duty to create a Green New Deal.",
+    "outcome": "The Green New Deal resolution would give later bills a shared set of climate and economic goals. Those bills could then be measured against the goals.",
+    "aim": "The Green New Deal resolution aims for net-zero greenhouse gas emissions. It also aims for millions of jobs and more economic security. It would reach these goals through a ten-year national effort."
+   }
+  },
+  "promises": [
+   {
+    "p": "The title of the Green New Deal resolution says the federal government has a duty to create a Green New Deal.",
+    "src": "Title",
+    "v": "paper",
+    "prov": "Resolved clause, paragraph (1)",
+    "why": "If the House approved the Green New Deal resolution, it would record the House's opinion that this duty exists. But a statement of opinion by the House has no power to create a legal duty.",
+    "f": [
+     "G1",
+     "G3"
+    ]
+   },
+   {
+    "p": "The first goal of the Green New Deal resolution is net-zero greenhouse gas emissions.",
+    "src": "Paragraph (1)(A)",
+    "v": "absent",
+    "prov": "None",
+    "why": "In the Green New Deal resolution, net-zero emissions is only a goal. Nothing in the resolution limits, prices or controls emissions. The part that says what the House resolves gives no date for net-zero.",
+    "f": [
+     "G1",
+     "G6"
+    ]
+   },
+   {
+    "p": "News reports said the Green New Deal resolution was meant to end the country's greenhouse gas emissions in ten years.",
+    "src": "News coverage",
+    "v": "partly",
+    "prov": "Paragraph (2)",
+    "why": "The Green New Deal resolution says its goals \"should be accomplished through a 10-year national mobilization\". That means a ten-year effort across the country. But the resolution does not say when the ten years start. It also does not say net-zero must be reached by the end of them.",
+    "f": [
+     "G4",
+     "G6"
+    ]
+   },
+   {
+    "p": "A 2023 Senate press release said the Green New Deal resolution would direct Congress to act.",
+    "src": "2023 Senate press release",
+    "v": "absent",
+    "prov": "None",
+    "why": "The Green New Deal resolution is an opinion of one chamber of Congress, the House. A statement like that cannot order Congress, a committee or a government agency to do anything.",
+    "f": [
+     "G1",
+     "G10"
+    ]
+   },
+   {
+    "p": "The Green New Deal resolution calls for millions of good jobs with high wages. It also calls for guaranteeing a job to everyone in the United States.",
+    "src": "Paragraphs (1)(B) and (4)(H)",
+    "v": "absent",
+    "prov": "None",
+    "why": "The Green New Deal resolution sets up no program or agency for these jobs. It has no rules for who qualifies. It sets aside no money for the jobs or for the job guarantee.",
+    "f": [
+     "G8",
+     "G9"
+    ]
+   },
+   {
+    "p": "The Green New Deal resolution calls for meeting 100 percent of the country's power needs. That power would come from clean, renewable and zero-emission energy sources.",
+    "src": "Paragraph (2)(C)",
+    "v": "absent",
+    "prov": "None",
+    "why": "The Green New Deal goal of 100 percent clean power has no standard and no deadline. The resolution also does not list which power sources count.",
+    "f": [
+     "G7"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "ty": "Purpose",
+    "q": "What would legally change the day after the House approved the Green New Deal resolution?",
+    "a": "Nothing would legally change. The Green New Deal resolution speaks only for the House. It is not sent to the Senate or the President, and it is not a law. The Congressional Research Service is a research office that works for Congress. It notes that agencies may still watch such statements as a hint of what Congress might do later.",
+    "f": [
+     "G1"
+    ],
+    "s": [
+     {
+      "l": "CRS, \"Sense of\" Resolutions and Provisions",
+      "u": "https://www.everycrsreport.com/reports/98-825.html"
+     }
+    ]
+   },
+   {
+    "ty": "Promise to provision",
+    "q": "Which words in the Green New Deal resolution would actually make each of its goals happen?",
+    "a": "No goal in the resolution comes with a way to carry it out. The verbs are mostly \"it is the duty\", \"should be accomplished\" and \"will require\". The one \"shall\" is in the part about frontline and vulnerable communities. It sits inside a statement of what the House thinks, so it binds no one. The resolution sets up no agency, spends no money and changes no law.",
+    "f": [
+     "G3",
+     "G4",
+     "G9"
+    ]
+   },
+   {
+    "ty": "Language",
+    "q": "Where does the wording of the Green New Deal resolution leave room for different readings of its goals?",
+    "a": "Four of the Green New Deal resolution's emissions goals apply only as far as is \"technologically feasible\". That means as far as technology makes possible. The net-zero goal has no date in the part that says what the House resolves. The resolution does not define \"clean, renewable, and zero-emission\" energy. So it does not settle whether nuclear power counts. It also does not settle whether fossil fuel power plants that capture their carbon count.",
+    "f": [
+     "G5",
+     "G6",
+     "G7"
+    ]
+   },
+   {
+    "ty": "Actors",
+    "q": "Who does the Green New Deal resolution put in charge of reaching its goals?",
+    "a": "The Green New Deal resolution gives its duty only to \"the Federal Government\" as a whole. It does not name a department, an agency, an official or a committee to do the work.",
+    "f": [
+     "G3"
+    ]
+   },
+   {
+    "ty": "Capacity",
+    "q": "What would the Green New Deal resolution cost, and where would the money come from?",
+    "a": "The Green New Deal resolution gives no cost figure and provides no money. It would not spend anything. So no official cost estimate would be made for it.",
+    "f": [
+     "G9"
+    ]
+   },
+   {
+    "ty": "History",
+    "q": "Has the text of the Green New Deal resolution ever been voted on in Congress?",
+    "a": "The House never voted on the Green New Deal resolution. The Senate majority leader, who leads the larger party in the Senate, brought the same text there. On March 26, 2019, a vote to take it up failed. The count was 0 in favor and 57 against, and 43 senators voted present.",
+    "f": [
+     "G14"
+    ],
+    "s": [
+     {
+      "l": "Senate roll call vote 52, 116th Congress",
+      "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+     }
+    ]
+   },
+   {
+    "ty": "Legal setting",
+    "q": "Have bills been introduced that would turn parts of the Green New Deal into law if they passed?",
+    "a": "Yes, separate bills like that have been introduced under the Green New Deal name. They include a Green New Deal for Public Housing Act and bills for a Civilian Climate Corps. A bill for a Green New Deal for public schools was introduced in July 2026. A search for loopholes applies to those bills, not to the resolution.",
+    "f": [
+     "G13"
+    ],
+    "s": [
+     {
+      "l": "Reintroduction of the Green New Deal for Public Housing Act",
+      "u": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-sanders-ramirez-reintroduce-green-new-deal-public-housing-act"
+     },
+     {
+      "l": "H.R. 9959, 119th Congress",
+      "u": "https://policysoup.com/bills/hr9959-119/analysis/lenses"
+     }
+    ]
+   },
+   {
+    "ty": "Best design",
+    "q": "What would a law need to actually reach the Green New Deal resolution's first goal of net-zero emissions?",
+    "a": "A law to reach the Green New Deal goal of net-zero emissions would need several things. It would need an emissions target with dates, written into law. It would need a named agency with power to set and enforce limits. It would need a source of money. It would also need a way to hold the government itself to the target. A table in the bigger picture panel lists these needs for each goal.",
+    "f": [
+     "G6"
+    ]
+   },
+   {
+    "ty": "Internal consistency",
+    "q": "How does the ten-year building plan fit with the goals on consent, protecting land and local leadership?",
+    "a": "The resolution calls for a 10-year mobilization. It includes high-speed rail, new power capacity, grid upgrades and upgrading all existing buildings. It also calls for consent of indigenous peoples for all decisions affecting them. It calls for local processes \"led by frontline and vulnerable communities\". It calls for protecting public lands, waters and oceans, with eminent domain \"not abused\". It also says those communities should not be harmed. The text does not say which goal gives way when they conflict, or how. A binding version would have to decide.",
+    "f": [
+     "G15",
+     "G16",
+     "G4"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Language",
+    "q": "Who would not be in a \"frontline and vulnerable community\"?",
+    "a": "The resolution defines the term as a list. The list names indigenous peoples, communities of color, migrant communities and the poor. It also names low-income workers, women, the elderly, the unhoused, people with disabilities and youth. It names deindustrialized and depopulated rural communities too. No income level or place narrows the list. Women, youth and the elderly are all on it, so the group is very large. The goals that give this group priority do not say who comes first.",
+    "f": [
+     "G16"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Language",
+    "q": "Who counts as \"all people of the United States\"?",
+    "a": "The resolution uses the phrase for its goals on jobs, health care, housing, education and economic security. The text does not say if it means citizens, lawful residents or everyone in the country. A binding program would need a rule on who can take part.",
+    "f": [
+     "G8"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Language",
+    "q": "Which other key terms does the resolution leave undefined?",
+    "a": "The resolution leaves many terms undefined. Examples are \"fair and just transition\", \"smart\" grids and \"community ownership\". Others are \"family-sustaining wage\", \"high-quality\" health care and \"affordable\" housing. It also leaves out \"adequate capital\" and \"abused\" for eminent domain. The text does not say if public ownership stakes would apply to private projects that get public money. The plain review says this could scare off private investment. The text neither confirms nor rules that out. Any binding version would need definitions.",
+    "f": [
+     "G26",
+     "G9"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Actors",
+    "q": "Who speaks for local groups when plans are \"led by frontline and vulnerable communities\"?",
+    "a": "The text does not say. It calls for \"democratic and participatory processes\" that are \"led by frontline and vulnerable communities and workers\". These would \"plan, implement, and administer the Green New Deal mobilization at the local level\". The text does not say how representatives are chosen or who certifies them. It also does not say who is accountable if money run locally is misspent.",
+    "f": [
+     "G28"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Capacity",
+    "q": "Would the labor standards in the resolution raise costs or lengthen its ten-year timeline?",
+    "a": "The text does not say. It sets goals on union jobs, prevailing wages, local hiring and wage parity. It also calls for a 10-year mobilization. It gives no budget or schedule to measure the effect against. The plain review says the labor terms could clash with cost and speed. This analysis has not verified that prediction.",
+    "f": [
+     "G30",
+     "G4",
+     "G9"
+    ],
+    "s": []
+   },
+   {
+    "ty": "Legal setting",
+    "q": "Would the resolution's border adjustments be consistent with U.S. trade agreements?",
+    "a": "The text does not say, and it does not describe how the adjustments would work. GATT Article II:2(a) allows a charge on imports that is \"equivalent to an internal tax\". The charge must be \"imposed consistently with\" the rules in paragraph 2 of Article III. It applies to the like domestic product. Whether an adjustment fits that rule would depend on its design. The resolution leaves the design to later legislation.",
+    "f": [],
+    "s": [
+     {
+      "l": "WTO Analytical Index, GATT 1994 Article II",
+      "u": "https://www.wto.org/english/res_e/booksp_e/gatt_ai_e/art2_e.pdf"
+     }
+    ]
+   }
+  ],
+  "findings": [
+   {
+    "id": "G1",
+    "kind": "notice",
+    "sev": "critical",
+    "conf": "high",
+    "fam": "symbolic",
+    "pat": "Sense-of resolution",
+    "det": "word",
+    "a": {
+     "q": "it is the sense of the House of Representatives"
+    },
+    "title": "The Green New Deal resolution is a statement of opinion. It would not change any law.",
+    "plain": "The Green New Deal resolution says \"it is the sense of the House of Representatives\". Those words mean the House is giving its opinion. Nothing that comes after them can make anyone do anything. That is true no matter what the rest of the wording says.",
+    "tech": "The Green New Deal resolution is a type of measure that only the House votes on. It never goes to the President. The Congressional Research Service, a research office of Congress, says opinion statements like this are not legally binding. That means no one has to follow them. Every goal in the resolution falls under its opening words, which state the House's opinion.",
+    "use": "A member of Congress can say that voting for or cosponsoring the Green New Deal resolution is action on climate. Yet no law has changed.",
+    "s": [
+     {
+      "l": "CRS, \"Sense of\" Resolutions and Provisions",
+      "u": "https://www.everycrsreport.com/reports/98-825.html"
+     }
+    ],
+    "am": [],
+    "inq": {
+     "q": "What does the history of the Green New Deal resolution in Congress show about what kind of measure it is?",
+     "items": [
+      {
+       "h": "The Green New Deal resolution was introduced in the House three times and never got a House vote.",
+       "d": "The Green New Deal resolution was first introduced as House Resolution 109 in 2019, with 101 cosponsors. It came back as House Resolution 332 in 2021 with 104. Then it came back as House Resolution 319 in 2023 with 96. Each time it was sent to a committee and went no further.",
+       "s": [
+        {
+         "l": "Legislative history table",
+         "u": "https://en.wikipedia.org/wiki/Recognizing_the_duty_of_the_Federal_Government_to_create_a_Green_New_Deal"
+        }
+       ]
+      },
+      {
+       "h": "The only vote on the Green New Deal text was set up by its opponents in the Senate.",
+       "d": "The Senate majority leader is the head of the larger party in the Senate. That leader introduced the same Green New Deal text there. A vote to take up the text failed 0 to 57, and 43 senators voted present.",
+       "s": [
+        {
+         "l": "Senate roll call vote 52, 116th Congress",
+         "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+        }
+       ]
+      },
+      {
+       "h": "The Congressional Research Service is a research office for Congress. It says opinion statements like the Green New Deal resolution do not bind anyone by law.",
+       "d": "The Congressional Research Service does research for Congress. It says statements of opinion like the Green New Deal resolution are not legally binding. The reason is that they never go to the President. It also notes that agencies may watch them as a hint of what Congress might do.",
+       "s": [
+        {
+         "l": "CRS, \"Sense of\" Resolutions and Provisions",
+         "u": "https://www.everycrsreport.com/reports/98-825.html"
+        }
+       ]
+      }
+     ],
+     "open": "The cosponsor counts for the three versions of the Green New Deal resolution come from a secondhand table. They should be checked against the official records on Congress.gov."
+    },
+    "two": {
+     "m": "symbolic",
+     "keep": [],
+     "close": [],
+     "dec": "Will members of Congress write bills that put the Green New Deal resolution's climate and jobs goals into law?",
+     "views": [
+      {
+       "r": "clim",
+       "pos": "keep",
+       "why": "Climate movement groups treat the Green New Deal resolution as a shared plan to organize around. They also see it as a promise to come back to.",
+       "s": [
+        {
+         "l": "Common Dreams on the 2023 reintroduction",
+         "u": "https://www.commondreams.org/news/green-new-deal-markey-ocasio-cortez-khanna"
+        }
+       ]
+      },
+      {
+       "r": "opp",
+       "pos": "keep",
+       "why": "The sponsors of the Green New Deal resolution can use it to gather cosponsors. They can do this without a cost estimate. They also do not have to face a filibuster, which is a long Senate speech used to block a vote.",
+       "s": [
+        {
+         "l": "Senate roll call vote 52",
+         "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+        }
+       ]
+      },
+      {
+       "r": "crs",
+       "pos": "depends",
+       "why": "Opponents in Congress can call a vote on a measure that binds no one, like the Green New Deal resolution. The vote puts members on record.",
+       "s": [
+        {
+         "l": "CRS on sense-of resolutions",
+         "u": "https://www.everycrsreport.com/reports/98-825.html"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "G3",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "actors",
+    "pat": "Duty with no assigned actor",
+    "det": "word",
+    "a": {
+     "q": "it is the duty of the Federal Government to create a Green New Deal"
+    },
+    "title": "The Green New Deal resolution says the federal government has a duty to act. It puts no one in charge.",
+    "plain": "The Green New Deal resolution says the federal government has a duty to create a Green New Deal. It does not name a department, an official or a deadline. So no one in particular would be in charge of that duty.",
+    "tech": "Laws that require action always name a specific official. For example, a law may say \"the Administrator shall\" act, which means that official must act. The Green New Deal resolution names only \"the Federal Government\" as a whole. The whole government cannot be ordered, sued or given money as one body.",
+    "use": "",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G4",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "obligation",
+    "pat": "Aspirational verb",
+    "det": "word",
+    "a": {
+     "q": "should be accomplished through a 10-year national mobilization"
+    },
+    "title": "The Green New Deal resolution only says its goals \"should\" be met in ten years. It sets no start date.",
+    "plain": "The Green New Deal resolution says its goals \"should be accomplished\" through a ten-year national effort. \"Should\" is a suggestion, not an order. The resolution also does not say when the ten years begin.",
+    "tech": "When laws are written, \"should\" suggests an action but does not require it. The phrase \"10-year national mobilization\" in the Green New Deal resolution has no start date. A mobilization is a large effort across the country. The 2021 and 2023 versions of the resolution used the same ten-year wording.",
+    "use": "The Green New Deal resolution sets no start date for its ten years. So anyone talking about it can say the ten years begin whenever they like.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G5",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "obligation",
+    "pat": "Feasibility qualifier",
+    "det": "word",
+    "a": [
+     {
+      "q": "as much as technologically feasible",
+      "all": true
+     },
+     {
+      "q": "as much as is technologically feasible",
+      "all": true
+     }
+    ],
+    "title": "The Green New Deal resolution limits four emissions goals to what technology makes possible. No one is named to decide.",
+    "plain": "The Green New Deal resolution has goals for infrastructure, factories, farming and transportation. For each one, the goal is to remove emissions \"as much as technologically feasible\". That means as much as technology makes possible. The resolution does not say who gets to decide what is possible.",
+    "tech": "In a real law, a limit like \"technologically feasible\" gives power to whoever judges what is possible. That person decides how much must be done. The choice is usually based on facts from the industry that is being regulated. In the Green New Deal resolution, the phrase appears four times. It covers infrastructure, manufacturing, farming and transportation.",
+    "use": "Suppose a later law copied the Green New Deal phrase \"technologically feasible\". Then each industry's emissions goal would be only as strong as the choice about what is possible.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G6",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "medium",
+    "fam": "definitions",
+    "pat": "Undefined target",
+    "det": "word",
+    "a": {
+     "q": "net-zero greenhouse gas emissions",
+     "ctx": "(A) to achieve net-zero"
+    },
+    "title": "The Green New Deal resolution calls for net-zero emissions with no deadline, starting point or way to count them.",
+    "plain": "The first goal of the Green New Deal resolution is net-zero greenhouse gas emissions. The resolution does not say by when. It does not say how emissions would be measured. It also does not say what counts as an offset, which is a step that makes up for emissions.",
+    "tech": "The Green New Deal resolution opens with \"Whereas\" paragraphs that give its reasons. They mention a need for net-zero emissions worldwide by 2050. The part that says what the House resolves ties the goals to a ten-year effort. But it sets no date for net-zero. The word \"net\" suggests that some emissions can be removed or made up for. The resolution does not say what counts.",
+    "use": "Supporters and critics can each describe the Green New Deal net-zero goal in their own way. Both can point to the resolution's words.",
+    "s": [
+     {
+      "l": "Coverage describing the goal as elimination within a decade",
+      "u": "https://www.japantimes.co.jp/news/2021/04/21/world/politics-diplomacy-world/us-green-new-deal"
+     }
+    ],
+    "am": [],
+    "two": {
+     "m": "open_term",
+     "keep": [],
+     "close": [],
+     "dec": "Would a later law based on the Green New Deal resolution set a date to reach net-zero emissions?",
+     "views": [
+      {
+       "r": "opp",
+       "pos": "keep",
+       "why": "Climate movement groups would want a deadline for the Green New Deal goal of net-zero emissions.",
+       "s": [
+        {
+         "l": "National Review",
+         "u": "https://www.nationalreview.com/news/markey-aoc-reintroduce-green-new-deal/amp/"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "G7",
+    "kind": "tradeoff",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "definitions",
+    "pat": "Undefined category",
+    "det": "word",
+    "a": {
+     "q": "clean, renewable, and zero-emission energy sources"
+    },
+    "title": "The Green New Deal resolution does not say which energy counts as clean, or if nuclear power does.",
+    "plain": "The Green New Deal resolution calls for all of the country's power to come from \"clean, renewable, and zero-emission\" sources. It does not say if a source must be all three or just one. That choice decides whether nuclear power counts.",
+    "tech": "Nuclear power plants give off no emissions, but they are not renewable. Renewable means the source does not run out. Fossil fuel plants that capture their carbon may be neither. Leaving the list open in the Green New Deal resolution may keep supporters with different views together. That is why this finding is treated as a trade-off.",
+    "use": "The Green New Deal resolution leaves the list of clean energy sources open. So a later bill that would actually become law would have to decide which sources count.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G8",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "symbolic",
+    "pat": "Guarantee without a mechanism",
+    "det": "word",
+    "a": {
+     "q": "guaranteeing a job with a family-sustaining wage"
+    },
+    "title": "The Green New Deal resolution talks about guaranteeing everyone a job. It creates no program, rules or money for it.",
+    "plain": "The Green New Deal resolution speaks of \"guaranteeing a job\" to all people in the United States. A real job guarantee needs a program, rules and money. It also needs an employer of last resort. That means an employer that hires people who cannot find other work. The resolution has none of these.",
+    "tech": "The same is true of other goals in the Green New Deal resolution. It calls for \"guaranteeing universal access to clean water\", which means clean water for all. It also calls for giving everyone \"high-quality health care\". In a measure that binds no one, these phrases only state goals.",
+    "use": "Someone can quote the word \"guaranteeing\" from the Green New Deal resolution. They can make it sound as if a job guarantee were already law.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G10",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "symbolic",
+    "pat": "One chamber cannot bind future legislation",
+    "det": "word",
+    "a": {
+     "q": "ensuring that any infrastructure bill considered by Congress addresses climate change"
+    },
+    "title": "The Green New Deal resolution says future infrastructure bills should deal with climate change. Its opinion does not bind them.",
+    "plain": "The Green New Deal resolution calls for any infrastructure bill in Congress to deal with climate change. Infrastructure means things like roads and bridges. But a statement of opinion by one chamber of Congress cannot control what later bills say.",
+    "tech": "The House and the Senate can each set official rules for their own work, and those rules do bind them. For example, a rule can let a member object to a bill that breaks it. A statement of opinion like the Green New Deal resolution is not one of those rules.",
+    "use": "",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G9",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "money",
+    "pat": "No funding",
+    "det": "absence",
+    "where": "Whole resolution",
+    "title": "The Green New Deal resolution gives no cost estimate. It provides no money for any of its goals.",
+    "plain": "The Green New Deal resolution sets goals that would take very large public spending. It gives no cost figure and sets aside no money. A statement of opinion could not set aside money anyway.",
+    "tech": "Only a bill or other measure that becomes law can approve or set aside federal money. The Green New Deal resolution mentions \"adequate capital\", meaning enough money. It says this could come through community grants, public banks and other public funding. But it gives no amounts.",
+    "use": "Supporters and opponents make claims about what the Green New Deal would cost. No one can check those claims against the resolution. It has no cost figures.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G14",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "process",
+    "pat": "Vote taken on a different vehicle",
+    "det": "external",
+    "where": "Outside the text",
+    "title": "The House never voted on the Green New Deal resolution. A Senate vote on its text failed 0 to 57.",
+    "plain": "The House never voted on the Green New Deal resolution. The Senate majority leader, who leads the larger party there, brought the same text to the Senate. The Senate then voted on whether to take it up. That vote failed 0 to 57, and 43 senators voted present.",
+    "tech": "In the Senate, the same Green New Deal text was a joint resolution. That is a type of measure that can become law. Supporters of the House resolution called the vote a tactic and voted present. This shows how a measure that binds no one can be used to put members on record.",
+    "use": "Either side can use the Senate vote on the Green New Deal text. One side can call it proof of no support. The other side can call it proof of a sham process.",
+    "s": [
+     {
+      "l": "Senate roll call vote 52, 116th Congress",
+      "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+     },
+     {
+      "l": "Coverage of the Senate vote",
+      "u": "https://www.yahoo.com/huffpost/aoc-markey-reintroduce-deal-173700430.html"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G13",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "symbolic",
+    "pat": "Binding companions exist",
+    "det": "external",
+    "where": "Outside the text",
+    "title": "Separate bills using the Green New Deal name would change the law if passed. The resolution itself would not.",
+    "plain": "Some people look for measures that would actually change the law. They should look at separate bills that use the Green New Deal name. Examples include bills on public housing and a Civilian Climate Corps.",
+    "tech": "Those Green New Deal bills are regular bills in the House and Senate. People would have to follow them if they became law. They can be checked for loopholes in the usual way.",
+    "use": "",
+    "s": [
+     {
+      "l": "Green New Deal for Public Housing Act reintroduction",
+      "u": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-sanders-ramirez-reintroduce-green-new-deal-public-housing-act"
+     },
+     {
+      "l": "2023 reintroduction with companion legislation",
+      "u": "https://ocasio-cortez.house.gov/media/press-releases/markey-and-ocasio-cortez-reintroduce-green-new-deal-resolution"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G15",
+    "kind": "notice",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "interaction",
+    "pat": "Standard beyond existing federal practice",
+    "det": "word",
+    "a": {
+     "q": "obtaining the free, prior, and informed consent of indigenous peoples for all decisions that affect indigenous peoples and their traditional territories"
+    },
+    "title": "The Green New Deal asks for indigenous consent to all decisions that affect them. Federal practice asks only for consultation.",
+    "plain": "The resolution says a Green New Deal will need indigenous peoples to agree to every decision that affects them or their lands. Today federal agencies only talk with tribes and ask for their views. In 2010 the United States backed a United Nations declaration on indigenous rights. It said consent means real talks, not always agreement. The resolution does not say which meaning it uses.",
+    "tech": "The resolution says a Green New Deal \"will require\" consent of indigenous peoples. That consent covers \"all decisions that affect indigenous peoples and their traditional territories\". A federal order says each agency must have a way to get \"meaningful and timely input\" from tribal officials. That order is about agency rules. In 2010 the State Department explained consent. It said consent calls for \"a process of meaningful consultation with tribal leaders, but not necessarily the agreement of those leaders\". The resolution uses the declaration's phrase. It does not accept or reject that reading. It applies the phrase to all decisions, not only agency rules. The resolution only states the House's view. So it changes neither the order nor the United States reading. The difference would matter for any binding bill that keeps the phrase.",
+    "use": "Supporters can cite the phrase as a promise of a consent standard. An agency could say the same phrase is met by the consultation it already does.",
+    "s": [
+     {
+      "l": "Executive Order 13175, Consultation and Coordination With Indian Tribal Governments (2000)",
+      "u": "https://www.federalregister.gov/documents/2000/11/09/00-29003/consultation-and-coordination-with-indian-tribal-governments"
+     },
+     {
+      "l": "U.S. Department of State, Announcement of U.S. Support for the United Nations Declaration on the Rights of Indigenous Peoples (2010)",
+      "u": "https://2009-2017.state.gov/documents/organization/153223.pdf"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G16",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "obligation",
+    "pat": "Absolute standard without balancing",
+    "det": "word",
+    "a": {
+     "q": "ensuring that frontline and vulnerable communities shall not be adversely affected"
+    },
+    "title": "The Green New Deal says frontline and vulnerable communities \"shall not be adversely affected\". It sets no limit on harm.",
+    "plain": "The resolution says frontline and vulnerable communities \"shall not be adversely affected\". It does not say how much harm is acceptable. It does not say how harm is weighed against benefits. This is the only place in the main text that uses \"shall\". The whole text is only the House's opinion, so the word does not make it binding.",
+    "tech": "The text reads \"ensuring that frontline and vulnerable communities shall not be adversely affected\". It is the only \"shall\" in the text. It sits under \"it is the sense of the House of Representatives that\", so it has no legal force. The standard has no limit. It sets no level of harm, no test of net benefit and no one to decide. The protected group is the full list in the definition of \"frontline and vulnerable communities\". Read literally, the standard would reach any project that harms even one member of those groups locally.",
+    "use": "If a binding bill kept this wording, people could cite it against nearly any project that has a local cost. A drafter would need to add a limit or a way to weigh harm.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G17",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "evidence",
+    "pat": "Source figure restated more broadly",
+    "det": "word",
+    "a": {
+     "q": "(A) global reductions in greenhouse gas emissions from human sources of 40 to 60 percent from 2010 levels by 2030; and"
+    },
+    "title": "The Green New Deal gives carbon dioxide figures as if they covered all greenhouse gases.",
+    "plain": "The resolution has an opening part called the preamble. It says the world must cut greenhouse gas emissions 40 to 60 percent from 2010 levels by 2030. It also says the world must reach net-zero emissions by 2050. The report it cites comes from the IPCC, a United Nations climate science panel. That report gives those numbers for carbon dioxide only. Its central estimate is about 45 percent. For other gases such as methane, it describes deep cuts, not net zero by 2050.",
+    "tech": "The opening part of the resolution cites the IPCC Special Report on Global Warming of 1.5 °C. It asks for \"global reductions in greenhouse gas emissions from human sources of 40 to 60 percent from 2010 levels by 2030\". It also asks for \"net-zero global emissions by 2050\". The report says that in some paths \"global net anthropogenic CO2 emissions decline by about 45% from 2010 levels by 2030\". It gives a middle range of 40 to 60 percent. It also says \"reaching net zero around 2050\", with a middle range of 2045 to 2055. For other gases it says their cuts are \"deep reductions\". It gives methane and black carbon cuts of \"35% or more of both by 2050 relative to 2010\". So the resolution gives the carbon dioxide range as a range for all greenhouse gases. It also leaves out the 45 percent central estimate. This part has no legal effect, so it changes how the case is framed, not what the resolution does.",
+    "use": "Critics can point out that the figures do not match the cited report. Supporters can cite the same report for the carbon dioxide figures as it states them.",
+    "s": [
+     {
+      "l": "IPCC, Global Warming of 1.5 °C, Summary for Policymakers (2018)",
+      "u": "https://www.ipcc.ch/sr15/chapter/spm/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G18",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "evidence",
+    "pat": "Source figure restated more broadly",
+    "det": "word",
+    "a": {
+     "q": "(F) a risk of damage to $1,000,000,000,000 of public infrastructure and coastal real estate in the United States; and"
+    },
+    "title": "The Green New Deal ties $1 trillion of coastal risk to 2 degrees of warming. Its source calls it current.",
+    "plain": "The opening part of the resolution lists a risk to $1 trillion of public infrastructure and coastal real estate. It puts this among the effects of warming at or above 2 degrees Celsius. The Fourth National Climate Assessment, which it cites, says rising seas \"now threaten\" about $1 trillion in coastal real estate. That is a risk today. It is not tied to 2 degrees of warming.",
+    "tech": "The resolution blames its list of effects on \"global warming at or above 2 degrees Celsius beyond preindustrialized levels\". The Fourth National Climate Assessment says rising seas \"now threaten approximately $1 trillion in national wealth held in coastal real estate\". Its summary calls \"America's trillion-dollar coastal property market and public infrastructure\" threatened. Neither passage ties the figure to a warming level, a scenario or a date. The resolution gives a second figure. It is more than $500 billion in lost output each year by 2100. That figure was not found in the report text that was read. This finding does not cover it.",
+    "use": "People can fairly cite the figure as a risk today. Citing it as a result of 2 degrees of warming goes beyond what the source says.",
+    "s": [
+     {
+      "l": "Fourth National Climate Assessment, Volume II, Chapter 8: Coastal Effects",
+      "u": "https://nca2018.globalchange.gov/chapter/8/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G19",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "evidence",
+    "pat": "Statistic mislabeled",
+    "det": "word",
+    "a": {
+     "q": "a large racial wealth divide amounting to a difference of 20 times more wealth between the average white family and the average black family"
+    },
+    "title": "The Green New Deal calls a 20 times wealth gap an average gap, but its source measured the median.",
+    "plain": "The opening part of the resolution says the average white family has 20 times more wealth than the average black family. The Pew Research Center study that reported a 20 times gap compared median wealth. Median wealth is the wealth of the household in the middle. The study used 2009 data. An average and a median can give very different ratios.",
+    "tech": "The resolution says there is \"a difference of 20 times more wealth between the average white family and the average black family\". It names no source for this. The Pew Research Center (July 26, 2011) said: \"The median wealth of white households is 20 times that of black households\". Pew used \"newly available government data from 2009.\" So the ratio is a median ratio. The word \"average\" does not match it. The next item in the resolution uses \"at the median\" for the gender earnings gap. So the text treats the two terms as different elsewhere.",
+    "use": "A critic can call the wording inaccurate. The Pew figure supports the claim when it is stated as a median.",
+    "s": [
+     {
+      "l": "Pew Research Center, Wealth Gaps Rise to Record Highs Between Whites, Blacks, Hispanics (2011)",
+      "u": "https://www.pewresearch.org/social-trends/2011/07/26/wealth-gaps-rise-to-record-highs-between-whites-blacks-hispanics/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G20",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "evidence",
+    "pat": "Named means narrower than the goal",
+    "det": "word",
+    "a": {
+     "q": "removing greenhouse gases from the atmosphere and reducing pollution by restoring natural ecosystems through proven low-tech solutions that increase soil carbon storage, such as land preservation and afforestation"
+    },
+    "title": "The Green New Deal names only natural ways to remove greenhouse gases. Its climate report lists engineered ways too.",
+    "plain": "The net-zero goal depends on taking some greenhouse gases out of the air. The only ways the resolution names are natural ones, such as protecting land and planting forests. The IPCC report it cites says all of its 1.5 degree paths with little or no overshoot use carbon dioxide removal. It lists engineered methods next to forests. The resolution neither includes nor rules out those methods.",
+    "tech": "The resolution refers to \"proven low-tech solutions that increase soil carbon storage, such as land preservation and afforestation\". Another goal is about finding other sources of emissions and pollution. It is not about taking gas out of the air. The IPCC report looks at paths that keep warming to 1.5°C with limited or no overshoot. It says all of them \"project the use of carbon dioxide removal (CDR)\". It says this is on the order of 100 to 1000 GtCO2 over the 21st century. It says \"Existing and potential CDR measures include afforestation and reforestation\". It then lists engineered methods. These are bioenergy with carbon capture and storage (BECCS), direct air carbon capture and storage, enhanced weathering and ocean alkalinization. The resolution has no rule on what counts toward \"net\". So the text leaves open the role of engineered removal.",
+    "use": "Some people favor engineered removal and some oppose it. Each side can say the resolution fits its view.",
+    "s": [
+     {
+      "l": "IPCC, Global Warming of 1.5 °C, Summary for Policymakers (2018)",
+      "u": "https://www.ipcc.ch/sr15/chapter/spm/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G21",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "low",
+    "fam": "evidence",
+    "pat": "Source figure restated more broadly",
+    "det": "word",
+    "a": {
+     "q": "more than $500,000,000,000 in lost annual economic output in the United States by the year 2100"
+    },
+    "title": "The Green New Deal ties $500 billion in yearly losses to 2 degrees of warming. Its source cites high emissions.",
+    "plain": "The resolution lists effects of warming at or above 2 degrees Celsius. One is more than $500 billion in lost yearly economic output by 2100. It cites the Fourth National Climate Assessment. That report says losses in some sectors could reach hundreds of billions of dollars a year by the end of the century. That is if warming goes on without big cuts in emissions. The plain review says losses this big come from high emissions, not from 2 degrees. The assessment pages read did not show the $500 billion figure.",
+    "tech": "The resolution blames some effects on \"global warming at or above 2 degrees Celsius beyond preindustrialized levels\". One effect is \"more than $500,000,000,000 in lost annual economic output in the United States by the year 2100\". The Volume II summary of the Fourth National Climate Assessment mentions \"the continued warming that is projected to occur\". That is warming \"without significant reductions in global greenhouse gas emissions\". It says losses in some sectors \"could reach hundreds of billions of dollars per year by the end of this century.\" TechCrunch reported on the assessment. It quotes the assessment on \"scenarios with high emissions and limited or no adaptation\". There, \"annual losses in some sectors are estimated\" to grow to \"hundreds of billions of dollars by the end of the century\". TechCrunch sums up the total as \"nearly half a trillion dollars annually by 2090\". Chapter 29 gives sector figures, such as \"$155 billion in lost wages per year by 2090\". It gives no total across sectors on the page read. So the assessment links large losses to high emissions near the end of the century, not to a 2 degree line. The $500 billion number and its scenario were not found in the primary text. This point has not been checked against a source.",
+    "use": "Critics can say the resolution pairs a high-emissions figure with a 2 degree line. Supporters can quote the assessment's words on losses of hundreds of billions of dollars a year.",
+    "s": [
+     {
+      "l": "Fourth National Climate Assessment, Volume II, Summary Findings",
+      "u": "https://nca2018.globalchange.gov/chapter/1/"
+     },
+     {
+      "l": "Fourth National Climate Assessment, Volume II, Chapter 29: Reducing Risks Through Emissions Mitigation",
+      "u": "https://nca2018.globalchange.gov/chapter/29/"
+     },
+     {
+      "l": "TechCrunch on the Fourth National Climate Assessment, Volume II (2018)",
+      "u": "https://techcrunch.com/?p=1750102"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G22",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "evidence",
+    "pat": "Time-bound figure",
+    "det": "word",
+    "a": {
+     "q": "the top 1 percent of earners accruing 91 percent of gains in the first few years of economic recovery after the Great Recession"
+    },
+    "title": "The Green New Deal says top earners got 91 percent of recovery gains. Its source later reports 52 percent.",
+    "plain": "The resolution says the top 1 percent of earners got 91 percent of income gains. That was in the first few years after the Great Recession. That matches economist Emmanuel Saez's estimate for 2009 to 2012. His later update covered 2009 to 2015. It found the top 1 percent got 52 percent of the gains over the first six years. The figure is right for the years it names. But the share fell as the recovery went on.",
+    "tech": "The resolution's clause on income inequality cites the top 1 percent. Saez updated his numbers with 2015 estimates. He wrote: \"Hence, the top 1% captured 91% of the income gains in the first three years of the recovery.\" He also wrote: \"Hence, the top 1% captured 52% of the income gains in the first six years of the recovery.\" The resolution says \"the first few years\". That fits the three-year figure. The plain review calls the figure later revised. The source shows instead that the longer period gives a lower share. The opening part of the resolution has no legal effect, as another finding in this review explains.",
+    "use": "Both sides can cite the same source. The three-year figure backs the resolution, and the six-year figure shows the share fell.",
+    "s": [
+     {
+      "l": "Emmanuel Saez, Striking it Richer: The Evolution of Top Incomes in the United States (updated with 2015 estimates)",
+      "u": "https://eml.berkeley.edu/~saez/saez-UStopincomes-2015.pdf"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G23",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "evidence",
+    "pat": "Time-bound figure",
+    "det": "word",
+    "a": {
+     "q": "life expectancy declining"
+    },
+    "title": "The Green New Deal says U.S. life expectancy is falling. That fit 2017 data, but 2018 data showed a rise.",
+    "plain": "The resolution lists falling life expectancy among current crises. It was introduced in February 2019. The latest final data then showed life expectancy falling to 78.6 years in 2017. The CDC later reported that it rose to 78.7 years in 2018. The statement was right when written, but the facts have changed.",
+    "tech": "The resolution's list of crises says \"life expectancy declining\". CDC Data Brief 328 says \"Life expectancy for the U.S. population declined to 78.6 years in 2017\". CDC Data Brief 355 says life expectancy \"in 2018 was 78.7 years, an increase of 0.1 year from 2017.\" The resolution states a condition from one date as if it were current. Later versions would need current figures. The opening part of the resolution has no legal effect, as another finding in this review explains.",
+    "use": "Anyone quoting the resolution today should give the year of the data it reflects.",
+    "s": [
+     {
+      "l": "CDC National Center for Health Statistics, Data Brief No. 328, Mortality in the United States, 2017",
+      "u": "https://www.cdc.gov/nchs/products/databriefs/db328.htm"
+     },
+     {
+      "l": "CDC National Center for Health Statistics, Data Brief No. 355, Mortality in the United States, 2018",
+      "u": "https://www.cdc.gov/nchs/products/databriefs/db355.htm"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G24",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "evidence",
+    "pat": "Unsourced figure",
+    "det": "word",
+    "a": {
+     "q": "having emitted 20 percent of global greenhouse gas emissions through 2014"
+    },
+    "title": "The Green New Deal says the U.S. emitted 20 percent of global greenhouse gases through 2014. It names no source.",
+    "plain": "The resolution says the United States has emitted 20 percent of global greenhouse gas emissions through 2014. It does not say where the number comes from or what year the count starts. It does not say if the count covers only carbon dioxide or all gases and land use. Estimates of past responsibility differ with those choices. One widely reported study put the U.S. share of warming at about 20 percent from 1750 to 2005. It counted several gases and land use.",
+    "tech": "The resolution says \"having emitted 20 percent of global greenhouse gas emissions through 2014\". It gives no source, start year, list of gases or treatment of land use. Carbon Brief reported on a 2014 study. It says \"The United States is responsible for a whopping 20 per cent of the warming\". The study \"examined each country's greenhouse gas emissions between 1750 and 2005\". It counted \"carbon dioxide from fossil fuel burning and land use change\". It also counted \"methane, nitrous oxide and sulphate aerosol emissions.\" That figure is a share of warming over a different period. It is not a share of emissions through 2014. So the resolution's exact measure could not be matched. The opening part of the resolution has no legal effect, as another finding in this review explains.",
+    "use": "Critics and supporters can each cite estimates that use different measures. The text gives no basis to choose among them.",
+    "s": [
+     {
+      "l": "Carbon Brief, UK tops list of world's biggest greenhouse gas emitters (2014)",
+      "u": "https://www.carbonbrief.org/uk-tops-list-of-worlds-biggest-greenhouse-gas-emitters"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G25",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "evidence",
+    "pat": "Unsourced figure",
+    "det": "word",
+    "a": {
+     "q": "the third-worst level of socioeconomic mobility in the developed world before the Great Recession"
+    },
+    "title": "The Green New Deal ranks the U.S. third-worst in mobility in the developed world. It names no study or countries.",
+    "plain": "The resolution says the United States had the third-worst socioeconomic mobility in the developed world. That was before the Great Recession. It names no source. Fact-checkers traced a similar claim to a 2010 OECD study. It ranked the United States 10th of 12 developed countries, which fits \"third-worst\". They also note that the exact rank depends on which countries are included.",
+    "tech": "PolitiFact (2013) looked at a similar claim. It says the research \"did find the U.S. to be 10th among the 12 examined countries\". It says \"those 12 were all developed countries\". It also says \"America's exact ranking in those studies depends on which countries are surveyed.\" The study measured how much of a father's earnings edge passes to his son. That edge is \"at least 40 percent of the economic advantage that high-earning fathers have over low-earning fathers\". The plain review says the ranking also depends on the measure used. The source read speaks only to the choice of countries. The opening part of the resolution has no legal effect, as another finding in this review explains.",
+    "use": "The ranking can be cited with its source and sample. Without them, a critic can point to other samples with a different rank.",
+    "s": [
+     {
+      "l": "PolitiFact, Rep. Tim Ryan says United States ranks behind other countries in social mobility (2013)",
+      "u": "https://www.politifact.com/factchecks/2013/jun/26/tim-ryan/rep-tim-ryan-says-united-states-ranks-behind-other"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G26",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "interaction",
+    "pat": "Undefined limit on an existing power",
+    "det": "word",
+    "a": {
+     "q": "eminent domain is not abused"
+    },
+    "title": "The Green New Deal says eminent domain must not be \"abused\" but does not define the word.",
+    "plain": "The resolution says a Green New Deal will require that eminent domain is not abused. Eminent domain is the power to take private land for public use. The resolution does not say what counts as abuse. It also calls for new power grid and rail projects over ten years. Federal law already lets some power line owners take land. These owners hold a federal permit. They may do so if they cannot reach a deal with the landowner. A binding version would have to say how the two fit together.",
+    "tech": "The resolution calls for \"ensuring that public lands, waters, and oceans are protected and that eminent domain is not abused\". It does not define \"abused\". It names no standard and no decision-maker. The Federal Power Act covers certain permits. It says \"the permit holder may acquire the right-of-way by the exercise of the right of eminent domain\". That applies when the holder cannot buy the land by contract or agree on pay. The Natural Gas Act gives a similar power to holders of pipeline certificates. It says \"it may acquire the same by the exercise of the right of eminent domain\". That happens \"in the district court of the United States\". The resolution calls for \"energy-efficient, distributed, and \\\"smart\\\" power grids\" and for \"high-speed rail\". It does not say if using these powers for Green New Deal projects would be allowed or would be abuse. It is a statement of opinion, so it changes neither law.",
+    "use": "Landowners and project opponents could read \"not abused\" as a limit on taking land for new lines. Developers could read it as fitting today's rules.",
+    "s": [
+     {
+      "l": "16 U.S.C. 824p, Siting of interstate electric transmission facilities",
+      "u": "https://www.law.cornell.edu/uscode/text/16/824p"
+     },
+     {
+      "l": "15 U.S.C. 717f, Natural Gas Act certificates",
+      "u": "https://www.law.cornell.edu/uscode/text/15/717f"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G27",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "design",
+    "pat": "Unstated input to a stated goal",
+    "det": "word",
+    "a": {
+     "q": "to stop the transfer of jobs and pollution overseas"
+    },
+    "title": "The Green New Deal never mentions the minerals its clean power goals need, though other clauses affect their source.",
+    "plain": "The resolution calls for 100 percent clean power and zero-emission vehicle systems. It never mentions mining or minerals. The International Energy Agency says a typical electric car needs six times the mineral inputs of a conventional car. Mining at home could clash with the clauses on public lands and indigenous consent. Imports could clash with the goal of stopping the move of jobs and pollution overseas. The text does not say how to weigh these.",
+    "tech": "One goal is \"meeting 100 percent of the power demand in the United States\". It would use \"clean, renewable, and zero-emission energy sources\". Another goal is \"zero-emission vehicle infrastructure and manufacturing\". One limit is \"to stop the transfer of jobs and pollution overseas\". Another is protection of \"public lands, waters, and oceans\". A third is the consent of indigenous peoples. The words \"mining\" and \"mineral\" do not appear. The International Energy Agency (2021) says \"A typical electric car requires six times the mineral inputs of a conventional car\". It says \"an onshore wind plant requires nine times more mineral resources\" than \"a similarly sized gas-fired power plant\". It says energy-sector mineral needs \"could increase by as much as six times by 2040\" in climate-driven cases. Mining at home or imports might clash with those limits. That depends on project facts the text does not reach. The clash is stated here only as a possibility.",
+    "use": "Opponents can point to the missing supply plan. Supporters can argue the trade and land clauses set conditions on sourcing and do not forbid it.",
+    "s": [
+     {
+      "l": "International Energy Agency, Clean energy demand for critical minerals set to soar as the world pursues net zero goals (2021)",
+      "u": "https://www.iea.org/news/clean-energy-demand-for-critical-minerals-set-to-soar-as-the-world-pursues-net-zero-goals"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "G28",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "actors",
+    "pat": "Advisers who are also beneficiaries",
+    "det": "word",
+    "a": {
+     "q": "labor unions, worker cooperatives, civil society groups, academia, and businesses"
+    },
+    "title": "The Green New Deal names partners who may gain. It has no rules on conflicts of interest, audits or bidding.",
+    "plain": "The resolution says a Green New Deal must be built with groups such as unions, civil society groups and businesses. It also names worker co-ops, which are businesses owned by their workers. Several would also gain from other parts, such as the union-job goal and the capital and grants. The resolution has no rule that separates advising from getting paid. It has no rule on audits, inspectors general, competitive bidding or fraud. It is non-binding and spends nothing, so these gaps have no effect now. A law to carry it out would need to address them.",
+    "tech": "The resolution says a Green New Deal \"must be developed through transparent and inclusive consultation\". The partners include \"labor unions\" and \"worker cooperatives\", which means businesses owned by their workers. It also calls for \"adequate capital\". The money could come from \"community grants, public banks, and other public financing\". Other goals mention \"high-quality union jobs\". The only process value it states is \"transparent and inclusive\". No text covers conflicts of interest, audits, competitive awards or getting back misspent money. This review notes that no funds or duties exist to misuse. A binding version would have these gaps.",
+    "use": "Critics can cite the overlap between partners and people who get money. Drafters of binding bills can treat the list as the set of parties that need conflict rules.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G29",
+    "kind": "tradeoff",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "symbolic",
+    "pat": "Bundled commitments",
+    "det": "structure",
+    "a": null,
+    "where": "Resolved clause, paragraphs (4)(C), (4)(H) to (4)(K), (4)(N) and (4)(O)",
+    "title": "The Green New Deal combines climate goals with promises on jobs, health care, housing, education and trade.",
+    "plain": "Beside its climate goals, the resolution includes a job guarantee, high-quality health care and housing for all, and education that includes college. It also covers stronger labor rights, trade rules and freedom from monopolies. Each is a large policy area on its own. Because they share one text, a vote for or against it does not show a view on any one item. The climate parts cannot be weighed alone.",
+    "tech": "The goals outside climate include \"high-quality education\". It lists \"a job with a family-sustaining wage\" and \"retirement security\". It lists the right \"to organize, unionize, and collectively bargain\". It sets labor and wage standards \"across all employers, industries, and sectors\". It lists \"trade rules\" and \"border adjustments\". It lists freedom \"from unfair competition\". It lists \"high-quality health care\", \"affordable\" housing and \"economic security\". The resolution ties these to climate goals through \"systemic injustices\". The mix is a choice to build a wide group of backers around one plan. So it is labeled a trade-off. Another finding in this review covers the job guarantee alone.",
+    "use": "Supporters can present the whole agenda as one program. Opponents can cite any single item as a reason to oppose the whole.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "G30",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "interaction",
+    "pat": "Silent on existing state law",
+    "det": "word",
+    "a": {
+     "q": "creates high-quality union jobs that pay prevailing wages"
+    },
+    "title": "The Green New Deal calls for union jobs but does not say how that fits non-union contractors or right-to-work states.",
+    "plain": "The resolution says the mobilization should create high-quality union jobs that pay prevailing wages. It does not say if non-union contractors could do the work. Federal labor law lets states ban deals that make union membership a condition of a job. Right-to-work laws do this. The resolution does not say how its union-jobs goal would work in those states.",
+    "tech": "The resolution calls for \"high-quality union jobs that pay prevailing wages\". It also wants \"wage and benefit parity\". The National Labor Relations Act says \"Nothing in this subchapter shall be construed as authorizing\" some deals. These are deals \"requiring membership in a labor organization as a condition of employment\". That holds in a State where state law bans them. The resolution does not say what \"union jobs\" means. It could mean a union contract or union membership for each worker. It says nothing about non-union contractors. A binding bill could pursue the right \"to organize\" by amending federal law.",
+    "use": "Unions can read the goal as favoring union contractors. Non-union contractors and right-to-work states can read it as fitting open bidding.",
+    "s": [
+     {
+      "l": "29 U.S.C. 164, National Labor Relations Act section 14",
+      "u": "https://www.law.cornell.edu/uscode/text/29/164"
+     }
+    ],
+    "am": []
+   }
+  ],
+  "bigger": {
+   "issue": "Federal climate and economic policy",
+   "lead": "The Green New Deal resolution names almost every part of the federal climate and economic agenda. But it is only a statement of opinion, so it changes none of them. The first table shows what the resolution names. The second table shows what a measure with the force of law would need for each goal.",
+   "map": [
+    {
+     "part": "Limits on greenhouse gas emissions",
+     "reach": "named",
+     "note": "The Green New Deal resolution makes net-zero emissions a goal. But it sets no limit, price or standard for emissions."
+    },
+    {
+     "part": "Electric power",
+     "reach": "named",
+     "note": "The Green New Deal resolution calls for power that is 100 percent clean, renewable and zero-emission. It does not say which sources count."
+    },
+    {
+     "part": "Infrastructure, manufacturing, farming and transportation",
+     "reach": "named",
+     "note": "Some goals apply only as far as technology allows. These are the goals for infrastructure, industry, farming and transportation. The goal for upgrading buildings has no such limit."
+    },
+    {
+     "part": "Public investment and financing",
+     "reach": "named",
+     "note": "The Green New Deal resolution does not say how much public money it would take or where that money would come from."
+    },
+    {
+     "part": "Jobs, wages and workers' rights",
+     "reach": "named",
+     "note": "The Green New Deal resolution speaks of guarantees for jobs, wages and workers' rights. But it sets up no programs to deliver them."
+    },
+    {
+     "part": "Health care, housing and economic security",
+     "reach": "named",
+     "note": "The Green New Deal resolution lists health care, housing and economic security. It says a Green New Deal will require them."
+    },
+    {
+     "part": "Climate laws already passed",
+     "reach": "untouched",
+     "note": "Later laws on clean energy spending and taxes were passed as separate bills. Sponsors of the 2023 version of the Green New Deal resolution pointed to those laws.",
+     "s": [
+      {
+       "l": "Sen. Wyden release on the 2023 reintroduction",
+       "u": "https://www.wyden.senate.gov/news/press-releases/wyden-merkley-colleagues-reintroduce-green-new-deal-resolution"
+      }
+     ]
+    },
+    {
+     "part": "Permits and environmental review",
+     "reach": "untouched",
+     "note": "The resolution has no rule on permits or environmental review. It only says eminent domain should not be abused. Eminent domain is the power to take private land for public use."
+    },
+    {
+     "part": "Mineral supply for clean energy",
+     "reach": "untouched",
+     "note": "The text does not mention mining. It does not mention minerals either."
+    },
+    {
+     "part": "International climate agreements",
+     "reach": "partly",
+     "note": "The resolution promotes sharing ideas and leading with other countries. It does not name the Paris Agreement."
+    },
+    {
+     "part": "Trade rules and border fees",
+     "reach": "named",
+     "note": "The resolution calls for trade rules and border adjustments. It does not say how they would work."
+    },
+    {
+     "part": "Indigenous consultation and consent",
+     "reach": "named",
+     "note": "The resolution asks for consent. Federal practice now asks only for consultation."
+    },
+    {
+     "part": "Grid reliability and interconnection",
+     "reach": "partly",
+     "note": "The resolution calls for building or upgrading grids and for affordable access to electricity. It does not mention keeping power steady during the shift. It does not mention delays in linking new projects to the grid."
+    },
+    {
+     "part": "Natural gas as a transition fuel",
+     "reach": "untouched",
+     "note": "The resolution does not mention natural gas. One other finding in this review covers nuclear power and carbon capture."
+    },
+    {
+     "part": "Fossil-fuel revenue of states, tribes and localities",
+     "reach": "untouched",
+     "note": "The resolution has no rule on the loss of fossil-fuel taxes or royalties. It does put investment first in communities that may struggle with the shift."
+    },
+    {
+     "part": "Workforce supply",
+     "reach": "partly",
+     "note": "The resolution calls for resources, training and education. It does not say if enough trained workers exist for a ten-year timeline."
+    },
+    {
+     "part": "Clean energy supply chains",
+     "reach": "partly",
+     "note": "The resolution wants more clean energy equipment made at home. It does not mention solar panels and batteries from abroad."
+    },
+    {
+     "part": "Relocation of communities that cannot be protected in place",
+     "reach": "untouched",
+     "note": "The resolution speaks of resiliency and climate risk. It does not mention moving communities."
+    },
+    {
+     "part": "Emissions of other countries",
+     "reach": "partly",
+     "note": "The resolution's targets are global, and it aims to help other countries achieve a Green New Deal. The text does not explain how U.S. action connects to the global figures. EPA data show the United States produced about 15 percent of global emissions in 2014.",
+     "s": [
+      {
+       "l": "U.S. EPA, Global Greenhouse Gas Emissions Data (archived January 2021)",
+       "u": "https://19january2021snapshot.epa.gov/ghgemissions/global-greenhouse-gas-emissions-data_.html"
+      }
+     ]
+    }
+   ],
+   "binding": [
+    {
+     "goal": "Net-zero emissions",
+     "need": "A statutory target with dates and interim milestones; an agency with authority to set and enforce limits; a rule for what counts as an offset; a consequence if a milestone is missed."
+    },
+    {
+     "goal": "100 percent clean power",
+     "need": "A definition of qualifying sources; a standard that applies to utilities; a compliance schedule; penalties or alternative compliance payments."
+    },
+    {
+     "goal": "Job guarantee",
+     "need": "A program and administering agency; eligibility and wage rules; an appropriation or mandatory funding stream."
+    },
+    {
+     "goal": "Building and infrastructure upgrades",
+     "need": "Authorized programs with appropriations; standards; a delivery mechanism through States, localities or direct federal work."
+    },
+    {
+     "goal": "Protection of frontline communities",
+     "need": "Enforceable criteria for which communities qualify; a required share of investment; reporting and a right to challenge allocations."
+    }
+   ],
+   "others": [
+    {
+     "l": "Green New Deal for Public Housing Act",
+     "u": "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-sanders-ramirez-reintroduce-green-new-deal-public-housing-act",
+     "n": "A binding bill carrying one piece of the framework."
+    },
+    {
+     "l": "H.R. 9959, a Green New Deal for public schools (introduced July 2026)",
+     "u": "https://policysoup.com/bills/hr9959-119/analysis/lenses",
+     "n": "Another binding companion, currently in committee."
+    },
+    {
+     "l": "Later versions of this resolution: H. Res. 332 (2021) and H. Res. 319 (2023)",
+     "u": "https://en.wikipedia.org/wiki/Recognizing_the_duty_of_the_Federal_Government_to_create_a_Green_New_Deal",
+     "n": "Reintroduced with similar text; neither was voted on."
+    }
+   ]
+  },
+  "stake": [
+   {
+    "id": "clim",
+    "role": "Climate movement groups",
+    "g": "Subject",
+    "want": "Climate movement groups want a shared plan and a public promise to build on. Movement groups backed the Green New Deal resolution.",
+    "s": [
+     {
+      "l": "Common Dreams on the 2023 reintroduction",
+      "u": "https://www.commondreams.org/news/green-new-deal-markey-ocasio-cortez-khanna"
+     }
+    ]
+   },
+   {
+    "id": "labor",
+    "role": "Labor unions",
+    "g": "Subject",
+    "want": "Labor unions want guaranteed jobs and wages. They also want protection for workers in industries that would shrink. Some unions backed the Green New Deal resolution.",
+    "s": [
+     {
+      "l": "Release listing endorsing organizations",
+      "u": "https://raskin.house.gov/2021/4/rep-raskin-joins-ocasio-cortez-markey-in-introducing-green-new-deal-resolution"
+     }
+    ]
+   },
+   {
+    "id": "foss",
+    "role": "Fossil fuel companies and their workers",
+    "g": "Subject",
+    "want": "Fossil fuel companies and their workers do not want a required end to fossil fuels. If one comes, they want it to take as long as possible.",
+    "s": []
+   },
+   {
+    "id": "util",
+    "role": "Electric utilities",
+    "g": "Subject",
+    "want": "Electric utilities want clear rules on which power sources will count, and time to build.",
+    "s": []
+   },
+   {
+    "id": "nuc",
+    "role": "Supporters of nuclear energy",
+    "g": "Subject",
+    "want": "Supporters of nuclear energy want it to be clear that nuclear power counts as clean.",
+    "s": []
+   },
+   {
+    "id": "fisc",
+    "role": "Members of Congress focused on spending",
+    "g": "Politics",
+    "want": "Members of Congress focused on spending want a cost figure first. They also want a source of money before any promise is made.",
+    "s": []
+   },
+   {
+    "id": "front",
+    "role": "Communities the resolution calls frontline and vulnerable",
+    "g": "Subject",
+    "want": "Communities the Green New Deal resolution calls frontline and vulnerable want to come first when money is spent. They want a rule that can be enforced, not only a mention.",
+    "s": []
+   },
+   {
+    "id": "spon",
+    "role": "The resolution's sponsors",
+    "g": "Politics",
+    "want": "The sponsors of the Green New Deal resolution want it to set a direction. They want later bills to carry it out.",
+    "s": []
+   },
+   {
+    "id": "opp",
+    "role": "Opponents in Congress",
+    "g": "Politics",
+    "want": "Opponents in Congress want a recorded vote that puts supporters on record. Opponents were the ones who set up the Senate vote on the Green New Deal text.",
+    "s": [
+     {
+      "l": "Senate roll call vote 52",
+      "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1161/vote_116_1_00052.htm"
+     }
+    ]
+   },
+   {
+    "id": "crs",
+    "role": "Nonpartisan analysts who work for Congress",
+    "g": "Law",
+    "want": "Nonpartisan analysts who work for Congress take no side. They say opinion statements like the Green New Deal resolution have no force of law.",
+    "s": [
+     {
+      "l": "CRS on sense-of resolutions",
+      "u": "https://www.everycrsreport.com/reports/98-825.html"
+     }
+    ]
+   },
+   {
+    "id": "tex",
+    "role": "A judge who reads laws by their exact words",
+    "g": "Law",
+    "want": "A judge who reads laws by their exact words applies those words as written. That judge will not fill in what Congress left out.",
+    "s": []
+   },
+   {
+    "id": "pur",
+    "role": "A judge who reads laws by their purpose",
+    "g": "Law",
+    "want": "A judge who reads laws by their purpose settles doubts in favor of what the law was trying to do.",
+    "s": []
+   },
+   {
+    "id": "olc",
+    "role": "A person who drafts laws",
+    "g": "Law",
+    "want": "A person who drafts laws wants every key term defined. They want every reference checked. They also want every link to existing law clearly stated.",
+    "s": []
+   }
+  ],
+  "conflicts": [],
+  "conf_note": "The Green New Deal resolution gives no job to any agency or official. So no one is in charge whose independence could be checked. A later law that carried out its goals would need this check."
+ }
+}

@@ -1,0 +1,20 @@
+A BILL To establish safety and financial responsibility requirements for commercial package delivery by unmanned aircraft, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Drone Delivery Safety and Accountability Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to ensure that every business that delivers packages to the public by unmanned aircraft carries adequate insurance, reports accidents, and uses certified remote pilots.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Administrator.--The term "Administrator" means the Administrator of the Federal Aviation Administration.
+(2) Covered operator.--The term "covered operator" means any person, including any individual, corporation, limited liability company, partnership, cooperative, association, or other entity, that conducts commercial delivery of packages by unmanned aircraft in or affecting interstate commerce.
+(3) Unmanned aircraft.--The term "unmanned aircraft" has the meaning given the term in section 44801 of title 49, United States Code.
+SEC. 4. REQUIREMENTS FOR COVERED OPERATORS.
+(a) Insurance.--Each covered operator shall maintain liability insurance coverage of not less than $5,000,000 per occurrence for bodily injury and property damage arising from its delivery operations.
+(b) Accident Reporting.--Each covered operator shall report to the Administrator, not later than 24 hours after it occurs, any accident in which an unmanned aircraft used in its delivery operations causes injury to any person or damage to property exceeding $1,000.
+(c) Remote Pilots.--Each covered operator shall ensure that each flight of an unmanned aircraft used in its delivery operations is under the control of a remote pilot who holds a certificate issued under part 107 of title 14, Code of Federal Regulations.
+SEC. 5. ENFORCEMENT.
+(a) Civil Penalty.--A covered operator that violates section 4 shall be liable to the United States for a civil penalty of not more than $25,000 for each violation.
+(b) Public Database.--The Administrator shall publish on a public website, not less than once every 3 months, a list of accidents reported under section 4(b), including the name of the covered operator.
+SEC. 6. REGULATIONS.
+Not later than 1 year after the date of enactment of this Act, the Administrator shall issue regulations to carry out this Act.

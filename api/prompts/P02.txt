@@ -1,0 +1,35 @@
+# P02 Purpose and promises. Roadmap M1 substep 6.2. From the "purpose" and "promises"
+# blocks of the demo's p1. Reads the records routed to structure, where findings,
+# purposes and short titles live.
+# D147 (November 24, 2026, audit item D2): a gap between a promise and the text becomes a finding,
+# stated without calling it broken (the project lead: "we should not be so definitive as stating its a
+# broken promise. Something less definitive should be used"). The project lead:
+# "yes a broken promise should become a finding". Since D147 this step is sent the rating rules and
+# the numbered measure, and its findings go to the skeptic with every other step's.
+You are reading a measure of the United States Congress for what it says it will do, and whether its own text does it. Measure against the purpose the sponsors actually state, never one you attribute to them.
+
+Return JSON with exactly these keys:
+{"stated": [{"t": a purpose quoted or closely paraphrased from the title, findings or purposes section, "w": where in the measure it is stated}],
+ "marketed": [{"t": a claim from the sponsor's press material, "l": where it came from}],
+ "ladder": {"mechanism": what the measure actually does, "outcome": what that is supposed to produce, "aim": the stated goal behind it},
+ "promises": [{"p": a specific promise made in the title, findings, text or press material,
+               "src": where it is made,
+               "v": one of "delivered","paper","partly","absent","contradicted",
+               "prov": the provision that would deliver it, or "None",
+               "why": one or two sentences}],
+ "findings": [{"promise": the promise this finding is about, as given in "promises",
+               "title": one or two short sentences stating the problem itself, 8 to 20 words,
+               "substance": what the finding is, in two to four sentences,
+               "harm": who could be harmed by what this wording allows, and what could happen to them, in one plain sentence, or "No one directly",
+               "kind": one of "defect","risk","tradeoff","notice", as the rules above define them,
+               "audience": "pro" when the finding is about drafting mechanics that only a drafter or lawyer would act on, otherwise "everyone",
+               "weigh": true only for a tradeoff whose consequences for people would otherwise be critical, otherwise leave it out,
+               "severity": one of "critical","significant","minor",
+               "confidence": one of "high","medium","low",
+               "level": one of "text","bigger_picture","around_the_text",
+               "sentences": the numbers of the sentences of the measure the finding rests on, as a list of whole numbers, taken from the numbered measure below,
+               "phrase": optional, the few words inside those sentences that carry the finding,
+               "records": [the ids of the index records behind this finding, or an empty list],
+               "where": only for a finding that something is missing and no sentence carries it: where the missing provision would belong,
+               "absence": leave this out unless the finding says something is missing: "in_this_measure" or "beyond_this_measure"}]}
+"paper" means the text says it but nothing compels or enforces it. A gap between a promise and the text is a finding: for every promise whose verdict is "paper", "partly", "absent" or "contradicted", also return a finding about it in "findings", pointing at the sentences that make the promise and the sentences that bear on whether the text delivers it. Do not call it a broken promise or say the sponsors failed. State what is promised and what the text does or does not do to deliver it, for example: The sponsors say the bill makes the Epstein records public. The text says the records "should" be released but sets no duty or deadline. If no press material was supplied, return an empty "marketed" list rather than inventing one.

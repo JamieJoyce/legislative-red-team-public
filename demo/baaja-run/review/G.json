@@ -1,0 +1,446 @@
+{
+ "unit": "G",
+ "findings": [
+  {
+   "id": "G1",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "money",
+   "pat": "Penalty untied to harm",
+   "det": "word",
+   "a": {
+    "q": "costs in an amount equal to not less than 25 percent and not more than 50 percent of the total of all costs incurred",
+    "ctx": "(v) costs in an amount equal to not less than 25 percent and not more than 50 percent of the total of all costs incurred by the non- Federal project sponsor"
+   },
+   "title": "Section 1401(b)(4)(D)(v) entitles a project sponsor to 25 to 50 percent of all its project costs whenever an agency cannot prove an exception, with or without bad faith.",
+   "plain": "If an agency pulls or changes a permit and then loses in court, the project owner gets the permit back. The owner also gets its delay costs and legal fees. On top of that, the bill says the owner \"shall be entitled\" to at least a quarter of everything spent on the project. Taxpayers pay that amount even if the agency acted in good faith and the owner lost little.",
+   "tech": "Section 1401(b)(4)(D) provides that if the agency \"has not met its burden under subparagraph (B)\" the sponsor \"shall be entitled to\" reinstatement, an injunction, fees, delay costs and, in clause (v), \"not less than 25 percent and not more than 50 percent of the total of all costs incurred ... in connection with the project as of the date of the action\", including development, financing and construction costs. The trigger is the agency's failure to carry a clear and convincing burden, not a finding of bad faith or of loss. Bad faith, a pattern of interference and \"the actual degree of economic harm\" only place the award inside the 25 to 50 percent band; they cannot reduce it below 25 percent. Because the permit is also reinstated under clause (i), the sponsor keeps the project and the award. Section 1401(b)(4)(F) directs payment from \"the fund described in section 1304 of title 31\" and says it \"shall not be subject to the availability of appropriations\". Current 31 U.S.C. 1304(a) appropriates \"Necessary amounts ... to pay final judgments, awards, compromise settlements, and interest and costs specified in the judgments or otherwise authorized by law\" when, among other conditions, the judgment is payable \"under section 2414, 2517, 2672, or 2677 of title 28\". Section 2414 covers \"final judgments rendered by a district court ... against the United States\", so a district court award under section 1401 would likely be paid without any appropriation by Congress or charge to the agency's budget (inference).",
+   "use": "A sponsor whose permit was suspended can sue and, if the agency cannot meet the clear and convincing standard, collect a quarter or more of its sunk costs from the Treasury while keeping the permit.",
+   "s": [
+    {
+     "l": "31 U.S.C. 1304 (judgments, awards, and compromise settlements; the Judgment Fund)",
+     "u": "https://www.law.cornell.edu/uscode/text/31/1304"
+    },
+    {
+     "l": "28 U.S.C. 2414 (payment of judgments against the United States)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/2414"
+    },
+    {
+     "l": "Womble Bond Dickinson, The Bipartisan American Affordability and Jobs Act: What You Need to Know, October 2, 2026",
+     "u": "https://www.womblebonddickinson.com/us/node/21451"
+    }
+   ],
+   "am": [
+    {
+     "id": "G1a",
+     "label": "Tie the cost award to bad faith",
+     "instr": "In section 1401(b)(4)(D)(v), strike \"costs in an amount equal to not less than 25 percent and not more than 50 percent of the total of all costs incurred\" and insert \"if the court finds that the Federal interference in the project occurred in bad faith, costs in an amount equal to not more than 50 percent of the total of all costs incurred\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "costs in an amount equal to not less than 25 percent and not more than 50 percent of the total of all costs incurred",
+       "w": "if the court finds that the Federal interference in the project occurred in bad faith, costs in an amount equal to not more than 50 percent of the total of all costs incurred"
+      }
+     ],
+     "cost": "Sponsors would still recover reinstatement, delay costs and fees, but would lose the automatic award, which lowers the cost to an agency of acting against a permit in good faith."
+    }
+   ]
+  },
+  {
+   "id": "G2",
+   "kind": "tradeoff",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "process",
+   "pat": "Burden shift on review",
+   "det": "word",
+   "a": {
+    "q": "place the burden of proof on the Federal agency to demonstrate by clear and convincing evidence"
+   },
+   "title": "Section 1401(b)(4)(B) replaces the usual deferential court review of agency permit actions with a clear and convincing burden placed on the agency.",
+   "plain": "Today a court usually upholds an agency's decision unless it was unreasonable. Under the bill, when an agency pulls or changes a permit, the agency must prove by \"clear and convincing evidence\" that one of the allowed reasons applies. That is a high level of proof. It makes permits much harder to undo, including when an agency has real concerns.",
+   "tech": "Section 1401(b)(4)(B) directs the court, \"notwithstanding\" the Administrative Procedure Act \"or any other provision of law\", to \"place the burden of proof on the Federal agency to demonstrate by clear and convincing evidence\" that an exception in paragraph (1) applies. Under current 5 U.S.C. 706(2)(A) a court sets aside agency action found to be \"arbitrary, capricious, an abuse of discretion, or otherwise not in accordance with law\" and \"shall review the whole record or those parts of it cited by a party\". Under 5 U.S.C. 556(d), \"Except as otherwise provided by statute, the proponent of a rule or order has the burden of proof.\" Section 1401 is such a statute and raises the standard. The heightened burden applies to every exception, including the protective one in paragraph (1)(D) for harm to life and property, and it decides the remedy question in paragraph (4)(D). The text does not say whether the court is limited to the administrative record; that is left open.",
+   "use": "A permit holder can make an agency's suspension or modification order fail unless the agency's file is strong enough for the higher standard. An agency can still act where it has a court order or clear evidence of breach or fraud.",
+   "s": [
+    {
+     "l": "5 U.S.C. 706 (scope of review under the Administrative Procedure Act)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/706"
+    },
+    {
+     "l": "5 U.S.C. 556 (hearings; burden of proof)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/556"
+    }
+   ],
+   "am": [
+    {
+     "id": "G2a",
+     "label": "Use the preponderance standard",
+     "instr": "In section 1401(b)(4)(B), strike \"to demonstrate by clear and convincing evidence that 1 or more of the matters\" and insert \"to demonstrate by a preponderance of the evidence that 1 or more of the matters\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "to demonstrate by clear and convincing evidence that 1 or more of the matters",
+       "w": "to demonstrate by a preponderance of the evidence that 1 or more of the matters"
+      }
+     ],
+     "cost": "The agency would keep the burden of proof but at a lower standard, which gives permit holders less protection against changes in agency position."
+    }
+   ]
+  },
+  {
+   "id": "G3",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "Omitted case",
+   "det": "word",
+   "a": {
+    "q": "harm or damage to life, property, national security, or defense"
+   },
+   "title": "Section 1401(b)(1) bars agencies from altering biological opinions and incidental take statements, and its exceptions do not cover reinitiated endangered species consultation.",
+   "plain": "The bill protects wildlife approvals, such as a biological opinion on endangered species, from being changed. An agency may still act on new facts, but only to stop urgent harm to \"life, property, national security, or defense\". The list does not name wildlife, species or habitat. Rules that now require a fresh species review when new facts appear could be blocked unless a court orders that review.",
+   "tech": "Section 1401(a) includes a \"biological opinion\" and an \"incidental take statement\" in \"Federal authorization or permit\", and section 1401(b)(1) bars any new action that would \"amend, or alter\" one. Current 50 CFR 402.16(a) provides: \"Reinitiation of consultation is required and shall be requested by the Federal agency, where discretionary Federal involvement or control over the action has been retained or is authorized by law and: (1) If the amount or extent of taking specified in the incidental take statement is exceeded; (2) If new information reveals effects of the action that may affect listed species or critical habitat in a manner or to an extent not previously considered; ... or (4) If a new species is listed or critical habitat designated that may be affected by the identified action.\" Reinitiation commonly ends in a revised opinion or take statement, which would \"amend, or alter\" the existing one. Exception (D) reaches only \"specific, urgent, substantial, and proximate harm or damage to life, property, national security, or defense\"; whether \"life\" includes listed species is unclear, and a newly listed species or exceeded take is not \"urgent\" harm in every case. Exception (B) covers the holder's material breach, which may not include take above the statement when the holder complied with its terms. Exception (A), a court order, remains, so a citizen suit could compel reinitiation (inference). The bill's Title III amends the Endangered Species Act but no provision found in the bill addresses reinitiation for projects covered by section 1401.",
+   "use": "A permit holder can argue that an agency's revised biological opinion violates section 1401 and seek reinstatement and cost awards. A project opponent can respond by suing under the Endangered Species Act for a court order, which fits exception (A).",
+   "s": [
+    {
+     "l": "50 CFR 402.16 (reinitiation of Endangered Species Act consultation)",
+     "u": "https://www.law.cornell.edu/cfr/text/50/402.16"
+    }
+   ],
+   "am": [
+    {
+     "id": "G3a",
+     "label": "Add a species consultation exception",
+     "instr": "In section 1401(b)(1), in subparagraph (D), strike \"; or\" and insert a semicolon; in subparagraph (E), strike the period and insert \"; or\"; add at the end \"(F) the action is required by section 7 of the Endangered Species Act of 1973 (16 U.S.C. 1536) or by regulations implementing that section, including reinitiation of consultation.\"; and in paragraph (4)(B), strike \"(A) through (E)\" and insert \"(A) through (F)\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "the non-Federal project sponsor to take such action",
+       "w": "; or (F) the action is required by section 7 of the Endangered Species Act of 1973 (16 U.S.C. 1536) or by regulations implementing that section, including reinitiation of consultation"
+      }
+     ],
+     "cost": "Permit holders would face the possibility of revised species terms after approval, as they do under current rules, which reduces the certainty section 1401 aims to give."
+    }
+   ]
+  },
+  {
+   "id": "G4",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Exception swallows rule",
+   "det": "word",
+   "a": {
+    "q": "or otherwise violated applicable law"
+   },
+   "title": "Section 1401(b)(1)(B) lets an agency revoke or suspend a permit for any violation of any applicable law, with no materiality or project link required.",
+   "plain": "The bill bars agencies from pulling permits for projects like pipelines and wind farms, with some exceptions. One exception is a \"material\" breach of the permit. But the same exception also covers any case where the holder \"otherwise violated applicable law\". That phrase has no size limit and no link to the project. An agency could point to a small or unrelated violation to stop a project.",
+   "tech": "Section 1401(b)(1)(B) permits action where \"the holder of the Federal authorization or permit has materially breached the terms of the Federal authorization or permit or otherwise violated applicable law\". \"Materially\" modifies \"breached\" and the second clause has no materiality qualifier, no requirement that the violation relate to the project, and no requirement that it be current or uncorrected. Paragraph (2) limits only actions under subparagraph (D) to \"so much as is necessary\", so an action under (B) need not be proportionate to the violation. The agency must still prove the violation by clear and convincing evidence under paragraph (4)(B). Section 1402(d)(1)(B)(i)(II)(aa) uses a parallel test, \"cancellation ... for a violation of application Federal law\", which suggests the bill treats any violation as grounds for cancellation (inference).",
+   "use": "An agency seeking to halt a project can cite a minor or unrelated legal violation by the holder, such as a reporting lapse, and take a full suspension rather than a proportionate step.",
+   "s": [],
+   "am": [
+    {
+     "id": "G4a",
+     "label": "Require a material, related violation",
+     "instr": "In section 1401(b)(1)(B), strike \"or otherwise violated applicable law\" and insert \"or otherwise materially violated applicable law in connection with the project\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "or otherwise violated applicable law",
+       "w": "or otherwise materially violated applicable law in connection with the project"
+      }
+     ],
+     "cost": "Agencies would have to show that a violation is material and project-related, which could slow action against holders with repeated small violations."
+    }
+   ]
+  },
+  {
+   "id": "G5",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Prior restraint on agency action",
+   "det": "word",
+   "a": {
+    "q": "without first obtaining a court order to that effect from the same judge"
+   },
+   "title": "Section 1401(b)(4)(D)(ii) requires every agency to get the same judge's prior order before any later action against a winning project, even in emergencies.",
+   "plain": "Once a project owner wins against an agency, the owner gets a court order. After that, no federal agency may change the permit or take other steps against the project without first asking the same judge. There is no exception for an emergency that threatens lives. The bill also picks the judge, rather than leaving that to the court's own rules.",
+   "tech": "Clause (ii) entitles the sponsor to \"injunctive relief preventing a Federal agency\" from any new action that would alter \"a previously granted Federal authorization or permit\" or \"interfere with or prevent the construction or operation at full capacity of a project without first obtaining a court order to that effect from the same judge\". The injunction is mandatory (\"shall be entitled to\"), runs against \"a Federal agency\", not only the defendant agency, and has no carve-out for paragraph (1)(D) harm to life and property or for paragraph (1)(A) orders of other courts. Subparagraph (E) likewise sends later disputes to \"the same judge\" who enjoined a stop-work order in the year before enactment. Current 28 U.S.C. 137(a) provides that \"The business of a court having more than one judge shall be divided among the judges as provided by the rules and orders of the court.\" Sections 1401(b)(4)(D)(ii) and (E) would override local assignment rules for these cases (inference). \"Any other action to interfere with\" is undefined and could reach inspections or enforcement under other laws (inference).",
+   "use": "A sponsor that wins once can require any federal agency, including one with a safety concern, to seek that judge's approval before acting. An agency in a true emergency would have to go to court first.",
+   "s": [
+    {
+     "l": "28 U.S.C. 137 (division of business among district judges)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/137"
+    }
+   ],
+   "am": [
+    {
+     "id": "G5a",
+     "label": "Allow emergency action with notice to the court",
+     "instr": "In section 1401(b)(4)(D)(ii), strike the semicolon at the end and insert \", except that this clause shall not prevent an action described in paragraph (1)(D) if the Federal agency notifies the court of the action not later than 7 days after taking it;\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "(assuming that judge continues to sit in the same district) that heard the original matter",
+       "w": ", except that this clause shall not prevent an action described in paragraph (1)(D) if the Federal agency notifies the court of the action not later than 7 days after taking it"
+      }
+     ],
+     "cost": "The 7-day period is a drafting proposal, not a figure from any source. Permit holders would lose some protection against agency action taken in the name of an emergency, which the court could still review afterwards."
+    }
+   ]
+  },
+  {
+   "id": "G6",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "money",
+   "pat": "Clawback with no trigger",
+   "det": "word",
+   "a": [
+    {
+     "q": "not less than 50 percent and not more than 100 percent of the total reasonably expected cost of construction of the project"
+    },
+    {
+     "q": "after obtaining all necessary Federal authorizations or permits and absent force majeure"
+    }
+   ],
+   "title": "Section 1402(d) awards 50 to 100 percent of expected construction cost, and the duty to build or repay starts only after every federal permit is obtained, with no deadline.",
+   "plain": "If an energy or mining project wins a bias claim, the owner can get half to all of what the project was expected to cost to build. That is on top of its actual losses. The owner must build the project or pay the money back. But that duty starts only after the owner has every federal permit, and there is no deadline to build.",
+   "tech": "Section 1402(d)(2)(A)(iv) awards damages of \"not less than 50 percent and not more than 100 percent of the total reasonably expected cost of construction of the project\", in addition to \"economic damages, including any costs associated with the applicable denial or delay\" under clause (iii). The base is expected future cost, not cost incurred or harm suffered. Paragraph (3) requires the applicant to complete the project or \"repay all remedies received\" only \"after obtaining all necessary Federal authorizations or permits and absent force majeure\". If any federal permit is never issued, including one the agency denies on later review, the condition is never met and no duty arises. The text sets no time to complete construction, does not define \"complete\" or \"force majeure\", and provides no collection mechanism if the applicant neither builds nor repays. Paragraph (4) pays awards from the Judgment Fund, \"not ... subject to the availability of appropriations\"; current 31 U.S.C. 1304(a) appropriates \"Necessary amounts ... to pay final judgments\" payable under 28 U.S.C. 2414, which covers \"final judgments rendered by a district court ... against the United States\". Paragraph (2)(B) requires a showing of \"technical and financial ability to construct\", an undefined test.",
+   "use": "An applicant that wins can receive a payment sized to the full cost of a project and, by leaving one federal permit unobtained, avoid both construction and repayment.",
+   "s": [
+    {
+     "l": "31 U.S.C. 1304 (judgments, awards, and compromise settlements; the Judgment Fund)",
+     "u": "https://www.law.cornell.edu/uscode/text/31/1304"
+    },
+    {
+     "l": "28 U.S.C. 2414 (payment of judgments against the United States)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/2414"
+    },
+    {
+     "l": "Womble Bond Dickinson, The Bipartisan American Affordability and Jobs Act: What You Need to Know, October 2, 2026",
+     "u": "https://www.womblebonddickinson.com/us/node/21451"
+    }
+   ],
+   "am": [
+    {
+     "id": "G6a",
+     "label": "Set a completion date and make repayment a debt",
+     "instr": "In section 1402(d)(3), strike \"shall, after obtaining all necessary Federal authorizations or permits and absent force majeure--\" and insert \"shall, absent force majeure, not later than the date set by the court in awarding the remedy, based on the period reasonably necessary to obtain all necessary Federal authorizations or permits and construct the project--\"; and at the end of subparagraph (B) insert \"Any amount required to be repaid under this paragraph and not repaid shall be a debt owed to the United States.\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "shall, after obtaining all necessary Federal authorizations or permits and absent force majeure--",
+       "w": "shall, absent force majeure, not later than the date set by the court in awarding the remedy, based on the period reasonably necessary to obtain all necessary Federal authorizations or permits and construct the project--"
+      },
+      {
+       "t": "insert",
+       "after": "(B) repay all remedies received under paragraph (2).",
+       "w": " Any amount required to be repaid under this paragraph and not repaid shall be a debt owed to the United States."
+      }
+     ],
+     "cost": "Applicants would carry a firm repayment risk if a later permit is denied for reasons outside their control, and courts would have to set construction schedules for projects they do not supervise."
+    }
+   ]
+  },
+  {
+   "id": "G7",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Omitted case",
+   "det": "structure",
+   "a": {
+    "q": "shall not be considered a failure to comply if the Federal agency proves by clear and convincing evidence that the failure was caused by"
+   },
+   "title": "Section 1403(c) omits the excuse, present in the bill's parallel NEPA deadline suit, for a decision that by the deadline would violate the agency's legal duties.",
+   "plain": "For permits that need no full environmental study, the bill gives agencies one year to decide. If they miss it, a court can order a decision within 60 days. The agency can be excused for disasters, emergencies, fraud, missing information or a shutdown. Unlike the matching rule for environmental studies elsewhere in the bill, it cannot be excused because deciding on time would break another law, such as a required species review.",
+   "tech": "Section 1403(c) lists five causes that excuse missing the one-year deadline in section 1402(c). Section 1106 of the bill, in new NEPA section 107(g)(4)(C)(iii), lists a sixth for NEPA deadlines: \"the publication or making public of the environmental document or issuance of the authorization violating the statutory obligations of the Federal agency\". Section 1403(c) has no counterpart. Paragraph (4) covers only information the applicant withholds, not consultations or reviews that other laws require of the agency or of other agencies. Under section 1403(f) the court must order \"a decision on the covered application not later than 60 days\" after its order. The order compels a decision, not approval, so an agency unable to finish a required review could deny the application, which in turn could support a claim of improper denial under section 1402 (inference). The difference between the two lists may be a drafting choice; the bill does not explain it.",
+   "use": "An applicant can obtain a 60-day decision order even where another law's review is unfinished. An agency facing that order may deny the application rather than decide without the review.",
+   "s": [],
+   "am": [
+    {
+     "id": "G7a",
+     "label": "Add the statutory obligations excuse",
+     "instr": "In section 1403(c), in paragraph (4), strike \"; or\" and insert a semicolon; in paragraph (5), strike the period and insert \"; or\"; and add at the end \"(6) the issuance of a decision on the Federal authorization or permit by that deadline violating the statutory obligations of the Federal agency.\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "affecting 1 or more of the relevant Federal agencies with decisionmaking authority over the Federal authorization or permit",
+       "w": "; or (6) the issuance of a decision on the Federal authorization or permit by that deadline violating the statutory obligations of the Federal agency"
+      }
+     ],
+     "cost": "Agencies would gain a further excuse that applicants may see as open-ended, since the agency itself states which obligations remain unmet, though it must prove the excuse by clear and convincing evidence."
+    }
+   ]
+  },
+  {
+   "id": "G8",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Wrong cross reference",
+   "det": "word",
+   "a": [
+    {
+     "q": "beyond the applicable deadline described in subsection (c)",
+     "ctx": "were pending for more than 60 days beyond the applicable deadline described in subsection (c)"
+    },
+    {
+     "q": "application Federal law"
+    }
+   ],
+   "title": "Section 1402(d)(1)(B)(iii) requires the government to produce delay data only for the non-NEPA deadline, omitting delays on projects with environmental reviews.",
+   "plain": "In a bias lawsuit, the government must hand over data on how many projects were delayed. But the bill asks only for delays past the one-year deadline for permits with no environmental study. Delays on projects that need an environmental study are left out, even though those projects can sue too. A nearby line also says \"application\" where it means \"applicable\".",
+   "tech": "The cause of action in section 1402(d)(1)(A)(ii) covers delays beyond the deadlines in NEPA section 107(g)(1)(A) and (B) and in subsection (c). The data duty in (B)(iii)(I)(cc) covers only applications \"pending for more than 60 days beyond the applicable deadline described in subsection (c)\", which by its terms applies only where no environmental assessment or impact statement is required. For a project that needs one, the government would owe no delay data and the adverse inference in (B)(iii)(II) would not reach delay data. Two smaller errors sit nearby: (B)(i)(II)(aa) reads \"a violation of application Federal law\", most likely meaning \"applicable\", and (B)(iii)(I) refers to prima facie evidence \"under clause (i)\" although that evidence is described in clause (ii).",
+   "use": "Government counsel defending a delay claim about a project with an environmental review can decline to produce delay statistics, leaving the applicant to build its own data.",
+   "s": [],
+   "am": [
+    {
+     "id": "G8a",
+     "label": "Fix the deadline reference and the typo",
+     "instr": "In section 1402(d)(1)(B)(iii)(I)(cc), strike \"beyond the applicable deadline described in subsection (c)\" and insert \"beyond the applicable deadline described in subparagraph (A)(ii)\"; in subclause (I) of that clause, strike \"pattern of disparate treatment under clause (i), the Federal Government\" and insert \"pattern of disparate treatment under clause (ii), the Federal Government\"; and in section 1402(d)(1)(B)(i)(II)(aa), strike \"application Federal law\" and insert \"applicable Federal law\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "were pending for more than 60 days beyond the applicable deadline described in subsection (c)",
+       "w": "were pending for more than 60 days beyond the applicable deadline described in subparagraph (A)(ii)"
+      },
+      {
+       "t": "replace",
+       "q": "pattern of disparate treatment under clause (i), the Federal Government",
+       "w": "pattern of disparate treatment under clause (ii), the Federal Government"
+      },
+      {
+       "t": "replace",
+       "q": "for a violation of application Federal law",
+       "w": "for a violation of applicable Federal law"
+      }
+     ],
+     "cost": "Agencies would have to track and produce delay data for projects with environmental reviews as well, which adds record-keeping work."
+    }
+   ]
+  },
+  {
+   "id": "G9",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Forum bar",
+   "det": "word",
+   "a": {
+    "q": "in perpetuity if relief is granted under subparagraph (D)"
+   },
+   "title": "Section 1401(b)(4)(G) bars Court of Federal Claims jurisdiction over claims relating to section 1401, permanently once a project sponsor wins relief.",
+   "plain": "The Court of Federal Claims is where people usually sue the government for money, such as when it takes property. The bill closes that court to claims about this protection for permits. Once a project owner wins in district court, that door stays closed for good. The owner gets its money through the district court instead.",
+   "tech": "Current 28 U.S.C. 1491(a)(1) gives the Court of Federal Claims jurisdiction over \"any claim against the United States founded either upon the Constitution, or any Act of Congress or any regulation of an executive department\". Section 1401(b)(4)(G) applies \"Notwithstanding sections 1346 and 1491\" and removes jurisdiction over \"any claim for, or in respect to, this section\" during \"consideration of a petition for relief\" and \"in perpetuity if relief is granted\". Section 1401 itself speaks of \"seeking judicial review\", not a \"petition\", so when the bar begins is not stated precisely. Whether \"in respect to, this section\" reaches a takings claim arising from the same agency action is unsettled (inference).",
+   "use": "The United States can argue that a sponsor who won under section 1401 cannot also bring a takings or contract claim about the same agency action.",
+   "s": [
+    {
+     "l": "28 U.S.C. 1491 (Court of Federal Claims jurisdiction)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/1491"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "G10",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "delegation",
+   "pat": "Open ended key terms",
+   "det": "word",
+   "a": {
+    "q": "that a United States district court of competent jurisdiction certifies shares common industrial characteristics"
+   },
+   "title": "Section 1402(b)(4)(UU) lets any federal district court add new energy project types to the disparate treatment remedy, case by case.",
+   "plain": "The bias remedy lists 46 kinds of energy and mining projects, from wind farms to coal mines. A last item lets a federal trial court add any other \"energy related\" project type. Different courts could decide differently. Some listed types also overlap, such as energy storage and long-duration batteries, which affects how the delay numbers are counted.",
+   "tech": "Subparagraph (UU) adds \"Any other specific type of energy related project\" that a district court \"certifies shares common industrial characteristics, taking into account the specificity of the covered project types\". The bill gives no definition of \"energy related\" and no standard beyond that phrase, and a certification in one district does not bind another. Some listed types overlap: (D) energy storage and (NN) long-duration battery storage, (BB) hydropower and (CC) pumped storage hydropower, and (Z) petroleum products refining and (OO) crude oil refining. The \"pattern of disparate treatment\" in subsection (b)(3) is measured per type, so the choice of type changes the statistics a court compares (inference).",
+   "use": "An applicant for a project type not on the list can ask its local district court to certify a new category with favorable statistics.",
+   "s": [],
+   "am": []
+  }
+ ],
+ "notes": [
+  {
+   "with": "Administrative Procedure Act, 5 U.S.C. 556(d) and 706",
+   "effect": "displaces",
+   "note": "Section 1401(b)(4)(B) overrides the APA's standard of review for agency actions against permits held by non-Federal sponsors. Under 5 U.S.C. 706(2)(A) a court sets aside action that is \"arbitrary, capricious, an abuse of discretion, or otherwise not in accordance with law\". Section 1401 instead puts a clear and convincing burden on the agency, which 5 U.S.C. 556(d) permits a statute to do (\"Except as otherwise provided by statute\").",
+   "s": [
+    {
+     "l": "5 U.S.C. 706 (scope of review under the Administrative Procedure Act)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/706"
+    },
+    {
+     "l": "5 U.S.C. 556 (hearings; burden of proof)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/556"
+    }
+   ]
+  },
+  {
+   "with": "Judgment Fund, 31 U.S.C. 1304, and 28 U.S.C. 2414",
+   "effect": "depends_on",
+   "note": "Sections 1401(b)(4)(F) and 1402(d)(4) send all cost and damage awards to the Judgment Fund and exempt them from the availability of appropriations. Section 1304(a) pays judgments \"payable under section 2414\", and section 2414 covers final district court judgments against the United States. Awards would therefore not come out of the agency's own budget unless another law requires reimbursement, which the bill does not provide (inference).",
+   "s": [
+    {
+     "l": "31 U.S.C. 1304 (judgments, awards, and compromise settlements; the Judgment Fund)",
+     "u": "https://www.law.cornell.edu/uscode/text/31/1304"
+    },
+    {
+     "l": "28 U.S.C. 2414 (payment of judgments against the United States)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/2414"
+    }
+   ]
+  },
+  {
+   "with": "Endangered Species Act consultation rules, 50 CFR 402.16",
+   "effect": "conflicts",
+   "note": "The reinitiation rule requires an agency to reopen consultation when take is exceeded, new information appears, or a new species is listed. Section 1401(b)(1) bars actions that \"amend, or alter\" a biological opinion or incidental take statement, and its exceptions do not name reinitiation. A revised opinion for a covered project would need a court order or another exception.",
+   "s": [
+    {
+     "l": "50 CFR 402.16 (reinitiation of Endangered Species Act consultation)",
+     "u": "https://www.law.cornell.edu/cfr/text/50/402.16"
+    }
+   ]
+  },
+  {
+   "with": "Court of Federal Claims jurisdiction, 28 U.S.C. 1491",
+   "effect": "displaces",
+   "note": "Section 1401(b)(4)(G) removes Tucker Act jurisdiction over claims \"for, or in respect to\" section 1401, temporarily during a case and permanently after relief is granted. Money for these claims instead comes through district court awards under section 1401(b)(4)(D).",
+   "s": [
+    {
+     "l": "28 U.S.C. 1491 (Court of Federal Claims jurisdiction)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/1491"
+    }
+   ]
+  },
+  {
+   "with": "District court case assignment, 28 U.S.C. 137",
+   "effect": "displaces",
+   "note": "Sections 1401(b)(4)(D)(ii) and (E) require later disputes about a project to go to \"the same judge\" who heard the earlier matter. Section 137(a) otherwise leaves the division of business to \"the rules and orders of the court\".",
+   "s": [
+    {
+     "l": "28 U.S.C. 137 (division of business among district judges)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/137"
+    }
+   ]
+  },
+  {
+   "with": "NEPA section 107(g) deadlines as amended by section 1106 of this bill",
+   "effect": "overlaps",
+   "note": "Section 1402(c) and section 1403 create a one-year deadline and a deadline suit for permits that need no environmental assessment or impact statement, modeled on the NEPA deadline suit in new NEPA section 107(g)(4). The two exception lists differ: section 1403(c) lacks the NEPA list's excuse for decisions that would violate the agency's statutory obligations. Section 1402(d) lets applicants sue over delays under either set of deadlines.",
+   "s": []
+  }
+ ],
+ "summary": "Title IV (sections 1401 to 1403) protects energy and mining projects from federal reversal and delay. Section 1401 bars agencies from revoking, changing or interfering with permits held by non-Federal sponsors except for five listed reasons, puts a clear and convincing burden on the agency in court, and entitles a winning sponsor to reinstatement, a standing injunction before the same judge, and 25 to 50 percent of sunk project costs paid from the Judgment Fund. Section 1402 creates a damages suit, worth 50 to 100 percent of expected construction cost, for applicants in 46 listed project types who prove an intentional pattern of disparate permit denial or delay, and sets a one-year decision deadline for permits that need no NEPA review. Section 1403 adds a deadline suit for that one-year deadline with five excuses and a 60-day decision order. The strongest issues are the money awards untied to harm or bad faith, the repayment duty that may never trigger, and the conflict with Endangered Species Act reinitiation; on the other side, the open-ended violation exception lets agencies act on minor violations."
+}

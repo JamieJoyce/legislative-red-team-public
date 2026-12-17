@@ -1,0 +1,32 @@
+A BILL To protect native freshwater turtles from removal from the wild, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Wild Freshwater Turtle Protection Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to end the removal of covered turtles from the wild in the United States so that depleted wild populations can recover.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Commercial collector.--The term "commercial collector" means a person who takes, buys, or sells covered turtles as a regular business for profit.
+(2) Covered turtle.--The term "covered turtle" means any live or dead individual, egg, or part of a native freshwater turtle species listed by the Secretary under section 5.
+(3) Captive-bred.--The term "captive-bred" means born in captivity to parents lawfully held in captivity at the time of breeding.
+(4) Secretary.--The term "Secretary" means the Secretary of the Interior, acting through the Director of the United States Fish and Wildlife Service.
+(5) Take.--The term "take" means to capture, collect, trap, or remove from the wild, or to attempt to do so.
+SEC. 4. PROHIBITED ACTS.
+(a) In General.--It shall be unlawful for any commercial collector to take, possess, transport, sell, offer for sale, or purchase a covered turtle that was taken from the wild in the United States on or after the effective date of this Act.
+(b) Exceptions.--Subsection (a) does not apply to an act carried out under a permit issued by the Secretary for scientific research, population restoration, or the rehabilitation and release of an injured turtle.
+(c) Burden of Proof.--In any proceeding under this Act, a person claiming that a covered turtle is captive-bred shall bear the burden of proving that claim.
+SEC. 5. LISTING OF SPECIES.
+Not later than 180 days after the date of enactment of this Act, the Secretary shall publish in the Federal Register, and shall review not less than once every 3 years, a list of native freshwater turtle species whose wild populations are declining or at risk from collection.
+SEC. 6. RECORDS OF CAPTIVE-BRED TURTLES.
+A commercial collector who sells a captive-bred covered turtle shall keep, for 5 years, records identifying the parent animals, the hatching date, and the purchaser, and shall make those records available to the Secretary on request.
+SEC. 7. STATE SURVEY GRANTS.
+The Secretary may make grants to State fish and wildlife agencies to survey wild populations of covered turtles and their habitat. There is authorized to be appropriated $5,000,000 for each of fiscal years 2027 through 2031 to carry out this section.
+SEC. 8. ENFORCEMENT AND PENALTIES.
+(a) Enforcement.--The Secretary shall enforce this Act.
+(b) Civil Penalty.--A person who violates section 4 or section 6 shall be liable for a civil penalty of not more than $10,000 for each covered turtle involved.
+(c) Criminal Penalty.--A person who knowingly violates section 4 shall be fined under title 18, United States Code, imprisoned for not more than 1 year, or both.
+(d) Forfeiture.--Any covered turtle taken, possessed, or sold in violation of this Act shall be subject to forfeiture to the United States.
+SEC. 9. REPORT.
+Every 2 years, the Secretary shall report to Congress on wild covered turtle populations and on enforcement of this Act.
+SEC. 10. EFFECTIVE DATE.
+This Act shall take effect 180 days after the date of enactment of this Act, except that section 5 shall take effect on the date of enactment.

@@ -1,0 +1,503 @@
+{
+ "unit": "H",
+ "findings": [
+  {
+   "id": "H1",
+   "kind": "notice",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "actors",
+   "pat": "Choice of regulator",
+   "det": "structure",
+   "a": {
+    "q": "issue one or more permits to individual or joint applicants for the construction or modification of electric transmission facilities necessary in the national interest",
+    "ctx": "issue one or more permits to individual or joint applicants for the construction or modification of electric transmission facilities necessary in the national interest if the Commission finds that"
+   },
+   "title": "Section 2101 lets FERC issue backstop permits for power lines anywhere, not only in Energy Department corridors, and says FERC \"shall\" issue them when its findings are met.",
+   "plain": "Today the federal energy commission can approve a power line over a state's objection only inside a corridor the Energy Department has named. The bill drops that corridor limit. It also says the commission \"shall\" issue the permit once its findings are met. \"Shall\" means it must. The one-year wait for a stalled state now starts when the developer files with the state.",
+   "tech": "Current 16 U.S.C. 824p(b) provides that \"the Commission may, after notice and an opportunity for hearing, issue one or more permits for the construction or modification of electric transmission facilities in a national interest electric transmission corridor designated by the Secretary under subsection (a)\". Section 2101(a) strikes subsection (a), which now provides for that corridor designation, and section 2101(b)(1) rewrites the opening of subsection (b) so that the Commission \"shall\" issue permits for facilities \"necessary in the national interest\", with no corridor requirement. The State-withholding triggers in 824p(b)(1) remain, and new 216(d)(1) and (d)(7) keep them as the gate. Section 2101(b)(2)(B)(ii) changes the delay trigger in 824p(b)(1)(C)(i), which now runs from the later of \"(I) the date on which the application was filed\" and \"(II) the date on which the relevant national interest electric transmission corridor was designated by the Secretary under subsection (a)\", to one year after the State filing alone. Section 2101(b)(3) also replaces the finding that a project \"will significantly reduce transmission congestion in interstate commerce\" with a finding that it will \"protect or benefit consumers and provide improved reliability\", and adds a 230 kilovolt floor. The new section 224 study lets the Secretary \"identify\" constrained areas, but nothing in section 216 as amended ties a permit to those areas. The practical reach of the change is an inference from the text.",
+   "use": "A transmission developer whose line is denied or stalled by a State for a year can seek a federal permit for a route anywhere in the country outside ERCOT. A State or landowner group loses the argument that the route lies outside a designated corridor.",
+   "s": [
+    {
+     "l": "16 U.S.C. 824p (Federal Power Act section 216, siting of interstate electric transmission facilities)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824p"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "H2",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "delegation",
+   "pat": "Private and industry standards",
+   "det": "word",
+   "a": {
+    "q": "shall be considered to satisfy paragraphs (2) through (5) and, if applicable, (6) of that section",
+    "ctx": "shall be considered to satisfy paragraphs (2) through (5) and, if applicable, (6) of that section"
+   },
+   "title": "New FPA section 225(i) deems any power line picked in a Commission-approved regional plan to meet every federal permit finding except the State-delay finding, including the 230 kilovolt floor.",
+   "plain": "Regional grid planners pick power lines for their plans, using planning rules the energy commission must first approve. The bill says a picked line automatically passes most federal tests for a backstop permit, including that it serves the public interest and carries at least 230 kilovolts. A State must still have denied or stalled the line. So a smaller line that a planner picks could get a federal permit and eminent domain.",
+   "tech": "New FPA section 225(i), added by section 2103, provides that a project \"selected by 1 or more transmission planning regions\" under a regional or joint interregional plan \"shall be considered to satisfy paragraphs (2) through (5) and, if applicable, (6)\" of section 216(b). Those paragraphs, as rewritten by section 2101(b)(3), are the interstate commerce finding, the public interest finding, the consumer benefit and improved reliability finding, the voltage threshold of \"not less than 230 kilovolts\", and the reconductoring finding. A \"transmission planning region\" in its corporate sense is \"the Transmission Organization or other entity responsible for planning\" (new 225(a)(7)(A)(ii)), so the selection is made by a regional planner rather than by the Commission, although the Commission must first approve the planning process under new 225(f). Paragraphs (2) and (5) are physical facts about the line, and deeming them met allows a selected facility below 230 kilovolts, or one not used in interstate commerce, to qualify. Only the State-withholding finding in 216(b)(1) remains for the Commission. Because new 216(f)(1) requires a tariff filing for facilities \"consistent with the findings under paragraphs (2) through (5)\", the deemed findings also feed cost allocation. Separately, new 216(b)(5) lets lines with advanced conductors qualify at \"voltages determined to be appropriate by the Commission\", with no floor stated. Whether a court would read 225(i) to override the voltage floor is an inference from its plain words.",
+   "use": "A transmission developer whose project a regional planner selects can seek a federal backstop permit, and eminent domain under 216(e), without the Commission independently finding public interest or consumer benefit, and possibly for a line under 230 kilovolts.",
+   "s": [
+    {
+     "l": "16 U.S.C. 824p (Federal Power Act section 216, siting of interstate electric transmission facilities)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824p"
+    }
+   ],
+   "am": [
+    {
+     "id": "H2a",
+     "label": "Deem only the judgment findings",
+     "instr": "In section 2103, in new section 225(i) of the Federal Power Act, strike \"shall be considered to satisfy paragraphs (2) through (5) and, if applicable, (6) of that section\" and insert \"shall be considered to satisfy paragraphs (3), (4), and, if applicable, (6) of that section, if the Commission finds that the project meets the requirements of paragraphs (2) and (5) of that section\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "shall be considered to satisfy paragraphs (2) through (5) and, if applicable, (6) of that section",
+       "w": "shall be considered to satisfy paragraphs (3), (4), and, if applicable, (6) of that section, if the Commission finds that the project meets the requirements of paragraphs (2) and (5) of that section"
+      }
+     ],
+     "cost": "The Commission would make two factual findings in each backstop case, which adds a step for developers of selected projects. Selected projects below 230 kilovolts without advanced conductors would not qualify for a backstop permit."
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Judicial review limits",
+   "det": "word",
+   "a": {
+    "q": "in accordance with the third sentence of subsection (b) of that section",
+    "ctx": "a court shall have jurisdiction over the action in accordance with the third sentence of subsection (b) of that section"
+   },
+   "title": "New FPA section 216(h)(10) sends challenges to state and federal permits for power lines to appeals courts but leaves the regional court option and the filing deadline unclear.",
+   "plain": "The bill moves lawsuits over state water permits and other permits for power lines into federal appeals courts. It borrows the court rules written for challenges to the energy commission's own orders. Those rules pick the court by where a utility is based and start the clock after a rehearing. A state permit has no rehearing, so the filing deadline and which regional appeals court can hear the case are unclear. The appeals court in Washington, D.C. remains available.",
+   "tech": "New 216(h)(10) makes any order of a Federal agency or a State agency acting under Federal law to \"issue, condition, or deny a Federal authorization\" reviewable \"in the same courts in which an order of the Commission is subject to judicial review under section 313\", with jurisdiction \"in accordance with the third sentence of subsection (b) of that section\". New 216(h)(1)(C) brings Clean Water Act section 401 certifications into \"Federal authorization\". Section 313(b), 16 U.S.C. 825l(b), lets a party seek review \"in the United States court of appeals for any circuit wherein the licensee or public utility to which the order relates is located or has its principal place of business, or in the United States Court of Appeals for the District of Columbia, by filing in such court, within sixty days after the order of the Commission upon the application for rehearing\". Its third sentence reads: \"Upon the filing of such petition such court shall have jurisdiction, which upon the filing of the record with it shall be exclusive\". A State agency order has no Commission rehearing, so the 60-day clock does not attach on its terms, and the venue test does not fit an order addressed to a developer that may not be a \"public utility\". The Natural Gas Act provision this tracks names one court: \"The United States Court of Appeals for the circuit in which a facility subject to section 717b of this title or section 717f of this title is proposed to be constructed, expanded, or operated shall have original and exclusive jurisdiction\" (15 U.S.C. 717r(d)(1)). How courts would fill the gaps in 216(h)(10) is unsettled and is an inference.",
+   "use": "A project opponent can argue that no filing deadline applies and challenge a permit late, or file in the D.C. Circuit. A developer or agency can argue that a challenge was filed in the wrong court or too late, and seek dismissal.",
+   "s": [
+    {
+     "l": "16 U.S.C. 825l (Federal Power Act section 313, rehearing and judicial review)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/825l"
+    },
+    {
+     "l": "15 U.S.C. 717r (Natural Gas Act section 19, rehearing and judicial review)",
+     "u": "https://www.law.cornell.edu/uscode/text/15/717r"
+    },
+    {
+     "l": "16 U.S.C. 824p (Federal Power Act section 216, siting of interstate electric transmission facilities)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824p"
+    }
+   ],
+   "am": [
+    {
+     "id": "H3a",
+     "label": "Name the court and a deadline",
+     "instr": "In section 2101(f)(7), in new paragraph (10) of section 216(h) of the Federal Power Act, strike \"shall be subject to judicial review in the same courts in which an order of the Commission is subject to judicial review under section 313, and a court shall have jurisdiction over the action in accordance with the third sentence of subsection (b) of that section, the courts described in that section having original and exclusive jurisdiction over such actions\" and insert \"shall be subject to judicial review only in the United States Court of Appeals for the circuit in which the facility is proposed to be constructed or modified, which shall have original and exclusive jurisdiction over any civil action for that review, if a petition for review is filed not later than 60 days after the date of the order or action\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "shall be subject to judicial review in the same courts in which an order of the Commission is subject to judicial review under section 313, and a court shall have jurisdiction over the action in accordance with the third sentence of subsection (b) of that section, the courts described in that section having original and exclusive jurisdiction over such actions",
+       "w": "shall be subject to judicial review only in the United States Court of Appeals for the circuit in which the facility is proposed to be constructed or modified, which shall have original and exclusive jurisdiction over any civil action for that review, if a petition for review is filed not later than 60 days after the date of the order or action"
+      }
+     ],
+     "cost": "A 60-day limit shortens the time landowners, Tribes and other challengers have to sue. A single named circuit removes the D.C. Circuit as an option for all parties."
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Open ended key terms",
+   "det": "word",
+   "a": {
+    "q": "to complete an activity described in subsection (b)",
+    "ctx": "to complete an activity described in subsection (b)"
+   },
+   "title": "New FPA section 216A exempts grid work in existing rights-of-way from environmental and historic review, and the exempt area grows to whatever the work needs.",
+   "plain": "The bill frees work on existing power lines from federal environmental and historic site review. The free zone is the old right-of-way plus any extra land \"necessary\" to finish the work. That means the project itself sets the size of the zone. Batteries \"at or near\" a power line also count, though the work must still fall inside that zone.",
+   "tech": "New FPA section 216A(b)(1) makes \"Activities to maintain or increase the capacity of the electric grid within a covered area\" both categorically excluded under NEPA and not \"a major Federal action\", and not \"an undertaking for purposes of section 306108 of title 54\". A \"covered area\" includes \"the minimum additional area adjacent to an existing right-of-way that is necessary ... to complete an activity described in subsection (b)\" (216A(a)(2)(B)(ii)), so the activity defines its own footprint. The inclusions reach \"an addition of energy storage at or near a covered facility\" and \"installation of advanced transmission technologies (as defined in section 1223(a)\" of EPAct 2005. That definition, 42 U.S.C. 16422(a), lists \"(11) energy storage devices\", \"(13) distributed generation (including PV, fuel cells, and microturbines)\" and \"any other technologies the Commission considers appropriate\". Covered facilities include distribution facilities and substations. The National Historic Preservation Act duty displaced is that an agency \"shall take into account the effect of the undertaking on any historic property\" (54 U.S.C. 306108). Because the activities are declared not to be a major Federal action, no review for extraordinary circumstances follows. That conclusion, and how far \"minimum\" and \"near\" limit the zone, are inferences. Unlike new NGA section 7(i)(3), section 216A has no rule of construction preserving the Clean Water Act or other laws, though those laws would still apply on their own terms.",
+   "use": "A utility or transmission owner can rebuild, re-voltage or add circuits, storage and some generation beside its lines, on adjacent land it describes as necessary, without a NEPA document or a historic properties review. Landowners and Tribes lose those review steps as points to raise objections.",
+   "s": [
+    {
+     "l": "54 U.S.C. 306108 (National Historic Preservation Act section 106 review)",
+     "u": "https://www.law.cornell.edu/uscode/text/54/306108"
+    },
+    {
+     "l": "42 U.S.C. 16422 (Energy Policy Act of 2005 section 1223, advanced transmission technologies)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/16422"
+    }
+   ],
+   "am": [
+    {
+     "id": "H4a",
+     "label": "Limit the extra land and the storage reach",
+     "instr": "In section 2102(a), in new section 216A of the Federal Power Act, in subsection (a)(2)(B)(ii) strike \"to complete an activity described in subsection (b)\" and insert \"to provide temporary workspace to complete an activity described in subsection (b), if that area is restored after the activity is completed\", and in subsection (b)(2)(C) strike \"an addition of energy storage at or near a covered facility\" and insert \"an addition of energy storage within a covered area\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "to complete an activity described in subsection (b)",
+       "w": "to provide temporary workspace to complete an activity described in subsection (b), if that area is restored after the activity is completed"
+      },
+      {
+       "t": "replace",
+       "q": "an addition of energy storage at or near a covered facility",
+       "w": "an addition of energy storage within a covered area"
+      }
+     ],
+     "cost": "Projects that need permanent new land beside a right-of-way, or storage sites away from the line, would go through ordinary review, which takes longer for utilities and developers."
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Broad safe harbors",
+   "det": "word",
+   "a": {
+    "q": "looping, compression, capacity-enhancement project",
+    "ctx": "looping, compression, capacity-enhancement project"
+   },
+   "title": "New Natural Gas Act section 7(i) exempts gas pipeline looping and capacity expansions from NEPA and historic review when they stay in an area the project itself sizes.",
+   "plain": "The bill frees work on existing gas pipelines from federal environmental and historic site review. The work covered includes \"looping\", which means laying a new pipe beside the old one, and adding compressor capacity. The free zone includes any extra land \"necessary\" to finish the work. So a long new parallel pipeline could skip review if it follows an old route.",
+   "tech": "New NGA section 7(i)(1)(A), added by section 2102(b), defines \"covered activity\" to include \"looping, compression, capacity-enhancement project, or addition to a covered facility\". Under 7(i)(2), a covered activity and any Federal action authorizing it \"shall not be considered a major Federal action\" under NEPA and \"shall not be considered an undertaking for purposes of section 306108 of title 54\" if it \"remains within a covered area\". The covered area includes the existing right-of-way and the original footprint \"together with any minimum additional area adjacent to an existing right-of-way that is necessary to complete a covered activity\". No length, capacity or acreage limit applies, and the activity sets the extra area. The National Historic Preservation Act duty displaced is that an agency \"shall take into account the effect of the undertaking on any historic property\" (54 U.S.C. 306108). Section 7(i)(3) keeps the Clean Water Act, the Clean Air Act and \"any other applicable Federal law not expressly addressed by this subsection\", so permits under those laws and Endangered Species Act consultation would still apply. The bill does not say that the Natural Gas Act certificate requirement goes away. The scale of projects that could qualify is an inference.",
+   "use": "A pipeline company can propose a capacity expansion by looping along its existing route and obtain Commission approval without an environmental assessment or impact statement. Landowners, Tribes and environmental groups lose the NEPA record as a basis to challenge the certificate.",
+   "s": [
+    {
+     "l": "54 U.S.C. 306108 (National Historic Preservation Act section 106 review)",
+     "u": "https://www.law.cornell.edu/uscode/text/54/306108"
+    }
+   ],
+   "am": [
+    {
+     "id": "H5a",
+     "label": "Limit extra land to temporary workspace",
+     "instr": "In section 2102(b), in new section 7(i)(1)(B)(ii) of the Natural Gas Act, strike \"together with any minimum additional area adjacent to an existing right-of-way that is necessary to complete a covered activity\" and insert \"together with any temporary workspace adjacent to an existing right-of-way that is necessary to complete a covered activity and that is restored after the covered activity is completed\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "together with any minimum additional area adjacent to an existing right-of-way that is necessary to complete a covered activity",
+       "w": "together with any temporary workspace adjacent to an existing right-of-way that is necessary to complete a covered activity and that is restored after the covered activity is completed"
+      }
+     ],
+     "cost": "Looping or compression projects that need permanent new land outside the existing right-of-way would go through ordinary NEPA and historic review, which adds time and cost for pipeline companies."
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "timing",
+   "pat": "Deadlines without consequences",
+   "det": "word",
+   "a": {
+    "q": "grant a request to extend the time for submission of the planning process for not more than 6 months",
+    "ctx": "grant a request to extend the time for submission of the planning process for not more than 6 months"
+   },
+   "title": "New FPA section 225(j) names only a six-month extension as the response to a grid region's failure to file a transmission planning process.",
+   "plain": "The bill makes regional grid planners file plans for building new power lines. If a region fails to file, the only step the bill names is giving it six more months. It does not say what happens if the region still does not file. The energy commission is not told to write a plan for that region.",
+   "tech": "New FPA section 225(e)(1) requires regional and joint interregional planning processes to be \"submitted to the Commission not later than 2 years after the date of enactment of this section\". Section 225(j) provides that if regions fail to submit, \"the Commission shall, as the Commission determines to be appropriate, grant a request to extend the time for submission of the planning process for not more than 6 months after the deadline the Commission requires for compliance with the rule under subsection (c)\". Section 225 names no specific consequence of nonfiling beyond this extension, which runs from a Commission-set deadline rather than the statutory two-year date in 225(e)(1). The text does not expressly authorize the Commission to impose a process, and it does not say whether \"shall\" or \"as the Commission determines to be appropriate\" controls. Section 225(h) treats compliance with existing Commission orders as compliance with the regional requirements, so the gap matters most for the joint interregional processes. Section 225 does not displace the Commission's general powers. Because section 2103 adds it to Part II of the Act (16 U.S.C. 824 et seq.), 16 U.S.C. 825o-1(b) applies: \"Any person who violates any provision of subchapter II or any provision of any rule or order thereunder shall be subject to a civil penalty of not more than $1,000,000 for each day that such violation continues.\" Section 206(a), 16 U.S.C. 824e(a), also lets the Commission, \"after a hearing held upon its own motion or upon complaint\", find a public utility's practice unjust or unreasonable and fix the practice \"to be thereafter observed and in force\". Whether a region's failure to file is a violation of the rule under 225(c) that these powers reach, and whether every planning entity is a person or public utility they cover, are inferences.",
+   "use": "Transmission owners or a regional planner that prefer existing practice can let the interregional deadline pass and seek an extension, with no step section 225 requires after the extension ends, subject to the Commission's general enforcement powers. Developers of interregional lines and customers who would benefit from them have no remedy named in section 225.",
+   "s": [
+    {
+     "l": "16 U.S.C. 825o-1 (Federal Power Act section 316A, enforcement and civil penalties), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/825o-1"
+    },
+    {
+     "l": "16 U.S.C. 824e (Federal Power Act section 206), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824e"
+    }
+   ],
+   "am": [
+    {
+     "id": "H6a",
+     "label": "Commission sets the process after the extension",
+     "instr": "In section 2103, at the end of new section 225(j) of the Federal Power Act, insert: \"If a transmission planning region does not submit the planning process by the end of any extension under this subsection, the Commission shall, not later than 1 year after the end of that extension, establish by order a regional or joint interregional transmission planning process, as applicable, for that region that meets the requirements of subsection (d).\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "for not more than 6 months after the deadline the Commission requires for compliance with the rule under subsection (c).",
+       "w": " If a transmission planning region does not submit the planning process by the end of any extension under this subsection, the Commission shall, not later than 1 year after the end of that extension, establish by order a regional or joint interregional transmission planning process, as applicable, for that region that meets the requirements of subsection (d)."
+      }
+     ],
+     "cost": "The Commission would have to design planning processes for regions that do not file, which takes staff time and gives regions and their members less control over the result."
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "constitutional",
+   "pat": "Policy and enforcement in different bodies",
+   "det": "word",
+   "a": {
+    "q": "up to 3 representatives appointed by the referring State",
+    "ctx": "up to 3 representatives appointed by the referring State"
+   },
+   "title": "New FPA section 226 puts up to three appointees of a complaining State on a FERC investigative team with subpoena powers, and any fine is paid to that State.",
+   "plain": "A state can ask the energy commission to investigate how a utility plans local power lines. The bill puts up to three people picked by that state on the investigating team. The team gets the commission's full investigation powers, including subpoenas. Any fine of up to $5 million per line goes to the state that asked.",
+   "tech": "New FPA section 226(c)(1)(B) requires the Commission, on any State referral, to \"certify an investigative team\" including \"up to 3 representatives appointed by the referring State\". Under 226(c)(2) the team has \"all investigative authorities that would be available to the Commission or Commission staff in proceedings under or relating to the authority of the Commission under section 222\" (16 U.S.C. 824v, market manipulation). Section 307(b), 16 U.S.C. 825f(b), lets \"any member of the Commission, or any officer designated by it\" \"subpena witnesses, compel their attendance, take evidence, and require the production of any books, papers\". The team recommends a remedy, and 226(c)(4)(B)(iv) allows \"A fine, payable to the referring State,\" of up to $5,000,000 per facility. In Buckley v. Valeo the Court held that \"any appointee exercising significant authority pursuant to the laws of the United States is an 'Officer of the United States'\", but also that powers \"essentially of an investigative and informative nature\" may be exercised by a body not so appointed. Whether State appointees may compel testimony under 307(b) is therefore unsettled and is an inference. The text also reads \"the Commissions determines\" in 226(c)(4)(B)(iv)(II).",
+   "use": "A State in a rate dispute with a utility can place its own appointees on the federal team and stands to receive the fine. A utility under investigation can challenge subpoenas or the team's report on Appointments Clause and bias grounds, which can delay the case.",
+   "s": [
+    {
+     "l": "16 U.S.C. 825f (Federal Power Act section 307, investigations and subpoenas)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/825f"
+    },
+    {
+     "l": "16 U.S.C. 824v (Federal Power Act section 222, market manipulation)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824v"
+    },
+    {
+     "l": "Buckley v. Valeo, 424 U.S. 1 (1976)",
+     "u": "https://www.law.cornell.edu/supremecourt/text/424/1"
+    }
+   ],
+   "am": [
+    {
+     "id": "H7a",
+     "label": "State appointees advise only",
+     "instr": "In section 2104, in new section 226(c)(1)(B)(ii) of the Federal Power Act, strike \"up to 3 representatives appointed by the referring State\" and insert \"up to 3 representatives appointed by the referring State, who may assist the investigative team but may not exercise the authorities described in paragraph (2)\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "up to 3 representatives appointed by the referring State",
+       "w": "up to 3 representatives appointed by the referring State, who may assist the investigative team but may not exercise the authorities described in paragraph (2)"
+      }
+     ],
+     "cost": "Referring States would have less direct control over the investigation and would rely on Commission staff to use subpoenas."
+    },
+    {
+     "id": "H7b",
+     "label": "Refund fines to harmed customers",
+     "instr": "In section 2104, in new section 226(c)(4)(B)(iv) of the Federal Power Act, strike \"A fine, payable to the referring State,\" and insert \"A fine, to be refunded to the wholesale and retail electric customers within the referring State who were harmed,\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "A fine, payable to the referring State,",
+       "w": "A fine, to be refunded to the wholesale and retail electric customers within the referring State who were harmed,"
+      }
+     ],
+     "cost": "Refunds to customers are harder to administer than one payment to a State, and the State loses the revenue."
+    }
+   ]
+  },
+  {
+   "id": "H8",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "evidence",
+   "pat": "Burden placed on the enforcer",
+   "det": "word",
+   "a": {
+    "q": "the costs associated with the use of an advanced transmission technology are just and reasonable",
+    "ctx": "the costs associated with the use of an advanced transmission technology are just and reasonable"
+   },
+   "title": "New FPA section 231(c) makes FERC presume that a utility's spending on any advanced transmission technology is prudent and just and reasonable, shifting the burden to customers and other challengers.",
+   "plain": "When a utility asks customers to pay for a power line, it normally must prove the higher rate is fair. The bill tells the energy commission to presume that spending on \"advanced transmission technology\" is fair. That term covers new wires but also batteries, small power plants and anything the commission adds. Customers who object would have to prove the cost is too high.",
+   "tech": "New FPA section 231(c) requires the Commission, \"in any filing seeking to recover the cost of an advanced transmission technology for a covered project\", to presume that the use is \"a prudent practice\" and that the costs \"are just and reasonable\". Section 205(e), 16 U.S.C. 824d(e), now provides: \"At any hearing involving a rate or charge sought to be increased, the burden of proof to show that the increased rate or charge is just and reasonable shall be upon the public utility\". The term \"advanced transmission technology\" is borrowed from 42 U.S.C. 16422(a), which lists items including \"(11) energy storage devices\", \"(13) distributed generation (including PV, fuel cells, and microturbines)\" and \"any other technologies the Commission considers appropriate\". The presumption is not tied to the benefit-cost test in 231(e)(2)(A), which requires deployment only where \"the applicable benefit-cost ratio is greater than 1\". Section 231(b) separately requires utilities to use these technologies \"when carrying out covered projects\" without that test. Also, 231(e)(2)(F) ties the conductor methodology to \"clauses (i) through (iii) of subparagraph (A)\", which are the cost evaluations, not the conductor criteria in 231(a)(2). How strong the presumption would be against a challenger is an inference.",
+   "use": "A public utility can recover advanced technology costs, including storage or generation it labels as advanced transmission technology, and place the burden on consumer advocates and State commissions to show imprudence.",
+   "s": [
+    {
+     "l": "16 U.S.C. 824d (Federal Power Act section 205, rates and charges)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824d"
+    },
+    {
+     "l": "42 U.S.C. 16422 (Energy Policy Act of 2005 section 1223, advanced transmission technologies)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/16422"
+    }
+   ],
+   "am": [
+    {
+     "id": "H8a",
+     "label": "Tie the presumption to the cost test",
+     "instr": "In section 2109(a), in new section 231(c)(2) of the Federal Power Act, strike \"the costs associated with the use of an advanced transmission technology are just and reasonable\" and insert \"the costs associated with the use of an advanced transmission technology are just and reasonable, if the public utility shows that the applicable benefit-cost ratio under the evaluation required by subsection (e)(2)(A) is greater than 1\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "the costs associated with the use of an advanced transmission technology are just and reasonable",
+       "w": "the costs associated with the use of an advanced transmission technology are just and reasonable, if the public utility shows that the applicable benefit-cost ratio under the evaluation required by subsection (e)(2)(A) is greater than 1"
+      }
+     ],
+     "cost": "Utilities would carry the burden of a benefit-cost showing in each rate case, which adds filing cost and may slow cost recovery for new technology."
+    }
+   ]
+  },
+  {
+   "id": "H9",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Grandfathering and prospective-only rules",
+   "det": "word",
+   "a": {
+    "q": "apply to a covered load that interconnects on or after the date of enactment of this section",
+    "ctx": "apply to a covered load that interconnects on or after the date of enactment of this section"
+   },
+   "title": "New FPA section 228(f) applies data center ratepayer protections only to loads that connect after enactment, leaving later expansions of existing data centers unclear.",
+   "plain": "The bill says data centers must pay the extra costs of serving them, so other customers do not. That rule covers only data centers that \"interconnect\", or connect to the grid, after the law passes. A data center already connected that later adds hundreds of megawatts may argue the rule does not reach it.",
+   "tech": "New FPA section 228(b)(1) bars allocating \"the incremental cost\" of serving a \"covered load\" to other customers, and 228(b)(3) and (b)(4) require exit recovery and financial assurance. Section 228(f)(1) provides that subsections (b) and (c) \"apply to a covered load that interconnects on or after the date of enactment of this section\", and 228(f)(2) keeps in effect any arrangement \"approved by the Commission or by a State before the date of enactment\". A covered load includes facilities \"developed in phases\" that are \"reasonably expected to equal or exceed 20 megawatts at full buildout\" (228(a)(2)(B)). The text does not say whether a load that first interconnected before enactment and adds capacity later \"interconnects\" when it adds that capacity, or whether an approved arrangement continues through renewals or amendments. Those questions decide how much existing and planned data center load the protections reach. The reading of \"interconnects\" is an inference.",
+   "use": "The owner of a data center campus connected before enactment can argue that its later phases fall outside the cost floor, exit charges and financial assurance rules. Other retail customers would then bear any incremental costs a State allocates to them.",
+   "s": [],
+   "am": [
+    {
+     "id": "H9a",
+     "label": "Reach later expansions",
+     "instr": "In section 2107(b), in new section 228(f)(1) of the Federal Power Act, strike \"apply to a covered load that interconnects on or after the date of enactment of this section\" and insert \"apply to a covered load that interconnects on or after the date of enactment of this section, and to any increase of 20 megawatts or more in the load of a covered load that occurs on or after that date\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "apply to a covered load that interconnects on or after the date of enactment of this section",
+       "w": "apply to a covered load that interconnects on or after the date of enactment of this section, and to any increase of 20 megawatts or more in the load of a covered load that occurs on or after that date"
+      }
+     ],
+     "cost": "Data center owners with campuses already under construction would face new cost and security terms for later phases, which may conflict with expectations under existing service agreements."
+    }
+   ]
+  },
+  {
+   "id": "H10",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "delegation",
+   "pat": "Cross-references and incorporation",
+   "det": "word",
+   "a": {
+    "q": "226A",
+    "ctx": "by striking \"and 222\" and inserting \"222, 225, 226, 226A, 227"
+   },
+   "title": "Section 2115's conforming amendments to FPA section 201 list a section 226A of the Federal Power Act that no part of the bill creates.",
+   "plain": "The bill updates a list of power law sections that apply to city-owned and other public utilities. The list names a section \"226A\". The bill never adds a section with that number. The extra entry points to nothing and could confuse readers.",
+   "tech": "Section 2115(a) inserts \"222, 225, 226, 226A, 227, 228, 229, 230, 231, 232, and 233\" into FPA section 201(b)(2) and similar lists into 201(b)(2) and 201(e). Section 201(b)(2), 16 U.S.C. 824(b)(2), provides that, \"Notwithstanding subsection (f), the provisions of sections\" listed \"shall apply to the entities described in such provisions\". The bill adds new sections 224 through 233 and 318, but no section 226A appears anywhere in the bill text. The reference has no operative effect unless a later law adds a section 226A, in which case it would apply that later section to government-owned utilities without separate consideration.",
+   "use": "No party gains a clear advantage. A later law that adds a section 226A would be swept into the list automatically.",
+   "s": [
+    {
+     "l": "16 U.S.C. 824 (Federal Power Act section 201, scope of Commission jurisdiction)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824"
+    }
+   ],
+   "am": [
+    {
+     "id": "H10a",
+     "label": "Strike 226A",
+     "instr": "In section 2115(a), strike \"226A, \" each place it appears.",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "by striking \"and 222\" and inserting \"222, 225, 226, 226A, 227",
+       "w": "by striking \"and 222\" and inserting \"222, 225, 226, 227"
+      },
+      {
+       "t": "replace",
+       "q": "in the second sentence, by striking \"or 222\" and inserting \"222, 225, 226, 226A",
+       "w": "in the second sentence, by striking \"or 222\" and inserting \"222, 225, 226"
+      },
+      {
+       "t": "replace",
+       "q": "(B) by striking \"or 222\" and inserting \"222, 225, 226, 226A",
+       "w": "(B) by striking \"or 222\" and inserting \"222, 225, 226"
+      }
+     ],
+     "cost": "None identified."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "H11",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Preemption of state law",
+   "det": "word",
+   "a": {
+    "q": "shall be in accordance with rule 71.1 of the Federal Rules of Civil Procedure",
+    "ctx": "shall be in accordance with rule 71.1 of the Federal Rules of Civil Procedure"
+   },
+   "title": "Section 2101(d) makes federal court eminent domain cases for backstop power lines follow federal court rules instead of the procedure of the State where the land lies.",
+   "plain": "Developers with a federal power line permit can take private land by eminent domain. Today, those cases in federal court follow the local state's court procedure. The bill switches them to the federal court rule for taking land. Under that rule a judge, a jury or a three-person commission sets the price.",
+   "tech": "Current 16 U.S.C. 824p(e)(3) reads: \"The practice and procedure in any action or proceeding under this subsection in the district court of the United States shall conform as nearly as practicable to the practice and procedure in a similar action or proceeding in the courts of the State in which the property is located.\" Section 2101(d) replaces that with Rule 71.1. Rule 71.1(h)(1) provides that \"the court tries all issues, including compensation, except when compensation must be determined\" by a federal tribunal or \"by a jury when a party demands one ... unless the court appoints a commission\". Section 824p(e)(1), unchanged, still allows the action \"in the district court of the United States ... or in the appropriate court of the State\", and Rule 71.1(k) says State law on jury trial governs in actions \"under state law\". Which State protections, such as notice or appraisal steps, would no longer apply in federal court depends on each State's law and is not assessed here.",
+   "use": "A permit holder can file in federal court under one national procedure. A landowner loses any State procedural protection that is not in Rule 71.1.",
+   "s": [
+    {
+     "l": "16 U.S.C. 824p (Federal Power Act section 216, siting of interstate electric transmission facilities)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824p"
+    },
+    {
+     "l": "Federal Rule of Civil Procedure 71.1 (condemning real or personal property)",
+     "u": "https://www.law.cornell.edu/rules/frcp/rule_71.1"
+    }
+   ],
+   "am": []
+  }
+ ],
+ "notes": [
+  {
+   "with": "Federal Power Act section 201(b)(1), 16 U.S.C. 824(b)(1), limits on Commission jurisdiction over local distribution",
+   "effect": "conflicts",
+   "note": "Section 201(b)(1) says the Commission \"shall not have jurisdiction, except as specifically provided in this subchapter and subchapter III of this chapter, ... over facilities used in local distribution\". New section 230 gives the Commission \"authority to enforce\" interconnection and non-interference duties on distribution utilities. Section 2115(b) then says nothing in the title \"grants authority to the Federal Energy Regulatory Commission ... over sales of electric energy at retail or the local distribution of electricity\". A distribution utility facing a section 230 complaint can argue that section 2115(b) withdraws the enforcement power that section 230(e) grants.",
+   "s": [
+    {
+     "l": "16 U.S.C. 824 (Federal Power Act section 201, scope of Commission jurisdiction)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824"
+    }
+   ]
+  },
+  {
+   "with": "State retail rate jurisdiction and new FPA section 228 (data center ratepayer protection floor)",
+   "effect": "depends_on",
+   "note": "New section 228(b)(1) says no part of a data center's incremental cost may be recovered from other customers, and the incremental cost includes generation and distribution costs set in State retail rates. Section 228(e)(1) says the section neither expands nor diminishes Commission or State jurisdiction, and section 2115(b) withholds Commission authority over retail sales. The section names no agency to enforce the floor and no complaint procedure. Its effect therefore depends on State commissions and on courts reading the floor as binding on retail rates. The incremental cost is also \"estimated by the electric utility at or around the time that the covered load becomes operational\", so later cost increases may fall outside it.",
+   "s": []
+  },
+  {
+   "with": "Inflation Reduction Act section 50151, EPAct 2005 section 1222 and IIJA section 40106 (transmission financing programs)",
+   "effect": "depends_on",
+   "note": "Section 2101(j) re-keys these three programs from national interest corridors to \"a geographic area identified under section 224\". New section 224(b)(3) says the Secretary \"may identify\" such areas, as current section 216(a)(2) says the Secretary \"may designate\" corridors. Eligibility for those programs therefore continues to depend on a discretionary Energy Department report. If the Secretary identifies no areas, the programs have no eligible locations under these provisions.",
+   "s": [
+    {
+     "l": "16 U.S.C. 824p (Federal Power Act section 216, siting of interstate electric transmission facilities)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824p"
+    }
+   ]
+  },
+  {
+   "with": "Federal pay and retirement laws in title 5 and new FPA section 233 (power marketing administration pay)",
+   "effect": "overlaps",
+   "note": "New section 233(a)(1) lets each power marketing administrator fix \"salary or any other pay, bonuses, benefits\" notwithstanding any pay law \"other than chapter 83 of title 5\". Chapter 83 is the older Civil Service Retirement System. Chapter 84, the Federal Employees Retirement System that covers most current employees, is not named in the exception. Whether a compensation plan could change retirement benefits under chapter 84 depends on whether that chapter is a law \"relating to the payment of Federal employees\", which the text does not settle.",
+   "s": [
+    {
+     "l": "5 U.S.C. chapter 83 (Retirement)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/part-III/subpart-G/chapter-83"
+    },
+    {
+     "l": "5 U.S.C. chapter 84 (Federal Employees Retirement System)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/part-III/subpart-G/chapter-84"
+    }
+   ]
+  },
+  {
+   "with": "Commission Order No. 1000 and later orders on rights of first refusal; State right of first refusal laws",
+   "effect": "leaves_untouched",
+   "note": "New section 227 prohibits \"a Federal right of first refusal\" for facilities selected in a regional or interregional plan for cost allocation. The bill does not define the term and does not mention State laws that give incumbent utilities the first right to build. Those State laws are left in place by the text.",
+   "s": []
+  }
+ ],
+ "summary": "Unit H is Division B, Title I, which rewrites federal transmission law. It removes the Energy Department corridor limit on FERC backstop siting and makes permits mandatory once findings are met, lets regional plan selection stand in for most of those findings, adds statutory NEPA and historic review exemptions for grid work and gas pipeline expansions in existing rights-of-way, and moves review of state permits for power lines to federal appeals courts. It also mandates regional and interregional planning with no consequence for nonfiling named in the section beyond an extension, creates state-referred FERC investigations of local transmission planning, sets data center cost protections that apply prospectively, opens wholesale markets to behind-the-meter aggregations, presumes advanced transmission technology costs prudent, and gives power marketing administrations pay flexibility. Not examined as findings: the BTM DES complaint burden in new section 229(f)(4)(B), the grid data duties in section 232, and the EIA Form 861 deadline in section 2114, which falls before enactment if the law is enacted between about January 1 and April 1."
+}

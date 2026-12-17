@@ -1,0 +1,31 @@
+A BILL To protect consumers from the use of facial recognition technology in retail establishments without their consent, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Retail Facial Recognition Consent Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to ensure that no retail establishment uses facial recognition technology to identify, track, or profile a customer unless the customer has first given affirmative, informed consent.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Commission.--The term "Commission" means the Federal Trade Commission.
+(2) Covered entity.--The term "covered entity" means any person that operates a retail establishment in or affecting interstate commerce, and any person acting on behalf of such a person.
+(3) Customer.--The term "customer" means an individual who enters a retail establishment.
+(4) Customer-activated device.--The term "customer-activated device" means a device located in a retail establishment that begins operation only when a customer inserts currency, a coin, or a token, or presents a payment card or mobile payment credential.
+(5) Facial recognition technology.--The term "facial recognition technology" means any system that analyzes an image of an individual's face to create a facial template or to identify, verify, or categorize the individual.
+(6) Facial template.--The term "facial template" means a mathematical representation of an individual's facial features derived from an image of the individual.
+(7) Retail establishment.--The term "retail establishment" means a physical location at which goods or services are offered for sale to the public.
+SEC. 4. CONSENT REQUIRED.
+(a) In General.--A covered entity may not use facial recognition technology on a customer unless the covered entity first obtains the customer's affirmative written consent, provided separately from any other terms or conditions.
+(b) No Penalty for Refusal.--A covered entity may not deny goods or services to, or charge a different price to, a customer who declines to give consent under subsection (a).
+(c) Customer-Activated Devices.--Subsection (a) does not apply to facial recognition technology operating within a customer-activated device.
+SEC. 5. RETENTION AND SECURITY.
+(a) Deletion.--A covered entity that obtains a facial template of a customer shall permanently delete the facial template not later than 30 days after the date on which it was created.
+(b) Security.--A covered entity shall maintain reasonable safeguards to protect any facial template in its possession from unauthorized access.
+SEC. 6. NOTICE.
+A covered entity that uses facial recognition technology shall post a clear and conspicuous sign at each public entrance of the retail establishment stating that facial recognition technology is in use.
+SEC. 7. ENFORCEMENT.
+(a) Federal Trade Commission.--A violation of this Act shall be treated as a violation of a rule defining an unfair or deceptive act or practice prescribed under section 18(a)(1)(B) of the Federal Trade Commission Act (15 U.S.C. 57a(a)(1)(B)). The Commission shall enforce this Act with the same powers and jurisdiction it has under the Federal Trade Commission Act (15 U.S.C. 41 et seq.).
+(b) State Attorneys General.--The attorney general of a State may bring a civil action in an appropriate district court of the United States on behalf of the residents of the State to enjoin a violation of this Act or to obtain civil penalties.
+SEC. 8. REGULATIONS.
+Not later than 1 year after the date of enactment of this Act, the Commission shall promulgate regulations under section 553 of title 5, United States Code, to carry out this Act.
+SEC. 9. EFFECTIVE DATE.
+This Act shall take effect 180 days after the date of enactment of this Act.

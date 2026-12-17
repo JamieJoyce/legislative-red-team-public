@@ -1,0 +1,76 @@
+H.R. 10174 is the GRANITE Act (Guaranteeing Rights Against Novel International Tyranny and Extortion). It was introduced on August 27, 2026, with a Senate companion, S. 5478, following on September 23; Rep. Thomas Massie is its only cosponsor, and it sits in the Judiciary Committees of both chambers. Congress.gov blocks automated access, so I worked from a copy of the introduced text that Reclaim The Net posted. The bill is very short, and most of its weak points come from what it leaves out. 
+reclaimthenet
+
+What it does
+
+The bill adds a new 28 U.S.C. § 4106 with three parts: 
+reclaimthenet
+
+Shield: No federal or state court may recognize or enforce a foreign judgment, or a “fine, order, or demand” from a foreign court or foreign state, that enforces a “foreign censorship law.”
+Sword: A U.S. person served with such a measure can sue in federal court for a declaration that it is unenforceable.
+Immunity fix: It adds a new Foreign Sovereign Immunities Act (FSIA) exception for suits under § 4106.
+Definition: A foreign censorship law is one that (A) restricts expression, targets it by content, viewpoint or speaker, or compels chilling disclosure, and (B) “would conflict with the protections of the First Amendment… if recognized in the United States.”
+1. The definition does all the work, and it’s ambiguous
+It doesn’t say whether courts judge the whole law or the specific order. Prong (B) asks whether the law conflicts with the First Amendment. Laws like the UK Online Safety Act mix unprotected categories (child sexual abuse material, fraud, true threats) with protected speech.
+If courts judge the whole statute, even a CSAM takedown order could be unenforceable because the law as a whole fails.
+If courts judge order by order, the “categorical” certainty supporters want disappears.
+It may override a safety valve in the SPEECH Act. The SPEECH Act, in the same chapter, lets a foreign defamation judgment be enforced if the defendant would have lost under U.S. law anyway, for example for knowing falsehoods. Defamation law fits GRANITE’s prong (A), and § 4106 applies “notwithstanding any other provision of Federal or State law.” So it arguably blocks judgments that the SPEECH Act would allow.
+There are no carve-outs. Prong (A) reaches privacy and data-protection orders, harassment orders, laws on nonconsensual intimate images, and IP law. Whether any of those are shielded depends on a court’s abstract First Amendment analysis of a foreign law.
+Age verification is left open. The bill neither includes nor excludes age-verification laws. The Supreme Court upheld Texas’s age-verification law in Free Speech Coalition v. Paxton (2025). That means parts of the UK law’s age-assurance rules may fall outside the shield, even though that law is what inspired the bill. 
+xbiz
+“Demand” is undefined. It’s unclear whether an emailed “request,” a voluntary code, or a notice from a government-recognized NGO “trusted flagger” counts.
+Procedural fines may not fit. The 4chan dispute was about Section 100 information demands to produce a risk-assessment report, and the fine for refusing. Prong (A)(iii), on compelled disclosure, may cover this. A regulator will still argue that a penalty for ignoring an information request doesn’t restrict expression at all. 
+prestonbyrne
+2. The EU gap
+
+The bill relies on the FSIA’s definition of “foreign state,” which covers national governments and their agencies. ITIF notes that a separate law, the International Organizations Immunities Act, protects bodies like the European Commission, and argues that reforming it will have to follow the FSIA change. This matters because the Commission’s €120 million fine against X in December 2025 was the first penalty under the Digital Services Act. 
+itif
+rstreet
+
+So the biggest enforcer of EU online rules may be outside both the definition (“law of a foreign state”) and the immunity fix. Wyoming’s version expressly covered international organizations. There’s an argument under Jam v. IFC (2019) that the international-organizations immunity tracks the FSIA, but someone would have to win that fight in court first. 
+yahoo
+
+3. The “sword” is thin
+No money, no fees. The only remedy is a declaration; there are no damages and no seizure of foreign assets. The SPEECH Act’s fee-shifting and removal provisions are written for defamation cases and don’t carry over. A small speaker would pay out of pocket to sue a foreign government. The rival HOMEFRONT Act, by contrast, includes injunctions, attorney’s fees and statutory damages. 
+reclaimthenet
+prestonbyrne
+Standing risk. Congress can create a cause of action but can’t create Article III standing. A regulator that never tries to collect in the U.S. will argue there’s no live dispute. It will also argue that declaring an order unenforceable here doesn’t remedy anything, since it enforces at home.
+The immunity fix is three words. The new FSIA exception literally reads “under section 4106.” It doesn’t address: 
+reclaimthenet
+slow formal service on foreign states, which must go through treaty or diplomatic channels;
+the act-of-state doctrine and comity-based reasons courts give for declining a case;
+immunity of individual foreign officials.
+Courts may read it narrowly. When the D.D.C. dismissed 4chan’s suit against Ofcom, it pointed to reciprocity as Congress’s reason for shielding foreign states. Defendants will use that to argue the exception should be read narrowly. 
+prestonbyrne
+4. What it doesn’t touch
+It only binds courts. It doesn’t stop U.S. platforms from complying voluntarily. It doesn’t restrict executive-branch cooperation such as legal-assistance treaty requests or extradition. It may not reach U.S. court orders helping foreign tribunals gather evidence (28 U.S.C. § 1782), since that isn’t “recognizing or enforcing” anything. Wyoming’s version blocked cooperation with investigations, extradition requests and data demands. 
+reclaimthenet
+It does nothing about pressure applied abroad. Large platforms with staff or assets overseas can still face enforcement there. Orders served on a foreign internet provider, app store, or a U.S. company’s foreign subsidiary aren’t served on the U.S. person, so that person has no right to sue. 
+reclaimthenet
+Much of the shield is already the law. The 4chan court noted that U.S. courts generally refuse to enforce foreign judgments that violate the Constitution and needn’t enforce foreign penal judgments. Ofcom’s chief admitted only two of eleven fines had been paid, and four sites had simply blocked UK users. Regulators’ real leverage is at home, so the shield mostly codifies a defense that U.S.-only targets largely already have. 
+prestonbyrne
+mjtsai
+5. Drafting loose ends
+“United States person” fits awkwardly. The term is borrowed from the SPEECH Act. Its clause covering non-permanent-resident immigrants is tied to “the foreign defamation action,” so it’s unclear whether visa holders are covered.
+“Recognize” cuts both ways. Suppose a U.S. user sues a U.S. platform for removing content, and the platform says a foreign order forced the removal. The court arguably couldn’t recognize that order even as a defense.
+Basic terms are missing. There’s no burden-of-proof rule (the SPEECH Act puts it on the party seeking enforcement), no effective date, and nothing on whether it applies to orders already pending.
+The other side
+
+Supporters argue the minimalism is deliberate. R Street praised the bill’s enforcement design for its restraint. Declaratory-only relief and a narrow immunity exception limit diplomatic blowback, and the drafter has urged Congress to move the shield and the sword as two separate bills. Critics of the broader concept argue that a shield this wide could make the U.S. a haven for content other democracies legitimately restrict, such as privacy violations and harassment. They also warn it invites retaliation in kind against U.S. agencies abroad. 
+rstreet
+prestonbyrne
+
+This is policy analysis, not legal advice. If it’s useful, I can compare this bill side by side with the HOMEFRONT Act (H.R. 10309), which takes the broader approach.
+
+Sources:
+
+H.R. 10174 introduced text (Reclaim The Net copy)
+Federal GRANITE Act Targets Foreign Censorship Orders in US – Reclaim The Net
+GRANITE Act bill tracker – Reclaim The Net
+The Lesson of 4chan v. Ofcom – Preston Byrne
+The Diet GRANITE Act – Preston Byrne
+The GRANITE Act Can Reshape the Fight Against Foreign Censorship – ITIF
+How the GRANITE Act Fights Foreign Censorship – R Street
+Second Bill Proposed to Shield US Sites – XBIZ
+Wyoming bill seeks to stop foreign censorship – Yahoo News
+Ofcom Concedes Defeat in 4chan Case – Michael Tsai

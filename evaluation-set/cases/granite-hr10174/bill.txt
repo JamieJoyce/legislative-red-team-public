@@ -1,0 +1,23 @@
+0|t|A BILL To amend title 28, United States Code, to limit the enforcement of foreign censorship judgments, and for other purposes.
+0|t|Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+0|h|SECTION 1. SHORT TITLE.
+1|t|This Act may be cited as the "Guaranteeing Rights Against Novel International Tyranny and Extortion Act" or the "GRANITE Act".
+0|h|SEC. 2. LIMITATION ON ENFORCEMENT OF FOREIGN CENSORSHIP JUDGMENTS.
+1|t|(a) In General.--Chapter 181 of title 28, United States Code, is amended by adding at the end the following:
+1|h|"Sec. 4106. Limitation on enforcement of foreign censorship judgments
+2|t|"(a) Limitation On Enforcement.--Notwithstanding any other provision of Federal or State law, a domestic court shall not recognize or enforce a foreign judgment, or a fine, order, or demand issued by a foreign court or a foreign state, enforcing a foreign censorship law.
+2|t|"(b) Right Of Action.--A United States person against whom a foreign judgment described in subsection (a) is entered, or upon whom a judgment, fine, order, or demand described in subsection (a) is served or purportedly served, may bring an action in an appropriate district court of the United States seeking declaratory relief that such judgment, fine, order, or demand is unenforceable under subsection (a).
+2|t|"(c) Definition.--In this section:
+3|t|"(1) The term 'foreign censorship law' means any law of a foreign state that--
+4|t|"(A) (i) has the primary purpose or substantial effect of restricting or penalizing expression, expressive conduct, or expressive association;
+5|t|"(ii) targets expression, expressive conduct, or expressive association based on its content, viewpoint, or speaker identity; or
+5|t|"(iii) compels disclosure that would reasonably chill that expression, expressive conduct, or expressive association; and
+4|t|"(B) would conflict with the protections of the First Amendment of the United States Constitution if recognized in the United States.
+3|t|"(2) The term 'foreign state' has the meaning given such term in section 1603.".
+1|t|(b) No Sovereign Immunity.--Section 1605(a) of title 28, United States Code, is amended--
+2|t|(1) in paragraph (5), by striking "or" at the end;
+2|t|(2) in paragraph (6), by striking the period at the end and inserting "; or"; and
+2|t|(3) by adding at the end the following:
+3|t|"(7) under section 4106.".
+1|t|(c) Clerical Amendment.--Chapter 181 of title 28, United States Code, is amended by inserting after the item relating to section 4105 the following:
+2|t|"4106. Limitation on enforcement of foreign censorship judgments.".

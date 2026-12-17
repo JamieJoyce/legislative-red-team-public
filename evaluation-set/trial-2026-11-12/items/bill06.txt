@@ -1,0 +1,25 @@
+A BILL To protect delivery workers from extreme heat, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Delivery Worker Heat Protection Act".
+SEC. 2. FINDINGS AND PURPOSE.
+(a) Findings.--Congress finds the following:
+(1) Workers who deliver groceries, meals, and packages to homes, including workers who obtain delivery jobs through smartphone applications, spend long periods outdoors and in vehicles without air conditioning.
+(2) Heat-related illness among delivery workers has increased as summer temperatures have risen.
+(b) Purpose.--The purpose of this Act is to protect every worker who delivers goods to consumers from heat-related illness and death.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Covered employer.--The term "covered employer" means any employer that engages employees to deliver goods to consumers by motor vehicle, bicycle, or on foot.
+(2) Heat event.--The term "heat event" means any period during which the heat index at the location of the delivery work is 90 degrees Fahrenheit or higher, as reported by the National Weather Service.
+(3) Secretary.--The term "Secretary" means the Secretary of Labor.
+SEC. 4. HEAT PROTECTIONS.
+During a heat event, each covered employer shall provide each employee engaged in delivery work with--
+(1) access to not less than 1 quart of cool drinking water per hour, at no cost to the employee;
+(2) a paid rest break of not less than 10 minutes in a shaded or air-conditioned area for every 2 hours of work; and
+(3) training, in a language the employee understands, on the signs of heat-related illness and how to seek emergency care.
+SEC. 5. RETALIATION PROHIBITED.
+No covered employer shall discharge or in any manner discriminate against an employee because the employee has taken a rest break under section 4 or has reported a violation of this Act.
+SEC. 6. ENFORCEMENT.
+A violation of section 4 or 5 shall be deemed a violation of section 5(a)(1) of the Occupational Safety and Health Act of 1970 (29 U.S.C. 654(a)(1)), and the Secretary shall enforce this Act using the authorities provided in that Act.
+SEC. 7. EFFECTIVE DATE.
+This Act shall take effect 90 days after the date of enactment of this Act.

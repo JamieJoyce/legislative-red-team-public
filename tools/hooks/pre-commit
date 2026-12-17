@@ -1,0 +1,33 @@
+#!/bin/bash
+# Refuses a commit that does not pass the checks, as the working tree stands right now.
+#
+# Why this exists. CLAUDE.md says to run tools/check.py before every commit, and on
+# November 14, 2026 that was done twice and then a document was edited before the commit, so
+# continuous integration failed twice on checks that had passed locally minutes earlier. A
+# promise to re-run it is worth less than a hook that re-runs it.
+#
+# It runs the fast check, which is every test, the dash lint, the design tokens and the demo
+# site. The two slow index checks are left to tools/check.py and to continuous integration, so
+# that this stays quick enough not to be worked around.
+#
+# Install it with: bash tools/install-hooks.sh
+# Skip it once, deliberately: git commit --no-verify
+set -u
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT" || exit 1
+printf 'pre-commit: running tools/check.py --fast\n'
+if python3 tools/check.py --fast; then
+  exit 0
+fi
+cat <<'MESSAGE'
+
+pre-commit: the checks did not pass, so nothing was committed.
+
+Fix the failure and commit again. Run the full check, which adds the two index
+checks, with:
+
+  python3 tools/check.py
+
+If you mean to commit anyway, and you know why, use: git commit --no-verify
+MESSAGE
+exit 1

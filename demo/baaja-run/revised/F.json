@@ -1,0 +1,509 @@
+{
+ "unit": "F",
+ "findings": [
+  {
+   "id": "F1",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "exceptions",
+   "pat": "Broad safe harbors",
+   "det": "word",
+   "a": {
+    "q": "shall be exempt from paragraphs (2), (3), and (4) of subsection (a)",
+    "ctx": "pursuant to section 1316 of the Moving Ahead for Progress in the 21st Century Act (23 U.S.C. 109 note; Public Law 112-141) shall be exempt from paragraphs (2), (3), and (4) of subsection (a)"
+   },
+   "title": "Section 1303 exempts every project categorically excluded under MAP-21 section 1316 for work inside an existing operational right-of-way from the Endangered Species Act jeopardy duty, not only consultation.",
+   "plain": "Many road and transit projects are built inside land the road already owns. The bill frees every such project that receives that kind of exclusion from environmental review from the endangered species rule that federal agencies must not push a species toward extinction. It does this even where a listed species lives on that land. It also removes the paperwork that normally protects builders from being sued for harming those animals.",
+   "tech": "Section 1303 adds 16 U.S.C. 1536(q), exempting any project categorically excluded under section 1316 of MAP-21 from section 7(a)(2), (3) and (4). Section 7(a)(2) is both a procedural and a substantive duty: each agency \"shall, in consultation with and with the assistance of the Secretary, insure that any action authorized, funded, or carried out by such agency ... is not likely to jeopardize the continued existence of any endangered species or threatened species or result in the destruction or adverse modification of habitat of such species which is determined by the Secretary ... to be critical\". The exemption removes the substantive duty as well as consultation. The category is broad. Section 1316(b) of MAP-21 defines the operational right-of-way as \"all real property interests acquired for the construction, operation, or mitigation of a project\", and FHWA's rule at 23 CFR 771.117(c)(22) adds \"fixed guideways, mitigation areas\" and \"transportation maintenance facilities\". The FHWA rule screens out projects with a \"may affect, likely to adversely affect\" finding for listed species only for categories (c)(26) to (c)(28), under 771.117(e), not for (c)(22). The general \"unusual circumstances\" review in 771.117(b) remains, and whether it would catch effects on listed species is an inference. The exemption cuts against project sponsors too. Section 9 take is not amended, and section 7(o)(2) shields only \"any taking that is in compliance with the terms and conditions specified in a written statement provided under subsection (b)(4)(iv)\", which issues only after consultation. An exempt project therefore has no incidental take statement to rely on (inference). The opening words \"Notwithstanding subsections (g) and (h)\" refer to the Endangered Species Committee exemption process, which the new subsection does not otherwise use.",
+   "use": "State transportation departments and federal highway and transit agencies can build inside existing rights-of-way without asking the Fish and Wildlife Service whether listed species are harmed. Citizen-suit plaintiffs can then sue those builders for taking listed animals, because no consultation means no incidental take statement to shield them.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1536 (Endangered Species Act section 7), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1536"
+    },
+    {
+     "l": "23 U.S.C. 109 and notes, including MAP-21 section 1316, Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/23/109"
+    },
+    {
+     "l": "23 CFR 771.117 (FHWA categorical exclusions), eCFR",
+     "u": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-23?part=771&section=771.117"
+    }
+   ],
+   "am": [
+    {
+     "id": "F1a",
+     "label": "Keep consultation where species may be affected",
+     "instr": "In section 1303, in new subsection (q) of section 7 of the Endangered Species Act of 1973, strike \"shall be exempt from paragraphs (2), (3), and (4) of subsection (a)\" and insert \"shall be exempt from paragraphs (3) and (4) of subsection (a), and from paragraph (2) of that subsection unless the Federal agency determines that the project may affect an endangered species or a threatened species or critical habitat\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "shall be exempt from paragraphs (2), (3), and (4) of subsection (a)",
+       "w": "shall be exempt from paragraphs (3) and (4) of subsection (a), and from paragraph (2) of that subsection unless the Federal agency determines that the project may affect an endangered species or a threatened species or critical habitat"
+      }
+     ],
+     "cost": "Highway and transit agencies would have to screen each right-of-way project for listed species, and some projects would go back into consultation with the Fish and Wildlife Service or the National Marine Fisheries Service. Those projects would regain an incidental take statement."
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "timing",
+   "pat": "Deadlines without consequences",
+   "det": "word",
+   "a": {
+    "q": "extends beyond 145 days",
+    "ctx": "under subparagraph (B) extends beyond 145 days and the Secretary and the Federal agency have not provided a written statement"
+   },
+   "title": "Section 1302 gives permit applicants relief only when an endangered species consultation passes 145 days, although the shortened limits now end at 60 and 100 days.",
+   "plain": "Federal agencies must ask wildlife experts whether a project harms endangered species. The bill cuts the time for this from 90 days to 60, and needs the builder's consent past 100 days. But the builder can only go to court under the new rule after 145 days. A wildlife agency can run 45 days past the consent limit with no new remedy. The bill does not take away the ordinary court review that may already be available.",
+   "tech": "Under current 16 U.S.C. 1536(b)(1)(B), the Secretary and the action agency may not agree to a period over 90 days \"unless the Secretary, before the close of the 90th day\" gives the applicant a written statement (if the period \"will end before the 150th day\") or, \"if the consultation period proposed to be agreed to will end 150 or more days after the date on which consultation was initiated, obtains the consent of the applicant\". Section 1302 replaces 90 with 60, 150th with 100th, and \"150 or more\" with \"100 or more\". New subparagraph (D) then gives relief only if the agreed period \"extends beyond 145 days\" without a written statement or consent. The figure 145 matches no limit in the amended paragraph. A period of 61 to 145 days set without the required statement or consent violates subparagraph (B) but triggers nothing under (D). Section 706(1) of title 5 is a power of the reviewing court to \"compel agency action unlawfully withheld or unreasonably delayed\", and (D) does not say which court hears the claim, whether the defendant is the Secretary or the action agency, or what relief is to be compelled. Whether an applicant could already seek the same relief under the Administrative Procedure Act without (D) is an inference the text does not settle.",
+   "use": "The Fish and Wildlife Service, the National Marine Fisheries Service and action agencies can extend consultations up to 145 days without the written statement or applicant consent and face no claim under the new relief clause, though ordinary review under the Administrative Procedure Act is not removed.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1536 (Endangered Species Act section 7), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1536"
+    },
+    {
+     "l": "5 U.S.C. 706 (scope of judicial review), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/5/706"
+    }
+   ],
+   "am": [
+    {
+     "id": "F2a",
+     "label": "Match the trigger to the 60-day limit",
+     "instr": "In section 1302(3), in new subparagraph (D) of section 7(b)(1) of the Endangered Species Act of 1973, strike \"extends beyond 145 days\" and insert \"extends beyond 60 days\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "extends beyond 145 days",
+       "w": "extends beyond 60 days"
+      }
+     ],
+     "cost": "Applicants could seek court orders against the Services for any extension made without the required statement or consent, which raises the Services' exposure to suits during a shortened review period."
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Deadlines without consequences",
+   "det": "word",
+   "a": {
+    "q": "unless the Secretary approves an extension of the deadline due to extraordinary circumstances beyond the control, and not due to any action, of the consulting parties",
+    "ctx": "unless the Secretary approves an extension of the deadline due to extraordinary circumstances beyond the control, and not due to any action, of the consulting parties."
+   },
+   "title": "Section 1302 ties endangered species consultation to the NEPA document deadline but lets the consulting Secretary extend it and sets no consequence for missing it.",
+   "plain": "The bill says the endangered species review must end when the main environmental report is done. The wildlife agency doing the review can grant itself more time for \"extraordinary circumstances\", a phrase the bill does not define. This part of the bill sets no consequence if the review runs late. A neighboring part of the bill sets penalties and a right to sue for late historic site reviews, but not for wildlife reviews.",
+   "tech": "New section 7(b)(1)(E)(i) of the ESA requires the consultation to be completed by the date the environmental document is completed under NEPA section 107(g) (42 U.S.C. 4336a(g)), unless \"the Secretary\" approves an extension. Under 16 U.S.C. 1532(15), \"Secretary\" means \"the Secretary of the Interior or the Secretary of Commerce as program responsibilities are vested\", so the official who extends the deadline heads the agency conducting the consultation. \"Extraordinary circumstances\" is undefined. Subparagraph (E) states no consequence and no right to petition. By contrast, section 2301 of the bill, for National Historic Preservation Act consultations, uses the same completion rule and adds a failure clause and a cause of action under which \"A project, activity, or program applicant may obtain judicial review\". The NEPA petition right in amended section 107(g)(4)(B) reaches only a deadline \"established under paragraph (1) or (2)\" of NEPA section 107(g), not this ESA deadline directly. Amended paragraph (1) does require agencies to decide \"all outstanding authorizations for the proposed agency action\" within set periods after the environmental document; whether a biological opinion counts as such an authorization, so that the petition right reaches it indirectly, is an unresolved inference. The deadline also cuts the other way: when a NEPA document is finished early, the consultation must finish by then, and clause (ii) states that it does not extend the 60-day and 100-day limits.",
+   "use": "The Fish and Wildlife Service and the National Marine Fisheries Service can extend their own consultation deadline by citing extraordinary circumstances, and an applicant has no specific remedy. A lead agency that finishes a NEPA document quickly can shorten the time the Services have for the biological opinion.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1536 (Endangered Species Act section 7), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1536"
+    },
+    {
+     "l": "16 U.S.C. 1532 (Endangered Species Act section 3, definitions), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1532"
+    },
+    {
+     "l": "42 U.S.C. 4336a (NEPA section 107, current text), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336a"
+    }
+   ],
+   "am": [
+    {
+     "id": "F3a",
+     "label": "Add a petition right and a written extension",
+     "instr": "In section 1302(3), in new subparagraph (E)(i) of section 7(b)(1) of the Endangered Species Act of 1973, insert after \"of the consulting parties.\" the following: \" Any extension under this clause shall be in writing, shall be made public, and shall state the extraordinary circumstances relied on. A permit or license applicant may obtain judicial review of compliance with the deadline under this clause in the manner provided in section 107(g)(4) of the National Environmental Policy Act of 1969.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "and not due to any action, of the consulting parties.",
+       "w": " Any extension under this clause shall be in writing, shall be made public, and shall state the extraordinary circumstances relied on. A permit or license applicant may obtain judicial review of compliance with the deadline under this clause in the manner provided in section 107(g)(4) of the National Environmental Policy Act of 1969."
+      }
+     ],
+     "cost": "This adds suits against the Services over consultation timing and may push them to finish biological opinions faster, with less time for analysis."
+    }
+   ]
+  },
+  {
+   "id": "F4",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "delegation",
+   "pat": "Cross-references and incorporation",
+   "det": "word",
+   "a": {
+    "q": "the inaction shall be considered a failure to act under section 107(g)(3) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)(3))",
+    "ctx": "within 180 days after the date on which the Secretary receives that application, the inaction shall be considered a failure to act under section 107(g)(3) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)(3))"
+   },
+   "title": "Section 1304 treats the Interior Secretary's silence on a State's endangered species application as a NEPA failure under a paragraph the bill itself rewrites.",
+   "plain": "States can apply to take over endangered species reviews from the Interior Department. If the Department does not decide within 180 days, the bill points to a rule in the main environmental review law. But the bill also rewrites that rule into staff penalties for late federal reports. So it is unclear what a State can actually do when its application sits.",
+   "tech": "New ESA section 7A(c)(5) deems the Secretary's failure to decide within 180 days \"a failure to act under section 107(g)(3)\" of NEPA. Current 42 U.S.C. 4336a(g)(3) is a petition right: \"A project sponsor may obtain a review of an alleged failure by an agency to act in accordance with an applicable deadline\". Section 1106 of the bill strikes that paragraph and inserts a new paragraph (3), \"Failure to act\", which applies when \"the Chairman determines that a key permitting agency has not acted in accordance with a determination\" and then requires senior career staff to spend \"not less than 50 percent of the workweek\" on the failure and limits the agency head's official travel. The petition right moves to new paragraph (4)(B), which still runs only to \"A project sponsor\" and only for deadlines \"established under paragraph (1) or (2)\". A State applying to assume consultation is not a project sponsor seeking an environmental document, and no Chairman determination exists for a 7A application, so the deemed failure fits neither the current nor the amended paragraph. Whether a court would read the reference as a general authority to sue is an inference.",
+   "use": "The Interior Department can leave a State's application undecided past 180 days, and the State has no clear statutory route to force a decision beyond an ordinary Administrative Procedure Act claim.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336a (NEPA section 107, current text), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336a"
+    }
+   ],
+   "am": [
+    {
+     "id": "F4a",
+     "label": "Give the State a direct remedy",
+     "instr": "In section 1304, in new section 7A(c)(5) of the Endangered Species Act of 1973, strike \"the inaction shall be considered a failure to act under section 107(g)(3) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)(3))\" and insert \"the State may obtain judicial review of the failure under section 706(1) of title 5, United States Code, and the reviewing court shall order the Secretary to approve or deny the application not later than 90 days after the date of the order\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "the inaction shall be considered a failure to act under section 107(g)(3) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)(3))",
+       "w": "the State may obtain judicial review of the failure under section 706(1) of title 5, United States Code, and the reviewing court shall order the Secretary to approve or deny the application not later than 90 days after the date of the order"
+      }
+     ],
+     "cost": "This exposes the Interior Department to suits by States and could push quick denials as well as quick approvals."
+    }
+   ]
+  },
+  {
+   "id": "F5",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "delegation",
+   "pat": "Certification gatekeepers",
+   "det": "word",
+   "a": {
+    "q": "such reasons shall only include a determination by the Secretary that the State did not demonstrate the legal, financial, or personnel capability to assume responsibility under the program",
+    "ctx": "identifying the reasons for the denial, subject to the condition that such reasons shall only include a determination by the Secretary that the State did not demonstrate the legal, financial, or personnel capability to assume responsibility under the program"
+   },
+   "title": "Section 1304 lets the Interior Secretary deny a State's endangered species takeover only for lack of capability, though approval also requires other conditions.",
+   "plain": "To take over endangered species reviews, a State must meet several conditions, such as open records laws and public comment. The Interior Department must approve a State that meets them. But when it says no, it may only give one kind of reason: that the State lacks money, staff or legal power. The bill says its written reasons may only be about money, staff or legal power.",
+   "tech": "New section 7A(c)(4) provides that the Secretary \"shall approve\" an application if the State has the capability, the Secretary has made \"an affirmative determination that the State has met the requirements to implement the program, as described in this section and the implementing regulation\", and a written agreement is signed. Those requirements include the public notice and comment of (c)(3) and the certification in (d)(1)(C)(iii) that State law is \"comparable to section 552 of title 5\". Section 7A(c)(2)(C)(i)(I) limits the written reasons for denial to capability. The two provisions conflict where a State has capability but fails another requirement. The model statute, 23 U.S.C. 327(b)(4), reads \"The Secretary may approve the application of a State under this section only if\" the requirements are met, and has no limit on reasons for denial. Whether a court would read the limit on reasons as barring a denial for other grounds, or only as limiting what the written response must say, is an inference.",
+   "use": "A State that has staff and money but lacks an open records law comparable to the federal Freedom of Information Act can argue that the Interior Department may not deny it for that reason. The Interior Department can withhold the affirmative determination and leave the application undecided, which a State would then have to challenge.",
+   "s": [
+    {
+     "l": "23 U.S.C. 327 (surface transportation project delivery program), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/23/327"
+    }
+   ],
+   "am": [
+    {
+     "id": "F5a",
+     "label": "Allow denial for any unmet requirement",
+     "instr": "In section 1304, in new section 7A(c)(2)(C)(i)(I) of the Endangered Species Act of 1973, strike \"such reasons shall only include a determination by the Secretary that the State did not demonstrate the legal, financial, or personnel capability to assume responsibility under the program\" and insert \"such reasons shall only include a determination by the Secretary that the State did not demonstrate the legal, financial, or personnel capability to assume responsibility under the program or did not meet a requirement of this section or the implementing regulation\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "such reasons shall only include a determination by the Secretary that the State did not demonstrate the legal, financial, or personnel capability to assume responsibility under the program",
+       "w": "such reasons shall only include a determination by the Secretary that the State did not demonstrate the legal, financial, or personnel capability to assume responsibility under the program or did not meet a requirement of this section or the implementing regulation"
+      }
+     ],
+     "cost": "This widens the grounds on which the Interior Department can turn States down, which States may see as room for denials based on policy rather than capacity."
+    }
+   ]
+  },
+  {
+   "id": "F6",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "information",
+   "pat": "Audit frequency and scope",
+   "det": "word",
+   "a": [
+    {
+     "q": "staff of the applicable State agency.",
+     "ctx": "staff of the applicable State agency."
+    },
+    {
+     "q": "conduct annual audits during each of the first 4 years of State participation",
+     "ctx": "conduct annual audits during each of the first 4 years of State participation"
+    }
+   ],
+   "title": "Section 1304 lets staff of the audited State agency sit on the team that audits its endangered species work, and requires audits only in the first four years.",
+   "plain": "When a State takes over endangered species reviews, the Interior Department must check its work. The bill lets employees of the State agency being checked serve on the checking team. Required yearly checks stop after four years, though a State agreement can last ten years and be renewed.",
+   "tech": "New section 7A(h)(3)(C) provides that \"An audit team shall only include\" Fish and Wildlife Service staff, Interior Inspector General staff, and \"staff of the applicable State agency.\" The State also reviews and comments on proposed team members under (h)(3)(B). Section 7A(h)(1)(B) requires annual audits only \"during each of the first 4 years\", after which (i)(1) requires monitoring and (i)(2) says the Secretary \"may\" resume audits on reasonable cause. Section 7A(d)(1)(F) allows a term of up to 10 years, and (E) makes it renewable. The model statute, 23 U.S.C. 327(g)(3), has the same consultation on team members but no list that places State agency staff on the team, and 327(g)(1)(C) adds an audit covering the first 5 years when an agreement runs longer than 5 years. Section 7A has no counterpart to that later audit.",
+   "use": "A participating State agency can place its own staff on the team that reviews its biological opinions. After year four, a State program can run for years without a required audit unless the Interior Secretary chooses to resume them.",
+   "s": [
+    {
+     "l": "23 U.S.C. 327 (surface transportation project delivery program), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/23/327"
+    }
+   ],
+   "am": [
+    {
+     "id": "F6a",
+     "label": "Replace State staff on the audit team",
+     "instr": "In section 1304, in new section 7A(h)(3)(C)(iii) of the Endangered Species Act of 1973, strike \"staff of the applicable State agency.\" and insert \"staff of other Federal agencies with expertise in the conservation of endangered species and threatened species.\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "staff of the applicable State agency.",
+       "w": "staff of other Federal agencies with expertise in the conservation of endangered species and threatened species."
+      }
+     ],
+     "cost": "Audits would lose direct participation by people who know the State program, and the Fish and Wildlife Service would need to find other federal staff."
+    }
+   ]
+  },
+  {
+   "id": "F7",
+   "kind": "tradeoff",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "actors",
+   "pat": "Choice of regulator",
+   "det": "word",
+   "a": {
+    "q": "a permit or license applicant may elect to consult with the Secretary within the boundary of the State",
+    "ctx": "a permit or license applicant may elect to consult with the Secretary within the boundary of the State under subsections (a), (b), and (c) of section 7"
+   },
+   "title": "Section 1304 lets a permit applicant choose federal rather than State endangered species review, a choice no other party receives.",
+   "plain": "When a State takes over endangered species reviews, a company seeking a permit can still ask for the federal wildlife agency instead. This protects builders from a weak or slow State program. It also lets them pick whichever reviewer they expect to be easier. Neighbors and conservation groups get no such choice.",
+   "tech": "New section 7A(f)(2) provides that, notwithstanding State assumption, \"a permit or license applicant may elect to consult with the Secretary\". Under current law the duty to consult belongs to the action agency: \"Each Federal agency shall, in consultation with and with the assistance of the Secretary, insure\" (16 U.S.C. 1536(a)(2)), and the applicant's role in section 7(a)(3) is to request early consultation \"at the request of, and in cooperation with, the prospective permit or license applicant\". Section 7A(f)(2) does not say whether the action agency or the State must agree, when the election must be made, or whether it can be made after a State has begun consultation. Section 7A(f)(1) makes the State \"solely responsible\" for assumed duties, which the election overrides.",
+   "use": "A permit applicant can move a consultation from a State program to the Fish and Wildlife Service, or keep it with the State, depending on which it expects to be faster or more favorable.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1536 (Endangered Species Act section 7), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1536"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "F8",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Judicial review limits",
+   "det": "word",
+   "a": {
+    "q": "in the United States Court of Appeals for the District of Columbia Circuit by filing in such court not later than 150 days after the date on which the opinion is made public",
+    "ctx": "in the United States Court of Appeals for the District of Columbia Circuit by filing in such court not later than 150 days after the date on which the opinion is made public"
+   },
+   "title": "Section 1305 adds a 150-day D.C. Circuit route to challenge biological opinions but does not say it is the only route.",
+   "plain": "A biological opinion is the wildlife agency's finding on whether a project harms endangered species. The bill lets anyone challenge one in a single federal appeals court in Washington, D.C., within 150 days. It does not say this replaces the usual right to sue in a local federal court. So project opponents may still have years to sue, and builders may not get the certainty the short deadline suggests.",
+   "tech": "Section 1305 redesignates current 16 U.S.C. 1536(n), which governs review of Endangered Species Committee decisions, and adds paragraph (2): \"Any person may obtain judicial review\" of a biological opinion in the D.C. Circuit within 150 days of being made public. The text says \"may\" and does not make the route exclusive. The other routes remain. The ESA citizen suit provision provides that \"any person may commence a civil suit on his own behalf\" against a person \"alleged to be in violation of any provision of this chapter\", and \"Any suit under this subsection may be brought in the judicial district in which the violation occurs\" (16 U.S.C. 1540(g)); that route reaches action agencies and permit holders. Claims against the Secretary's own biological opinion run instead under the Administrative Procedure Act in district court. In Bennett v. Spear, 520 U.S. 154 (1997), the Supreme Court held that section 1540(g)(1)(A)'s reference to any \"violation\" of the ESA \"cannot be interpreted to include the Secretary's maladministration of the Act\", and that the section 1536 claims there were \"reviewable under the APA\". The general limit for civil actions against the United States is that they are barred \"unless the complaint is filed within six years after the right of action first accrues\" (28 U.S.C. 2401(a)). Whether a court would treat the new route as implicitly exclusive is an inference. The clock runs from when the opinion is \"made public\" on the agency website as paragraph (3) defines it, so an opinion never posted that way never starts the 150 days. Opinions issued by a State under new section 7A go to district courts under 7A(e), not to the D.C. Circuit.",
+   "use": "Project opponents can bypass the 150-day D.C. Circuit route and sue in a local district court, under the Administrative Procedure Act against the opinion or under the citizen suit provision against an action agency or permit holder. A project sponsor seeking quick repose cannot rely on the 150-day limit alone.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1536 (Endangered Species Act section 7), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1536"
+    },
+    {
+     "l": "16 U.S.C. 1540 (Endangered Species Act section 11, citizen suits), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1540"
+    },
+    {
+     "l": "28 U.S.C. 2401 (time for commencing action against the United States), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/28/2401"
+    },
+    {
+     "l": "Bennett v. Spear, 520 U.S. 154 (1997), opinion of the Court, Cornell LII",
+     "u": "https://www.law.cornell.edu/supct/html/95-813.ZO.html"
+    }
+   ],
+   "am": [
+    {
+     "id": "F8a",
+     "label": "Make the D.C. Circuit route exclusive",
+     "instr": "In section 1305(3), in new paragraph (2) of section 7(n) of the Endangered Species Act of 1973, insert after \"made public a written petition for review.\" the following: \" Review under this paragraph shall be the exclusive means of obtaining judicial review of such an opinion.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "made public a written petition for review.",
+       "w": " Review under this paragraph shall be the exclusive means of obtaining judicial review of such an opinion."
+      }
+     ],
+     "cost": "Residents and groups far from Washington would lose the option of suing in a local federal court and would face a 150-day limit instead of six years."
+    }
+   ]
+  },
+  {
+   "id": "F9",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Open ended key terms",
+   "det": "word",
+   "a": [
+    {
+     "q": "mean all relevant and objective scientific and commercial information available at the time of the agency action",
+     "ctx": "mean all relevant and objective scientific and commercial information available at the time of the agency action"
+    },
+    {
+     "q": "without presumptions or policy prescriptions that bias the application",
+     "ctx": "are impartially gathered and objectively applied without presumptions or policy prescriptions that bias the application"
+    }
+   ],
+   "title": "Section 1301 defines best available science to exclude \"presumptions or policy prescriptions\" and to be judged \"at the time of the agency action\", leaving both phrases unsettled.",
+   "plain": "Endangered species decisions must use the \"best\" science available. The bill now defines that term. It says science must be used \"without presumptions or policy prescriptions\" that bias it, but does not say whether cautious assumptions agencies use today count. It also measures the science at \"the time of the agency action\", words that fit project reviews more naturally than decisions to list a species.",
+   "tech": "The phrase is used in current law, for example in 16 U.S.C. 1533(b)(1)(A) (listing \"solely on the basis of the best scientific and commercial data available\") and 1536(a)(2) (\"each agency shall use the best scientific and commercial data available\"), but section 3 does not define it. Section 1301 adds paragraph (2) defining it as \"all relevant and objective\" information and listing qualities data must have, including that it accounts for \"known or potential sources of error\" and is applied \"without presumptions or policy prescriptions that bias the application.\" \"Presumptions\" and \"policy prescriptions\" are undefined, and the definition does not say whether a precautionary assumption is one. The words \"at the time of the agency action\" fit section 7 most naturally, where \"agency action\" is a defined term. Listing decisions under section 4, which section 1306 expressly ties to this definition for State data, are also actions by an agency in the ordinary sense, so the mismatch is modest. Whether courts will read the qualities in clause (B) as limits on what counts, or as examples, is an inference.",
+   "use": "A project sponsor can challenge a jeopardy finding or a listing as resting on precautionary assumptions. A conservation group can challenge a no-jeopardy opinion or a delisting for leaving out relevant data, since the definition says \"all\" relevant information.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1532 (Endangered Species Act section 3, definitions), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1532"
+    },
+    {
+     "l": "16 U.S.C. 1533 (Endangered Species Act section 4, listing), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1533"
+    },
+    {
+     "l": "16 U.S.C. 1536 (Endangered Species Act section 7), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1536"
+    }
+   ],
+   "am": [
+    {
+     "id": "F9a",
+     "label": "Fit the timing to listing decisions",
+     "instr": "In section 1301(2), in new paragraph (2)(A) of section 3 of the Endangered Species Act of 1973, strike \"at the time of the agency action\" and insert \"at the time of the agency action, determination, or opinion concerned\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "at the time of the agency action",
+       "w": "at the time of the agency action, determination, or opinion concerned"
+      }
+     ],
+     "cost": "This removes one timing gap for listing decisions but leaves the other new terms open to litigation."
+    }
+   ]
+  },
+  {
+   "id": "F10",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "delegation",
+   "pat": "Cross-references and incorporation",
+   "det": "word",
+   "a": {
+    "q": "after the notification and period provided under subparagraph (B)(i)",
+    "ctx": "the State, after the notification and period provided under subparagraph (B)(i), fails to take satisfactory corrective action"
+   },
+   "title": "Section 1304 points the State termination rule to the notice clause instead of the clause that gives the State 120 days to fix problems.",
+   "plain": "Before the Interior Department can end a State's control of endangered species reviews, it must notify the State and give it at least 120 days to fix things. The final step refers only to the notice part of that rule. A reader could argue the Department can end the program before the 120 days run out.",
+   "tech": "New section 7A(k)(1)(C) requires that the State fail to correct \"after the notification and period provided under subparagraph (B)(i)\". Clause (B)(i) is only \"a notification of the determination of noncompliance\". The 120-day period is clause (B)(ii). The model statute, 23 U.S.C. 327(j)(1)(C), reads \"after the notification and period provided under subparagraph (B)\". Termination still requires all of subparagraphs (A) to (C), so (B)(ii) must be provided, which limits the practical effect.",
+   "use": "In a dispute over termination, either the Interior Department or a State can argue over when the corrective period ends.",
+   "s": [
+    {
+     "l": "23 U.S.C. 327 (surface transportation project delivery program), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/23/327"
+    }
+   ],
+   "am": [
+    {
+     "id": "F10a",
+     "label": "Correct the cross reference",
+     "instr": "In section 1304, in new section 7A(k)(1)(C) of the Endangered Species Act of 1973, strike \"subparagraph (B)(i)\" and insert \"subparagraph (B)\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "after the notification and period provided under subparagraph (B)(i)",
+       "w": "after the notification and period provided under subparagraph (B)"
+      }
+     ],
+     "cost": "None beyond the edit."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "F12",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "actors",
+   "pat": "Split agency responsibility",
+   "det": "word",
+   "a": {
+    "q": "means the Secretary of the Interior",
+    "ctx": "The term `Secretary' means the Secretary of the Interior."
+   },
+   "title": "Section 1304 lets States assume only the Interior Secretary's consultation duties, so endangered species reviews handled by the Commerce Department stay federal.",
+   "plain": "States can take over only the endangered species reviews done by the Interior Department's wildlife agency. Some species are reviewed by a Commerce Department agency instead. Those reviews stay with the federal government even in a State that takes over.",
+   "tech": "Section 3(15) of the ESA defines \"Secretary\" as \"the Secretary of the Interior or the Secretary of Commerce as program responsibilities are vested pursuant to the provisions of Reorganization Plan Numbered 4 of 1970\" (16 U.S.C. 1532(15)). New section 7A(a)(2) narrows \"Secretary\" to the Secretary of the Interior for the State assumption program. A project affecting species under both Departments could therefore be reviewed by a State for some species and by the National Marine Fisheries Service for others. The bill's other section 7 changes in sections 1302 and 1305 use the general term and apply to both.",
+   "use": "A project sponsor in a participating coastal State may deal with two reviewing bodies for one project.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1532 (Endangered Species Act section 3, definitions), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1532"
+    }
+   ],
+   "am": []
+  }
+ ],
+ "notes": [
+  {
+   "with": "Surface transportation project delivery program, 23 U.S.C. 327",
+   "effect": "overlaps",
+   "note": "New ESA section 7A follows the structure of the highway NEPA assignment program in 23 U.S.C. 327, including the written agreement, audits, monitoring and termination rules, and the deeming of State agencies as agencies for attorney fee purposes under 28 U.S.C. 2412. It departs from the model in three places: approval is \"shall approve\" rather than \"may approve ... only if\", denial reasons are limited to capability, and State agency staff are named as audit team members. Section 327 also requires the Secretary to solicit other federal agencies' views before approving an application, which section 7A does not.",
+   "s": [
+    {
+     "l": "23 U.S.C. 327 (surface transportation project delivery program), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/23/327"
+    }
+   ]
+  },
+  {
+   "with": "NEPA section 107(g), 42 U.S.C. 4336a(g), as amended by section 1106 of the bill",
+   "effect": "depends_on",
+   "note": "New ESA section 7(b)(1)(E) sets the consultation deadline by reference to the date the NEPA environmental document is completed under section 107(g), so any change to NEPA document deadlines moves the ESA deadline. New section 7A(c)(5) refers to NEPA section 107(g)(3), which section 1106 replaces with personnel penalties tied to a Chairman's determination, while the petition right moves to paragraph (4).",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336a (NEPA section 107, current text), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336a"
+    }
+   ]
+  },
+  {
+   "with": "ESA citizen suit provision, 16 U.S.C. 1540(g)",
+   "effect": "overlaps",
+   "note": "The new D.C. Circuit petition for review of biological opinions sits beside existing routes: citizen suits against action agencies and permit holders in the judicial district where a violation occurs, and Administrative Procedure Act review of the Secretary's opinion in district court. Because the new route is not stated to be exclusive, challengers may have more than one route, with different deadlines and courts.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1540 (Endangered Species Act section 11, citizen suits), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1540"
+    },
+    {
+     "l": "Bennett v. Spear, 520 U.S. 154 (1997), opinion of the Court, Cornell LII",
+     "u": "https://www.law.cornell.edu/supct/html/95-813.ZO.html"
+    }
+   ]
+  },
+  {
+   "with": "FHWA categorical exclusion for projects within an operational right-of-way, MAP-21 section 1316 and 23 CFR 771.117(c)(22)",
+   "effect": "depends_on",
+   "note": "The new ESA exemption in section 7(q) covers whatever the MAP-21 operational right-of-way categorical exclusion covers. The statute defines the right-of-way, and FHWA's regulation lists included features such as fixed guideways and maintenance facilities. A later FHWA change to how it applies the exclusion would change the reach of the ESA exemption without a further act of Congress.",
+   "s": [
+    {
+     "l": "23 U.S.C. 109 and notes, including MAP-21 section 1316, Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/23/109"
+    },
+    {
+     "l": "23 CFR 771.117 (FHWA categorical exclusions), eCFR",
+     "u": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-23?part=771&section=771.117"
+    }
+   ]
+  },
+  {
+   "with": "Section 2301 of the bill, National Historic Preservation Act consultation timelines",
+   "effect": "overlaps",
+   "note": "Section 2301 uses the same rule as new ESA section 7(b)(1)(E), that consultation ends when the NEPA document is completed unless the Secretary extends it for extraordinary circumstances. Section 2301 adds staff workweek requirements on a missed deadline and a right for applicants to seek judicial review. The ESA provision has neither.",
+   "s": []
+  }
+ ],
+ "summary": "Title III of Division A amends the Endangered Species Act. It defines best available science, shortens section 7 consultation from 90 to 60 days with a new relief clause and a deadline tied to NEPA documents, exempts highway projects in existing operational rights-of-way from section 7(a)(2) to (4), creates a State assumption program for Interior consultation duties modeled on 23 U.S.C. 327, adds a 150-day D.C. Circuit route for challenging biological opinions, requires use of qualifying State data in listing decisions, authorizes $150 million a year, and creates a coastal State grant fund at the National Fish and Wildlife Foundation. The strongest issues are the right-of-way exemption from the substantive no-jeopardy duty, the 145-day relief trigger that does not match the new 60 and 100 day limits, a cross reference to a NEPA paragraph the bill itself rewrites, and the non-exclusive D.C. Circuit route. Findings cut both ways: several favor project sponsors and agencies, and several leave sponsors without the certainty the text suggests."
+}

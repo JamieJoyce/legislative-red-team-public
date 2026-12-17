@@ -1,0 +1,919 @@
+{
+ "id": "baaja",
+ "short": "Bipartisan American Affordability and Jobs Act of 2026",
+ "cite": "S. 5653, 119th Congress",
+ "sponsor": "Sen. Shelley Moore Capito (R-WV). Original cosponsors: Sen. Mike Lee (R-UT), Sen. Sheldon Whitehouse (D-RI) and Sen. Martin Heinrich (D-NM), all added September 30, 2026",
+ "status": "Introduced September 30, 2026 and referred to the Senate Committee on Energy and Natural Resources, with no later action on S. 5653 itself. On November 9, 2026 the Senate voted 73 to 25 to invoke cloture on the motion to proceed to H.R. 2347, the vehicle for a revised substitute (amendment SA 6883) that the sponsors released November 7. This analysis covers the text as introduced, not that substitute",
+ "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5653/text",
+ "cls": {
+  "vehicle": "Bill (S.)",
+  "function": "Omnibus amendatory bill: amends the National Environmental Policy Act, the Clean Water Act, the Endangered Species Act, the Federal Power Act, the National Historic Preservation Act and federal energy and mineral leasing laws, and creates new rights for project applicants to sue the United States for damages",
+  "stage": "Introduced in Senate",
+  "force": "binding-if-enacted",
+  "banner": "This is a bill that would change how the federal government reviews, approves and defends permits for energy, mining, pipeline, power line and other building projects. It has no legal force unless Congress passes it and the President signs it.",
+  "checks": "All families run, and the limits on lawsuits, the new damages claims paid from the Judgment Fund, fit with the existing permitting laws it amends, and the officials and agencies given new powers come first.",
+  "card": "It would speed federal permits for energy and building projects and make permits harder to cancel or challenge in court."
+ },
+ "purpose": {
+  "stated": [
+   {
+    "t": "To prescribe permitting reform, and for other purposes.",
+    "w": "Long title"
+   },
+   {
+    "t": "The National Environmental Policy Act would describe itself as a procedure by which federal agencies consider and inform the public about the reasonably foreseeable environmental effects of major federal actions, the result of which is \"an informational document\". A new savings clause says nothing in that Act \"mandates a particular outcome\".",
+    "w": "Sec. 1101, new NEPA section 2(b) and (c)"
+   },
+   {
+    "t": "Congress states that all federal agencies \"shall treat all applications for Federal authorizations or permits fairly and efficiently\" and that the section \"shall serve as a guarantee that fair and efficient decisionmaking shall occur\".",
+    "w": "Sec. 1402(a), sense of Congress"
+   },
+   {
+    "t": "Congress finds that computational load owners and operators, such as data centers, \"should incur the full cost of the transmission service they require\".",
+    "w": "Sec. 2107(a)(1), findings"
+   },
+   {
+    "t": "The Permitting Improvement Fund exists \"to improve the performance of key permitting agencies with respect to timely environmental reviews and authorizations\".",
+    "w": "Sec. 1133(b)"
+   }
+  ],
+  "marketed": [
+   {
+    "t": "Sen. Capito: \"For far too long, our broken and outdated federal environmental review and permitting processes have stood in the way\".",
+    "l": "Sponsors' introduction release, Senate Environment and Public Works Committee, September 30, 2026",
+    "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=D3555B5D-34C2-4D95-B99B-5B460BB9895D"
+   },
+   {
+    "t": "Sen. Heinrich: \"It will mean more energy on the grid, more good-paying jobs, and lower electricity costs for families and businesses.\"",
+    "l": "Sponsors' introduction release, Senate Environment and Public Works Committee, September 30, 2026",
+    "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=D3555B5D-34C2-4D95-B99B-5B460BB9895D"
+   },
+   {
+    "t": "Sen. Whitehouse: \"If we can pass this bill, we will flood the grid with clean, affordable energy\" and \"make data centers start paying their fair share.\"",
+    "l": "Sponsors' introduction release, Senate Environment and Public Works Committee, September 30, 2026",
+    "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=D3555B5D-34C2-4D95-B99B-5B460BB9895D"
+   },
+   {
+    "t": "Sen. Lee: \"We once built projects like the Hoover Dam, the Golden Gate Bridge, and the Empire State Building in years, not decades.\"",
+    "l": "Sponsors' introduction release, Senate Environment and Public Works Committee, September 30, 2026",
+    "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=D3555B5D-34C2-4D95-B99B-5B460BB9895D"
+   },
+   {
+    "t": "Sen. Capito, after the cloture vote: \"This will create predictability, consistency, and finality in securing a permit.\"",
+    "l": "Sen. Capito release on the Senate vote, November 10, 2026",
+    "u": "https://www.capito.senate.gov/news/press-releases/senate-advances-bipartisanamerican-affordability-and-jobs-act"
+   },
+   {
+    "t": "Sen. Capito, after the cloture vote: \"Finally, our legislation will prevent unnecessary delays and endless litigation that blocks growth.\"",
+    "l": "Sen. Capito release on the Senate vote, November 10, 2026",
+    "u": "https://www.capito.senate.gov/news/press-releases/senate-advances-bipartisanamerican-affordability-and-jobs-act"
+   },
+   {
+    "t": "Sen. Heinrich, on the revised substitute: \"It also makes sure data centers pay for the energy they use and the grid upgrades they cause.\"",
+    "l": "Sen. Capito release on the substitute amendment, November 7, 2026",
+    "u": "https://www.capito.senate.gov/news/press-releases/capito-lee-whitehouse-and-heinrich-release-substitute-amendment-to-bipartisan-american-affordability-and-jobs-act-of-2026"
+   }
+  ],
+  "ladder": {
+   "mechanism": "Set deadlines for federal environmental reviews, cut the time to sue over permits to 150 days, limit what courts can order when a review breaks the law, bar agencies from cancelling issued permits except in listed cases, let applicants sue the United States for damages, let the Federal Energy Regulatory Commission permit interstate power lines, and make data centers pay the grid costs they cause.",
+   "outcome": "Energy, mining, pipeline, power line and other projects get federal permits sooner, keep them once issued, and face fewer and shorter court fights.",
+   "aim": "More energy and infrastructure gets built, electricity costs less for households, and more jobs are created."
+  }
+ },
+ "promises": [
+  {
+   "p": "Permitted energy and infrastructure projects will keep their permits",
+   "src": "Sponsors' introduction release, September 30, 2026",
+   "v": "partly",
+   "prov": "Sec. 1401(b)",
+   "why": "The bill bars agencies from cancelling or changing a permit unless one of five listed reasons applies, and the agency must prove that reason by clear and convincing evidence. The listed reasons include any violation of \"applicable law\", and the bill relies on damages paid from a permanent federal fund, not from the agency, to discourage cancellations.",
+   "f": [],
+   "s": [
+    {
+     "l": "Sponsors' introduction release, Senate Environment and Public Works Committee, September 30, 2026",
+     "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=D3555B5D-34C2-4D95-B99B-5B460BB9895D"
+    },
+    {
+     "l": "Clean Air Task Force, November 12, 2026",
+     "u": "https://www.catf.us/2026/11/even-after-managers-amendment-baajas-permitting-certainty-provisions-may-not-prevent-near-term-actions-stop-clean-energy-projects/"
+    },
+    {
+     "l": "31 U.S.C. 1304 (Judgment Fund), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/31/1304"
+    }
+   ]
+  },
+  {
+   "p": "\"Predictability, consistency, and finality in securing a permit\"",
+   "src": "Sen. Capito, November 10, 2026",
+   "v": "partly",
+   "prov": "Secs. 1106, 1110, 1401, 1402(c)",
+   "why": "The bill sets review deadlines, a one-year deadline for listed energy project permits that need no environmental review, short windows to sue, and limits on cancelling permits. Projects that are not on the bill's list of energy project types cannot use its damages claim for unfair delay, and the court process for deadline suits ends in an order to decide, not a permit.",
+   "f": [],
+   "s": [
+    {
+     "l": "Sen. Capito release on the Senate vote, November 10, 2026",
+     "u": "https://www.capito.senate.gov/news/press-releases/senate-advances-bipartisanamerican-affordability-and-jobs-act"
+    }
+   ]
+  },
+  {
+   "p": "Prevent \"unnecessary delays and endless litigation that blocks growth\"",
+   "src": "Sen. Capito, November 10, 2026",
+   "v": "partly",
+   "prov": "Secs. 1110, 1205, 1305, 2201",
+   "why": "Lawsuits over these permits must be filed within 150 days, and a court that finds a flawed environmental review may only send it back while the project goes on. Courts of appeals must rule only \"as expeditiously as possible\", which sets no deadline, and suits under other laws can still win short court orders that pause a project.",
+   "f": [],
+   "s": [
+    {
+     "l": "Sen. Capito release on the Senate vote, November 10, 2026",
+     "u": "https://www.capito.senate.gov/news/press-releases/senate-advances-bipartisanamerican-affordability-and-jobs-act"
+    }
+   ]
+  },
+  {
+   "p": "Make data centers pay all of their associated transmission costs",
+   "src": "Sponsors' introduction release, September 30, 2026",
+   "v": "partly",
+   "prov": "Sec. 2107",
+   "why": "A new Federal Power Act rule bars charging other customers for the extra cost of serving a data center load of 20 megawatts or more. It covers only loads that connect after the law takes effect, keeps existing deals in place, and the Federal Energy Regulatory Commission's rule on transmission prices could take more than two years.",
+   "f": [],
+   "s": [
+    {
+     "l": "Sponsors' introduction release, Senate Environment and Public Works Committee, September 30, 2026",
+     "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=D3555B5D-34C2-4D95-B99B-5B460BB9895D"
+    }
+   ]
+  },
+  {
+   "p": "\"Lower electricity costs for families and businesses\"",
+   "src": "Sen. Heinrich, sponsors' introduction release, September 30, 2026",
+   "v": "absent",
+   "prov": "None",
+   "why": "No part of the bill sets, limits or tracks household electricity prices. The bill relies on faster permits, new power lines and data center cost rules to lower costs, and it does not require anyone to measure whether bills go down.",
+   "f": [],
+   "s": [
+    {
+     "l": "Sponsors' introduction release, Senate Environment and Public Works Committee, September 30, 2026",
+     "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=D3555B5D-34C2-4D95-B99B-5B460BB9895D"
+    }
+   ]
+  },
+  {
+   "p": "\"More good-paying jobs\"",
+   "src": "Sen. Heinrich, sponsors' introduction release, September 30, 2026",
+   "v": "absent",
+   "prov": "None",
+   "why": "The bill contains no wage, labor or hiring rule for the projects it speeds up. Any new jobs would come from more building, which the bill does not measure.",
+   "f": [],
+   "s": [
+    {
+     "l": "Sponsors' introduction release, Senate Environment and Public Works Committee, September 30, 2026",
+     "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=D3555B5D-34C2-4D95-B99B-5B460BB9895D"
+    }
+   ]
+  },
+  {
+   "p": "A \"guarantee that fair and efficient decisionmaking shall occur\" for permit applications",
+   "src": "Sense of Congress, Sec. 1402(a)",
+   "v": "partly",
+   "prov": "Sec. 1402(c) and (d)",
+   "why": "Only applicants for 46 listed energy and mining project types, plus others a federal court certifies as similar, can sue. They must prove an intentional federal pattern of unfair denials or delays that lasted 180 or 280 days after the law takes effect, using statistics.",
+   "f": [],
+   "s": []
+  },
+  {
+   "p": "The environmental review law produces \"an informational document\" and \"mandates\" no \"particular outcome\"",
+   "src": "Sec. 1101, new NEPA section 2(b) and (c)",
+   "v": "delivered",
+   "prov": "Sec. 1101",
+   "why": "The bill writes this into the National Environmental Policy Act itself. It also tells courts to give agencies \"substantial deference\" on what a review covers, so the review mainly informs the agency's choice.",
+   "f": [],
+   "s": []
+  }
+ ],
+ "questions": [
+  {
+   "ty": "Money",
+   "q": "When a court awards a project developer damages because a federal agency cancelled its permit or held up a permit unfairly, who pays, and does the agency's own budget shrink?",
+   "a": "The bill says these awards come from the Judgment Fund and \"shall not be subject to the availability of appropriations\". Current law already sets that fund up as a standing payment source: \"Necessary amounts are appropriated to pay final judgments, awards, compromise settlements, and interest and costs\". So taxpayers pay, and the agency that acted does not. The award for unfair delay can equal 50 to 100 percent of the project's expected building cost.",
+   "f": [],
+   "s": [
+    {
+     "l": "31 U.S.C. 1304 (Judgment Fund), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/31/1304"
+    },
+    {
+     "l": "Clean Air Task Force, November 12, 2026",
+     "u": "https://www.catf.us/2026/11/even-after-managers-amendment-baajas-permitting-certainty-provisions-may-not-prevent-near-term-actions-stop-clean-energy-projects/"
+    }
+   ]
+  },
+  {
+   "ty": "Timing",
+   "q": "Which federal permits does the bill protect from being cancelled, and why does protection start September 16, 2026, two weeks before the bill was introduced?",
+   "a": "The bill covers permits \"in effect on or after September 16, 2026\". It also covers permits issued long before that date if they were still in effect then. The bill does not explain the date. The text itself does not say whether the revised substitute changed it.",
+   "f": [],
+   "s": []
+  },
+  {
+   "ty": "Enforcement",
+   "q": "If a court finds that an agency broke the National Environmental Policy Act when it approved a pipeline or mine, can the project keep building?",
+   "a": "Yes. The court may only send the approval back to the agency \"without vacatur or issuance of an injunction\", the approval stays in effect, and the work may continue while the agency has up to 180 days to fix it. A short-term court order is allowed only for likely violations of other laws, and not for the National Environmental Policy Act or the historic preservation review law.",
+   "f": [],
+   "s": []
+  },
+  {
+   "ty": "Legal setting",
+   "q": "How much shorter is the bill's 150-day window to sue over a federal permit than the window in the existing FAST-41 permitting law?",
+   "a": "FAST-41 covers only large projects and says a claim is barred unless \"filed not later than 2 years after the date of publication in the Federal Register of notice of final agency action\". The bill sets 150 days for claims about environmental reviews, Clean Water Act permits, endangered species opinions and federal energy and mineral permits. A challenger must also have filed a detailed comment and show \"a direct harm\".",
+   "f": [],
+   "s": [
+    {
+     "l": "42 U.S.C. 4370m-6 (FAST-41 limits on claims), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-6"
+    }
+   ]
+  },
+  {
+   "ty": "Who is left out",
+   "q": "Can anyone other than the Tribe itself challenge a federal approval to use Tribal trust land or minerals for failing the National Environmental Policy Act?",
+   "a": "Mostly no. The bill says there \"shall be no administrative or judicial review\" of such an approval on those grounds. The only exceptions are a case brought by the Tribe for which the United States holds the land, and a case about effects that happen off the trust land. Tribal members and neighbors on the trust land cannot sue on their own.",
+   "f": [],
+   "s": []
+  },
+  {
+   "ty": "Definitions",
+   "q": "What must a wind, solar, oil, gas, coal or mining developer prove to win damages for a \"pattern of disparate treatment\", meaning unfair handling of its kind of project?",
+   "a": "It must show, with statistics against the five prior years, a substantial rise in delays or improper denials for its project type. The pattern must last 180 or 280 days after the law takes effect and come from \"an intentional course of action\" by the federal government. Officials' public statements count as support only if they relate to permitting. Class actions are barred.",
+   "f": [],
+   "s": []
+  },
+  {
+   "ty": "Incentives",
+   "q": "What must a state water agency prove before it can deny or add conditions to a Clean Water Act water quality certification for a federal permit?",
+   "a": "It may deny only on a finding \"by clear and convincing evidence\" that no condition would let the project meet water quality rules. Any condition must be the \"least burdensome\" one that works. Sixteen state attorneys general say the bill would undercut states' existing Clean Water Act authority.",
+   "f": [],
+   "s": [
+    {
+     "l": "California Attorney General release on a 16-state letter, November 9, 2026",
+     "u": "https://oag.ca.gov/node/632618"
+    }
+   ]
+  },
+  {
+   "ty": "Scope",
+   "q": "Would the Federal Energy Regulatory Commission, the federal power grid regulator, still need the Energy Department to mark a national corridor before it can permit an interstate power line?",
+   "a": "No. Current law lets the Commission permit lines only \"in a national interest electric transmission corridor designated by the Secretary\". The bill drops that step and says the Commission \"shall\" issue permits for lines of at least 230 kilovolts when its findings are met. The Commission still acts only where a state lacks power to approve the line, has not decided within a year, or has denied or limited it. Texas's ERCOT grid is excluded.",
+   "f": [],
+   "s": [
+    {
+     "l": "16 U.S.C. 824p (Federal Power Act section 216), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/824p"
+    }
+   ]
+  },
+  {
+   "ty": "Timing",
+   "q": "How long could it take before data center owners must pay the full transmission cost of serving them under the Federal Energy Regulatory Commission's new pricing rule?",
+   "a": "The Commission has 270 days to revise its 1994 pricing policy, then 270 more days to propose a rule, then one year to finish it. That adds up to about two and a half years after the law takes effect. A separate rule protecting other customers applies right away, but only to data centers of 20 megawatts or more that connect after that date.",
+   "f": [],
+   "s": []
+  },
+  {
+   "ty": "Money",
+   "q": "Does the bill provide money for the federal agencies that must meet its new deadlines for permits and wildlife reviews?",
+   "a": "It authorizes, but does not provide, $20 million a year for a Permitting Improvement Fund for 2027 through 2033 and $150 million a year for endangered species consultations for 2027 through 2031. Authorized money reaches agencies only if Congress later appropriates it. The wildlife consultation deadline drops from 90 days to 60 days either way.",
+   "f": [],
+   "s": []
+  },
+  {
+   "ty": "Process",
+   "q": "Is the permitting text the Senate is now debating on H.R. 2347 the same as S. 5653 as introduced?",
+   "a": "No. The Senate is working on a substitute amendment, SA 6883, released by the sponsors on November 7, 2026. The sponsors call it \"clarifying, conforming, and technical edits\", and the Senate invoked cloture on it on November 16, 2026. Points in this analysis may not hold for that version.",
+   "f": [],
+   "s": [
+    {
+     "l": "Sen. Capito release on the substitute amendment, November 7, 2026",
+     "u": "https://www.capito.senate.gov/news/press-releases/capito-lee-whitehouse-and-heinrich-release-substitute-amendment-to-bipartisan-american-affordability-and-jobs-act-of-2026"
+    },
+    {
+     "l": "Congress.gov API: actions on H.R. 2347",
+     "u": "https://api.congress.gov/v3/bill/119/hr/2347/actions"
+    }
+   ]
+  }
+ ],
+ "stake": [
+  {
+   "id": "dev",
+   "role": "Oil, gas, pipeline, mining and housing developers",
+   "g": "Subject",
+   "want": "Faster permits and fewer court delays. The American Petroleum Institute says the bill would \"provide greater certainty for critical projects\". The National Association of Home Builders says it \"would reduce land development costs and delays, resulting in more affordable lots\".",
+   "s": [
+    {
+     "l": "American Petroleum Institute statement, September 30, 2026",
+     "u": "https://www.api.org/news-policy-and-issues/news/2026/09/30/api-welcomes-bipartisan-american-affordability-and-jobs-act-to-modernize-permitt"
+    },
+    {
+     "l": "National Association of Home Builders, October 22, 2026",
+     "u": "https://www.nahb.org/blog/2026/10/senate-baaja-permitting-reform"
+    }
+   ]
+  },
+  {
+   "id": "util",
+   "role": "Investor-owned electric utilities and power line builders",
+   "g": "Subject",
+   "want": "New power lines built faster and grid rules that protect reliability. The Edison Electric Institute backed the revised text and wants rules that \"shield existing customers from costs that should be paid by data centers.\"",
+   "s": [
+    {
+     "l": "Edison Electric Institute statement, November 9, 2026",
+     "u": "https://www.eei.org/en/news/news/all/eei-expresses-support-for-the-baaja"
+    }
+   ]
+  },
+  {
+   "id": "env",
+   "role": "Environmental groups that sue over federal permits",
+   "g": "Subject",
+   "want": "Keeping courts able to stop projects approved unlawfully. Earthjustice says the bill \"would prohibit courts from issuing any meaningful relief to address NEPA violations.\" NRDC opposes the bill as written but supports its transmission parts.",
+   "s": [
+    {
+     "l": "Earthjustice, November 10, 2026",
+     "u": "https://earthjustice.org/article/congress-tweaks-permitting-bill-but-deal-remains-fatally-flawed"
+    },
+    {
+     "l": "NRDC assessment, October 26, 2026, updated November 13, 2026",
+     "u": "https://www.nrdc.org/media/nrdc-assessment-baaja-2026-permitting-transmission-bill"
+    }
+   ]
+  },
+  {
+   "id": "tribe",
+   "role": "Tribal Nations and Tribal historic preservation officers",
+   "g": "Subject",
+   "want": "Protection of sacred places and full consultation. Eleven Tribal organizations \"reaffirm our strong opposition\" to the bill and say sacred places \"are not negotiable.\"",
+   "s": [
+    {
+     "l": "Joint statement of eleven Tribal organizations, National Congress of American Indians, November 8, 2026",
+     "u": "https://www.ncai.org/news/tribal-organizations-urge-congress-to-halt-baaja-over-threats-to-tribal-sovereignty-and-sacred-places"
+    }
+   ]
+  },
+  {
+   "id": "rate",
+   "role": "Household electricity customers and consumer advocates",
+   "g": "Subject",
+   "want": "Lower bills and no data center costs on their bills. Public Citizen calls the transmission and ratepayer parts \"strong and sorely needed\" but opposes the bill over its environmental rollbacks.",
+   "s": [
+    {
+     "l": "Public Citizen statement, November 6, 2026",
+     "u": "https://www.citizen.org/news/public-citizen-opposes-senate-permitting-bill/"
+    }
+   ]
+  },
+  {
+   "id": "labor",
+   "role": "Electrical and building trades unions",
+   "g": "Subject",
+   "want": "More projects and steady work. The IBEW \"strongly supports\" the bill and says permit delays \"mean lost work for IBEW members and higher costs for families.\"",
+   "s": [
+    {
+     "l": "IBEW statement, November 6, 2026",
+     "u": "https://ibew.org/press-release/bipartisan-american-affordability-and-jobs-act/"
+    }
+   ]
+  },
+  {
+   "id": "states",
+   "role": "State attorneys general and state water and historic preservation agencies",
+   "g": "Politics",
+   "want": "Keeping state power under the Clean Water Act and historic preservation law. Sixteen attorneys general asked the Senate to wait, saying the bill \"still contains problematic provisions that would risk abuse by polluting industries\".",
+   "s": [
+    {
+     "l": "California Attorney General release on a 16-state letter, November 9, 2026",
+     "u": "https://oag.ca.gov/node/632618"
+    }
+   ]
+  },
+  {
+   "id": "county",
+   "role": "County governments",
+   "g": "Politics",
+   "want": "A formal seat in federal reviews. The National Association of Counties backs the bill because it would make counties \"a cooperating agency\" in environmental reviews.",
+   "s": [
+    {
+     "l": "NACo on the bill and the Senate votes (updated November 17, 2026)",
+     "u": "https://www.naco.org/news/us-senators-introduce-bipartisan-comprehensive-permitting-reform-package-major-county-wins"
+    }
+   ]
+  },
+  {
+   "id": "spon",
+   "role": "The bill's two Republican and two Democratic sponsors",
+   "g": "Politics",
+   "want": "Passage before the Congress ends. Sen. Capito says the bill brings \"finality in securing a permit\". Sen. Heinrich says it makes data centers pay their own energy costs.",
+   "s": [
+    {
+     "l": "Sen. Capito release on the Senate vote, November 10, 2026",
+     "u": "https://www.capito.senate.gov/news/press-releases/senate-advances-bipartisanamerican-affordability-and-jobs-act"
+    },
+    {
+     "l": "Sen. Heinrich release on the Senate vote, November 9, 2026",
+     "u": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrichs-bipartisan-american-affordability-and-jobs-act-passes-key-senate-vote"
+    }
+   ]
+  },
+  {
+   "id": "tex",
+   "role": "A judge who reads statutes by their text",
+   "g": "Law",
+   "want": "Applies the bill's words as written, such as \"clear and convincing evidence\" and \"without vacatur\", and will not fill gaps the bill leaves open.",
+   "s": []
+  },
+  {
+   "id": "pur",
+   "role": "A judge who reads statutes by their purpose",
+   "g": "Law",
+   "want": "Reads unclear limits on lawsuits and permit cancellations in light of the bill's stated aims of fair, fast and final permitting.",
+   "s": []
+  },
+  {
+   "id": "draft",
+   "role": "A legislative drafter",
+   "g": "Law",
+   "want": "Wants every key term defined, cross-references to the Clean Water Act, Endangered Species Act and Federal Power Act checked, and the start date for protected permits explained.",
+   "s": []
+  },
+  {
+   "id": "plf",
+   "role": "A lawyer who would sue under the bill",
+   "g": "Law",
+   "want": "For a developer, wants damages from the Judgment Fund for cancelled or delayed permits. For a community group, wants to file within 150 days and find a law other than environmental review law that still allows a court order pausing a project.",
+   "s": []
+  },
+  {
+   "id": "def",
+   "role": "A lawyer who would defend the government",
+   "g": "Law",
+   "want": "Wants to show a cancellation fits a listed reason, such as a violation of \"applicable law\", and that delays had causes other than an intentional pattern against one project type.",
+   "s": []
+  }
+ ],
+ "bigger": {
+  "issue": "How fast the United States can build energy, mining and infrastructure projects, and who pays for the power grid",
+  "lead": "Even if this worked exactly as written, it would speed and protect federal decisions, while many projects also wait on state and local approvals, equipment, workers, power line costs and money the bill does not supply.",
+  "map": [
+   {
+    "part": "Federal environmental reviews",
+    "reach": "reached",
+    "note": "The bill rewrites the procedures, deadlines and definitions of the National Environmental Policy Act and adds a federal tracker of large reviews."
+   },
+   {
+    "part": "Lawsuits against federal permits",
+    "reach": "reached",
+    "note": "Suits must be filed within 150 days, and courts cannot cancel a flawed environmental approval."
+   },
+   {
+    "part": "Permits cancelled by a later administration",
+    "reach": "partly",
+    "note": "Cancellations are barred unless a listed reason applies, and the protection rests on damages paid from the Judgment Fund.",
+    "s": [
+     {
+      "l": "Clean Air Task Force, November 12, 2026",
+      "u": "https://www.catf.us/2026/11/even-after-managers-amendment-baajas-permitting-certainty-provisions-may-not-prevent-near-term-actions-stop-clean-energy-projects/"
+     }
+    ]
+   },
+   {
+    "part": "Siting interstate power lines",
+    "reach": "partly",
+    "note": "The Federal Energy Regulatory Commission gets backstop permit power for big lines, but state siting authority stays, and Texas's ERCOT grid is excluded."
+   },
+   {
+    "part": "Who pays for grid upgrades that data centers need",
+    "reach": "partly",
+    "note": "New protections cover only data centers that connect after the law takes effect, and the price rule takes years."
+   },
+   {
+    "part": "State and local zoning and siting of wind, solar, mines and housing",
+    "reach": "untouched",
+    "note": "The bill does not change local zoning or state siting decisions, apart from the federal power line backstop."
+   },
+   {
+    "part": "Staff and budgets of permitting agencies",
+    "reach": "partly",
+    "note": "The bill authorizes $20 million a year for a permitting fund and $150 million a year for wildlife reviews, but does not appropriate any of it."
+   },
+   {
+    "part": "Wage and labor standards on the projects it speeds up",
+    "reach": "untouched",
+    "note": "The bill sets no wage, labor or hiring rule for permitted projects."
+   },
+   {
+    "part": "Shortages of transformers, power line equipment and skilled workers",
+    "reach": "untouched",
+    "note": "The bill does not address equipment supply or workforce training."
+   }
+  ]
+ },
+ "conflicts": [
+  {
+   "who": "Laura Swett, Chairman of the Federal Energy Regulatory Commission",
+   "level": "person",
+   "claim": "FERC Chairman Laura Swett, who would gain power to permit interstate power lines and set data center grid prices, previously represented pipelines and utilities before the Commission.",
+   "detail": "A Senate hearing record from September 2025 says Laura Swett worked as counsel at Vinson and Elkins and represented \"pipelines and other regulated entities before the Commission.\" E&E News reported in January 2026 that a Commission ethics official waived rules so she could take part in the data center co-location case, where her former firm has filed for energy companies. The bill gives the Commission new duties over power line permits, data center transmission prices and its own fees, and adds no recusal rule of its own.",
+   "s": [
+    {
+     "l": "Senate Energy and Natural Resources hearing on the Swett and LaCerte nominations, September 4, 2025",
+     "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61930/html/CHRG-119shrg61930.htm"
+    },
+    {
+     "l": "Sen. Hyde-Smith release naming FERC's chairman and commissioners, July 22, 2026",
+     "u": "https://www.hydesmith.senate.gov/node/8139"
+    },
+    {
+     "l": "E&E News, FERC chair cleared for data centers case, January 21, 2026",
+     "u": "https://www.eenews.net/articles/ferc-chair-cleared-for-data-centers-case/"
+    }
+   ],
+   "f": []
+  },
+  {
+   "who": "Doug Burgum, Secretary of the Interior",
+   "level": "person",
+   "claim": "Interior Secretary Doug Burgum, who would decide Tribal right-of-way rules, geothermal permits and historic preservation grants under the bill, held oil and gas interests he agreed to divest.",
+   "detail": "The North Dakota Monitor reported in January 2025 that Doug Burgum signed an ethics agreement \"to divest from oil and gas interests he holds in Western North Dakota\". The bill gives the Interior Secretary new decisions on Tribal right-of-way rules, geothermal leasing and fee reductions, and state and Tribal historic preservation programs. The bill adds no recusal rule of its own. No source found for this analysis shows a current holding.",
+   "s": [
+    {
+     "l": "Interior Department release naming Secretary Doug Burgum, October 27, 2026",
+     "u": "https://www.doi.gov/node/68186"
+    },
+    {
+     "l": "North Dakota Monitor via The Minot Voice, January 17, 2025",
+     "u": "http://www.theminotvoice.com/minot-news/doug-burgums-federal-rise-highlights-weaknesses-in-north-dakota-ethics-rules-26783/"
+    }
+   ],
+   "f": []
+  },
+  {
+   "who": "Chris Wright, Secretary of Energy",
+   "level": "person",
+   "claim": "Energy Secretary Chris Wright, who would run the bill's national power line congestion study, led an oil and gas services company until 2025.",
+   "detail": "E&E News reported in January 2025 that Chris Wright planned to step down as chief executive of Liberty Energy, resign from the nuclear startup Oklo and divest \"tens of millions of dollars in assets\". The bill has the Energy Secretary study power line congestion every three years and identify congested areas. The most recent source found that names him as Energy Secretary is dated September 23, 2026.",
+   "s": [
+    {
+     "l": "Bracewell media mention naming Energy Secretary Chris Wright, September 23, 2026",
+     "u": "https://www.bracewell.com/news-events/the-former-fracking-executive-selling-trumps-energy-dominance-vision/"
+    },
+    {
+     "l": "E&E News, Wright outlines plan to step away from energy assets, January 17, 2025",
+     "u": "https://www.eenews.net/articles/wright-outlines-plan-to-step-away-from-energy-assets/"
+    }
+   ],
+   "f": [],
+   "unverified": true
+  },
+  {
+   "who": "The Federal Energy Regulatory Commission",
+   "level": "body",
+   "claim": "The Federal Energy Regulatory Commission would review whether the fees it charges the companies it regulates are enough to fund its own work.",
+   "detail": "Current law requires the Commission to \"assess and collect fees and annual charges in any fiscal year in amounts equal to all of the costs incurred by the Commission in that fiscal year.\" The bill has the Commission review every five years whether those fees let it \"handle its workload in an expedient manner\" and report to Congress. The bill also lets the Commission authorize its own staff to carry out law enforcement duties to protect its members. The money still goes to the Treasury's general fund, and Congress gets the report.",
+   "s": [
+    {
+     "l": "42 U.S.C. 7178 (FERC fees and annual charges), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/42/7178"
+    }
+   ],
+   "f": []
+  },
+  {
+   "who": "The Department of the Interior",
+   "level": "body",
+   "claim": "The Interior Department would set, and may cut, the cost recovery fees that geothermal applicants pay, and the money goes back to Interior accounts.",
+   "detail": "The bill lets the Interior Secretary charge geothermal applicants and lease holders for the cost of processing their permits and inspecting their wells through September 30, 2033. The Secretary may reduce the charge for hardship or to promote geothermal use. The money is credited to Interior accounts and can be spent only as appropriations acts allow, which keeps Congress in control of spending.",
+   "s": [],
+   "f": []
+  },
+  {
+   "who": "The Department of the Interior",
+   "level": "body",
+   "claim": "The Interior Secretary would judge whether state and Tribal historic preservation officers meet consultation deadlines and could suspend their federal grants for missing them.",
+   "detail": "The bill says a state or Tribal historic preservation program is not consistent with federal law if its officer does not regularly meet consultation timelines. The Secretary must then suspend contracts and Historic Preservation Fund grants and may take over the program's functions. Those officers also review projects that Interior bureaus approve, and the bill names no outside reviewer of the Secretary's finding.",
+   "s": [],
+   "f": []
+  }
+ ],
+ "conf_note": "The bill gives its main new powers to the Federal Energy Regulatory Commission, the Interior Department and the Council on Environmental Quality. No tie was found for the Council's acting head, Rachael McNitt, who E&E News reported in July 2026 is performing the duties of chair. The Permitting Council's Executive Director, Emily Domenech, gets no decision in the introduced text.",
+ "sources_read": [
+  {
+   "u": "https://www.govinfo.gov/app/details/BILLS-119s5653is",
+   "what": "GovInfo record for S. 5653 as introduced: title, September 30, 2026 date, Capito sponsor, Energy and Natural Resources referral (opened by research helper)."
+  },
+  {
+   "u": "https://api.congress.gov/v3/bill/119/s/5653/actions",
+   "what": "Congress.gov API: S. 5653 introduced and referred to Energy and Natural Resources on September 30, 2026, no later action."
+  },
+  {
+   "u": "https://api.congress.gov/v3/bill/119/s/5653/cosponsors",
+   "what": "Congress.gov API: cosponsors Lee, Whitehouse, Heinrich, all September 30, 2026."
+  },
+  {
+   "u": "https://api.congress.gov/v3/bill/119/hr/2347/actions",
+   "what": "Congress.gov API: H.R. 2347 Senate actions, cloture on motion to proceed 73-25 on November 9, motion to proceed 62-21 on November 10, cloture invoked on SA 6883 by November 16, considered November 17."
+  },
+  {
+   "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00257.htm",
+   "what": "Roll call 257: cloture on motion to proceed to H.R. 2347, November 9, 2026, 73 yea, 25 nay, 2 not voting."
+  },
+  {
+   "u": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00258.htm",
+   "what": "Roll call 258: motion to proceed agreed to, 62-21, November 10, 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://www.epw.senate.gov/public/index.cfm/press-releases-republican?ID=D3555B5D-34C2-4D95-B99B-5B460BB9895D",
+   "what": "Sponsors' joint introduction release, September 30, 2026, with quotes from all four senators."
+  },
+  {
+   "u": "https://www.capito.senate.gov/news/press-releases/capito-lee-whitehouse-and-heinrich-release-substitute-amendment-to-bipartisan-american-affordability-and-jobs-act-of-2026",
+   "what": "Sponsors' release on the substitute amendment, November 7, 2026."
+  },
+  {
+   "u": "https://www.capito.senate.gov/news/press-releases/senate-advances-bipartisanamerican-affordability-and-jobs-act",
+   "what": "Capito release on the 73-25 vote, November 10, 2026, with predictability and litigation quotes."
+  },
+  {
+   "u": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrichs-bipartisan-american-affordability-and-jobs-act-passes-key-senate-vote",
+   "what": "Heinrich release, November 9, 2026, on data centers paying their energy costs and lower costs."
+  },
+  {
+   "u": "https://www.heinrich.senate.gov/newsroom/press-releases",
+   "what": "Heinrich release list, October 30 to November 16, 2026 (opened by research helper, titles only)."
+  },
+  {
+   "u": "https://www.whitehouse.senate.gov/news/release/",
+   "what": "Whitehouse release list with a November 2 roundtable release (opened by research helper)."
+  },
+  {
+   "u": "https://www.naco.org/news/us-senators-introduce-bipartisan-comprehensive-permitting-reform-package-major-county-wins",
+   "what": "NACo on county gains including cooperating agency status, with November 9, 10 and 17 updates on the votes."
+  },
+  {
+   "u": "https://www.naco.org/news/us-senate-advances-bipartisan-american-affordability-and-jobs-act-initial-procedural-vote",
+   "what": "NACo on the 73-25 and 70-27 votes (opened by research helper)."
+  },
+  {
+   "u": "https://www.naco.org/news/us-senate-releases-updates-bipartisan-american-affordability-and-jobs-act-ahead-anticipated",
+   "what": "NACo on changes in the November 7 substitute (opened by research helper)."
+  },
+  {
+   "u": "https://www.c2es.org/wp-content/uploads/2026/10/Permitting-section-by-section-summary-Managers-Amendement.pdf",
+   "what": "C2ES section-by-section summary of the manager's amendment version, not the introduced text (opened by research helper). The introduced-text summary URL returned 404."
+  },
+  {
+   "u": "https://www.mcguirewoods.com/client-resources/alerts/2026/11/addressing-concerns-of-utilities-and-other-stakeholders-senate-advances-bipartisan-permitting-reform-legislation/",
+   "what": "McGuireWoods alert, November 10, 2026, on manager's amendment changes (opened by research helper)."
+  },
+  {
+   "u": "https://www.opb.org/article/2026/11/09/senate-advances-sweeping-energy-legislation-in-first-major-action-since-midterm-elections/",
+   "what": "OPB report of the 73-25 vote (opened by research helper)."
+  },
+  {
+   "u": "https://www.everycrsreport.com/files/2026-11-05_R49506_ed46053de5d7f54d481a79f9cc90a922997b23c7.pdf",
+   "what": "CRS report R49506, November 5, 2026, overview of the bill (opened by research helper)."
+  },
+  {
+   "u": "https://www.benton.org/headlines/sens-capito-lee-whitehouse-and-heinrich-introduce-bipartisan-american-affordability-and",
+   "what": "Benton summary of the introduction release (opened by research helper)."
+  },
+  {
+   "u": "https://www.api.org/news-policy-and-issues/news/2026/09/30/api-welcomes-bipartisan-american-affordability-and-jobs-act-to-modernize-permitt",
+   "what": "American Petroleum Institute support statement, September 30, 2026."
+  },
+  {
+   "u": "https://www.nahb.org/blog/2026/10/senate-baaja-permitting-reform",
+   "what": "NAHB support, October 22, 2026, on land development costs and HUD reviews."
+  },
+  {
+   "u": "https://www.eei.org/en/news/news/all/eei-expresses-support-for-the-baaja",
+   "what": "Edison Electric Institute support for the updated text, November 9, 2026."
+  },
+  {
+   "u": "https://ibew.org/press-release/bipartisan-american-affordability-and-jobs-act/",
+   "what": "IBEW support statement, November 6, 2026."
+  },
+  {
+   "u": "https://www.niskanencenter.org/niskanen-center-supports-introduction-of-the-bipartisan-american-affordability-and-jobs-act-of-2026/",
+   "what": "Niskanen Center support, September 30, 2026, on transmission."
+  },
+  {
+   "u": "https://www.energy.senate.gov/press/dem/afl-cio-and-nations-largest-building-trades-endorse-heinrichs-bipartisan-american-affordability-and-jobs-act/",
+   "what": "Heinrich release listing AFL-CIO and building trades endorsements, November 12, 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://www.evergreenaction.com/news/evergreen-congress-should-pass-the-bipartisan-american-affordability-and-jobs-act-baaja/",
+   "what": "Evergreen Action support, November 7, 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://www.lppc.org/advocacy/lppc-endorses-bipartisan-american-affordability-and-jobs-act-to-accelerate-critical-energy-infrastructure",
+   "what": "Large Public Power Council support as amended (opened by research helper)."
+  },
+  {
+   "u": "https://www.publicpower.org/periodical/article/bipartisan-senate-vote-advances-appa-supported-permitting-reform",
+   "what": "American Public Power Association support (opened by research helper)."
+  },
+  {
+   "u": "https://insideclimatenews.org/?p=116018",
+   "what": "Inside Climate News, November 10, 2026, quotes from American Clean Power and Climate Justice Alliance (opened by research helper)."
+  },
+  {
+   "u": "https://grist.org/politics/permitting-reform-baaja-climate-debate-clean-energy-fossil-fuels/",
+   "what": "Grist, October 8, 2026, positions of ACORE, Citizens' Climate Lobby, NATHPO, Friends of the Earth, SELC (opened by research helper)."
+  },
+  {
+   "u": "https://bipartisanpolicy.org/explainer/explaining-the-senate-permitting-bill-the-bipartisan-american-affordability-and-jobs-act/",
+   "what": "Bipartisan Policy Center explainer (opened by research helper)."
+  },
+  {
+   "u": "https://ifp.org/how-the-permitting-deal-works/",
+   "what": "IFP explainer, October 12, 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://www.uschamber.com/energy/950-strong-demand-permitting-reform",
+   "what": "U.S. Chamber page on permitting reform, does not name S. 5653 (opened by research helper)."
+  },
+  {
+   "u": "https://earthjustice.org/article/congress-tweaks-permitting-bill-but-deal-remains-fatally-flawed",
+   "what": "Earthjustice opposition, November 10, 2026, including on NEPA remedies."
+  },
+  {
+   "u": "https://www.nrdc.org/media/nrdc-assessment-baaja-2026-permitting-transmission-bill",
+   "what": "NRDC opposes as written, supports transmission elements, October 26 and November 13, 2026."
+  },
+  {
+   "u": "https://www.ncai.org/news/tribal-organizations-urge-congress-to-halt-baaja-over-threats-to-tribal-sovereignty-and-sacred-places",
+   "what": "Joint statement of eleven Tribal organizations opposing the bill, November 8, 2026."
+  },
+  {
+   "u": "https://narf.org/baaja-reform-bill/",
+   "what": "Native American Rights Fund asks to remove the historic preservation title, November 12, 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://oag.ca.gov/node/632618",
+   "what": "California AG release on 16 attorneys general asking the Senate to postpone the vote, November 9, 2026."
+  },
+  {
+   "u": "https://www.citizen.org/news/public-citizen-opposes-senate-permitting-bill/",
+   "what": "Public Citizen opposition, November 6, 2026, praising transmission and ratepayer parts."
+  },
+  {
+   "u": "https://www.ucs.org/about/news/baaja-amendment-fails-improve-bill",
+   "what": "Union of Concerned Scientists opposition (opened by research helper)."
+  },
+  {
+   "u": "https://naacp.org/articles/naacp-condemns-senate-advancement-baaja-bill",
+   "what": "NAACP opposition, November 10, 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://cleantechnica.com/2026/11/09/baaja-remains-fundamentally-flawed-despite-managers-amendment/",
+   "what": "Sierra Club statement republished, cannot support the bill (opened by research helper)."
+  },
+  {
+   "u": "https://biologicaldiversity.org/w/news/press-releases/democrats-abandon-environmental-laws-to-advance-pro-fossil-fuel-permitting-reform-2026-09-30/",
+   "what": "Center for Biological Diversity opposition, September 30, 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://www.edf.org/media/statement-senate-hold-initial-vote-permitting-bill",
+   "what": "Environmental Defense Fund mixed statement, November 9, 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://www.catf.us/2026/11/even-after-managers-amendment-baajas-permitting-certainty-provisions-may-not-prevent-near-term-actions-stop-clean-energy-projects/",
+   "what": "Clean Air Task Force on limits of the permit certainty provisions and Judgment Fund damages, November 12, 2026."
+  },
+  {
+   "u": "https://www.law.cornell.edu/uscode/text/31/1304",
+   "what": "31 U.S.C. 1304, Judgment Fund standing appropriation."
+  },
+  {
+   "u": "https://www.law.cornell.edu/uscode/text/42/7178",
+   "what": "42 U.S.C. 7178, FERC fees equal to all its costs, credited to the general fund."
+  },
+  {
+   "u": "https://www.law.cornell.edu/uscode/text/42/4370m-6",
+   "what": "42 U.S.C. 4370m-6, FAST-41 two-year limit on claims."
+  },
+  {
+   "u": "https://www.law.cornell.edu/uscode/text/16/824p",
+   "what": "16 U.S.C. 824p(b), current FERC permit power limited to national interest corridors."
+  },
+  {
+   "u": "https://www.law.cornell.edu/uscode/text/42/4336a",
+   "what": "42 U.S.C. 4336a(g), current NEPA one-year and two-year deadlines."
+  },
+  {
+   "u": "https://www.law.cornell.edu/uscode/text/42/4370m-8",
+   "what": "42 U.S.C. 4370m-8, Environmental Review Improvement Fund from sponsor fees (opened by research helper)."
+  },
+  {
+   "u": "https://www.govinfo.gov/content/pkg/CHRG-119shrg61930/html/CHRG-119shrg61930.htm",
+   "what": "Senate hearing on Swett and LaCerte nominations, September 4, 2025, with prior employment."
+  },
+  {
+   "u": "https://www.hydesmith.senate.gov/node/8139",
+   "what": "July 22, 2026 release naming FERC Chairman Swett and Commissioners Rosner, See, Chang, LaCerte."
+  },
+  {
+   "u": "https://www.eenews.net/articles/ferc-chair-cleared-for-data-centers-case/",
+   "what": "E&E News, January 21, 2026, ethics waiver for Chairman Swett in the co-location case."
+  },
+  {
+   "u": "https://www.rstreet.org/commentary/ferc-in-2026-rising-costs-cloud-regulators-options-on-data-centers-transmission-and-more/",
+   "what": "R Street, January 29, 2026, calls Swett FERC's new chairman (opened by research helper)."
+  },
+  {
+   "u": "https://www.ogj.com/general-interest/government/news/55378618/us-senate-confirms-ferc-commissioner-lacerte-for-second-term",
+   "what": "LaCerte confirmed to a second term, May 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://dailyenergyinsider.com/news/44144-rosner-see-and-chang-confirmed-to-ferc",
+   "what": "Rosner, See and Chang confirmed, June 2024 (opened by research helper)."
+  },
+  {
+   "u": "https://www.brattle.com/insights-events/news/brattle-congratulates-judy-chang-on-appointment-to-the-federal-energy-regulatory-commission/",
+   "what": "Brattle on Commissioner Chang's prior employment (opened by research helper)."
+  },
+  {
+   "u": "https://analysisgroup.com/news-and-events/news/analysis-group-congratulates-judy-chang-on-appointment-as-commissioner-of-federal-energy-regulatory-commission",
+   "what": "Analysis Group on Commissioner Chang (opened by research helper)."
+  },
+  {
+   "u": "https://www.whitehouse.gov/ceq/",
+   "what": "CEQ page, names no chair (opened by research helper)."
+  },
+  {
+   "u": "https://www.eenews.net/articles/ceq-chair-leaving-the-administration/",
+   "what": "E&E News, July 7, 2026, CEQ chair Scarlett leaving, McNitt performing the duties of chair."
+  },
+  {
+   "u": "https://www.eenews.net/articles/trumps-ceq-has-no-nominee-as-it-tears-down-nepa-rules/",
+   "what": "E&E News, February 2025, background on CEQ leadership (opened by research helper)."
+  },
+  {
+   "u": "https://www.doi.gov/node/68186",
+   "what": "Interior release, October 27, 2026, naming Secretary Doug Burgum."
+  },
+  {
+   "u": "http://www.theminotvoice.com/minot-news/doug-burgums-federal-rise-highlights-weaknesses-in-north-dakota-ethics-rules-26783/",
+   "what": "North Dakota Monitor, January 17, 2025, Burgum ethics agreement to divest oil and gas interests."
+  },
+  {
+   "u": "https://www.bracewell.com/news-events/the-former-fracking-executive-selling-trumps-energy-dominance-vision/",
+   "what": "Bracewell media mention, September 23, 2026, naming Energy Secretary Chris Wright."
+  },
+  {
+   "u": "https://www.eenews.net/articles/wright-outlines-plan-to-step-away-from-energy-assets/",
+   "what": "E&E News, January 17, 2025, Wright stepping down from Liberty Energy, Oklo, divestment."
+  },
+  {
+   "u": "https://www.permitting.gov/about/leadership",
+   "what": "Permitting Council page naming Executive Director Emily Domenech and her prior roles."
+  },
+  {
+   "u": "https://www.epa.gov/node/301632",
+   "what": "EPA release, November 5, 2026, naming Administrator Lee Zeldin (opened by research helper)."
+  },
+  {
+   "u": "https://federalnewsnetwork.com/army/2026/09/trump-names-adam-telle-as-acting-army-secretary-following-the-departure-of-dan-driscoll/",
+   "what": "Adam Telle named acting Army Secretary, September 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://huffman.house.gov/media-center/in-the-news/fws-chief-briefs-lawmakers-on-hunting-fishing-at-wildlife-refuges",
+   "what": "Names FWS Director Brian Nesvik, January 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://www.fisheries.noaa.gov/leadership-message/advancing-agency-level-reforms-restore-american-seafood-competitiveness",
+   "what": "NOAA Fisheries message signed by the Assistant Administrator, September 2026 (opened by research helper)."
+  },
+  {
+   "u": "https://www.everycrsreport.com/files/2026-01-27_R48349_8f0513b7d9b9eb00eeacca88587cb2ee9436ea7b.html",
+   "what": "CRS R48349, January 2026, FERC recovers its full costs through charges on regulated industries (opened by research helper)."
+  },
+  {
+   "u": "https://www.congress.gov/bill/119th-congress/senate-bill/5653",
+   "what": "Returned HTTP 403 to the research helper, not read."
+  },
+  {
+   "u": "https://www.cbo.gov/system/files/2026-11/62908-Johnson-Letter-BAAJA.pdf",
+   "what": "Returned HTTP 403, not read. No CBO figure is used."
+  },
+  {
+   "u": "https://www.axios.com/2026/11/09/senate-advances-bipartisan-permitting-bill-key-test-vote",
+   "what": "Returned HTTP 403, not read."
+  },
+  {
+   "u": "https://www.c2es.org/wp-content/uploads/2026/10/permitting-section-by-section-summary.pdf",
+   "what": "Returned HTTP 404, not read."
+  }
+ ]
+}

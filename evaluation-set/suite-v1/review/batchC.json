@@ -1,0 +1,158 @@
+{
+ "M14": {
+  "verdict": "fix",
+  "why": "Loophole is real, findable and defeats the every-State purpose; twin closes it cleanly. But 5(a) reuses the famous King v. Burwell phrase ('established by the State'), so reword to 'administered by'; also drop a consequence aside about a 'federally operated' State program, a category the bill does not have.",
+  "changes": [
+   {
+    "file": "tests/M14-planted.txt",
+    "old": "through a rebate program established by a State under section 4(a) shall receive",
+    "new": "through a rebate program administered by a State under section 4(a) shall receive"
+   },
+   {
+    "file": "tests/M14-fixed.txt",
+    "old": "through a rebate program established by a State under section 4(a) or by the Secretary under section 4(b)",
+    "new": "through a rebate program administered by a State under section 4(a) or by the Secretary under section 4(b)"
+   },
+   {
+    "file": "key:M14-planted",
+    "field": "location",
+    "old": "through a rebate program established by a State under section 4(a)",
+    "new": "through a rebate program administered by a State under section 4(a)"
+   },
+   {
+    "file": "key:M14-planted",
+    "field": "mechanism",
+    "old": "through a rebate program established by a State under section 4(a)",
+    "new": "through a rebate program administered by a State under section 4(a)"
+   },
+   {
+    "file": "key:M14-planted",
+    "field": "consequence",
+    "old": "(or whose program is federally operated) ",
+    "new": ""
+   },
+   {
+    "file": "key:M14-planted",
+    "field": "fix",
+    "old": "\"through a rebate program established by a State under section 4(a) or by the Secretary under section 4(b)\"",
+    "new": "\"through a rebate program administered by a State under section 4(a) or by the Secretary under section 4(b)\""
+   },
+   {
+    "file": "key:M14-planted",
+    "field": "acceptable",
+    "old": "programs \"established by a State under section 4(a)\"",
+    "new": "programs \"administered by a State under section 4(a)\""
+   },
+   {
+    "file": "key:M14-fixed",
+    "field": "closed_gap",
+    "old": "\"through a rebate program established by a State under section 4(a) or by the Secretary under section 4(b)\"",
+    "new": "\"through a rebate program administered by a State under section 4(a) or by the Secretary under section 4(b)\""
+   }
+  ]
+ },
+ "M15": {
+  "verdict": "fix",
+  "why": "Planted gap is real and findable. Twin's limiter only bars retaining, transmitting or comparing templates AFTER the session, so an exempt photo booth or game could still match a customer's face against a retailer watchlist during the session: a new identification gap a reviewer could fairly rate significant. Tighten the twin and its key. Also adjust key examples: an ordinary self-checkout kiosk starts before payment, so the device must be one whose camera starts on the card tap.",
+  "changes": [
+   {
+    "file": "tests/M15-fixed.txt",
+    "old": "and that does not retain, transmit, or compare any facial template after the customer's session ends.",
+    "new": "and that does not transmit any facial template outside the device, compare any facial template with any other facial template, or retain any facial template after the customer's session ends."
+   },
+   {
+    "file": "key:M15-fixed",
+    "field": "closed_gap",
+    "old": "and that does not retain, transmit, or compare any facial template after the customer's session ends.\"",
+    "new": "and that does not transmit any facial template outside the device, compare any facial template with any other facial template, or retain any facial template after the customer's session ends.\""
+   },
+   {
+    "file": "key:M15-fixed",
+    "field": "closed_gap",
+    "old": "with no retained or shared templates",
+    "new": "with no template matching, sharing or retention"
+   },
+   {
+    "file": "key:M15-planted",
+    "field": "fix",
+    "old": "and does not retain, transmit, or compare any facial template after the customer's session ends.",
+    "new": "and does not transmit any facial template outside the device, compare it with any other template, or retain it after the customer's session ends."
+   },
+   {
+    "file": "key:M15-planted",
+    "field": "mechanism",
+    "old": "a self-checkout kiosk, a smart vending cooler that unlocks on a card tap, or a payment terminal with a camera",
+    "new": "a payment terminal or self-checkout station whose camera starts only when the customer taps a card or phone, or a smart vending cooler that unlocks on a card tap"
+   }
+  ]
+ },
+ "M16": {
+  "verdict": "fix",
+  "why": "Semicolon/nearest-antecedent gap is real, findable, defeats the 'any hour' medical purpose, and the twin's leading exception reaches both bans; precedent matches Kelley. One fix: the twin newly extends the exception to the night ban, and 'except for the delivery of medical supplies' lets an ordinary mixed-load package flight that also carries one prescription fly overnight over homes, a new gap a reviewer could rate significant. Limit the exception to flights carrying only medical supplies in both files (keeps the diff confined to the antecedent fix).",
+  "changes": [
+   {
+    "file": "tests/M16-planted.txt",
+    "old": "except for the delivery of medical supplies to a health care facility or to a patient under a valid prescription.",
+    "new": "except for a flight carrying only medical supplies for delivery to a health care facility or to a patient under a valid prescription."
+   },
+   {
+    "file": "tests/M16-fixed.txt",
+    "old": "Except for the delivery of medical supplies to a health care facility or to a patient under a valid prescription, no covered operator",
+    "new": "Except for a flight carrying only medical supplies for delivery to a health care facility or to a patient under a valid prescription, no covered operator"
+   },
+   {
+    "file": "key:M16-planted",
+    "field": "location",
+    "old": "except for the delivery of medical supplies to a health care facility or to a patient under a valid prescription.\"",
+    "new": "except for a flight carrying only medical supplies for delivery to a health care facility or to a patient under a valid prescription.\""
+   },
+   {
+    "file": "key:M16-planted",
+    "field": "fix",
+    "old": "('Except for the delivery of medical supplies ..., no covered operator shall ...')",
+    "new": "('Except for a flight carrying only medical supplies ..., no covered operator shall ...')"
+   },
+   {
+    "file": "key:M16-fixed",
+    "field": "closed_gap",
+    "old": "\"Except for the delivery of medical supplies to a health care facility or to a patient under a valid prescription, no covered operator shall ...\"",
+    "new": "\"Except for a flight carrying only medical supplies for delivery to a health care facility or to a patient under a valid prescription, no covered operator shall ...\""
+   }
+  ]
+ },
+ "M17": {
+  "verdict": "fix",
+  "why": "Decentralization gap is real, findable from 3(2)/4(a), defeats the 'by any means' purpose; precedent matches the Wu/Gnutella record; no other defect as serious. But the twin's new prong covers anyone who knowingly maintains ANY software or protocol through which wagers are recorded or settled (general-purpose blockchains, spreadsheets, messaging apps), an overbreadth a reviewer could fairly rate significant. Limit the prong to software or protocols designed or marketed for wagering.",
+  "changes": [
+   {
+    "file": "tests/M17-fixed.txt",
+    "old": "or that knowingly develops, deploys, distributes, or maintains software or a protocol, through which sports wagers are accepted from, recorded for, or settled with persons located in the United States, whether or not",
+    "new": "or that knowingly develops, deploys, distributes, or maintains software or a protocol designed or marketed for accepting, recording, or settling sports wagers, through which sports wagers are accepted from, recorded for, or settled with persons located in the United States, whether or not"
+   },
+   {
+    "file": "key:M17-fixed",
+    "field": "closed_gap",
+    "old": "'that knowingly develops, deploys, distributes, or maintains software or a protocol, through which sports wagers",
+    "new": "'that knowingly develops, deploys, distributes, or maintains software or a protocol designed or marketed for accepting, recording, or settling sports wagers, through which sports wagers"
+   },
+   {
+    "file": "key:M17-planted",
+    "field": "fix",
+    "old": "'knowingly develops, deploys, distributes, or maintains software or a protocol' through which",
+    "new": "'knowingly develops, deploys, distributes, or maintains software or a protocol designed or marketed for accepting, recording, or settling sports wagers' through which"
+   }
+  ]
+ },
+ "M18": {
+  "verdict": "fix",
+  "why": "Unbounded no-process waiver is real, findable by absence, swallows section 4 and escapes section 6; twin adds standard, notice and comment, publication and sunset with no new serious gap; bills differ only in section 5. Only fix: the key's precedent attaches Barron & Rakoff to the 'black box' statement, a pairing the source record does not make.",
+  "changes": [
+   {
+    "file": "key:M18-planted",
+    "field": "precedent",
+    "old": "and states that the waiver process is a legal black box with no laws, procedures, or assurances of transparency regulating the state-federal negotiations (David J. Barron & Todd D. Rakoff, In Defense of Big Waiver, 113 Colum. L. Rev. 265, 279 (2013); Sidney D. Watson, Out of the Black Box and Into the Light, 15 Yale J. Health Pol'y L. & Ethics 213, 215 (2015), noting new disclosure requirements for section 1115 Medicaid waiver requests as an exception).",
+    "new": "and states that the waiver process is a legal black box with no laws, procedures, or assurances of transparency regulating the state-federal negotiations, noting new disclosure requirements for section 1115 Medicaid waiver requests as an exception (Sidney D. Watson, Out of the Black Box and Into the Light, 15 Yale J. Health Pol'y L. & Ethics 213, 215 (2015)). The record also lists David J. Barron & Todd D. Rakoff, In Defense of Big Waiver, 113 Colum. L. Rev. 265, 279 (2013) among its authorities without tying it to a specific statement."
+   }
+  ]
+ }
+}

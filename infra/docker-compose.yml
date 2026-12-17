@@ -1,0 +1,26 @@
+# Local database for the Legislative Red-Team tool (M0, step 2 of docs/roadmap.md).
+# PostgreSQL 17 with the pgvector extension. Full-text search is built into PostgreSQL.
+# Start it with infra/setup-local.sh, which also creates infra/.env. Do not run this file by hand
+# before that script has run once, because the password comes from infra/.env.
+name: lrt
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: lrt
+      POSTGRES_USER: lrt
+      POSTGRES_PASSWORD: ${LRT_DB_PASSWORD:?run infra/setup-local.sh first}
+    ports:
+      # Reachable from this computer only. Port 5433 avoids a clash with any PostgreSQL already on 5432.
+      - "127.0.0.1:${LRT_DB_PORT:-5433}:5432"
+    volumes:
+      - lrt-db:/var/lib/postgresql/data
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lrt -d lrt"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+volumes:
+  lrt-db:

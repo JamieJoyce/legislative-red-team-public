@@ -1,0 +1,167 @@
+b1099	TITLE IV--PROJECT CERTAINTY
+b1100	SEC. 1401. MAINTAINING FEDERAL AUTHORIZATIONS OR PERMITS FOR PROJECTS WITH NON-FEDERAL SPONSORS.
+b1101	  (a) Definition of Federal Authorization or Permit.--The term "Federal authorization or permit" means an authorization, permit, record of decision, right-of-way, finding of no significant impact, verification, extension, construction and operations plan, biological opinion, incidental take statement, concurrence, or any other approval or order that is necessary, including any determination by a Federal department or agency that additional authorizations or permits are not necessary, for the construction or operation at full capacity of a project.
+b1102	  (b) Maintenance of Authorizations and Permits.--
+b1103	    (1) In general.--For projects or actions with non-Federal sponsors or holders of a Federal authorization or permit, a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, amend, or alter a Federal authorization or permit in effect on or after September 16, 2026, or take any other action to interfere with or prevent the construction or operation at full capacity of a project that has secured all necessary Federal authorizations and permits, unless--
+b1104	      (A) the Federal agency is required to take such action by order of a court of competent jurisdiction;
+b1105	      (B) the holder of the Federal authorization or permit has materially breached the terms of the Federal authorization or permit or otherwise violated applicable law;
+b1106	      (C) the Federal authorization or permit was obtained through fraud, intentional concealment, or material misrepresentation;
+b1107	      (D) such action is necessary to prevent specific, urgent, substantial, and proximate harm or damage to life, property, national security, or defense that is based on new information that was not considered in the underlying environmental review process or final agency action for the Federal authorization or permit; or
+b1108	      (E) the Federal agency has received a request from the holder of the Federal authorization or permit or the non-Federal project sponsor to take such action.
+b1109	    (2) Requirement.--If a Federal agency takes an action under paragraph (1) in response to a matter described in subparagraph (D) of that paragraph, the action shall be reasonably limited only to so much as is necessary to remedy the specific issue the action is intended to address.
+b1110	    (3) Notice.--Before a Federal agency takes an action under paragraph (1), the Federal agency shall notify the non-Federal project sponsor or holder of the Federal authorization or permit, in writing, of such action, including by--
+b1111	      (A) providing a detailed explanation of the action;
+b1112	      (B) identifying the statutory authority relied on for the action; and
+b1113	      (C) providing the evidence supporting the action.
+b1114	    (4) Judicial review.--
+b1115	      (A) Venue.--Unless another provision of law provides for direct review in a court of appeals of the United States, a non-Federal project sponsor or holder of a Federal authorization or permit seeking judicial review of an action taken by a Federal agency under paragraph (1) may obtain review of such action in a United States district court in which the project is at least partially located.
+b1116	      (B) Standard of review.--In reviewing an action taken by a Federal agency under paragraph (1) under subchapter II of chapter 5 and chapter 7 of title 5, United States Code (commonly known as the "Administrative Procedure Act") or any other provision of law, the reviewing court shall, notwithstanding subchapter II of chapter 5 and chapter 7 of title 5, United States Code (commonly known as the "Administrative Procedure Act") or any other provision of law, place the burden of proof on the Federal agency to demonstrate by clear and convincing evidence that 1 or more of the matters described in subparagraphs (A) through (E) of that paragraph applies.
+b1117	      (C) Review of classified information.--If any portion of the information that is a basis for the agency action being reviewed under this paragraph is classified or otherwise protected from public disclosure under Federal law, the head of the Federal department or agency shall submit that portion of the information to the applicable court under seal or in camera, and the applicable court shall review and refer to that portion of the information in accordance with applicable procedures governing classified or protected information.
+b1118	      (D) Relief.--If, at the conclusion of its review of an action taken by a Federal agency under paragraph (1), the court concludes that the Federal agency has not met its burden under subparagraph (B), the non- Federal project sponsor or holder of the Federal authorization or permit shall be entitled to--
+b1119	        (i) the reinstatement of the Federal authorization or permit and the termination of any action by the Federal agency preventing the construction or operation of the project;
+b1120	        (ii) injunctive relief preventing a Federal agency from taking any new action that would revoke, rescind, withdraw, terminate, suspend, amend, or alter a previously granted Federal authorization or permit or take any other action to interfere with or prevent the construction or operation at full capacity of a project without first obtaining a court order to that effect from the same judge (assuming that judge continues to sit in the same district) that heard the original matter;
+b1121	        (iii) reasonable attorney fees and costs of litigation, as the court determines appropriate;
+b1122	        (iv) any costs associated with the applicable delay in the construction or operation of the project, as the court determines appropriate; and
+b1123	        (v) costs in an amount equal to not less than 25 percent and not more than 50 percent of the total of all costs incurred by the non- Federal project sponsor or holder of the Federal authorization or permit in connection with the project as of the date of the action and not otherwise recovered under clause (iii) or (iv), including costs of development, permitting, land acquisition, financing, engineering, procurement, and construction of the project, which amount shall be determined by the court by taking into consideration--
+b1124	          (I) the degree to which the Federal interference in the project occurred due to bad faith;
+b1125	          (II) the degree to which there exists a pattern of similar Federal interference in other projects; and
+b1126	          (III) the actual degree of economic harm to the project sponsor or operator.
+b1127	      (E) Special rule.--If, within 1 year prior to the date of enactment of this Act, a Federal Agency has issued a stop-work order that would interfere with or prevent the construction or operation at full capacity of a project and said order has been enjoined by a court of competent jurisdiction, then, if a Federal agency takes any new action that would revoke, rescind, withdraw, terminate, suspend, amend, or alter a previously granted Federal authorization or permit or take any other action to interfere with or prevent the construction or operation at full capacity of said project, the same judge (assuming that judge continues to sit in the same district) that heard the original matter shall have jurisdiction to hear a complaint or motion under this section.
+b1128	      (F) Source of funds.--Amounts awarded under subparagraph (D)--
+b1129	        (i) shall be paid from the fund described in section 1304 of title 31, United States Code; and
+b1130	        (ii) shall not be subject to the availability of appropriations.
+b1131	      (G) Limitation on jurisdiction.--Notwithstanding sections 1346 and 1491 of title 28, United States Code, the United States Court of Federal Claims shall not have jurisdiction over any claim for, or in respect to, this section--
+b1132	        (i) during the consideration of a petition for relief under this section; and
+b1133	        (ii) in perpetuity if relief is granted under subparagraph (D).
+b1134	SEC. 1402. ENSURING FAIRNESS FOR SPECIFIC TYPES OF COVERED PROJECTS.
+b1135	  (a) Sense of Congress.--It is the sense of Congress that--
+b1136	    (1) all Federal agencies shall treat all applications for Federal authorizations or permits fairly and efficiently; and
+b1137	    (2) this section shall serve as a guarantee that fair and efficient decisionmaking shall occur after the date of enactment of this Act.
+b1138	  (b) Definitions.--In this section:
+b1139	    (1) Covered application.--The term "covered application" means a complete application for 1 or more Federal authorizations or permits.
+b1140	    (2) Federal authorization or permit.--The term "Federal authorization or permit" means an authorization, permit, record of decision, right-of-way, finding of no significant impact, verification, extension, construction and operations plan, biological opinion, incidental take statement, concurrence, or any other approval or order that is necessary, including any determination by a Federal department or agency that additional authorizations or permits are not necessary, for the construction or operation at full capacity of a specific type of covered project.
+b1141	    (3) Pattern of disparate treatment.--The term "pattern of disparate treatment" means, with respect to 1 specific type of covered project, an empirically demonstrated statistical pattern that--
+b1142	      (A) shows a substantial increase, compared against the 5 most recent calendar years of empirical data on Federal authorization or permit decisions and delays for that specific type of covered project, in--
+b1143	        (i) the percentage of Federal authorizations or permits for that 1 specific type of covered project that are unreasonably delayed beyond the applicable timeline as described in subsection (d)(1)(A)(ii); or
+b1144	        (ii) the percentage of Federal authorizations or permits for that 1 specific type of covered project that are improperly denied;
+b1145	      (B) persists--
+b1146	        (i) for a Federal authorization or permit for which an environmental impact statement or environmental assessment (as those terms are defined in section 3 of the National Environmental Policy Act of 1969) are not required, over a minimum period of 180 days, at least 180 days of which occurred after the date of enactment of this Act; or
+b1147	        (ii) for a Federal authorization or permit for which an environmental impact statement or environmental assessment (as so defined) are required, over a minimum period of 280 days, at least 280 days of which occurred after the date of enactment of this Act; and
+b1148	      (C) is the result of an intentional course of action undertaken by the Federal Government to create such a pattern.
+b1149	    (4) Specific type of covered project.--The term "specific type of covered project" means 1 of the following types of projects:
+b1150	      (A) A project to produce electricity from onshore wind.
+b1151	      (B) A project to produce electricity from offshore wind.
+b1152	      (C) A project to produce electricity from solar.
+b1153	      (D) An energy storage project.
+b1154	      (E) A project to produce electricity from coal.
+b1155	      (F) A project to produce electricity from natural gas.
+b1156	      (G) A project to produce electricity from oil.
+b1157	      (H) A project to produce electricity from a nuclear fission reactor.
+b1158	      (I) A project to produce electricity from geothermal.
+b1159	      (J) An onshore electricity transmission project.
+b1160	      (K) An offshore electricity transmission project.
+b1161	      (L) A natural gas pipeline project.
+b1162	      (M) An oil pipeline project.
+b1163	      (N) A hydrogen pipeline project.
+b1164	      (O) A carbon dioxide pipeline project.
+b1165	      (P) A natural gas liquids pipeline project.
+b1166	      (Q) A project to produce coal.
+b1167	      (R) A project to produce onshore natural gas.
+b1168	      (S) A project to produce offshore natural gas.
+b1169	      (T) A project to produce onshore oil.
+b1170	      (U) A project to produce offshore oil.
+b1171	      (V) A hardrock mining project to produce minerals, with hardrock mining projects that produce the same mineral to be considered the same specific type of covered project for purposes of this paragraph.
+b1172	      (W) A hardrock mineral processing project to produce or expand production of hardrock minerals.
+b1173	      (X) A project to produce electricity from hydrogen.
+b1174	      (Y) A project to produce electricity from biomass.
+b1175	      (Z) A project to refine or process petroleum products.
+b1176	      (AA) A project to produce biomass.
+b1177	      (BB) A hydropower project.
+b1178	      (CC) A pumped storage hydropower project.
+b1179	      (DD) A project to produce electricity from a fusion machine.
+b1180	      (EE) A project to produce uranium.
+b1181	      (FF) A project to enrich, convert, fabricate, reprocess, or store source material or special nuclear material (as those terms are defined in section 11 of the Atomic Energy Act of 1954 (42 U.S.C. 2014)).
+b1182	      (GG) A project to export or import liquefied natural gas.
+b1183	      (HH) A project to liquefy natural gas or to regasify liquefied natural gas.
+b1184	      (II) A project to export or import crude oil.
+b1185	      (JJ) A project to export or import refined petroleum products.
+b1186	      (KK) A project to export or import coal.
+b1187	      (LL) A geologic carbon dioxide sequestration or storage project, including an injection well.
+b1188	      (MM) An enhanced oil or natural gas recovery project, including a project using carbon dioxide, water, or other injectants.
+b1189	      (NN) Long-duration battery storage.
+b1190	      (OO) A project to refine or process crude oil.
+b1191	      (PP) A project to refine natural gas or natural gas liquids.
+b1192	      (QQ) An ammonia pipeline project.
+b1193	      (RR) A produced water pipeline project.
+b1194	      (SS) A helium pipeline project.
+b1195	      (TT) A coal gasification project.
+b1196	      (UU) Any other specific type of energy related project not described in subparagraphs (A) through (TT) that a United States district court of competent jurisdiction certifies shares common industrial characteristics, taking into account the specificity of the covered project types described in subparagraphs (A) through (TT).
+b1197	  (c) Timeline for Issuance of Certain Authorizations or Permits Not Subject to Environmental Reviews.--For any specific type of covered project for which 1 or more Federal authorizations or permits are required, but for which Federal authorizations or permits are not agency actions for which an environmental impact statement or environmental assessment (as those terms are defined in section 3 of the National Environmental Policy Act of 1969) is required, all Federal departments and agencies shall render decisions on all applicable covered applications not later than 1 year after the date on which the latest of the covered applications is determined to be complete.
+b1198	  (d) Judicial Review.--
+b1199	    (1) Cause of action.--
+b1200	      (A) In general.--The applicant seeking a Federal authorization or permit for a specific type of covered project may bring an action in a United States district court in which the project is at least partially located alleging, subject to subparagraph (B), that after the date of enactment of this Act 1 or more Federal authorizations or permits for that specific type of covered project were--
+b1201	        (i) improperly denied due to a pattern of disparate treatment by the Federal Government against the specific type of covered project at issue; or
+b1202	        (ii) unreasonably delayed due to a pattern of disparate treatment by the Federal Government against the specific type of covered project at issue by more than 60 days beyond the applicable deadline described in--
+b1203	          (I) section 107(g)(1)(A) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)(1)(A));
+b1204	          (II) section 107(g)(1)(B) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)(1)(B)); or
+b1205	          (III) subsection (c).
+b1206	      (B) Requirement.--
+b1207	        (i) In general.--In a cause of action brought under subparagraph (A), the applicant shall have the burden of proof of showing that--
+b1208	          (I) the relevant application satisfies all applicable Federal law;
+b1209	          (II) the applicable Federal authorizations or permits would not, if granted, be subject to cancellation--
+b1210	            (aa) for a violation of application Federal law; or
+b1211	            (bb) because the Federal authorization or permit would have been obtained through fraud, intentional concealment, or material misrepresentation; and
+b1212	          (III) the Federal authorizations or permits were improperly denied or unreasonably delayed due to a pattern of disparate treatment by the Federal Government against the specific type of covered project at issue that occurred after the date of enactment of this Act.
+b1213	        (ii) Prima facie evidence.--
+b1214	          (I) Evidence.--The following shall be considered by a court as prima facie evidence of a pattern of disparate treatment under clause (i)(III):
+b1215	            (aa) Empirical evidence.-- Empirical evidence demonstrating a pattern of improper denial or unreasonable delay with respect to the specific type of covered project at issue compared to the previous rate at which other Federal authorizations or permits were delivered for that same specific type of covered project prior to the commencement of the alleged pattern of delayed or denied Federal authorizations or permits.
+b1216	            (bb) Supporting evidence.-- In support of the empirical evidence described in item (aa), an applicant may provide supporting evidence, including a pattern of statements made by executive branch officials, Federal department and agency policies, Executive orders, or other official guidance that demonstrates a bias in the permitting regime against the specific type of covered project at issue, except as provided in subclause (II).
+b1217	          (II) Exclusion.--Statements, policies, Executive orders, or other guidance that expresses a preference for, or opposition to, 1 or more specific types of covered projects, but is unrelated to the permitting of such projects, shall not be considered by a court as supporting evidence of a pattern of disparate treatment under subclause (I)(bb).
+b1218	        (iii) Burden of evidentiary production.--
+b1219	          (I) In general.--In a cause of action brought under this paragraph, if the applicant produces prima facie evidence of a pattern of disparate treatment under clause (i), the Federal Government shall have the burden to provide to the applicant and the court raw statistical data for the calendar year in which the action is brought and the preceding 5 calendar years showing, with respect to the specific type of covered project at issue--
+b1220	            (aa) the number and percentage of projects that received all necessary Federal authorizations or permits;
+b1221	            (bb) the number and percentage of projects that were denied 1 or more Federal authorizations or permits; and
+b1222	            (cc) the number and percentage of projects for which 1 or more covered applications were pending for more than 60 days beyond the applicable deadline described in subsection (c).
+b1223	          (II) Failure to produce.--A failure of the Federal Government to produce the data described in subclause (I) shall result in an adverse inference against the 1 or more Federal agencies named in the cause of action.
+b1224	      (C) Record for review.--The court shall hear a cause of action brought under this paragraph solely on--
+b1225	        (i) the evidence produced by the applicant;
+b1226	        (ii) the administrative record before the agency; and
+b1227	        (iii) any raw statistical data required to be provided under subparagraph (B)(iii).
+b1228	    (2) Remedy.--
+b1229	      (A) In general.--If the applicant for a specific type of covered project successfully proves that the applicable Federal authorizations or permits were improperly denied or unreasonably delayed under paragraph (1), the applicant shall be entitled to--
+b1230	        (i) injunctive relief, as provided by applicable Federal law;
+b1231	        (ii) reasonable attorney fees and costs of litigation, as the court determines appropriate;
+b1232	        (iii) economic damages, including any costs associated with the applicable denial or delay, as the court determines appropriate; and
+b1233	        (iv) damages in an amount equal to not less than 50 percent and not more than 100 percent of the total reasonably expected cost of construction of the project, which amount shall be determined by the court taking into consideration--
+b1234	          (I) the degree to which the Federal interference in the applicable specific type of covered project occurred due to bad faith;
+b1235	          (II) the degree to which there exists a pattern of similar Federal interference in specific types of covered projects; and
+b1236	          (III) the actual degree of economic harm to the project sponsor or operator.
+b1237	      (B) Requirement.--To receive a remedy under subparagraph (A), the applicant shall demonstrate the technical and financial ability to construct the applicable specific type of covered project.
+b1238	    (3) Project completion.--An applicant that receives a remedy under paragraph (2) shall, after obtaining all necessary Federal authorizations or permits and absent force majeure--
+b1239	      (A) complete the applicable specific type of covered project; or
+b1240	      (B) repay all remedies received under paragraph (2).
+b1241	    (4) Source of funds.--Amounts awarded under paragraph (2)--
+b1242	      (A) shall be paid from the fund described in section 1304 of title 31, United States Code; and
+b1243	      (B) shall not be subject to the availability of appropriations.
+b1244	    (5) Prohibition on class actions.--Rule 23 of the Federal Rules of Civil Procedure shall not apply to any action brought under this section, and no party with a claim under this section or any other person may sue as a representative party on behalf of any member of a specific type of covered project subject to Rule 23 of the Federal Rules of Civil Procedure.
+b1245	    (6) Limitation on bringing claims.--With respect to a claim filed under this section after the date of enactment of this Act--
+b1246	      (A) no claim related to a Federal authorization or permit for which an environmental impact statement or environmental assessment (as those terms are defined in section 3 of the National Environmental Policy Act of 1969) is required may be filed until the date that is 280 days after that date of enactment; and
+b1247	      (B) no claim related to a Federal authorization or permit for which an environmental impact statement or environmental assessment (as so defined) is not required may be filed until the date that is 180 days after that date of enactment.
+b1248	SEC. 1403. AVOIDING UNREASONABLE DELAYS IN PERMITTING.
+b1249	  (a) Definitions.--In this section:
+b1250	    (1) Covered application.--The term "covered application" means a complete application for 1 or more Federal authorizations or permits.
+b1251	    (2) Federal authorization or permit.--The term "Federal authorization or permit" means an authorization, permit, record of decision, right-of-way, finding of no significant impact, verification, extension, construction and operations plan, biological opinion, incidental take statement, concurrence, or any other approval or order that is necessary, including any determination by a Federal department or agency that additional authorizations or permits are not necessary, for the construction or operation at full capacity of a project.
+b1252	  (b) Right To Petition.--An applicant seeking a Federal authorization or permit for which an environmental impact statement or environmental assessment (as those terms are defined in section 3 of the National Environmental Policy Act of 1969) is not required may obtain judicial review of the compliance by a Federal agency with the deadline established under section 1402(c) with respect to the covered application by filing a complaint in a United States district court in which the applicable project is at least partially located.
+b1253	  (c) Exceptions.--The failure of a Federal agency to comply with the deadline established under section 1402(c) with respect to a covered application shall not be considered a failure to comply if the Federal agency proves by clear and convincing evidence that the failure was caused by--
+b1254	    (1) a natural disaster, act of God, or act of war that reasonably impaired the ability of the Federal agency to comply with the relevant deadline established under section 1402(c);
+b1255	    (2) a national emergency for which the only available response is to delay the decision on the Federal authorization or permit beyond the applicable deadline;
+b1256	    (3) the covered application being based on fraud or material misrepresentations of fact;
+b1257	    (4) the applicant withholding information necessary to the ability of the Federal agency to comply with the statutory obligations of the Federal agency in issuing a decision on the Federal authorization or permit after the Federal agency has made a reasonable and timely request for such information; or
+b1258	    (5) a lapse in appropriations of more than 14 days affecting 1 or more of the relevant Federal agencies with decisionmaking authority over the Federal authorization or permit.
+b1259	  (d) Remedy.--If a court of competent jurisdiction finds that a Federal agency has failed to act in accordance with this section, the court shall--
+b1260	    (1) provide injunctive relief, as appropriate, to give effect to this section; and
+b1261	    (2) retain jurisdiction to ensure compliance with any such injunctive relief provided.
+b1262	  (e) Expedited Procedures; Time to Decide.--A reviewing court shall--
+b1263	    (1) establish an expedited schedule for briefing and disposition under this section; and
+b1264	    (2) issue a decision under this section as expeditiously as practicable, but not later than 120 days, after the date on which the petition is filed under subsection (b), absent extraordinary circumstances.
+b1265	  (f) Order.--A court awarding injunctive relief under subsection (d)(1) shall issue an order requiring a decision on the covered application not later than 60 days after the date on which the order is issued.

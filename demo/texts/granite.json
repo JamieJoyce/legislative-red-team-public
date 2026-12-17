@@ -1,0 +1,142 @@
+{
+ "blocks": [
+  {
+   "id": "b1",
+   "indent": 0,
+   "kind": "text",
+   "text": "A BILL To amend title 28, United States Code, to limit the enforcement of foreign censorship judgments, and for other purposes."
+  },
+  {
+   "id": "b2",
+   "indent": 0,
+   "kind": "text",
+   "text": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,"
+  },
+  {
+   "id": "b3",
+   "indent": 0,
+   "kind": "heading",
+   "text": "SECTION 1. SHORT TITLE."
+  },
+  {
+   "id": "b4",
+   "indent": 1,
+   "kind": "text",
+   "text": "This Act may be cited as the \"Guaranteeing Rights Against Novel International Tyranny and Extortion Act\" or the \"GRANITE Act\"."
+  },
+  {
+   "id": "b5",
+   "indent": 0,
+   "kind": "heading",
+   "text": "SEC. 2. LIMITATION ON ENFORCEMENT OF FOREIGN CENSORSHIP JUDGMENTS."
+  },
+  {
+   "id": "b6",
+   "indent": 1,
+   "kind": "text",
+   "text": "(a) In General.--Chapter 181 of title 28, United States Code, is amended by adding at the end the following:"
+  },
+  {
+   "id": "b7",
+   "indent": 1,
+   "kind": "heading",
+   "text": "\"Sec. 4106. Limitation on enforcement of foreign censorship judgments"
+  },
+  {
+   "id": "b8",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(a) Limitation On Enforcement.--Notwithstanding any other provision of Federal or State law, a domestic court shall not recognize or enforce a foreign judgment, or a fine, order, or demand issued by a foreign court or a foreign state, enforcing a foreign censorship law."
+  },
+  {
+   "id": "b9",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(b) Right Of Action.--A United States person against whom a foreign judgment described in subsection (a) is entered, or upon whom a judgment, fine, order, or demand described in subsection (a) is served or purportedly served, may bring an action in an appropriate district court of the United States seeking declaratory relief that such judgment, fine, order, or demand is unenforceable under subsection (a)."
+  },
+  {
+   "id": "b10",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(c) Definition.--In this section:"
+  },
+  {
+   "id": "b11",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(1) The term 'foreign censorship law' means any law of a foreign state that--"
+  },
+  {
+   "id": "b12",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(A) (i) has the primary purpose or substantial effect of restricting or penalizing expression, expressive conduct, or expressive association;"
+  },
+  {
+   "id": "b13",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(ii) targets expression, expressive conduct, or expressive association based on its content, viewpoint, or speaker identity; or"
+  },
+  {
+   "id": "b14",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(iii) compels disclosure that would reasonably chill that expression, expressive conduct, or expressive association; and"
+  },
+  {
+   "id": "b15",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(B) would conflict with the protections of the First Amendment of the United States Constitution if recognized in the United States."
+  },
+  {
+   "id": "b16",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(2) The term 'foreign state' has the meaning given such term in section 1603.\"."
+  },
+  {
+   "id": "b17",
+   "indent": 1,
+   "kind": "text",
+   "text": "(b) No Sovereign Immunity.--Section 1605(a) of title 28, United States Code, is amended--"
+  },
+  {
+   "id": "b18",
+   "indent": 2,
+   "kind": "text",
+   "text": "(1) in paragraph (5), by striking \"or\" at the end;"
+  },
+  {
+   "id": "b19",
+   "indent": 2,
+   "kind": "text",
+   "text": "(2) in paragraph (6), by striking the period at the end and inserting \"; or\"; and"
+  },
+  {
+   "id": "b20",
+   "indent": 2,
+   "kind": "text",
+   "text": "(3) by adding at the end the following:"
+  },
+  {
+   "id": "b21",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(7) under section 4106.\"."
+  },
+  {
+   "id": "b22",
+   "indent": 1,
+   "kind": "text",
+   "text": "(c) Clerical Amendment.--Chapter 181 of title 28, United States Code, is amended by inserting after the item relating to section 4105 the following:"
+  },
+  {
+   "id": "b23",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"4106. Limitation on enforcement of foreign censorship judgments.\"."
+  }
+ ]
+}

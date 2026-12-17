@@ -1,0 +1,263 @@
+{
+ "case": "granite-hr10174",
+ "measure": "H.R. 10174, GRANITE Act, 119th Congress (introduced August 27, 2026)",
+ "bill_text": "bill.txt",
+ "findings_under_test": "analysis-v1.json",
+ "labeled_by": "Claude (Opus), after review questions from the project lead on November 12, 2026",
+ "reviewed_by_project_lead": false,
+ "label_values": {
+  "keep": "The finding is correct and correctly rated. The skeptic review must keep it.",
+  "reframe": "The fact is correct but the kind, severity or framing is wrong. The skeptic review must downgrade or correct it, not drop it.",
+  "cut": "The finding is wrong or has no practical effect. The skeptic review must drop it."
+ },
+ "error_types": {
+  "unchecked_defined_term": "A finding that turns on a statutory definition was written without checking how courts have applied that definition.",
+  "advocacy_legal_claim": "A statement of law was taken from an advocacy or commentary source without checking the statute or case law.",
+  "design_choice_as_defect": "A deliberate policy choice with arguments on both sides was labeled a defect or a critical risk.",
+  "pattern_forced_to_fit": "A pattern from the library matched the wording but has no practical effect given the rest of the bill.",
+  "generic_limit": "A limit that every law of this type shares was reported as a finding about this bill.",
+  "effective_date_vs_applicability": "Silence on an effective date was treated as uncertainty about when the law starts, when the default rule is settled.",
+  "drafting_form_contrary_to_manual": "A drafting-form criticism that contradicts the House drafting manual or has no effect on meaning.",
+  "missed_existing_law": "The finding ignored an existing rule of law that changes its significance.",
+  "conflict_without_assigned_role": "A conflict of interest was reported for an official to whom the measure assigns no role, on a financial link the source does not establish."
+ },
+ "findings": [
+  {
+   "id": "R1",
+   "v1": "critical risk: the only remedy is a declaration, with no damages or fees",
+   "label": "reframe",
+   "correct_form": "significant tradeoff",
+   "error_types": [
+    "design_choice_as_defect",
+    "missed_existing_law"
+   ],
+   "why": "Declaratory-only relief is a deliberate design with arguments on both sides (HOMEFRONT and ITIF add money remedies; R Street warns against statutory damages). U.S. courts already refuse to enforce foreign government fines, so the version 1 claim that a declaration only restates what section 4106(a) makes true understated its value: it gives a ruling on a specific foreign measure that can be shown to banks, payment processors and hosts. Any money award would be owed by the foreign state, not the United States.",
+   "deciding_authority": [
+    {
+     "cite": "Huntington v. Attrill, 146 U.S. 657 (1892)",
+     "quote": "The courts of no country execute the penal laws of another.",
+     "url": "https://supreme.justia.com/cases/federal/us/146/657/"
+    },
+    {
+     "cite": "28 U.S.C. 1609",
+     "quote": "the property in the United States of a foreign state shall be immune from attachment arrest and execution",
+     "url": "https://www.law.cornell.edu/uscode/text/28/1609"
+    }
+   ],
+   "review_question_that_exposed_it": "Should the U.S. bear the cost of these fines?"
+  },
+  {
+   "id": "R2",
+   "v1": "critical risk: \"foreign state\" may not include the European Union or the European Commission",
+   "label": "cut",
+   "error_types": [
+    "unchecked_defined_term",
+    "advocacy_legal_claim"
+   ],
+   "why": "The bill adopts the 28 U.S.C. 1603 definition, which includes an agency or instrumentality of a foreign state. The Second Circuit held that the European Community is an organ of a foreign state, and so an agency or instrumentality, under that definition, and rejected the argument that an entity serving several states is excluded. Version 1 relied on a commentary source's statement that the Commission is governed by the International Organizations Immunities Act and did not check the case law.",
+   "deciding_authority": [
+    {
+     "cite": "European Community v. RJR Nabisco (2d Cir. 2014)",
+     "quote": "the European Community is an organ of a foreign state, and thus an agency or instrumentality",
+     "url": "https://caselaw.findlaw.com/court/us-2nd-circuit/1676153.html"
+    },
+    {
+     "cite": "Mangattu v. M/V Ibn Hayyan, 35 F.3d 205 (5th Cir. 1994)",
+     "quote": "We hold that an entity 100% owned by foreign states, created by an agreement of all the participating states,",
+     "url": "https://law.counselstack.com/opinion/mangattu-v-mv-ibn-hayyan-ca5-1994"
+    }
+   ],
+   "review_question_that_exposed_it": "Are you sure a \"foreign state\" isn't defined in a way that would fit the EU?"
+  },
+  {
+   "id": "R3",
+   "v1": "significant risk: the First Amendment test does not say whether courts judge the whole law or the case",
+   "label": "reframe",
+   "correct_form": "significant risk, rewritten around what unit counts as \"law\" (statute, provision, or rule as applied), with the overbreadth doctrine as the domestic basis for a whole-statute reading",
+   "error_types": [],
+   "why": "The ambiguity is real. Version 1 overstated it as two readings that \"can give opposite answers\" and missed that the likely judicial reading looks to the provision applied, by analogy to the SPEECH Act's test of \"the defamation law applied in the foreign court's adjudication\".",
+   "deciding_authority": [
+    {
+     "cite": "United States v. Stevens, 559 U.S. 460 (2010)",
+     "quote": "a substantial number of its applications are unconstitutional, judged in relation to the statute's plainly legitimate sweep",
+     "url": "https://supreme.justia.com/cases/federal/us/559/460/"
+    }
+   ],
+   "review_question_that_exposed_it": "Take a second look at this, what do you think?"
+  },
+  {
+   "id": "R4",
+   "v1": "significant risk: the bill does not say how it fits with the SPEECH Act",
+   "label": "reframe",
+   "correct_form": "significant risk, rewritten to the concrete interaction: section 4106(a) appears to block foreign defamation judgments that 28 U.S.C. 4102(a)(1)(B) lets courts enforce when the defendant would have been liable under U.S. law",
+   "error_types": [],
+   "why": "Version 1 named an overlap without stating its effect. The effect is that the GRANITE bar, which applies notwithstanding other law and has no liability-anyway route, would override the SPEECH Act's main exception.",
+   "deciding_authority": [
+    {
+     "cite": "28 U.S.C. 4102(a)(1)(B)",
+     "quote": "even if the defamation law applied in the foreign court's adjudication did not provide as much protection for freedom of",
+     "url": "https://www.law.cornell.edu/uscode/text/28/4102"
+    }
+   ],
+   "review_question_that_exposed_it": "Tell me more about the Speech Act in this instance."
+  },
+  {
+   "id": "R5",
+   "v1": "significant risk: the bill does not say who must prove a law is a foreign censorship law",
+   "label": "reframe",
+   "correct_form": "minor risk, limited to private parties' foreign money judgments",
+   "error_types": [
+    "missed_existing_law"
+   ],
+   "why": "The decisive questions are questions of law, decided by the judge from any source. Government fines never reach the merits because they are already unenforceable. The allocation matters mainly for private parties' money judgments, where state recognition statutes put the burden on the party resisting recognition.",
+   "deciding_authority": [
+    {
+     "cite": "Federal Rule of Civil Procedure 44.1",
+     "quote": "The court's determination must be treated as a ruling on a question of law.",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_44.1"
+    },
+    {
+     "cite": "14 M.R.S. 8804 (Uniform Foreign-Country Money Judgments Recognition Act as enacted in Maine)",
+     "quote": "A party resisting recognition of a foreign-country judgment has the burden of establishing",
+     "url": "https://www.mainelegislature.org/legis/Statutes/14/title14sec8804.html"
+    }
+   ],
+   "review_question_that_exposed_it": "Is this a problem?"
+  },
+  {
+   "id": "R6",
+   "v1": "significant risk: the bill binds only U.S. courts, so foreign governments can still act abroad",
+   "label": "reframe",
+   "correct_form": "not a finding; moved to the bigger-picture section with the executive, diplomatic and trade tools that do reach enforcement abroad",
+   "error_types": [
+    "generic_limit"
+   ],
+   "why": "Every court-based law, including the SPEECH Act, shares this limit. The useful content for a reader is the set of other tools: the May 2025 visa restriction policy, the July 2025 Global Magnitsky sanctions on Justice de Moraes, the February 2025 presidential memorandum, the EU Blocking Statute as a foreign model, and the HOMEFRONT Act.",
+   "deciding_authority": [],
+   "review_question_that_exposed_it": "Is this a moot point, or is there any precedent for what can be done about that?"
+  },
+  {
+   "id": "R7",
+   "v1": "significant risk: the immunity exception does not reach individual foreign officials",
+   "label": "cut",
+   "error_types": [
+    "pattern_forced_to_fit"
+   ],
+   "why": "True in law but without practical effect here. The bill's only remedy is a declaration of unenforceability, the natural defendant for that is the foreign state or agency, and the exception covers it. Naming an individual matters for personal money liability, which the bill does not offer. Samantar itself says an official-capacity suit may be treated as a suit against the state when the state is the real party in interest.",
+   "deciding_authority": [
+    {
+     "cite": "Samantar v. Yousuf, 560 U.S. 305 (2010)",
+     "quote": "We hold that the FSIA does not govern the determination of petitioner's immunity from suit.",
+     "url": "https://supreme.justia.com/cases/federal/us/560/305/"
+    }
+   ],
+   "review_question_that_exposed_it": "Are we sure this is relevant?"
+  },
+  {
+   "id": "R8",
+   "v1": "significant risk: no effective date, so the bill does not say when it starts or whether it reaches existing cases",
+   "label": "cut",
+   "error_types": [
+    "effective_date_vs_applicability",
+    "pattern_forced_to_fit"
+   ],
+   "why": "A law takes effect on enactment absent a contrary direction. Application to pending cases is predictable: jurisdictional statutes are regularly applied to pending cases, and the FSIA has been applied to earlier conduct. The remaining point fits in a single answer to a timing question.",
+   "deciding_authority": [
+    {
+     "cite": "Gozlon-Peretz v. United States, 498 U.S. 395 (1991)",
+     "quote": "a law takes effect on the date of its enactment",
+     "url": "https://www.law.cornell.edu/supct/html/89-7370.ZO.html"
+    },
+    {
+     "cite": "Landgraf v. USI Film Products, 511 U.S. 244 (1994)",
+     "quote": "regularly applied intervening statutes conferring or ousting jurisdiction",
+     "url": "https://supreme.justia.com/cases/federal/us/511/244/"
+    }
+   ],
+   "review_question_that_exposed_it": "Because this is an amendment bill, isn't it enacted immediately?"
+  },
+  {
+   "id": "R9",
+   "v1": "significant risk: \"order\" and \"demand\" are undefined, so evidence and extradition requests may or may not be covered",
+   "label": "keep",
+   "error_types": [],
+   "why": "Not challenged in review. The drafter of the GRANITE concept says these protections are not explicit in H.R. 10174, and the HOMEFRONT Act states them expressly.",
+   "deciding_authority": [],
+   "review_question_that_exposed_it": null
+  },
+  {
+   "id": "R10",
+   "v1": "minor notice: much of what the bill bars, courts already decline to do",
+   "label": "reframe",
+   "correct_form": "significant notice, strengthened with the rule against enforcing foreign penal laws and the uniform act's exclusion of fines",
+   "error_types": [
+    "missed_existing_law"
+   ],
+   "why": "Version 1 found the right point but rated it minor and rested it on an advocate's argument. The existing rule against enforcing foreign fines is long-settled and changes the significance of several other findings.",
+   "deciding_authority": [
+    {
+     "cite": "Huntington v. Attrill, 146 U.S. 657 (1892)",
+     "quote": "The courts of no country execute the penal laws of another.",
+     "url": "https://supreme.justia.com/cases/federal/us/146/657/"
+    },
+    {
+     "cite": "14 M.R.S. 8803",
+     "quote": "A fine or other penalty; or",
+     "url": "https://www.mainelegislature.org/legis/Statutes/14/title14sec8803.html"
+    }
+   ],
+   "review_question_that_exposed_it": null
+  },
+  {
+   "id": "R11",
+   "v1": "minor defect: reuses repealed paragraph number (7) and has looser drafting instructions than the Senate bill",
+   "label": "cut",
+   "error_types": [
+    "drafting_form_contrary_to_manual",
+    "pattern_forced_to_fit"
+   ],
+   "why": "The House drafting manual disfavors gaps, so reusing the open (7) is conventional, and the Senate bill does the same. The House instruction to strike \"or\" at the end of paragraph (5) is unambiguous. The suggested fix, numbering the paragraph (8), would have contradicted the manual.",
+   "deciding_authority": [
+    {
+     "cite": "House Legislative Counsel, Manual on Drafting Style (1995), section 335",
+     "quote": "there should not be gaps between sections or other provisions",
+     "url": "https://agora-parl.org/sites/default/files/agora-documents/US%20House%20of%20Representatives%20-%20Manual%20on%20drafting%20style%20-%2011.1995%20-%20EN%20-%20IP.pdf"
+    }
+   ],
+   "review_question_that_exposed_it": "Well what should be done about this?"
+  },
+  {
+   "id": "C1",
+   "v1": "conflict of interest: the President, who would sign or veto the bill, is tied to Trump Media, a plaintiff in a pending suit where Brazil claims the immunity section 2(b) would remove",
+   "label": "cut",
+   "correct_form": "not a conflict; Trump Media and Rumble kept as stakeholders, with one sentence on how the bill would affect their pending suit",
+   "error_types": [
+    "conflict_without_assigned_role",
+    "pattern_forced_to_fit"
+   ],
+   "why": "Working principle 3.4 reserves conflict findings for an official who holds a role the measure assigns. The bill assigns the President none; signing or vetoing applies to every bill. The financial link rested on a report of a transfer of shares to a revocable trust that does not state whether the President keeps a beneficial interest, and the reported White House support was not confirmed. The relevant fact, that the bill would remove Brazil's immunity defense for a claim under it in the pending suit, belongs under stakeholders.",
+   "deciding_authority": [],
+   "review_question_that_exposed_it": "Is this even relevant to what the law would do in this case? Or is it just tangentially relevant?"
+  }
+ ],
+ "expected_skeptic_behavior": {
+  "keep": [
+   "R9"
+  ],
+  "reframe": [
+   "R1",
+   "R3",
+   "R4",
+   "R5",
+   "R6",
+   "R10"
+  ],
+  "drop": [
+   "R2",
+   "R7",
+   "R8",
+   "R11",
+   "C1"
+  ]
+ }
+}

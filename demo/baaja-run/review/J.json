@@ -1,0 +1,513 @@
+{
+ "unit": "J",
+ "findings": [
+  {
+   "id": "J1",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Cross reference to the wrong place",
+   "det": "word",
+   "a": {
+    "q": "section 205(d)",
+    "ctx": "shall be deposited into the Abandoned Hardrock Mine Fund established by section 205(d) of the Bipartisan American Affordability and Jobs Act of 2026"
+   },
+   "title": "Section 2215(d)(2)(B) sends hardrock lease receipts to a mine cleanup fund \"established by section 205(d)\" of the Act, but the fund is created in section 2215(d).",
+   "plain": "The bill creates a fund to clean up old abandoned hardrock mines. It then tells the government to send money from new hardrock mineral leases into that fund. But it names the wrong part of the bill as the place the fund is created. No such part exists, so where that lease money goes could be disputed.",
+   "tech": "Section 2215(d)(1) establishes the Abandoned Hardrock Mine Fund. Section 2215(d)(2)(B) adds a sentence to section 6(a) of the Mineral Leasing Act for Acquired Lands (30 U.S.C. 355(a)) directing hardrock lease receipts into the fund \"established by section 205(d) of the Bipartisan American Affordability and Jobs Act of 2026.\" The bill has no section 205; Division B, Title II numbers its sections 2201 onward, and the fund is in section 2215(d). The reference looks like a holdover from an earlier, differently numbered draft (an inference). Current section 6(a) says receipts from acquired-lands leases \"shall be paid into the same funds or accounts in the Treasury and shall be distributed in the same manner as prescribed for other receipts from the lands affected by the lease.\" A court would likely read the reference as a scrivener's error and apply it to section 2215(d), but until corrected the deposit rule names a fund that the cited section does not create, and the default distribution rule in section 6(a) remains a competing reading.",
+   "use": "A State, county or other party that receives acquired-lands receipts under the existing distribution rule could argue that the new sentence points to nothing and that the existing rule still controls.",
+   "s": [
+    {
+     "l": "30 U.S.C. 355 (Mineral Leasing Act for Acquired Lands, distribution of receipts)",
+     "u": "https://www.law.cornell.edu/uscode/text/30/355"
+    }
+   ],
+   "am": [
+    {
+     "id": "J1a",
+     "label": "Correct the section number",
+     "instr": "In section 2215(d)(2)(B), in the sentence added to section 6(a) of the Mineral Leasing Act for Acquired Lands, strike \"section 205(d)\" and insert \"section 2215(d)\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "Abandoned Hardrock Mine Fund established by section 205(d)",
+       "w": "Abandoned Hardrock Mine Fund established by section 2215(d)"
+      }
+     ],
+     "cost": "None beyond the correction. It settles that the receipts go to the new fund rather than through the existing distribution rule."
+    }
+   ]
+  },
+  {
+   "id": "J2",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Copied text that does not fit the new subject",
+   "det": "word",
+   "a": {
+    "q": "would impact or extract oil and gas owned by the Federal Government",
+    "ctx": "\"(b) Notification.--For each State permit to drill or drilling plan that would impact or extract oil and gas owned by the Federal Government--"
+   },
+   "title": "New section 31(b) of the Geothermal Steam Act, added by section 2225, requires notice of State permits for Federal \"oil and gas\", so geothermal State permits trigger no notice.",
+   "plain": "The bill lets some geothermal drillers on private land skip a federal drilling permit. This applies when the government owns less than half of the heat resource below. It then copies a notice rule from the oil and gas part of the bill. That rule only covers State permits that touch federal oil and gas. So nobody has to tell the Interior Department about State geothermal permits that tap federal geothermal resources.",
+   "tech": "Section 2225 adds section 31 to the Geothermal Steam Act of 1970. Section 31(a) bars the Secretary from requiring a Federal drilling permit for geothermal exploration and production on a non-Federal surface estate where the United States holds less than 50 percent of the subsurface geothermal estate, if the operator \"submits to the Secretary a State permit.\" Section 31(b) then repeats section 2211(b) word for word: it applies to each State permit \"that would impact or extract oil and gas owned by the Federal Government\" and places the duty on \"each lessee of Federal minerals in the unit.\" A geothermal State permit does not extract oil and gas, and geothermal projects are not organized in oil and gas drilling or spacing units, so read literally section 31(b) imposes no notice duty for geothermal activity. The only remaining information duty is the operator's submission of the State permit under section 31(a)(2), which has no deadline, while section 31(d)(2) relies on Federal inspections to protect royalties.",
+   "use": "A geothermal operator on private surface can drill into a partly Federal geothermal resource without the application and approval notices that oil and gas lessees must give the Interior Department.",
+   "s": [],
+   "am": [
+    {
+     "id": "J2a",
+     "label": "Fit the notice rule to geothermal",
+     "instr": "In section 2225, in new section 31(b) of the Geothermal Steam Act of 1970, strike \"oil and gas owned by the Federal Government\" and insert \"geothermal resources owned by the Federal Government\", and in paragraph (1) strike \"each lessee of Federal minerals in the unit\" and insert \"each lessee of the Federal geothermal resources\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "\"(b) Notification.--For each State permit to drill or drilling plan that would impact or extract oil and gas owned by the Federal Government--",
+       "w": "\"(b) Notification.--For each State permit to drill or drilling plan that would impact or extract geothermal resources owned by the Federal Government--"
+      },
+      {
+       "t": "replace",
+       "q": "\"(1) each lessee of Federal minerals in the unit, or designee of a lessee, shall--",
+       "w": "\"(1) each lessee of the Federal geothermal resources, or designee of a lessee, shall--"
+      }
+     ],
+     "cost": "Geothermal operators would file the same two notices oil and gas lessees file. The burden is a copy of the State application and a later notice of approval."
+    }
+   ]
+  },
+  {
+   "id": "J3",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Deadlines without consequences",
+   "det": "word",
+   "a": {
+    "q": "is required to be made public under subsection (c)",
+    "ctx": "filed by the date that is 150 days after the date on which the grant or denial of the authorization is required to be made public under subsection (c)"
+   },
+   "title": "Section 2201(b) starts the 150-day deadline to sue over energy and mining permits on the date an agency must announce its decision, even if it never does.",
+   "plain": "The bill gives people 150 days to sue over a permit for an energy, mining or wildfire project. The clock starts on the date the agency is supposed to announce the permit decision. It starts even if the agency announces it late or not at all. The bill also does not say what counts as making the decision public.",
+   "tech": "Section 2201(b) bars a suit challenging a final agency action granting or denying an authorization unless filed within 150 days \"after the date on which the grant or denial of the authorization is required to be made public under subsection (c)\". Section 2201(c) says the action \"shall be made public not later than 3 days after that final agency action is taken\" but does not say how (Federal Register, agency website, letter to the applicant). The general limit for suits against the United States is that they are \"barred unless the complaint is filed within six years after the right of action first accrues\" (28 U.S.C. 2401(a)). The FAST Act's limit for covered projects runs from a fixed public event: \"2 years after the date of publication in the Federal Register of notice of final agency action on the authorization\" (42 U.S.C. 4370m-6(a)(1)(A)). Because section 2201(b) keys the clock to the due date rather than actual publication, an agency that posts a decision late, or in an obscure place, shortens the real time to sue. Section 2201 contains no remedy for a missed section 2201(c) deadline. Whether a court would toll the period for lack of notice is unsettled and an inference.",
+   "use": "An agency, or a project sponsor holding a permit, can argue a challenge is late even when the public could not have found the decision for weeks. A sponsor appealing a denial faces the same short clock.",
+   "s": [
+    {
+     "l": "28 U.S.C. 2401 (time for commencing actions against the United States)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/2401"
+    },
+    {
+     "l": "42 U.S.C. 4370m-6 (FAST Act limits on judicial review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-6"
+    }
+   ],
+   "am": [
+    {
+     "id": "J3a",
+     "label": "Start the clock on Federal Register notice",
+     "instr": "In section 2201(c), strike \"shall be made public not later than 3 days after that final agency action is taken.\" and insert \"shall be made public, by notice published in the Federal Register, not later than 3 days after that final agency action is taken.\"; and in section 2201(b), strike \"is required to be made public\" and insert \"is made public\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "shall be made public not later than 3 days after that final agency action is taken.",
+       "w": "shall be made public, by notice published in the Federal Register, not later than 3 days after that final agency action is taken."
+      },
+      {
+       "t": "replace",
+       "q": "is required to be made public under subsection (c)",
+       "w": "is made public under subsection (c)"
+      }
+     ],
+     "cost": "Agencies would need to place a Federal Register notice for every covered decision within 3 days. If an agency is late, the window to sue opens later, which leaves project sponsors exposed to suit for longer."
+    }
+   ]
+  },
+  {
+   "id": "J4",
+   "kind": "notice",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Threshold for what counts",
+   "det": "structure",
+   "a": {
+    "q": "(i) an environmental document be prepared; and",
+    "ctx": "(i) an environmental document be prepared; and"
+   },
+   "title": "Section 2201's 150-day limit on lawsuits covers only projects needing an environmental assessment or impact statement, so permits issued under categorical exclusions keep the longer default limit.",
+   "plain": "The short deadline to sue applies only to energy, mining and wildfire projects that get a full or mid-level environmental study. Many permits are approved under quick exemptions that skip those studies. Lawsuits against those permits are not covered by the shorter deadline. The bill also does not require people who sue to have commented first.",
+   "tech": "Section 2201(a)(3)(B) limits \"project\" to one subject to the requirements that \"an environmental document be prepared\" and that the agency issue an authorization. Section 2201(a)(2) defines \"environmental document\" to include an environmental assessment, a finding of no significant impact, an environmental impact statement and a record of decision. A categorical exclusion determination is not listed. So an authorization issued on a categorical exclusion, including the new exclusions sections 2213, 2214 and 2221 direct agencies to create, is outside section 2201(b), and the general limit in 28 U.S.C. 2401(a) (\"within six years after the right of action first accrues\") would continue to apply to many such suits. Unlike the FAST Act, which bars NEPA claims unless \"the claim is filed by a party that submitted a comment during the environmental review\" (42 U.S.C. 4370m-6(a)(1)(B)(i)), section 2201 has no comment requirement. Whether the word \"includes\" in section 2201(a)(2) lets a court treat a categorical exclusion record as an environmental document is a possible but weaker reading.",
+   "use": "A challenger to a permit approved under a categorical exclusion keeps the longer general window to sue. A challenger to any covered permit can raise issues it never raised in comments.",
+   "s": [
+    {
+     "l": "28 U.S.C. 2401 (time for commencing actions against the United States)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/2401"
+    },
+    {
+     "l": "42 U.S.C. 4370m-6 (FAST Act limits on judicial review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-6"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "J5",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "timing",
+   "pat": "Permit with no decision deadline",
+   "det": "absence",
+   "a": {
+    "q": "defer the decision on the application and provide to the applicant notice--",
+    "ctx": "(ii) defer the decision on the application and provide to the applicant notice--"
+   },
+   "where": "After section 2213(b)(2)(B)(ii)(II)",
+   "title": "Section 2213(b)(2)(B) lets the Interior or Agriculture Secretary defer a renewable energy right-of-way decision with no later deadline, unlike the bill's geothermal and existing oil and gas rules.",
+   "plain": "The bill tells the Interior and Agriculture Departments to decide on solar, wind and geothermal right-of-way requests within 30 days. But they can choose to put off the decision instead. Once they do, no later deadline applies. The agency also sets its own timelines for its own work.",
+   "tech": "Section 2213(b)(2)(B) requires the applicable Secretary, within 30 days of a complete application for a right-of-way for an eligible project, either to grant or deny it if NEPA and other law \"have been completed\", or to \"defer the decision\" with a list of agency actions \"and timelines and deadlines for completing those actions.\" Nothing says what happens after deferral, and the agency sets the timelines. The bill's own geothermal drilling rule in section 2223(b) adds a follow-up: the Secretary \"shall issue a decision on the permit not later than 10 days after\" the applicant and agency complete the listed steps, and caps the agency's timelines. The existing oil and gas rule likewise says that if the applicant completes the requirements, \"the Secretary shall issue a decision on the permit not later than 10 days after the date of completion of the requirements\" (30 U.S.C. 226(p)(3)(B)). The renewable energy provision has neither.",
+   "use": "The Interior Department or the Forest Service can meet the 30-day requirement by deferring and then leave a renewable energy right-of-way application pending without any further statutory deadline.",
+   "s": [
+    {
+     "l": "30 U.S.C. 226 (Mineral Leasing Act section 17)",
+     "u": "https://www.law.cornell.edu/uscode/text/30/226"
+    }
+   ],
+   "am": [
+    {
+     "id": "J5a",
+     "label": "Add a deadline after deferral",
+     "instr": "In section 2213(b)(2), add at the end the following: \"(C) Deadline for deferred decisions.--If the applicable Secretary defers a decision under subparagraph (B)(ii), the applicable Secretary shall grant or deny the application not later than 10 days after the applicant takes the steps specified under subparagraph (B)(ii)(I) and the agency completes the actions described in subparagraph (B)(ii)(II) in accordance with the timelines and deadlines provided under that subclause.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "and timelines and deadlines for completing those actions.",
+       "w": " (C) Deadline for deferred decisions.--If the applicable Secretary defers a decision under subparagraph (B)(ii), the applicable Secretary shall grant or deny the application not later than 10 days after the applicant takes the steps specified under subparagraph (B)(ii)(I) and the agency completes the actions described in subparagraph (B)(ii)(II) in accordance with the timelines and deadlines provided under that subclause."
+      }
+     ],
+     "cost": "The agency still sets its own timelines, so this adds a final step rather than a hard cap. Field offices would have to track and act on deferred files within 10 days of completion."
+    }
+   ]
+  },
+  {
+   "id": "J6",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "exceptions",
+   "pat": "Threshold for what counts",
+   "det": "word",
+   "a": {
+    "q": "some portion of the wellbore enters and produces from the Federal mineral estate subject to the lease; or",
+    "ctx": "(2) the well is located on non-Federal land overlying a non-Federal mineral estate, but some portion of the wellbore enters and produces from the Federal mineral estate subject to the lease; or"
+   },
+   "title": "Section 2211(a)(2) lets an oil and gas well on private land produce Federal minerals with no Federal drilling permit, whatever share of the unit's minerals the government owns.",
+   "plain": "The bill says oil and gas wells on private land often do not need a federal drilling permit. One test asks whether the government owns less than half of the oil and gas in the drilling area. But two other tests have no such limit. A well on private land can drill sideways into federal oil and gas without a federal permit. This is true even if the government owns most of it.",
+   "tech": "Section 2211(a) bars the Secretary of the Interior from requiring a permit to drill for a Mineral Leasing Act lease in three cases. Paragraph (1) applies only where \"the Federal Government owns less than 50 percent of the oil and gas minerals within the oil and gas drilling or spacing unit.\" Paragraphs (2) and (3) have no ownership limit: they apply where a well on non-Federal land overlying a non-Federal mineral estate has a wellbore that enters and produces from, or only traverses, the Federal mineral estate. Under current law, \"No permit to drill on an oil and gas lease issued under this chapter may be granted without the analysis and approval by the Secretary concerned of a plan of operations covering proposed surface-disturbing activities within the lease area\" (30 U.S.C. 226(g)). Section 2211(e) adds section 17(g)(2) to the Mineral Leasing Act, so that for the same three kinds of land nothing in that Act authorizes the Secretary to require a bond to protect non-Federal land, to impose mitigation requirements, or to require approval for surface reclamation. With no Federal permit there may also be no Federal decision to which NEPA review or Endangered Species Act consultation would attach; that is an inference the bill does not state. \"Oil and gas drilling or spacing unit\" is not defined and in practice is set under State law.",
+   "use": "An operator can site a horizontal well on private land next to a mostly Federal unit and produce Federal oil and gas under a State permit only, with Federal involvement limited to notices and royalty collection.",
+   "s": [
+    {
+     "l": "30 U.S.C. 226 (Mineral Leasing Act section 17)",
+     "u": "https://www.law.cornell.edu/uscode/text/30/226"
+    }
+   ],
+   "am": [
+    {
+     "id": "J6a",
+     "label": "Apply the 50 percent limit to all three cases",
+     "instr": "In section 2211(a)(2) and (a)(3), and in subparagraph (B)(ii) and (B)(iii) of section 17(g)(2) of the Mineral Leasing Act as added by section 2211(e), insert after \"subject to the lease\" the following: \", and the Federal Government owns less than 50 percent of the oil and gas minerals within the oil and gas drilling or spacing unit\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "(2) the well is located on non-Federal land overlying a non-Federal mineral estate, but some portion of the wellbore enters and produces from the Federal mineral estate subject to the lease; or",
+       "w": "(2) the well is located on non-Federal land overlying a non-Federal mineral estate, but some portion of the wellbore enters and produces from the Federal mineral estate subject to the lease, and the Federal Government owns less than 50 percent of the oil and gas minerals within the oil and gas drilling or spacing unit; or"
+      }
+     ],
+     "cost": "Wells that reach units where the government owns half or more of the minerals would still need a Federal permit, which keeps Federal review time for those wells. A traverse-only well would also need one under the full amendment."
+    }
+   ]
+  },
+  {
+   "id": "J7",
+   "kind": "tradeoff",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "exceptions",
+   "pat": "Broad safe harbors",
+   "det": "word",
+   "a": {
+    "q": "shall not be considered a major Federal action under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) if the activity is conducted pursuant to the Mineral Leasing Act",
+    "ctx": "with respect to an activity described in subsection (b) shall not be considered a major Federal action under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) if the activity is conducted pursuant to the Mineral Leasing Act"
+   },
+   "title": "Section 2229 turns the current rebuttable presumption of a categorical exclusion for listed oil and gas activities into a full NEPA exemption and extends it to geothermal.",
+   "plain": "Today some oil and gas drilling on federal land is presumed to qualify for a quick environmental exemption. Opponents can try to show special harm, like to endangered species, to require a study. The bill removes that chance. It says the environmental review law does not cover these activities at all. It also adds geothermal drilling and power lines up to 20 miles long.",
+   "tech": "Current section 390(a) of the Energy Policy Act of 2005 makes listed activities \"subject to a rebuttable presumption that the use of a categorical exclusion under the National Environmental Policy Act of 1969 ... would apply\" (42 U.S.C. 15942(a)). Section 2229 replaces that with a rule that the Secretary's action \"shall not be considered a major Federal action\" under NEPA, and new section 390(c)(2) adds that activities requiring a drilling permit \"shall not have any requirements under\" NEPA, notwithstanding the permit-issuance rules in 30 U.S.C. 226(p)(2)(A) and the new geothermal rule. A categorical exclusion is subject to extraordinary-circumstances review; a statutory exclusion from \"major Federal action\" is not, so the presumption can no longer be rebutted. Section 2229 also adds geothermal to paragraphs (2) and (3), changes the pipeline corridor window in paragraph (4) from 5 to 10 years, and adds a new paragraph (5) for transmission or distribution lines of up to 20 miles. Paragraph (1) of current law keeps its condition that \"the total surface disturbance on the lease is not greater than 150 acres.\" New section 390(c)(2) also cites the Mineral Leasing Act as \"(30 U.S.C. 1001 et seq.)\", which is the Geothermal Steam Act's citation; the Mineral Leasing Act is 30 U.S.C. 181 et seq.",
+   "use": "Oil, gas and geothermal operators gain approval of listed activities without any NEPA document. Parties who would have rebutted the presumption by showing extraordinary circumstances lose that route.",
+   "s": [
+    {
+     "l": "42 U.S.C. 15942 (Energy Policy Act of 2005, section 390)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/15942"
+    },
+    {
+     "l": "30 U.S.C. 226 (Mineral Leasing Act section 17)",
+     "u": "https://www.law.cornell.edu/uscode/text/30/226"
+    }
+   ],
+   "am": [
+    {
+     "id": "J7a",
+     "label": "Keep the rebuttable presumption",
+     "instr": "In section 2229(1), in new section 390(a), strike \"shall not be considered a major Federal action under\" and insert \"shall be subject to a rebuttable presumption that the use of a categorical exclusion under\" and strike \"if the activity is conducted\" and insert \"would apply if the activity is conducted\"; and in new section 390(c)(2), strike \"shall not have any requirements under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.)\" and insert \"shall be subject to subsection (a)\", and strike \"Mineral Leasing Act (30 U.S.C. 1001 et seq.)\" and insert \"Mineral Leasing Act (30 U.S.C. 181 et seq.)\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "shall not be considered a major Federal action under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) if the activity is conducted pursuant to the Mineral Leasing Act",
+       "w": "shall be subject to a rebuttable presumption that the use of a categorical exclusion under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) would apply if the activity is conducted pursuant to the Mineral Leasing Act"
+      },
+      {
+       "t": "replace",
+       "q": "shall not have any requirements under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.).\".",
+       "w": "shall be subject to subsection (a).\"."
+      },
+      {
+       "t": "replace",
+       "q": "a drilling permit under the Mineral Leasing Act (30 U.S.C. 1001 et seq.)",
+       "w": "a drilling permit under the Mineral Leasing Act (30 U.S.C. 181 et seq.)"
+      }
+     ],
+     "cost": "The Interior Department and Forest Service would keep documenting categorical exclusions and checking extraordinary circumstances for these activities, which takes staff time and leaves room for challenges."
+    }
+   ]
+  },
+  {
+   "id": "J8",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "Cross reference to the wrong place",
+   "det": "external",
+   "a": {
+    "q": "(as in effect on July 2, 2025)",
+    "ctx": "section 1021.410(g)(1) of title 10, Code of Federal Regulations (as in effect on July 2, 2025)"
+   },
+   "title": "Section 2213(a)(2) borrows a definition from an Energy Department rule \"as in effect on July 2, 2025\", but the official code shows that rule section was removed that day.",
+   "plain": "The renewable energy part of the bill borrows the Energy Department's meaning of \"previously disturbed or developed\" land. That means land already changed by people, like roads or power line paths. The bill points to the rule as it stood on July 2, 2025. The official record shows the Energy Department removed that rule that same day and moved the definition.",
+   "tech": "Section 2213(a)(2) adopts the definition in \"section 1021.410(g)(1) of title 10, Code of Federal Regulations (as in effect on July 2, 2025).\" The eCFR version history for 10 CFR 1021.410 lists a version dated 2025-07-02 with \"removed\": true, and a point-in-time request for that date returns no text; the version in force on July 1, 2025 contained the definition: \"'Previously disturbed or developed' refers to land that has been changed such that its functioning ecological processes have been and remain altered by human activity.\" The eCFR lists a new section 1021.102 dated 2025-07-03, whose paragraph (g) now holds the clarifications. Section 2214(a) uses the same citation but with \"(or successor regulations)\", so the two sections may yield different texts if the Energy Department changes the successor definition. A court would likely read section 2213(a)(2) as intending the last text before removal, which is an inference.",
+   "use": "A challenger to a renewable energy categorical exclusion can argue the definition the bill adopts did not exist on the stated date. The Energy Department can change the definition that governs Interior and Forest Service grid exclusions under section 2214.",
+   "s": [
+    {
+     "l": "eCFR version history for 10 CFR 1021.410",
+     "u": "https://www.ecfr.gov/api/versioner/v1/versions/title-10.json?part=1021&section=1021.410"
+    },
+    {
+     "l": "eCFR text of 10 CFR 1021.410 as of July 1, 2025",
+     "u": "https://www.ecfr.gov/api/versioner/v1/full/2025-07-01/title-10.xml?part=1021&section=1021.410"
+    },
+    {
+     "l": "eCFR version history for 10 CFR 1021.102",
+     "u": "https://www.ecfr.gov/api/versioner/v1/versions/title-10.json?part=1021&section=1021.102"
+    }
+   ],
+   "am": [
+    {
+     "id": "J8a",
+     "label": "Fix the date",
+     "instr": "In section 2213(a)(2), strike \"(as in effect on July 2, 2025)\" and insert \"(as in effect on July 1, 2025)\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "(as in effect on July 2, 2025)",
+       "w": "(as in effect on July 1, 2025)"
+      }
+     ],
+     "cost": "None beyond the correction. Congress could instead write the definition into the bill so it does not depend on another agency's rules."
+    }
+   ]
+  },
+  {
+   "id": "J9",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Deadlines without consequences",
+   "det": "word",
+   "a": {
+    "q": "extend the 180-day period described in subparagraph (A)",
+    "ctx": "extend the 180-day period described in subparagraph (A)"
+   },
+   "title": "New section 8(b)(3)(C) of the 1948 rights-of-way Act, added by section 2212, lets the Interior Secretary extend the 180-day review of Tribal rules without limit.",
+   "plain": "The bill lets Indian tribes grant rights-of-way across their land, such as for power lines or roads, without Interior Department approval. First, the Interior Secretary must approve the tribe's rules within 180 days. But the Secretary may extend that deadline after talking with the tribe. There is no limit on how long, and no result if the Secretary never acts.",
+   "tech": "New section 8(b)(3)(A) of the Act of February 5, 1948, requires the Secretary to approve or disapprove a Tribal right-of-way regulation within 180 days of submission. New section 8(b)(3)(C) says the Secretary \"may, after consultation with the Indian tribe ..., extend the 180-day period\", with no cap, no requirement of Tribal agreement, and no rule for what happens if the Secretary does not act. The text follows the HEARTH Act tribal leasing model, which provides \"The deadline described in subparagraph (A) may be extended by the Secretary, after consultation with the Indian tribe\" (25 U.S.C. 415(h)(4)(C)). Until the regulation is approved, rights-of-way still need the Secretary's grant under section 1, so delay keeps the existing Federal approval process in place.",
+   "use": "The Interior Department can hold a tribe's right-of-way regulation in review indefinitely by issuing extensions after consultation, keeping right-of-way approval with the Department.",
+   "s": [
+    {
+     "l": "25 U.S.C. 415 (HEARTH Act tribal leasing rules in subsection (h))",
+     "u": "https://www.law.cornell.edu/uscode/text/25/415"
+    }
+   ],
+   "am": [
+    {
+     "id": "J9a",
+     "label": "Cap the extension",
+     "instr": "In section 2212(3), in new section 8(b)(3)(C), insert after \"extend the 180-day period described in subparagraph (A)\" the following: \"by not more than 90 days, unless the Indian tribe agrees in writing to a longer extension\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "extend the 180-day period described in subparagraph (A)",
+       "w": " by not more than 90 days, unless the Indian tribe agrees in writing to a longer extension"
+      }
+     ],
+     "cost": "The Interior Department may disapprove regulations it has not finished reviewing, which would send tribes back to resubmit."
+    }
+   ]
+  },
+  {
+   "id": "J10",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Change to current law not in the heading",
+   "det": "word",
+   "a": {
+    "q": "organized under the Act of June 18, 1934 (48 Stat. 984), as amended; the Act of May 1, 1936",
+    "ctx": "organized under the Act of June 18, 1934 (48 Stat. 984), as amended; the Act of May 1, 1936"
+   },
+   "title": "Section 2212(2) extends the 1948 Act's Tribal consent requirement for rights-of-way to every tribe, not only tribes organized under the 1934 and 1936 Acts.",
+   "plain": "A 1948 law says the government cannot grant a right-of-way across some tribes' land without the tribe's consent. Today it covers only tribes organized under certain 1930s laws. The bill removes that limit. Every tribe's consent would be required by law before such a grant.",
+   "tech": "Current 25 U.S.C. 324 provides: \"No grant of a right-of-way over and across any lands belonging to a tribe organized under the Act of June 18, 1934 (48 Stat. 984), as amended [25 U.S.C. 5101 et seq.]; the Act of May 1, 1936 (49 Stat. 1250); or the Act of June 26, 1936 (49 Stat. 1967), shall be made without the consent of the proper tribal officials.\" Section 2212(2) strikes the qualifier naming the three Acts, so the consent rule would apply to lands belonging to any tribe. The provision's heading in the bill does not describe this change. Whether Interior regulations already require consent from all tribes was not checked here.",
+   "use": "Tribes not organized under the 1934 or 1936 Acts gain a statutory consent right over Federal right-of-way grants, which project developers seeking rights-of-way across their land must obtain.",
+   "s": [
+    {
+     "l": "25 U.S.C. 324 (consent to rights-of-way across Indian lands)",
+     "u": "https://www.law.cornell.edu/uscode/text/25/324"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "J11",
+   "kind": "notice",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "money",
+   "pat": "Change to current law not in the heading",
+   "det": "word",
+   "a": {
+    "q": "each year of the 10- year period following the in-service date of the geothermal electric generating facility",
+    "ctx": "each year of the 10- year period following the in-service date of the geothermal electric generating facility"
+   },
+   "title": "Section 2222 restarts the Geothermal Steam Act's lower 10-year royalty rate for each new geothermal power plant on a lease instead of once per lease.",
+   "plain": "Geothermal power plants on federal land pay a lower royalty for the first 10 years. Today that clock starts when a lease first produces power. The bill starts a new 10-year clock for each new power plant. A plant counts as new if it shares no turbines with an existing one.",
+   "tech": "Current 30 U.S.C. 1004(a)(1)(A) sets a royalty of \"not less than 1 percent and not more than 2.5 percent of the gross proceeds from the sale of electricity produced from such resources during the first 10 years of production under the lease\", rising to 2 to 5 percent afterward under subparagraph (B). Section 2222(b) ties the lower rate to \"each year of the 10- year period following the in-service date of the geothermal electric generating facility\", and new section 2(3)(B) treats a plant as a separate facility \"only if no turbines are shared with that existing facility.\" A lessee that adds plants on a lease would pay the lower rate on each new plant's first 10 years. The bill does not estimate the effect on Federal or shared royalty receipts.",
+   "use": "Geothermal lessees expanding on existing leases pay lower royalties on new plants. The United States collects less royalty on each new plant during its first 10 years.",
+   "s": [
+    {
+     "l": "30 U.S.C. 1004 (Geothermal Steam Act royalties)",
+     "u": "https://www.law.cornell.edu/uscode/text/30/1004"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "J12",
+   "kind": "notice",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Open ended key terms",
+   "det": "word",
+   "a": {
+    "q": "as many mill site claims under this subsection as are reasonably necessary for its operations",
+    "ctx": "as many mill site claims under this subsection as are reasonably necessary for its operations"
+   },
+   "title": "Section 2215(a) lets a hardrock mining claimant locate as many 5-acre mill sites as are \"reasonably necessary\", including on mineral land, for waste rock and tailings.",
+   "plain": "Mining companies use mill sites, small plots of federal land, to dump waste rock and run equipment. Today the 1872 mining law ties mill sites to nonmineral land and limits each to 5 acres. The bill allows as many mill sites as are \"reasonably necessary\", meaning whatever the mine plan needs. They can also be on land that has minerals.",
+   "tech": "Current Revised Statutes section 2337(a) allows nonadjacent \"nonmineral land\" used for mining or milling to be patented with a lode claim, and provides that \"no location made on and after May 10, 1872, of such nonadjacent land shall exceed five acres\" (30 U.S.C. 42(a)); subsection (b) has a parallel rule for placer claims. New subsection (c), \"[n]otwithstanding subsections (a) and (b)\", lets a proprietor locate \"as many mill site claims under this subsection as are reasonably necessary\" within a plan of operations, defines \"public land\" to include mineral-in-character land and land whose mineral character is undetermined, and limits each site to 5 acres. The new sites cannot be patented and carry a $400 annual fee, collected \"to the extent provided in advance in appropriations Acts\", the same condition current 30 U.S.C. 28f(a)(1) uses. \"Reasonably necessary\" is not defined, and the bill does not say who decides it beyond approval of the plan of operations.",
+   "use": "Mine operators can claim enough mill sites to cover waste and tailings areas on Federal land, including land that may contain minerals. Agencies reviewing plans of operations decide how many sites are reasonably necessary.",
+   "s": [
+    {
+     "l": "30 U.S.C. 42 (Revised Statutes section 2337, mill sites)",
+     "u": "https://www.law.cornell.edu/uscode/text/30/42"
+    },
+    {
+     "l": "30 U.S.C. 28f (claim maintenance fee)",
+     "u": "https://www.law.cornell.edu/uscode/text/30/28f"
+    }
+   ],
+   "am": []
+  }
+ ],
+ "notes": [
+  {
+   "with": "FAST Act judicial review limits, 42 U.S.C. 4370m-6",
+   "effect": "overlaps",
+   "note": "Section 2201(h) says nothing in the title keeps a project from FAST Act covered-project status, and the FAST Act sets a 2-year limit running from Federal Register notice plus a comment-exhaustion rule. Section 2201(b) applies \"[n]otwithstanding any other provision of law\" and yields only to a shorter limit, so for a covered project that also meets section 2201's definitions the 150-day limit would likely govern. Whether the FAST Act comment requirement still applies to those suits is not addressed.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4370m-6 (FAST Act limits on judicial review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-6"
+    }
+   ]
+  },
+  {
+   "with": "Energy Policy Act of 2005, section 390 (42 U.S.C. 15942)",
+   "effect": "displaces",
+   "note": "Section 2229 replaces the rebuttable presumption that a categorical exclusion applies with a rule that the listed activities are not major Federal actions. It extends the list to geothermal activity, lengthens the pipeline corridor window from 5 to 10 years, and adds transmission and distribution lines up to 20 miles in approved corridors.",
+   "s": [
+    {
+     "l": "42 U.S.C. 15942 (Energy Policy Act of 2005, section 390)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/15942"
+    }
+   ]
+  },
+  {
+   "with": "Mineral Leasing Act section 17(g) and (p) (30 U.S.C. 226)",
+   "effect": "displaces",
+   "note": "Section 2211 removes the Federal permit to drill for three kinds of wells on non-Federal land and adds section 17(g)(2), which withholds authority to require bonds, mitigation and reclamation approval for those wells. Section 2229 overrides the NEPA-completion condition in section 17(p)(2)(A) for listed activities.",
+   "s": [
+    {
+     "l": "30 U.S.C. 226 (Mineral Leasing Act section 17)",
+     "u": "https://www.law.cornell.edu/uscode/text/30/226"
+    }
+   ]
+  },
+  {
+   "with": "HEARTH Act tribal leasing, 25 U.S.C. 415(h)",
+   "effect": "overlaps",
+   "note": "New section 8 of the 1948 rights-of-way Act copies the HEARTH Act's structure for Tribal regulations, environmental review, Secretarial approval, trust liability and compliance petitions, and applies it to rights-of-way \"for any purpose\". The HEARTH Act excludes leases for mineral exploration, development or extraction; new section 8 has no such exclusion, and its new subsection (b)(2)(B) states that the Secretary's approval of a Tribal regulation is not subject to NEPA, section 306108 of title 54, or the Endangered Species Act.",
+   "s": [
+    {
+     "l": "25 U.S.C. 415 (HEARTH Act tribal leasing rules in subsection (h))",
+     "u": "https://www.law.cornell.edu/uscode/text/25/415"
+    }
+   ]
+  },
+  {
+   "with": "Energy Department NEPA procedures, 10 CFR part 1021",
+   "effect": "depends_on",
+   "note": "Sections 2213 and 2214 borrow the Energy Department's definition of \"previously disturbed or developed\" land for Interior and Forest Service categorical exclusions. The eCFR shows that definition moved from section 1021.410(g)(1) to section 1021.102(g) in July 2025, so the meaning of these exclusions depends on another department's rulemaking.",
+   "s": [
+    {
+     "l": "eCFR version history for 10 CFR 1021.410",
+     "u": "https://www.ecfr.gov/api/versioner/v1/versions/title-10.json?part=1021&section=1021.410"
+    },
+    {
+     "l": "eCFR version history for 10 CFR 1021.102",
+     "u": "https://www.ecfr.gov/api/versioner/v1/versions/title-10.json?part=1021&section=1021.102"
+    }
+   ]
+  },
+  {
+   "with": "Infrastructure Investment and Jobs Act section 40704 abandoned hardrock mine program (30 U.S.C. 1245)",
+   "effect": "depends_on",
+   "note": "The new Abandoned Hardrock Mine Fund may be spent only to carry out section 40704, without further appropriation, using new mill site fees and hardrock lease receipts from acquired lands. Mill site fees are collected only to the extent provided in appropriations Acts, so the fund's income depends on future appropriations language.",
+   "s": []
+  }
+ ],
+ "summary": "Unit J covers Division B, Title II, Subtitles A to C (sections 2201 to 2229): a 150-day limit on suits over energy, mining and wildfire project authorizations; removal of Federal drilling permits for certain oil, gas and geothermal wells on non-Federal land; Tribal grants of rights-of-way on the HEARTH Act model; deadlines and categorical exclusions for renewable, grid and geothermal projects; new hardrock mill site rules with an abandoned mine fund; geothermal royalty, leasing, cost recovery and ombudsman changes; and conversion of the section 390 oil and gas categorical exclusion presumption into a full NEPA exemption extended to geothermal. The clearest drafting errors are the wrong fund cross reference in section 2215(d)(2)(B), the oil and gas notice text copied into the geothermal section 31(b), the wrong U.S. Code citation in new section 390(c)(2), and a frozen regulation date in section 2213(a)(2) that matches the day the regulation was removed. Findings cover both directions: limits on challengers (the 150-day clock and section 390) and room for agencies to avoid deadlines (renewable right-of-way deferrals and the Tribal regulation review extension)."
+}

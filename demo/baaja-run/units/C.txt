@@ -1,0 +1,179 @@
+b558	Subtitle B--Council on Environmental Quality
+b559	SEC. 1121. COUNCIL ON ENVIRONMENTAL QUALITY.
+b560	  (a) In General.--Title II of the National Environmental Policy Act of 1969 is amended by striking section 209 (42 U.S.C. 4347) and inserting the following:
+b561	  "SEC. 209. ENEPA TECHNOLOGIES.
+b562	  "(a) Definitions.--In this section:
+b563	    "(1) Authorization data.--The term `authorization data' means--
+b564	      "(A) any data relevant for a Federal agency--
+b565	        "(i) to determine the effect on the environment of an action for which an authorization is required by the Federal agency; and
+b566	        "(ii) to determine whether to issue such authorization; and
+b567	      "(B) any community input or public comment on such determinations.
+b568	    "(2) Data architecture.--The term `data architecture' means the design and organization of data systems, including frameworks for data storage, processing, and exchange.
+b569	    "(3) Data standards.--The term `data standards' means agreed-on specifications for data formats, structures, and definitions to ensure consistency and vendor-neutral interoperability, as established under subsection (b)(1).
+b570	    "(4) Minimum functional requirements.--The term `minimum functional requirements' means the requirements published under subsection (b)(2)(A)(ii).
+b571	  "(b) Establishment of Data Standards and Publication of Implementation Guidance.--
+b572	    "(1) Establishment of standards.--
+b573	      "(A) In general.--Not later than 60 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Chairman, in consultation with the Chief Information Officers Council, the Office of Management and Budget, and each key permitting agency, shall develop, publish, and iteratively update data standards for the collection and curation of authorization data by Federal agencies, which shall be used--
+b574	        "(i) to assist with environmental reviews and authorizations;
+b575	        "(ii) to organize, define, and standardize various concepts, formats, and protocols that are included in environmental reviews and authorizations; and
+b576	        "(iii) to reduce the need for redundant environmental reviews by creating a shared vocabulary and software systems that will support vendor neutrality, data interoperability, workflow automation, and automatic data exchange between Federal agencies.
+b577	      "(B) Inclusions.--The data standards shall include--
+b578	        "(i) a standardized taxonomy that allows Federal agencies to identify and track data types, relationships, and values; and
+b579	        "(ii) comprehensive categories for data, such as--
+b580	          "(I) projects;
+b581	          "(II) processes;
+b582	          "(III) environmental documents;
+b583	          "(IV) public comments;
+b584	          "(V) geospatial information;
+b585	          "(VI) public engagement events, as applicable by process or Federal agency;
+b586	          "(VII) case events; and
+b587	          "(VIII) milestones to ensure clarity and uniformity.
+b588	    "(2) Publication of guidance for implementation of data standards and minimum functional requirements.--
+b589	      "(A) Publication.--Not later than 120 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Chairman shall publish guidance for how each Federal agency responsible for environmental reviews or authorizations shall implement the following:
+b590	        "(i) The data standards.
+b591	        "(ii) The following minimum functional requirements:
+b592	          "(I) Application data sharing that enables automated transfer of relevant environmental review and authorization data among Federal agencies.
+b593	          "(II) Automated project screening to assist frontline staff with reviewing project sponsor-provided information for completeness and accuracy and determining if a categorical exclusion or other general authorization applies to an action, subject to the condition that such automated project screening may not be used by the Chairman or a Federal agency to unlawfully restrict any activity on Federal land.
+b594	          "(III) Public availability of screening criteria and related decision models.
+b595	          "(IV) Automated case or project management tools that include a repository of relevant data and metadata that enable advanced tracking, reporting, and optimization to aid workflows.
+b596	          "(V) Integrated geographic information system analysis tools that incorporate geospatial data layers and models for each resource analyzed as part of an environmental review or authorization for a given study area.
+b597	          "(VI) Document management tools that preserve metadata associated with geospatial analysis, modeling, and other analytic processes conducted during an environmental review or authorization for purposes of supporting future environmental reviews and enabling artificial intelligence- assisted analysis of past decisions.
+b598	          "(VII) Automated comment compilation and analysis tools, including services for comment categorization and response that handle the lifecycle of comment submission, analysis, categorization, and response with artificial intelligence support where appropriate.
+b599	          "(VIII) Administrative record management tools that maintain portable document formats and data-rich repositories accessible to machine and human users.
+b600	          "(IX) Common or interoperable Federal agency services that integrate shared services, shared applications, and common user experiences for Federal agency staff, project sponsors, and the public.
+b601	      "(B) Inclusions.--The guidance published under subparagraph (A) shall include the following:
+b602	        "(i) Guidelines for cloud-based storage, data sharing protocols, and application programming interfaces to enable the Chairman to work with Federal agencies to use authorization data--
+b603	          "(I) to aid Federal agencies in modernizing their environmental reviews and authorizations; and
+b604	          "(II) for iterative development of the authorization portal described in subsection (d)(2)(B).
+b605	        "(ii) Provisions that support scalability and adaptability of the minimum requirements to emerging technologies.
+b606	  "(c) Agency Implementation.--
+b607	    "(1) Implementation.--The head of each key permitting agency shall--
+b608	      "(A) not later than 90 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026--
+b609	        "(i) compare existing Federal agency systems for environmental reviews and authorizations under the authority of the agency with the data standards and minimum functional requirements and report findings from such comparison to the Chairman;
+b610	        "(ii) assess whether existing Federal agency technological capabilities are consistent with the data standards and the minimum functional requirements;
+b611	        "(iii) submit to the Chairman a report that estimates the completion dates for implementing the data standards and the minimum functional requirements; and
+b612	        "(iv) submit to the Chairman an implementation plan that--
+b613	          "(I) describes how the Federal agency will implement the data standards and the minimum functional requirements; and
+b614	          "(II) describes how, to the extent the Federal agency determines necessary to meet relevant statutory requirements, the Federal agency will adopt or implement the prototype tools tested, designed, and built under subsection (d)(1); and
+b615	      "(B) not later than 180 days after that date of enactment, begin implementing the data standards published and the minimum functional requirements.
+b616	    "(2) Report.--Not less frequently than twice each year, the Chief Information Officer of each key permitting agency, in consultation with the CERPO of each key permitting agency, shall submit to the Chairman and the Director of the Office of Management and Budget a report on the progress of the key permitting agency towards meeting the requirements described in paragraph (1).
+b617	  "(d) Development of ENEPA Technologies.--
+b618	    "(1) Prototype tools.--
+b619	      "(A) In general.--The Chairman, in consultation with the Administrator of General Services, the Chief Information Officers Council, the Director of the Office of Management and Budget, and each key permitting agency shall design, test, and build prototype tools for environmental reviews and authorizations that will assist Federal agencies in implementing the minimum functional requirements.
+b620	      "(B) Priority.--The Chairman shall prioritize designing, testing, and building tools under this paragraph that--
+b621	        "(i) support authorization case or project management systems that--
+b622	          "(I) manage tasks, milestones, and activities associated with environmental reviews and authorizations; and
+b623	          "(II) provide Federal agencies more data and insight into such reviews and authorizations;
+b624	        "(ii) enable--
+b625	          "(I) application submission and tracking portals used by project sponsors, enabling greater transparency; and
+b626	          "(II) public comment opportunity tracking portals to increase transparency;
+b627	        "(iii) facilitate automated applications, environmental reviews, and authorizations;
+b628	        "(iv) allow data exchange between Federal agency systems; and
+b629	        "(v) accelerate complex environmental reviews.
+b630	    "(2) Epermit unified interagency data system.--
+b631	      "(A) Epermit unified interagency data system.--To the maximum extent practicable, the Chairman and the head of each key permitting agency shall iteratively develop and maintain a unified interagency data system consisting of interconnected Federal agency systems and shared services for environmental reviews and authorizations.
+b632	      "(B) Authorization portal.--
+b633	        "(i) In general.--The shared services developed and maintained under subparagraph (A) shall include a common interactive, digital, cloud-based authorization portal, which shall--
+b634	          "(I) be designed in a manner consistent with--
+b635	            "(aa) the recommendations of the Chairman included in the study entitled `Council on Environmental Quality Report to Congress on the Potential for Online and Digital Technologies to Address Delays in Reviews and Improve Public Accessibility and Transparency under 42 U.S.C. 4332(2)(C)'; and
+b636	            "(bb) the minimum functional requirements;
+b637	          "(II) serve as a platform for tracking and displaying real-time data on environmental reviews and authorizations made available through application programming interfaces or other reporting mechanisms from Federal agency systems that are compliant with the data standards and data architecture described in this section;
+b638	          "(III) be supported by a decentralized, cross-network digital infrastructure software that ensures vendor neutrality and interoperability of data and models across Federal agencies;
+b639	          "(IV) include a mechanism for the dissemination of relevant information (such as a notice of intent for public comment, public meetings, project statuses, or a notice of intent to begin an environmental review) to local communities, as applicable;
+b640	          "(V) allow a project sponsor to submit all necessary documentation for environmental reviews and authorizations in 1 unified and secure portal;
+b641	          "(VI) support interactive, digital, and cloud-based tools enabling project sponsors to edit documents and collaborate with relevant Federal agencies in real time;
+b642	          "(VII) support visual features, including video, animation, geographic information system displays, interactive maps, and three-dimensional renderings;
+b643	          "(VIII) provide for the exchange of information to and from Federal agency data systems via an application programming interface or another reporting mechanisms;
+b644	          "(IX) allow for the submission of geospatial data associated with project location, footprint, and impact;
+b645	          "(X) support automatic documentation of submission and process timelines; and
+b646	          "(XI) allow certain metrics to be tracked over time, including--
+b647	            "(aa) estimates of achieved efficiencies, such as reductions in the time between receipt of applications and final authorization decisions;
+b648	            "(bb) comparisons of authorization timelines before and after the implementation of the Bipartisan American Affordability and Jobs Act of 2026;
+b649	            "(cc) usage of the authorization portal and other statistics from the Digital Analytics Program of the General Services Administration;
+b650	            "(dd) metrics on the number of public comments received, responses provided, and community meetings held;
+b651	            "(ee) the number of projects subject to litigation based on authorization deficiencies or inefficiencies;
+b652	            "(ff) a list of Federal agencies that are not yet fully compliant with the data standards and the minimum functional requirements, including their progress toward compliance; and
+b653	            "(gg) examples or repositories of Federal agency- developed digital workflows enabled by the implementation of this Act, including visualizations of data sharing, authorizations and decision logic, and environmental reviews.
+b654	        "(ii) Administrative support.--The Administrator of General Services shall host the authorization portal as a shared service for Congress, Federal agencies, and the public.
+b655	        "(iii) Accessibility.--The authorization portal shall be accessible to Congress, Federal agencies, and the public, with appropriate safeguards to protect sensitive or classified information and information restricted by user type as appropriate.
+b656	        "(iv) Public accessibility.--To the extent practicable and consistent with other law, the authorization portal shall provide public access to non-sensitive data, including authorization timelines, location, project type, environmental reviews, and mitigation measures.
+b657	        "(v) Congressional access and oversight.--
+b658	          "(I) In general.--The authorization portal shall provide Congress with direct access to aggregated performance data and other analytics to enable real-time oversight of Federal agencies.
+b659	          "(II) Artificial intelligence support systems and training materials.--Congress shall have access to the data, fine-tuning procedures, and prompt configurations specifically created or adapted for artificial intelligence systems used to support environmental review or authorization activities, excluding proprietary or general pre-training materials unrelated to such agency-specific customization.
+b660	          "(III) Technical assistance.--The Chairman shall provide to Congress technical assistance, on request, to ensure effective use of the authorization portal and artificial intelligence systems for oversight purposes.
+b661	      "(C) Cybersecurity and compliance considerations.--The authorization portal shall be designed to promote vendor neutral interoperability, reduce redundancy, and ensure compliance and coordination with other laws, including--
+b662	        "(i) section 552a of title 5, United States Code (commonly known as the `Privacy Act of 1974');
+b663	        "(ii) subchapter II of chapter 35 of title 44, United States Code;
+b664	        "(iii) the Federal Risk and Authorization Management Program established by section 3608 of title 44, United States Code; and
+b665	        "(iv) the Cybersecurity and Infrastructure Security Agency of the Department of Homeland Security, in any case in which a project is in coordination with a Federal agency with stringent security requirements.
+b666	    "(3) Deadlines.--
+b667	      "(A) Shared services pilot.--Not later than 1 year after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Chairman shall oversee piloting of shared services for environmental reviews and authorizations, including the authorization portal under paragraph (2)(B).
+b668	      "(B) Unified system development and implementation.--To the maximum extent practicable, not later than December 1, 2028, the Chairman shall develop and implement the ePermit unified interagency data system under paragraph (2).
+b669	  "(e) Agency and Personnel Performance.--
+b670	    "(1) In general.--The Chairman shall develop outcome-based performance measures to assess Federal agency performance and Federal agency personnel performance with respect to environmental reviews or other types of authorizations.
+b671	    "(2) Requirements.--In developing the performance measures under paragraph (1), the Chairman shall--
+b672	      "(A) coordinate with--
+b673	        "(i) the agency CERPO for each key permitting agency;
+b674	        "(ii) the Performance Improvement Officer for each key permitting agency;
+b675	        "(iii) the Chief Human Capital Officer for each key permitting agency;
+b676	        "(iv) the Director of the Office of Management and Budget; and
+b677	      "(B) consider how eNEPA technologies assist in the assessment of--
+b678	        "(i) areas of high performance among key permitting agencies for the purpose of identifying successful strategies for meeting performance goals that may be replicated by other key permitting agencies;
+b679	        "(ii) areas of poor performance among the department, program, district, field, region, and other subsidiaries of each key permitting agency for the purpose of providing additional support and oversight;
+b680	        "(iii) areas of high performance among the department, program, district, field, region, and other subsidiaries of each key permitting agency for the purpose of identifying successful strategies for meeting performance goals that may be replicated within other offices of the Federal agency; and
+b681	        "(iv) opportunities for the Chairman to expend funds from the Permitting Improvement Fund established by section 1133(a) of the Bipartisan American Affordability and Jobs Act of 2026 to facilitate higher performance of agencies and agency personnel with respect to environmental reviews and authorizations.
+b682	  "(f) Authority To Enter Into Contracts.--Subject to the availability of appropriations, the Chairman may enter into contracts and other arrangements for analyses, services, and products with Federal agencies, private organizations, and businesses, and make such payments as determined necessary by the Chairman to carry out this section.
+b683	  "(g) Annual Report.--Not less frequently than annually, the Chairman, in consultation with the Chief Information Officers Council and other relevant Federal agencies, as determined by the Chairman, shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Natural Resources of the House of Representatives a report on--
+b684	    "(1) the progress of the Chairman in developing the ePermit unified interagency data system under subsection (d)(2); and
+b685	    "(2) the performance of each key permitting agency under subsection (e), as compared to the previous year.
+b686	  "(h) Savings Provisions.--
+b687	    "(1) In general.--Nothing in this section authorizes the Chairman or a Federal agency to impose additional regulatory processes or requirements beyond those expressly stipulated under this Act or any other law.
+b688	    "(2) No restriction.--To the extent that a data system, technology, or tool developed or incorporated into a unified interagency data system under this section is not limited by project type, the data system, technology, or tool shall not have its use be restricted by project type.
+b689	  "SEC. 210. AUTHORIZATION OF APPROPRIATIONS.
+b690	  "There is authorized to be appropriated to carry out this Act $5,000,000 for each fiscal year.".
+b691	  (b) Technical Amendment.--Section 202 of the National Environmental Policy Act of 1969 (42 U.S.C. 4342) is amended, in the first sentence, by striking "(hereinafter referred to as the `Council')".
+b692	Subtitle C--Federal Permitting Improvement
+b693	SEC. 1131. DEFINITIONS.
+b694	  In this subtitle:
+b695	    (1) Applicable deadlines.--The term "applicable deadlines" means the deadlines described in section 107(g) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)).
+b696	    (2) Applicable schedule.--The term "applicable schedule" means the schedule established for a transparency project under subsection (a)(1)(C)(iv) of section 107 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a).
+b697	    (3) NEPA terms.--The terms "authorization", "Chairman", "Council", "environmental assessment", "environmental impact statement", "environmental review", "key permitting agency", "lead agency", "project sponsor", and "statement of purpose and need" have the meanings given those terms in section 3 of the National Environmental Policy Act of 1969.
+b698	    (4) Tracker.--The term "Tracker" means the Environmental Review and Permitting Tracker required under section 1132.
+b699	    (5) Transparency project.--The term "transparency project" means--
+b700	      (A) a proposed agency action requiring the preparation of an environmental impact statement; or
+b701	      (B) a proposed agency action requiring the preparation of an environmental assessment that has not been completed by the date that is 13 months after the deadline established for the project under paragraph (1)(A) of section 107(g) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)).
+b702	SEC. 1132. ENVIRONMENTAL REVIEW AND PERMITTING TRACKER.
+b703	  (a) In General.--The Chairman, in coordination with the General Services Administration, shall maintain an online database, to be known as the "Environmental Review and Permitting Tracker", to track the status of Federal environmental reviews and authorizations for each transparency project.
+b704	  (b) List of Transparency Projects.--The Tracker shall include an up-to-date list of all transparency projects.
+b705	  (c) Creation of Tracker Entries.--
+b706	    (1) In general.--The Chairman shall create a specific entry on the Tracker for a transparency project not later than--
+b707	      (A) in the case of a transparency project described in section 1131(5)(A), the date that is 14 days after the date on which a notice of intent to prepare an environmental impact statement for that transparency project is published in the Federal Register in accordance with section 107(c) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(c)); and
+b708	      (B) in the case of a transparency project described in section 1131(5)(B), the date that is 13 months and 14 days after the deadline established for that transparency project under paragraph (1)(A) of section 107(g) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)).
+b709	    (2) Specific and searchable entry.--Each entry of the Tracker shall include a specific and searchable entry for each transparency project listed on the Tracker in accordance with paragraph (1).
+b710	    (3) Exclusions.--Any environmental review relating to an action taken by a Federal agency to develop a rule under subchapter II of chapter 5 and chapter 7 of title 5, United States Code (commonly known as "Administrative Procedure Act"), shall not be included on the Tracker.
+b711	  (d) Content of Tracker Postings.--
+b712	    (1) Transparency projects.--For each transparency project added to the Tracker under subsection (c)(1), the Chairman shall post the most up-to-date information, including--
+b713	      (A) a description of the location and major features of the transparency project;
+b714	      (B) the statement of purpose and need for the transparency project, consistent with section 107(d) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(d));
+b715	      (C) contact information, including the email address, of--
+b716	        (i) a representative of the project sponsor of the transparency project; and
+b717	        (ii) a representative of the lead agency for the transparency project;
+b718	      (D) the status of the compliance of each agency with respect to the applicable schedule and applicable deadlines for the transparency project, to be updated quarterly, including each modification of the applicable schedule, which shall describe--
+b719	        (i) an explanation of each modification, including whether the modification is due to a delay on the part of an agency or the project sponsor;
+b720	        (ii) the time period modified from the originally projected applicable schedule; and
+b721	        (iii) any subsequent modifications from prior modifications, including whether such subsequent modification is due to a delay on the part of an agency or the project sponsor; and
+b722	      (E) a description of the status of any litigation that is directly related to the transparency project, including, if practicable, any judicial document made available on an electronic docket maintained by a Federal, State, or local court.
+b723	    (2) Publication.--All information described in this subsection shall be posted on the website of the Council not later than 7 days after the date on which the lead agency or the Chairman receives the information.
+b724	SEC. 1133. PERMITTING IMPROVEMENT FUND.
+b725	  (a) Establishment.--There is established in the Treasury of the United States a fund, to be known as the "Permitting Improvement Fund" (referred to in this section as the "Fund").
+b726	  (b) Purpose.--The purpose of the Fund is to improve the performance of key permitting agencies with respect to timely environmental reviews and authorizations required under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.).
+b727	  (c) Transfer Authority.--Amounts in the Fund shall be available to the Chairman to transfer to a key permitting agency for 1 or more uses described in subsection (d).
+b728	  (d) Use of Amounts.--Amounts transferred under subsection (c) shall be used by a key permitting agency--
+b729	    (1) to support interagency detailee and rotation opportunities;
+b730	    (2) to facilitate professional development;
+b731	    (3) to enhance support for agency project managers;
+b732	    (4) to support standardizing processes among regional and field offices;
+b733	    (5) to improve opportunities for public engagement; or
+b734	    (6) for any other use, as determined by the Chairman, consistent with the purpose of the Fund.
+b735	  (e) Effect on Decisionmaking.--The use of funds under subsection (d) by a key permitting agency shall not impact the impartial decisionmaking of the key permitting agency with respect to environmental reviews or authorizations, either procedurally or substantively.
+b736	  (f) Authorization of Appropriation.--There is authorized to be appropriated to the Fund $20,000,000 for each of fiscal years 2027 through 2033.

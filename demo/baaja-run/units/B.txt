@@ -1,0 +1,257 @@
+b301	SEC. 1106. TIMELY AND UNIFIED FEDERAL REVIEWS.
+b302	  Section 107 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a) is amended--
+b303	    (1) by striking subsections (a) through (c) and inserting the following:
+b304	  "(a) Determination of Agency Roles and Responsibilities.--
+b305	    "(1) Lead agency.--
+b306	      "(A) Designation.--
+b307	        "(i) In general.--The Federal agency that proposed the proposed agency action shall be the lead agency.
+b308	        "(ii) Two or more agencies.--If there are 2 or more Federal agencies that are required by law to make a decision relating to an authorization for which an environmental review is required under this Act, those agencies shall determine, by letter or memorandum, which Federal agency shall be the lead agency for that environmental review based on consideration of--
+b309	          "(I) the magnitude of the involvement of the Federal agencies;
+b310	          "(II) the project approval or disapproval authority of those Federal agencies;
+b311	          "(III) the expertise concerning the environmental effects of the proposed agency action;
+b312	          "(IV) the duration of involvement of the Federal agencies with respect to that proposed agency action; and
+b313	          "(V) the sequence of the involvement of the Federal agencies with respect to that proposed agency action.
+b314	        "(iii) Joint lead agencies.--
+b315	          "(I) In general.--In making a determination under clause (ii), the Federal agencies participating in the environmental review may appoint such State, Tribal, or local agencies as joint lead agencies, as those Federal agencies determine to be appropriate.
+b316	          "(II) Responsibilities.--Joint lead agencies appointed under subclause (I) shall jointly fulfill the role described in subparagraph (C).
+b317	      "(B) Delay in designation.--
+b318	        "(i) Request for designation.--
+b319	          "(I) In general.--Any Federal, State, Tribal, or local agency or project sponsor that is substantially affected by the lack of a designation of a lead agency with respect to a proposed agency action under subparagraph (A) may submit a written request to a Federal agency participating in the environmental review for the designation of a lead agency.
+b320	          "(II) Transmission.--A Federal agency that receives a request under subclause (I) shall transmit that request to each Federal agency participating in the environmental review and to the Chairman.
+b321	        "(ii) Chairman designation.--
+b322	          "(I) Request.--If the Federal agencies participating in the environmental review are unable to agree on the designation of a lead agency not later than 21 days after the date on which the request was transmitted to a Federal agency participating in the environmental review under clause (i)(II), the Federal, State, Tribal, or local agency or project sponsor that is substantially affected by the lack of a designation of a lead agency may submit to the Chairman a request to designate a lead agency, which request shall consist of--
+b323	            "(aa) a precise description of the nature and extent of the proposed agency action; and
+b324	            "(bb) a detailed statement with respect to each Federal agency participating in the environmental review and each factor described in subparagraph (A)(ii) regarding which Federal agency shall serve as lead agency.
+b325	          "(II) Transmission.--The Chairman shall transmit a request received under subclause (I) to each Federal agency participating in the environmental review.
+b326	          "(III) Response.--A Federal agency participating in an environmental review may, not later than 14 days after the date of the transmission of a request under subclause (II), submit to the Chairman a response to the request for consideration by the Chairman.
+b327	          "(IV) Designation.--Not later than 21 days after the date of the transmission of a request under subclause (II), the Chairman shall designate the lead agency with respect to the applicable proposed agency action.
+b328	          "(V) Final and conclusive; no judicial review.--Any action taken by the Chairman to designate a lead agency under this clause--
+b329	            "(aa) shall be final and conclusive; and
+b330	            "(bb) shall not be subject to judicial review.
+b331	      "(C) Role of lead agency.--A lead agency shall, with respect to a proposed agency action--
+b332	        "(i) supervise the preparation of an environmental document if, with respect to such proposed agency action, there is more than 1 Federal agency participating in the environmental review;
+b333	        "(ii) request the participation of each cooperating agency at the earliest practicable time;
+b334	        "(iii) in preparing an environmental document, give consideration to any analysis or proposal created, if applicable, by a cooperating agency;
+b335	        "(iv) develop a schedule, in consultation with each cooperating agency, the project sponsor, and such other entities as the lead agency determines appropriate, for completion of any environmental review or authorization required to carry out the proposed agency action;
+b336	        "(v) meet with a cooperating agency that requests such a meeting;
+b337	        "(vi) define and determine, as appropriate, the purpose and need, the reasonable alternatives, and the reasonably foreseeable environmental effects of the proposed agency action subject to the jurisdiction of the lead agency by law, subject to the condition that the alternatives may include the use of land under the jurisdiction of another Federal agency that has been designated as a cooperating agency;
+b338	        "(vii) if the lead agency determines that an environmental review or authorization will not be completed in accordance with the schedule developed under clause (iv), submit a notification of any authorization or action by another Federal agency responsible for the possible failure to meet that schedule to the Chairman;
+b339	        "(viii) presume that the effects of a no- action alternative will be negative for any proposed agency action carried out on, or directly affecting, Tribal trust resources (including lands and minerals) when the action is initiated by the Indian Tribe for which the United States holds the affected Tribal resources in trust; and
+b340	        "(ix) eliminate from consideration any alternative (except for a no-action alternative) that does not--
+b341	          "(I) fulfill the purpose and need of the proposed agency action; and
+b342	          "(II) meet the goals of an applicable non-Federal project sponsor.
+b343	    "(2) Cooperating agencies.--
+b344	      "(A) Designation.--
+b345	        "(i) In general.--The lead agency may, with respect to a proposed agency action, designate any Federal, State, Tribal, or local agency (including a county, borough, parish, city, and any other political subdivision of a State) that has jurisdiction by law with respect to any environmental effect involved in a proposed agency action to serve as a cooperating agency.
+b346	        "(ii) Requirements.--Not later than 30 days after the date on which the lead agency issues, consistent with section 110, a notice of intent to prepare an environmental impact statement or informs the project sponsor that an environmental assessment is necessary, the lead agency shall--
+b347	          "(I) identify all Federal and non- Federal agencies and governmental entities likely to require or provide authorization with respect to a proposed agency action; and
+b348	          "(II) invite each agency identified under subclause (I) to become a cooperating agency.
+b349	        "(iii) Acceptance or denial.--An agency invited under clause (ii)(II) shall accept or deny the invitation not later than 7 days after the date on which the agency receives the invitation.
+b350	        "(iv) Limitations.--The designation of a cooperating agency under this subparagraph shall not--
+b351	          "(I) give such cooperating agency authority or jurisdiction over the proposed agency action; or
+b352	          "(II) expand any jurisdiction or authority such cooperating agency may have over the proposed agency action.
+b353	        "(v) Unidentified agencies.--In the event that an agency that has jurisdiction by law with respect to any environmental impact involved in a proposed agency action is not identified as a potential cooperating agency under clause (ii)(I), the lead agency shall--
+b354	          "(I) invite such unidentified agency to become a cooperating agency by not later than 7 days after becoming aware that the agency has jurisdiction by law with respect to the proposed agency action; and
+b355	          "(II) if such agency accepts the invitation, incorporate such agency into the schedule developed under paragraph (1)(C)(iv) and update such schedule accordingly by not later than 14 days after the date on which such agency accepts the invitation.
+b356	      "(B) Role of cooperating agencies.--
+b357	        "(i) In general.--A cooperating agency may, not later than a date specified in the schedule established by the lead agency under paragraph (1)(C)(iv), submit comments to the lead agency.
+b358	        "(ii) Requirements.--Comments submitted by a cooperating agency under clause (i) shall be limited to matters relating to the jurisdiction by law of the cooperating agency with respect to--
+b359	          "(I) the reasonably foreseeable environmental effects of the proposed agency action; and
+b360	          "(II) any applicable authorization required of the cooperating agency.
+b361	        "(iii) Assistance.--A cooperating agency may, with the agreement of the lead agency, assist in the preparation of an environmental document.
+b362	        "(iv) Sufficiency of analysis.--For the purpose of compliance with the requirements of this Act, a cooperating agency shall be bound by the purpose and need of the proposed agency action and consider only those alternatives to the proposed agency action that the lead agency has, consistent with paragraph (1)(C), determined are reasonable.
+b363	  "(b) Coordination of Agencies Participating in an Environmental Review.--
+b364	    "(1) In general.--Not later than 30 days after the date described in clause (iii) of subsection (a)(2)(A) with respect to each agency invited to be a cooperating agency pursuant to clause (ii)(II) of that subsection, the lead agency shall develop the schedule under subsection (a)(1)(C)(iv) for the applicable proposed agency action.
+b365	    "(2) Requirements.--To the maximum extent practicable, if a proposed agency action will require action by more than 1 Federal agency and the lead agency has determined that the proposed agency action requires preparation of an environmental document, the lead agency and cooperating agencies shall--
+b366	      "(A) evaluate the proposed agency action in a single environmental document;
+b367	      "(B) carry out the obligations of each respective agency concurrently, and in conjunction with, other environmental reviews and authorizations being conducted by other Federal agencies, unless the agency determines that doing so would impair the ability of the agency to carry out the statutory obligations of the agency; and
+b368	      "(C) formulate and implement administrative, policy, and procedural mechanisms to ensure that the environmental review is coordinated, environmentally responsible, and enables the lead agency to comply with the deadlines described in subsection (g).
+b369	    "(3) Consideration of timing.--
+b370	      "(A) In general.--No Federal agency shall be required to consider any scientific or technical research that becomes publicly available after the date of publication of a notice of intent or decision to prepare an environmental document for a proposed agency action.
+b371	      "(B) Delay.--A Federal agency may not delay the issuance of an environmental document or authorization beyond the deadline for the proposed agency action under subsection (g) on the basis of awaiting new scientific or technical research or information that was not available as of the date described in subparagraph (A) for the proposed agency action.
+b372	      "(C) Applicability to other law.--Nothing in this paragraph affects any review of information required under subchapter II of chapter 5 of title 5, United States Code, with respect to comments received during a public comment period, as applicable.
+b373	  "(c) Public Review.--
+b374	    "(1) Publication in federal register.--Each notice of intent to prepare an environmental impact statement under section 102 shall be published in the Federal Register.
+b375	    "(2) Public comment.--
+b376	      "(A) Requirements.--Each notice of intent to prepare an environmental impact statement under section 102 shall include--
+b377	        "(i) a request for public comment on alternatives or impacts and on relevant information, studies, or analyses with respect to the proposed agency action; and
+b378	        "(ii) a concise description of the general location of the proposed agency action and a summary of geospatial information for the proposed agency action, if available.
+b379	      "(B) Comment period.--The lead agency shall establish a comment period of not less than 45 days and not more than 60 days after the date on which the notice to prepare an environmental impact statement is published in the Federal Register, unless the lead agency and project sponsor agree to a longer deadline, which shall not exceed 75 days.";
+b380	    (2) in subsection (e), by redesignating paragraphs (1) and (2) as paragraphs (2) and (1), respectively, and moving the paragraphs so as to appear in numerical order;
+b381	    (3) in subsection (f)--
+b382	      (A) in the subsection heading, by inserting "and Use of Existing Documents" after "Preparation";
+b383	      (B) by striking "A lead agency" and inserting the following:
+b384	    "(1) In general.--A lead agency"; and
+b385	      (C) by adding at the end the following:
+b386	    "(2) Existing documents.--On the request of a project sponsor, a lead agency shall consider and, as appropriate, adopt or incorporate by reference, the analysis and documentation prepared for a proposed agency action under the laws and procedures of a State or an Indian Tribe as the documentation, or part of the documentation, required to complete an environmental review, if the analysis and documentation were developed pursuant to laws and procedures of the State or Indian Tribe that serve a similar function as Federal agency compliance with this Act, as determined by the lead agency.";
+b387	    (4) in subsection (g)--
+b388	      (A) by striking paragraph (1) and inserting the following:
+b389	    "(1) In general.--
+b390	      "(A) Environmental assessments.--
+b391	        "(i) In general.--Except as provided in section 106(b)(1)(B) or paragraph (2), with respect to a proposed agency action, a lead agency shall complete and make public the environmental assessment, if applicable, not later than the date that is 1 year after the earlier of, as applicable--
+b392	          "(I) the date on which the lead agency determines that section 106(b)(1)(A) requires the preparation of an environmental assessment with respect to the proposed agency action; and
+b393	          "(II) the date on which the lead agency notifies the project sponsor that the application for the proposed agency action is complete.
+b394	        "(ii) Additional requirements.--On completion of an environmental assessment--
+b395	          "(I)(aa) not later than 7 days after the date on which the lead agency completes and makes public the environmental assessment, the lead agency shall issue a finding of no significant impact;
+b396	          "(bb) not later than 90 days after the date on which the lead agency completes and makes public the environmental assessment, all Federal agencies participating in the environmental review shall issue and make public a decision on all outstanding authorizations for the proposed agency action; and
+b397	          "(cc) not later than 120 days after the date on which the lead agency completes and makes public the environmental assessment, all Federal agencies not participating in the environmental review shall issue and make public a decision on all outstanding authorizations for the proposed agency action; or
+b398	          "(II) not later than 7 days after the date on which the lead agency completes the environmental assessment, the lead agency shall publish a notice of intent to prepare an environmental impact statement.
+b399	      "(B) Environmental impact statements.--
+b400	        "(i) In general.--Except as provided in paragraph (2), with respect to a proposed agency action, the lead agency shall publish an environmental impact statement, if applicable, not later than the date that is 2 years after the earlier of, as applicable--
+b401	          "(I) the date on which the lead agency determines that section 102(2)(C) requires the issuance of an environmental impact statement with respect to the proposed agency action; and
+b402	          "(II) the date on which the lead agency notifies the project sponsor that the application for the proposed agency action is complete.
+b403	        "(ii) Additional requirements.--
+b404	          "(I) Record of decision.--Not later than 45 days after the date on which the lead agency publishes an environmental impact statement for a proposed agency action, the lead agency shall issue a record of decision.
+b405	          "(II) Issuance of authorizations.--
+b406	            "(aa) In general.--Not later than 90 days after the date on which the lead agency publishes an environmental impact statement for a proposed agency action, all Federal agencies participating in the environmental review shall issue a decision on all outstanding authorizations for the proposed agency action.
+b407	            "(bb) Federal agencies not participating.--Not later than 120 days after the date on which the lead agency publishes an environmental impact statement for a proposed agency action, all Federal agencies not participating in the environmental review shall issue and make public a decision on all outstanding authorizations for the proposed agency action.
+b408	        "(iii) Savings provision.--Nothing in this subparagraph prohibits an agency from issuing an environmental impact statement and record of decision in a single document.
+b409	      "(C) Dispute resolution.--
+b410	        "(i) Definition of eligible dispute or delay.--In this subparagraph, the term `eligible dispute or delay' means a dispute or delay with respect to an environmental review or authorization involving more than 1 Federal agency for which a project sponsor sends a notification to the Chairman under clause (ii).
+b411	        "(ii) Notification of dispute.--The Chairman, in consultation with each Federal agency participating in the environmental review for a proposed agency action, shall, to the maximum extent practicable to meet the deadlines established under this subsection and the schedule developed under subsection (a)(1)(C)(iv), facilitate resolution of an eligible dispute or delay, including an anticipated delay, between those Federal agencies with respect to an environmental review or authorization not later than 30 days after the date of receipt of a notification from a project sponsor.
+b412	        "(iii) Determination of resolution.--If an eligible dispute or delay, including an anticipated delay, described in clause (ii) remains unresolved by the date that is 30 days after the date on which a notification is received under that clause, the Chairman, not later than 14 days after that date, shall determine a resolution and order the relevant agencies to the eligible dispute or delay, including an anticipated delay, to act in accordance with that determination as soon as practicable.
+b413	        "(iv) Final resolution.--Notwithstanding any other provision of law, any order given or action taken by the Chairman in resolution of an eligible dispute or delay, including an anticipated delay, under clause (iii)--
+b414	          "(I) shall be final and conclusive;
+b415	          "(II) shall not be subject to judicial review; and
+b416	          "(III) shall, for purposes of judicial review of the ultimate agency action and all other Federal law, constitute full compliance with and satisfaction of any requirement for interagency consultation, coordination, concurrence, authorization, or other procedural obligation under Federal law that is the subject of the dispute or delay.";
+b417	      (B) in paragraph (2)--
+b418	        (i) by inserting "applicable" before "deadline described in paragraph (1)";
+b419	        (ii) by striking "in consultation with the applicant" and inserting "with the approval of the project sponsor"; and
+b420	        (iii) by striking "such environmental impact statement or environmental assessment" and inserting "the applicable environmental document"; and
+b421	      (C) by striking paragraph (3) and inserting the following:
+b422	    "(3) Failure to act.--
+b423	      "(A) In general.--If, after 30 days have passed from the date on which the Chairman determines that a key permitting agency has not acted in accordance with a determination under subparagraph (C)(iii) of paragraph (1) and causes a failure to comply with a deadline in accordance with that paragraph or an extended deadline in accordance with paragraph (2), each relevant agency CERPO of the key permitting agency and each career employee of the key permitting agency within the Senior Executive Service (as defined in section 2101a of title 5, United States Code) that has supervisory authority over personnel in the key permitting agency and that has a substantive role or responsibility in reviewing the applicable environmental document or authorization that remains unpublished or unissued, shall spend not less than 50 percent of the workweek, as determined pursuant to title 5, United States Code, or other applicable law, to remedy the failure.
+b424	      "(B) No travel outside duty station.--If, after 60 days have passed from the date on which a deadline described in paragraph (1) or (2) was failed to be met and the key permitting agency has not published or made public the applicable environmental document and has not issued all outstanding authorizations, as described in those paragraphs, with respect to a proposed agency action, the head of the relevant key permitting agency shall not travel more than 25 miles from their official duty station for the purposes of official business until the key permitting agency has published or made public the applicable environmental document and issued all outstanding authorizations related to the proposed agency action that are not in compliance with the requirements of this subsection.
+b425	      "(C) Exception.--This paragraph shall not apply to the Secretary of Defense.
+b426	    "(4) Causes of action.--
+b427	      "(A) Definition of court of competent jurisdiction.--In this paragraph, the term `court of competent jurisdiction' means--
+b428	        "(i) if a court has jurisdiction over an applicable proposed agency action pursuant to any other provision of Federal law other than this Act, such court; or
+b429	        "(ii) if no such court exists under clause (i), the district court of the United States for the district in which a substantial part of the applicable proposed agency action is situated.
+b430	      "(B) Right to petition.--A project sponsor may obtain judicial review of the compliance by a Federal agency with the relevant deadline established under paragraph (1) or (2) by filing a written petition in a court of competent jurisdiction.
+b431	      "(C) Exceptions.--The failure of a Federal agency to publish in the Federal Register or make public an environmental document or issue a decision on all necessary authorizations shall not be considered failure to comply with the deadlines established under paragraph (1) or (2) if the Federal agency proves by clear and convincing evidence that the failure was caused by--
+b432	        "(i) a natural disaster, act of God, or act of war that reasonably impaired the ability of the Federal agency to comply with the relevant deadline established under paragraph (1) or (2);
+b433	        "(ii) a national emergency for which the only available response is to delay the publication or making public the environmental document or withhold decisions on the relevant authorizations by the relevant deadline established under paragraph (1) or (2);
+b434	        "(iii) the publication or making public of the environmental document or issuance of the authorization violating the statutory obligations of the Federal agency;
+b435	        "(iv) the completed application of the project sponsor under section 110 being based on fraud or material misrepresentations of fact;
+b436	        "(v) the project sponsor withholding information necessary to the ability of the Federal agency to comply with its statutory obligations in publishing or making public an environmental document or issuing a decision on all necessary authorizations, after the Federal agency has made a reasonable and timely request for such information; or
+b437	        "(vi) a lapse in appropriations of more than 2 weeks affecting 1 or more of the relevant agencies involved in the preparation of the environmental documents or authorizations.
+b438	      "(D) Remedy.--If a court of competent jurisdiction finds that a Federal agency has failed to act in accordance with this subsection, the court shall provide injunctive relief, as appropriate, to give effect to this section and retain jurisdiction to ensure compliance with any such relief.
+b439	      "(E) Expedited procedures; time to decide.--The reviewing court shall--
+b440	        "(i) establish an expedited schedule for briefing and disposition;
+b441	        "(ii) issue a decision as expeditiously as practicable, but not later than 120 days after the date on which the petition is filed, absent extraordinary circumstances; and
+b442	        "(iii) if the petition for relief is granted, issue an order requiring a decision on the covered application not later than 60 days after the date on which the order is issued."; and
+b443	    (5) in subsection (h)--
+b444	      (A) in paragraph (1)--
+b445	        (i) in the matter preceding subparagraph (A), by striking "the Committee on Natural Resources of the House of Representatives and the Committee on Environment and Public Works of the Senate" and inserting "the Chairman, not later than April 15 of each year,"; and
+b446	        (ii) by striking subparagraphs (A) and (B) and inserting the following:
+b447	      "(A) identifies each environmental document that was not completed by each lead agency by the deadline described in subsection (g) and provides an explanation for the failure to meet the deadline;
+b448	      "(B) identifies each environmental document the preparation of which commenced before the date of enactment of the Fiscal Responsibility Act of 2023 (Public Law 118-5; 137 Stat. 10) and is not yet complete at the time of the report and provides an explanation for the failure to complete the environmental document;
+b449	      "(C) details the on-time completion rate of each key permitting agency in adhering to applicable deadlines described in subsection (g); and
+b450	      "(D) details the progress of each key permitting agency in adhering to those deadlines as compared to the completion rate during the preceding year."; and
+b451	      (B) in paragraph (2)--
+b452	        (i) in subparagraph (A), by striking "such environmental assessment and environmental impact statement" and inserting "applicable environmental document";
+b453	        (ii) by striking subparagraph (B) and inserting the following:
+b454	      "(B) the earlier of--
+b455	        "(i) with respect to an environmental assessment, as applicable--
+b456	          "(I) the date on which the lead agency determines that section 106(b)(1)(A) requires the preparation of an environmental assessment with respect to the proposed agency action; and
+b457	          "(II) the date on which the lead agency notifies the project sponsor that the application for the proposed agency action is complete; and
+b458	        "(ii) with respect to an environmental impact statement, as applicable--
+b459	          "(I) the date on which the lead agency determines that section 102(2)(C) requires the issuance of an environmental impact statement with respect to the proposed agency action; and
+b460	          "(II) the date on which the lead agency notifies the project sponsor that the application for the proposed agency action is complete; and"; and
+b461	        (iii) in subparagraph (C), by striking "environmental assessment and environmental impact statement" and inserting "environmental document"; and
+b462	      (C) by adding at the end the following:
+b463	    "(3) Compilation.--The Chairman shall--
+b464	      "(A) compile the reports received by the heads of lead agencies under paragraph (1) each year;
+b465	      "(B) provide recommendations on how to improve the performance of Federal agencies in adhering to the deadlines described in subsection (g); and
+b466	      "(C) submit that compilation of those reports and those recommendations to the Committee on Environment and Public Works of the Senate and Committee on Natural Resources of the House of Representatives by not later than June 15 of the applicable year.".
+b467	SEC. 1107. PROGRAMMATIC ENVIRONMENTAL DOCUMENT.
+b468	  Section 108 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336b) is amended, in each of paragraphs (1) and (2), by striking "5 years" and inserting "10 years".
+b469	SEC. 1108. USE OF CATEGORICAL EXCLUSIONS BY OTHER AGENCIES.
+b470	  Section 109 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336c) is amended to read as follows:
+b471	  "SEC. 109. USE OF CATEGORICAL EXCLUSIONS BY OTHER AGENCIES.
+b472	  "(a) Agency Notification to Council.--
+b473	    "(1) Available categorical exclusions.--Not later than 30 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, each Federal agency shall submit to the Council a notification of all categorical exclusions of the agency, specifying whether the categorical exclusion was administratively created, established by Congress, or adopted pursuant to subsection (c).
+b474	    "(2) New categorical exclusions.--Not later than 7 days after the date on which a Federal agency administratively creates a categorical exclusion, a categorical exclusion under the jurisdiction of the applicable Federal agency is established by Congress, or the Federal agency adopts a categorical exclusion of another Federal agency pursuant to subsection (c), the Federal agency shall submit to the Chairman a notification of the creation, establishment, or adoption, as applicable, of that categorical exclusion.
+b475	  "(b) Record of Categorical Exclusions.--The Council shall maintain, on the website of the Council, an accurate and publicly available record of each categorical exclusion that--
+b476	    "(1) is created by a Federal agency;
+b477	    "(2) has been established by Congress; or
+b478	    "(3) has been adopted by a Federal agency pursuant to subsection (c).
+b479	  "(c) Adoption of Categorical Exclusions by Other Agencies.--
+b480	    "(1) In general.--A Federal agency may adopt a categorical exclusion of another Federal agency listed in the record required under subsection (b) for which the categorical exclusion was established consistent with this subsection.
+b481	    "(2) Requirements.--In adopting a categorical exclusion under paragraph (1), a Federal agency shall--
+b482	      "(A) identify the categorical exclusion included on the record described in subsection (b) that covers a category of proposed agency actions or related actions;
+b483	      "(B) consult with the Federal agency that established the categorical exclusion or carries out a categorical exclusion established by Congress to ensure that the proposed adoption of the categorical exclusion to a category of proposed agency actions is appropriate; and
+b484	      "(C) publicly document adoption of the categorical exclusion.".
+b485	SEC. 1109. APPLICATIONS FOR AUTHORIZATIONS.
+b486	  Section 110 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336d) is amended to read as follows:
+b487	  "SEC. 110. APPLICATIONS FOR AUTHORIZATIONS.
+b488	  "(a) Application Sufficiency.--
+b489	    "(1) Notification of complete or incomplete application.-- Unless a shorter deadline is specified by law, in connection with a proposed agency action for which a project sponsor submitted an application for an authorization to a Federal agency, not later than 60 days after the date on which the project sponsor submits the application, the Federal agency shall--
+b490	      "(A) document receipt of the application; and
+b491	      "(B)(i) notify the project sponsor that the application is complete; or
+b492	      "(ii) notify the project sponsor that the application is incomplete and request, in writing, any additional information that the Federal agency needs to determine that the application is complete.
+b493	    "(2) Agency determination.--
+b494	      "(A) Complete determination.--If a Federal agency determines that an application is complete under paragraph (1)(B)(i), the Federal agency shall, not later than 60 days after the date on which the Federal agency makes that determination, unless a shorter period is provided for by law--
+b495	        "(i) notify the project sponsor that the Federal agency has determined that--
+b496	          "(I) the proposed agency action--
+b497	            "(aa) is excluded pursuant to a categorical exclusion; or
+b498	            "(bb) is not a major Federal action; or
+b499	          "(II) no further agency action is required;
+b500	        "(ii) notify the project sponsor that the agency has determined that preparation of an environmental assessment is necessary; or
+b501	        "(iii) issue a notice of intent to prepare an environmental impact statement for the proposed agency action.
+b502	      "(B) Incomplete determination.--If a Federal agency requests additional information under paragraph (1)(B)(ii), the deadline described in subparagraph (A) shall be based on the date on which the Federal agency receives the additional information instead of the date on which the determination is made.
+b503	  "(b) Additional Application Information.--Unless otherwise required by law, in addition to any information required by a Federal agency for an application for authorization for a proposed agency action requiring an environmental review, a project sponsor shall submit to the applicable Federal agency--
+b504	    "(1) a list of each known Federal, State, Tribal, or local authorization required to complete the proposed agency action;
+b505	    "(2) a record of stakeholder engagement for the proposed agency action as of the date of the application; and
+b506	    "(3) a brief description of a statement of purpose and need for the proposed agency action, including, to the extent practicable, the location of the project and any known alternatives.".
+b507	SEC. 1110. JUDICIAL REVIEW.
+b508	  Title I of the National Environmental Policy Act of 1969 (as amended by section 1102(b)(1)) is amended by inserting after section 110 (42 U.S.C. 4336d) the following:
+b509	  "SEC. 111. JUDICIAL REVIEW.
+b510	  "(a) Definition of Claim.--In this section, the term `claim' means a claim that--
+b511	    "(1) is filed on or after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026; and
+b512	    "(2) seeks judicial review under any provision of Federal law of an authorization based on a claim that an environmental review failed to be properly conducted pursuant to the requirements of this Act.
+b513	  "(b) Limitations on Claims.--Notwithstanding any other provision of law, a claim shall be barred unless the claim--
+b514	    "(1) is filed not later than 150 days after the date on which, unless a shorter deadline is specified under Federal law--
+b515	      "(A) in the case of a claim in which an environmental impact statement was prepared, the applicable authorization was published in the Federal Register; and
+b516	      "(B) in the case of any other claim, the authorization was made public;
+b517	    "(2) in the case of an authorization for which an opportunity for comment was provided, the claim is filed by a party that submitted a substantive comment during a public comment period associated with that authorization, with such comment being sufficiently detailed to put the applicable Federal agency on notice of the particular issue on which the party seeks judicial review; and
+b518	    "(3) is filed by a party alleging (or has an individual member alleging) an actual or imminent injury in fact amounting to a direct harm.
+b519	  "(c) Procedural Matters for Claims.--
+b520	    "(1) Original jurisdiction.--The court of appeals of the United States for the circuit in which a project subject to an authorization will be constructed, expanded, or operated shall have original and exclusive jurisdiction over a claim.
+b521	    "(2) Supplemental jurisdiction.--The courts of appeals of the United States shall have supplemental jurisdiction over other claims related to the validity of the authorization at issue in the claim within the original jurisdiction of the court of appeals.
+b522	    "(3) Random assignment of cases.--To the maximum extent practicable, a court of appeals of the United States shall randomly assign judges appointed, designated, or assigned to sit as judges of the court to hear claims in a manner to avoid the appearance of favoritism or bias.
+b523	    "(4) Deadlines for resolution.--A court of appeals of the United States shall render a final judgment with respect to a claim as expeditiously as possible.
+b524	    "(5) Remedy.--
+b525	      "(A) In general.--Except as provided in subparagraph (B) and notwithstanding any other provision of law, if a court determines that an authorization does not comply with the requirements of this Act, the only remedy the court may order to redress that violation is to remand, without vacatur or issuance of an injunction, the applicable authorization to the agency with--
+b526	        "(i) specific instructions to correct errors or deficiencies found by the court; and
+b527	        "(ii) a reasonable schedule and deadline for the agency to act on remand, which shall not exceed 180 days after the date on which the order of the court was entered.
+b528	      "(B) Preliminary injunctions.--
+b529	        "(i) In general.--Notwithstanding subparagraph (A) and subject to clause (ii), a court may issue a preliminary injunction for the applicable authorization when--
+b530	          "(I) there is a substantial likelihood the authorization violates a Federal law other than--
+b531	            "(aa) this Act; or
+b532	            "(bb) division A of subtitle III of title 54, United States Code;
+b533	          "(II) necessary to prevent irreparable harm to the plaintiff;
+b534	          "(III) the balance of equities favors the plaintiff; and
+b535	          "(IV) a preliminary injunction is in the public interest.
+b536	        "(ii) Requirements.--A preliminary injunction issued by a court under clause (i) shall last no longer than the time the court finds is reasonably necessary--
+b537	          "(I) for the correction of the violation described in clause (i)(I); and
+b538	          "(II) to prevent the irreparable harm described in clause (i)(II).
+b539	    "(6) Remanded actions.--
+b540	      "(A) Continued effect of authorization.--An authorization remanded under paragraph (5)(A) shall remain in effect while the Federal agency corrects any errors or deficiencies found by the reviewing court.
+b541	      "(B) Federal action during remand.--The activity that is the subject of an authorization remanded under paragraph (5)(A) may, notwithstanding that remand, be carried out, including during the time prescribed by the applicable court to correct the applicable errors or deficiencies.
+b542	    "(7) Treatment of supplemental or revised environmental documents.--
+b543	      "(A) In general.--For purposes of a claim--
+b544	        "(i) a supplemental or revised environmental document for an authorization, when required by court order, shall be considered to be a separate environmental document; and
+b545	        "(ii) the deadline for filing a claim for judicial review of an authorization described in clause (i) shall be the date that is 150 days after the date on which the authorization for which the supplemental environmental document is prepared is made public by the agency, unless a shorter time is specified in the Federal law pursuant to which judicial review is authorized.
+b546	      "(B) Limitation.--A claim for review of an authorization described in subparagraph (A)(i) shall be limited to information contained in the final supplemental environmental documents that was not contained in a previous environmental document for the authorization.
+b547	    "(8) Actions for use of tribal trust resources.--
+b548	      "(A) In general.--Except as provided in subparagraph (B), for any action that authorizes the use of lands, minerals, or other resources held in trust at the time of a final agency action by the United States for the benefit of an Indian Tribe, there shall be no administrative or judicial review of such final agency action based on a claim of failure to comply with the requirements of this Act.
+b549	      "(B) Exceptions.--Subparagraph (A) shall not apply to an action for administrative or judicial review--
+b550	        "(i) brought by the Indian Tribe for which the United States holds the lands, minerals, or other resources in trust; or
+b551	        "(ii) that involves reasonably foreseeable effects of the final agency action that occur outside the lands, minerals, or other resources held in trust by the United States for the benefit of an Indian Tribe.
+b552	  "(d) Role of Court.--In reviewing a claim of whether an authorization complies with the requirements of this Act, a court shall afford substantial deference to the agency relating to the scope and contents of an environmental document.
+b553	  "(e) Prohibition on Certain Claims and Judicial Review.-- Notwithstanding any other provision of law, there shall not be a claim or judicial review of whether a final agency action complies with the requirements of this Act for any omission from the list described in section 3(22)(B).
+b554	  "(f) Effect.--Nothing in this section--
+b555	    "(1) establishes a cause of action or a right to judicial review;
+b556	    "(2) places any limit on filing a claim that a person has violated the terms of an authorization; or
+b557	    "(3) affects the right to obtain review under section 107(g)(4).".

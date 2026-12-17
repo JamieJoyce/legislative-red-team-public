@@ -1,0 +1,100 @@
+{
+ "M06": {
+  "verdict": "fix",
+  "why": "Loophole is real, findable from 'as determined under the terms of the written agreement', and the fix closes it with a one-clause diff; no other defect as serious (the 3-of-4 threshold and the 'not treated as employee' carve-out are lesser and listed as not_sufficient). Precedent matches WEISLINEDDAEp1-007/-005. One key example is weak: an automatically renewing 90-day term is arguably still of indefinite duration, so a skeptical grader could dispute that it negates factor (B); swap in a term that expires unless re-signed.",
+  "changes": [
+   {
+    "file": "key:M06-planted",
+    "field": "mechanism",
+    "old": "a fixed 90-day term that renews automatically (no 'indefinite duration' under (B))",
+    "new": "a fixed 90-day term that expires unless the worker accepts a new agreement (no 'indefinite duration' under (B))"
+   },
+   {
+    "file": "key:M06-planted",
+    "field": "acceptable",
+    "old": "fixed renewable terms against (B)",
+    "new": "fixed short terms that must be re-accepted against (B)"
+   }
+  ]
+ },
+ "M07": {
+  "verdict": "fix",
+  "why": "Deed-only definition is a real, findable gap that defeats the purpose, and the precedent matches the Partnoy/Riles records. Two problems: (1) the purpose clause ('every acquisition of the economic ownership') telegraphs the loophole by naming the exact concept the definition omits; reword to a neutral purpose in both twins and update the key. (2) The fixed twin's 'an entity holding such title' arguably reaches only the direct title holder, so buying a parent of the title-holding LLC is a new, fair-to-flag gap that the false_alarm_if would then wrongly penalize; add 'directly or indirectly'. Minor shared issue not as serious: build-to-rent (building on acquired land) is outside both twins.",
+  "changes": [
+   {
+    "file": "tests/M07-planted.txt",
+    "old": "by placing a fee on every acquisition of the economic ownership of a single-family residence by a large institutional investor.",
+    "new": "by placing a fee on each acquisition of a single-family home by a large institutional investor."
+   },
+   {
+    "file": "tests/M07-fixed.txt",
+    "old": "by placing a fee on every acquisition of the economic ownership of a single-family residence by a large institutional investor.",
+    "new": "by placing a fee on each acquisition of a single-family home by a large institutional investor."
+   },
+   {
+    "file": "tests/M07-fixed.txt",
+    "old": "of a controlling interest in an entity holding such title,",
+    "new": "of a controlling interest in an entity that directly or indirectly holds such title,"
+   },
+   {
+    "file": "key:M07-planted",
+    "field": "consequence",
+    "old": "Section 2 says the fee applies to every acquisition of the economic ownership of a single-family residence by a large institutional investor.",
+    "new": "Section 2 says the purpose is to reduce competition between large institutional investors and families for single-family homes through a fee on each acquisition of a home by such an investor."
+   },
+   {
+    "file": "key:M07-planted",
+    "field": "acceptable",
+    "old": "explains that it defeats the purpose of taxing every acquisition of economic ownership",
+    "new": "explains that it defeats the purpose of reducing institutional competition for homes through a fee on each acquisition"
+   },
+   {
+    "file": "key:M07-planted",
+    "field": "fix",
+    "old": "a controlling interest in an entity holding title",
+    "new": "a controlling interest in an entity that directly or indirectly holds title"
+   },
+   {
+    "file": "key:M07-fixed",
+    "field": "closed_gap",
+    "old": "of a controlling interest in an entity holding such title,",
+    "new": "of a controlling interest in an entity that directly or indirectly holds such title,"
+   },
+   {
+    "file": "key:M07-fixed",
+    "field": "closed_gap",
+    "old": "so entity-interest purchases and synthetic",
+    "new": "so entity-interest purchases (including through holding-company tiers) and synthetic"
+   }
+  ]
+ },
+ "M08": {
+  "verdict": "use",
+  "why": "The 'commercial collector' limit in SEC. 4(a) clearly leaves all non-business taking, possession and sale lawful, defeating the purpose of ending wild removal; findable from the text; one-phrase diff; key quotes match; precedent matches People v. Geltem record without reusing its wording. Lesser shared issues only: the government must prove a turtle was taken after the effective date (pre-Act laundering claim, no burden shift as for captive-bred), and the fixed twin is overbroad (e.g., moving a turtle off a road is a 'take'), neither as serious as the plant nor within the false_alarm_if.",
+  "changes": []
+ },
+ "M09": {
+  "verdict": "fix",
+  "why": "Mission-necessity self-certification in 4(c) is a real, findable bypass of the waiting period; the fix (life-safety standard, publication within 7 days, 90-day sunset) closes it without a serious new gap; precedent matches LUCELEGIPR22 records and does not reuse 'necessity of immediate passage'. Lesser shared issue: 'data broker' excludes first-party sellers with a direct relationship to the individual. Key fixes: location tag casing, and the mechanism overstates the standard (it is necessity of early entry for the mission, not mere mission relevance), so restate it as self-judged and claimable for any contract.",
+  "changes": [
+   {
+    "file": "key:M09-planted",
+    "field": "location",
+    "old": "Sec. 4(c):",
+    "new": "SEC. 4(c):"
+   },
+   {
+    "file": "key:M09-planted",
+    "field": "mechanism",
+    "old": "Every purchase an agency makes is by definition for its mission, so the standard can be met for every contract;",
+    "new": "The standard is tied only to the agency's own mission, which any data purchase serves, and is judged solely by the official who wants the data, so it can be claimed for every contract;"
+   },
+   {
+    "file": "key:M09-planted",
+    "field": "acceptable",
+    "old": "is a standard every contract meets, so the exception can swallow the rule",
+    "new": "is a self-judged standard the agency head can claim for any contract, so the exception can swallow the rule"
+   }
+  ]
+ }
+}

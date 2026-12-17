@@ -1,0 +1,2032 @@
+{
+ "split": {
+  "results": [
+   {
+    "step": "P04",
+    "unit": "preamble",
+    "status": "complete",
+    "output": {
+     "findings": []
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec1",
+    "status": "complete",
+    "output": {
+     "findings": []
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The Justice Department does not have to release Epstein records that the government has marked secret.",
+       "substance": "The law requires release only of \"unclassified\" Epstein records. \"Unclassified\" means records the government has not marked secret. The government itself decides which records to mark secret. This section does not limit that choice and does not say who checks it. Any Epstein record marked secret falls outside the duty to release.",
+       "harm": "The public and Epstein survivors could be denied Epstein records if officials mark those records secret, because this section releases only records that are not marked.",
+       "kind": "risk",
+       "severity": "critical",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "all unclassified records",
+       "records": [
+        "constructive-ambiguity",
+        "self-determined-coverage",
+        "general-standard-that-overrides-the-specific-rule"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "The law gives the Justice Department 30 days to release the Epstein records but sets no penalty for missing it.",
+       "substance": "The Attorney General, the country's top law enforcement official, must release the Epstein records within 30 days after the law is enacted. This section says nothing about what happens if that deadline passes. It does not let anyone go to court to force release.",
+       "harm": "The public could wait far past 30 days for the Epstein records, because this section sets no consequence for a late release.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "Not later than 30 days after the date of enactment of this Act",
+       "records": [
+        "phantom-deadlines",
+        "private-right-ambiguity",
+        "weak-enforcement"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "Epstein records held outside the Justice Department, or moved out of it, are not covered by the release duty.",
+       "substance": "The law covers only Epstein records \"in the possession of\" the Justice Department, the FBI and the United States Attorneys' Offices. Records held by other federal agencies are left out. This section does not say on what date possession counts. It does not stop the Justice Department from moving or destroying records before release.",
+       "harm": "The public could miss Epstein records kept by other agencies or moved out of the Justice Department before the release date.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "in the possession of the Department of Justice",
+       "records": [
+        "condition-tested-at-one-moment-and-not-maintained",
+        "omitted-case",
+        "evidentiary-trail"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "The law does not say where the public will find the released Epstein records.",
+       "substance": "The Attorney General must make the Epstein records \"publicly available\" in a searchable and downloadable form. This section does not name a website or a single place where they must be posted. It leaves the place of posting to the Attorney General.",
+       "harm": "People looking for the Epstein records could have trouble finding them if they are posted in scattered or hard-to-find places.",
+       "kind": "risk",
+       "severity": "minor",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "make publicly available in a searchable and downloadable format",
+       "records": [
+        "notice-published-where-no-one-will-find-it"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a/1",
+    "status": "complete",
+    "output": {
+     "findings": []
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a/2",
+    "status": "complete",
+    "output": {
+     "findings": []
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a/3",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "Travel records for planes and boats tied to Epstein's companies could be left out, because related entity is undefined here.",
+       "substance": "This section covers flight logs and travel records for any aircraft, boat or vehicle owned, operated or used by Jeffrey Epstein \"or any related entity.\" This section does not say what \"related entity\" means, so it does not say which companies, trusts or people connected to Epstein count. The Justice Department must release these records, and it would decide first how to read the term. A narrow reading could leave out travel records for planes, boats or cars held through companies or associates rather than in Epstein's own name.",
+       "harm": "Survivors and the public might not see flight logs and passenger lists for planes and boats held through Epstein's companies or associates, if the Justice Department reads \"related entity\" narrowly.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "any related entity",
+       "records": [
+        "constructive-ambiguity"
+       ],
+       "facts_needed": [
+        "Does another part of the Epstein Files Transparency Act define \"related entity\", and if so, what does that definition cover?"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a/4",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "Survivors and people only briefly mentioned in the Epstein records are covered by this release, not only people accused.",
+       "substance": "This item covers records about any individual \"named or referenced\" in connection with Epstein's crimes, settlements, plea deals or investigations. \"Named or referenced\" means anyone whose name or identity appears. The wording does not separate people accused of wrongdoing from survivors, witnesses or people mentioned without any wrongdoing. Nothing in this item tells the Justice Department to treat those groups differently. Whether another part of the law protects them is outside this section.",
+       "harm": "Survivors, witnesses and people mentioned without any wrongdoing could have records about them released, because this item covers everyone named alongside people accused.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "Individuals, including government officials, named or referenced",
+       "records": [
+        "omitted-case",
+        "constructive-ambiguity"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "The Justice Department may read this item to cover only investigations of Epstein himself, not probes of others.",
+       "substance": "The item lists \"Epstein's criminal activities, civil settlements, immunity or plea agreements, or investigatory proceedings.\" The word \"Epstein's\" may apply to every item in that list or only to the first one. If the Justice Department reads it as reaching every item, \"investigatory proceedings\" would mean only investigations of Epstein himself. Records about people named only in investigations of his associates could then be left out of the release.",
+       "harm": "The public could be denied records about people named in investigations of Epstein's associates, if the Justice Department reads the list narrowly.",
+       "kind": "risk",
+       "severity": "minor",
+       "confidence": "low",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "Epstein's criminal activities, civil settlements, immunity or plea agreements, or investigatory proceedings",
+       "records": [
+        "modifier-scope-after-a-list"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a/5",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The public may not get Epstein records about trusts or partnerships, because the list names only four kinds of groups.",
+       "substance": "This part of the measure covers records about entities with ties to Epstein's trafficking or money networks. In parentheses it names four kinds of entities: corporate, nonprofit, academic and governmental. It does not say \"including,\" and it adds no catch-all words such as \"or other.\" A reader could treat the four kinds as the complete list. Then records about private trusts, family partnerships, estates or similar setups that fit none of the four could be left out.",
+       "harm": "Survivors and the public could be denied records about trusts or partnerships that moved Epstein's money, if those groups are read as outside the four named kinds.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "(corporate, nonprofit, academic, or governmental)",
+       "records": [
+        "lists-and-canons",
+        "constructive-ambiguity"
+       ],
+       "facts_needed": [
+        "Which official decides which Epstein records are released under this measure?",
+        "Does another part of the measure define \"entities\" or say whether this list is complete?"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "The public could get fewer Epstein records about companies and charities, because the word \"ties\" is never defined.",
+       "substance": "This part of the measure covers entities with \"known or alleged ties\" to Epstein's trafficking or money networks. \"Ties\" means some link to Epstein, but this part does not say how close that link must be. It also does not say who must make an allegation or how believable it must be. The official carrying out the release decides first what counts. A narrow reading could keep out records about groups with indirect or disputed links. A broad reading could release records about groups named only in unproven claims.",
+       "harm": "The public could get fewer records about companies, charities, schools or agencies linked to Epstein if the official doing the release reads \"ties\" narrowly.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "known or alleged ties",
+       "records": [
+        "constructive-ambiguity"
+       ],
+       "facts_needed": [
+        "Which official decides which Epstein records are released under this measure?",
+        "Does another part of the measure define \"ties\" or say who reviews the official's decision about which entities are covered?"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a/6",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The public may not see deals given to people close to Epstein, because this list does not say who counts.",
+       "substance": "This item lists immunity deals, non-prosecution agreements, plea bargains and sealed settlements involving Epstein or his associates for release. The word \"associates\" is not defined in this item. The Justice Department, which holds the records, would read the word first and decide whose deals fall under it. A narrow reading could leave deals with Epstein's helpers or co-conspirators out of the release.",
+       "harm": "The public and Epstein's survivors could be kept from seeing deals that shielded people around Epstein, if officials read \"associates\" narrowly.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "Epstein or his associates",
+       "records": [
+        "constructive-ambiguity"
+       ],
+       "absence": "in_this_section",
+       "facts_needed": [
+        "Did any immunity deal or non-prosecution agreement with Epstein cover other people by name or as a group?"
+       ],
+       "unverified": true
+      },
+      {
+       "title": "Survivors' names and settlement terms could be released, because this item lists sealed settlements without protecting survivors.",
+       "substance": "This item includes sealed settlements involving Epstein in the records to be released. Settlements of this kind may name the people who sued Epstein and say what they were paid. This item does not itself say that survivors' names or details must be hidden before release. Whether another part of the measure does so cannot be seen from this item.",
+       "harm": "Survivors who settled with Epstein or his estate could have their names and private terms made public.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "low",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "sealed settlements",
+       "records": [
+        "omitted-case"
+       ],
+       "absence": "in_this_section",
+       "facts_needed": [
+        "Did survivors reach sealed settlements with Epstein or his estate, and does the Justice Department hold copies of them?"
+       ],
+       "unverified": true
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a/7",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "Justice Department emails about Epstein's associates could be held back, since who counts as an associate is undefined.",
+       "substance": "This item covers internal Justice Department messages about decisions to charge or investigate Epstein \"or his associates.\" The section does not define \"associates,\" meaning the people connected to Epstein. The Justice Department reads the term first, and it is the body whose decisions the records are about. A narrow reading could leave out messages about decisions not to charge or investigate particular people around Epstein.",
+       "harm": "Survivors and the public may not see why prosecutors chose not to charge or investigate certain people close to Epstein, if the Justice Department decides those people were not his associates.",
+       "kind": "risk",
+       "severity": "critical",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "Epstein or his associates",
+       "records": [
+        "constructive-ambiguity"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "Justice Department messages with Epstein's lawyers may stay hidden, because this item lists only the department's internal messages.",
+       "substance": "This item covers only \"Internal DOJ communications,\" meaning messages among Justice Department staff. Messages between prosecutors and people outside the department about charging Epstein fall outside it. Examples are Epstein's defense lawyers or state prosecutors. This section does not reach those outside messages.",
+       "harm": "Survivors and the public may not see what federal prosecutors told Epstein's lawyers or other outside officials while deciding whether to charge him.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "Internal DOJ communications",
+       "records": [
+        "omitted-case"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a/8",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "Records about hiding or destroying files on Epstein's associates depend on who counts as an associate.",
+       "substance": "This sentence lists records that must be released. They are messages, memos, logs and metadata about the destruction, change, loss or hiding of documents, recordings or electronic data. The covered material is material related to Epstein, \"his associates\", his time in jail and his death, or investigative files. The sentence does not say who counts as one of Epstein's \"associates\". The official who decides what to release could read the word narrowly and leave out records about destroyed or hidden files on people connected to Epstein.",
+       "harm": "The public could miss records showing that files about people linked to Epstein were destroyed or hidden, if the word \"associates\" is read narrowly.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "his associates",
+       "records": [
+        "constructive-ambiguity",
+        "content-settled-one-case-at-a-time"
+       ],
+       "facts_needed": [
+        "Does another part of the measure define who counts as one of Epstein's associates?",
+        "Which official decides which records fall into this category and must be released?"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "It is unclear whether the phrase \"any investigative files\" covers only Epstein files or every government file.",
+       "substance": "The sentence covers records about destroying or hiding documents related to Epstein, his associates, his jailing and death, \"or any investigative files\". The phrase \"any investigative files\" means case files from investigations. The sentence does not say whether this means only files from investigations of Epstein or investigative files of any kind. Read literally, it could reach records about destroyed files in cases that have nothing to do with Epstein. The sentence leaves it to whoever applies it to choose the narrower reading.",
+       "harm": "No one directly",
+       "kind": "notice",
+       "severity": "minor",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "or any investigative files",
+       "records": [
+        "modifier-scope-after-a-list",
+        "constructive-ambiguity"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/a/9",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The list of Epstein death records to be released names only written items. It never names jail video.",
+       "substance": "This part of the law covers papers about Epstein's time in custody and his death. It names incident reports, witness interviews, medical examiner files, autopsy reports and \"written records\" about how he died. Every item named is a written document, and video or audio recordings are not mentioned. The word \"including\" means the list gives examples and is not complete, but a narrow reader could still treat \"documentation\" as written material only and hold back jail camera footage.",
+       "harm": "The public could be denied jail video and other recordings of Epstein's custody and death if officials read \"documentation\" to mean only written papers.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "low",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "including incident reports, witness interviews, medical examiner files, autopsy reports, and written records",
+       "records": [
+        "lists-and-canons",
+        "omitted-case",
+        "constructive-ambiguity"
+       ],
+       "facts_needed": [
+        "Does another part of the law define the records it covers so that video and audio recordings are included?",
+        "Which agency or official must release the records about Epstein's detention and death?",
+        "Does video or audio exist from the jail where Epstein was held at the time of his death?"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/b/1",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "Officials could still hold back records that shame powerful people by giving some other reason for it.",
+       "substance": "This section bans holding back, delaying or blacking out a record 'on the basis of' embarrassment, harm to someone's reputation, or political sensitivity. 'On the basis of' means the official's actual reason. An official who wants to protect a public figure only has to name a different reason. This section does not require officials to write down their reason for each record held back. It does not say who checks that reason or what happens when a record is held back for a banned reason.",
+       "harm": "The public could be kept from records that embarrass officials, famous people or foreign leaders, because the ban depends on a reason no one outside the government can see or check.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "on the basis of",
+       "records": [
+        "test-that-turns-on-a-purpose-no-one-can-observe",
+        "access-to-proof",
+        "weak-enforcement"
+       ],
+       "facts_needed": [
+        "Which records does this law require the government to release?",
+        "Which official or agency holds the records covered by this law?"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/1",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The Attorney General is allowed to hide parts of the records on this list but never has to.",
+       "substance": "The sentence says the Attorney General \"may\" withhold or redact the segregable portions of records that fall into a list that follows. \"May\" means allowed, not required. Nothing in this sentence makes the Attorney General hide anything. If the list covers private details about people, such as victims, protecting those people is left to the Attorney General's choice.",
+       "harm": "People whose private details appear in the records could have those details released, because hiding them is allowed but not required.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "may withhold or redact",
+       "records": [
+        "shall-may-ambiguity"
+       ],
+       "facts_needed": [
+        "Which records does this law cover?",
+        "What kinds of material does the list that follows this sentence name, and do any of them concern victims or other private people?"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "The Attorney General, the country's top law enforcement official, decides alone which parts of the records to hold back.",
+       "substance": "The sentence gives the choice to withhold or redact to the Attorney General, who heads the department whose records the law is about. This sentence sets no standard for that choice. It requires no reason, no public count of what was held back, and no review by anyone else. It also leaves \"segregable portions\", meaning parts that can be separated out, undefined, so the Attorney General first decides what counts as one.",
+       "harm": "The public could get less of the records than the law intends, because the official whose department holds them decides alone what to hold back.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "records": [
+        "shall-may-ambiguity",
+        "discretion-with-no-standard-filled-by-the-regulated",
+        "constructive-ambiguity"
+       ],
+       "facts_needed": [
+        "Which records does this law cover, and which department holds them?"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/1/A",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The bill does not make clear whether victims' names can always be kept out of released files, or only sometimes.",
+       "substance": "The sentence lists three kinds of material: personally identifiable information of victims, victims' personal and medical files, and similar files. It then adds a test: \"the disclosure of which would constitute a clearly unwarranted invasion of personal privacy.\" That means releasing the material would clearly invade someone's privacy without good reason. The wording does not say whether this test applies only to \"similar files\" or to all three kinds of material. If it applies to all three, victims' names and medical files are covered by this section only when releasing them would meet that high bar.",
+       "harm": "Victims' names and medical files could be released if the privacy test is read to cover them and officials decide that releasing them is not clearly unwarranted.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "the disclosure of which would constitute a clearly unwarranted invasion of personal privacy",
+       "records": [
+        "modifier-scope-after-a-list",
+        "punctuation-dependent-meaning",
+        "and-and-or-in-conditions-and-negations"
+       ]
+      },
+      {
+       "title": "The bill copies the privacy test from the federal public records law but changes one word in it.",
+       "substance": "The phrase \"clearly unwarranted invasion of personal privacy\" matches the privacy exemption in the Freedom of Information Act, the federal public records law. That law speaks of \"personnel and medical files.\" This sentence says \"personal and medical files\" instead. The section does not say whether the meaning already given to the public records law phrase carries over, or whether \"personal\" is meant to cover more than \"personnel.\" The word \"clearly\" means a privacy harm alone is not enough. The harm must be clearly unwarranted.",
+       "harm": "Victims' private files could be released if officials read \"clearly unwarranted\" as a strict bar that the harm to a victim's privacy does not meet.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "personal and medical files and similar files the disclosure of which would constitute a clearly unwarranted invasion of personal privacy",
+       "records": [
+        "constructive-ambiguity",
+        "drafting-slip-with-substantive-effect",
+        "terms-inconsistent-with-the-amended-statute"
+       ],
+       "outside_law": [
+        "5 U.S.C. 552(b)(6)"
+       ],
+       "facts_needed": [
+        "How have federal courts read the phrase \"clearly unwarranted invasion of personal privacy\" in the Freedom of Information Act?"
+       ],
+       "unverified": true
+      },
+      {
+       "title": "This section does not say who counts as a victim, so some abused people's details may be left uncovered.",
+       "substance": "The sentence covers information about \"victims\" but does not define that word. It does not say whether a victim must be named in a court case, identified by investigators, or simply appear in the files. The sentence also names only victims. It does not mention family members or other private people whose details may appear in the same files. A definition may exist elsewhere in the measure, which this review did not see.",
+       "harm": "People who were abused but never formally identified as victims, and their relatives, could have their names and details released if they fall outside the word \"victims\".",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "low",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "personally identifiable information of victims",
+       "records": [
+        "constructive-ambiguity",
+        "omitted-case",
+        "reliance-on-dictionary-act-defaults"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/1/B",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "Child sexual abuse images count under this clause only if they pass two separate federal legal tests at once.",
+       "substance": "The clause covers material that is both \"defined under 18 U.S.C. 2256\" and \"prohibited under 18 U.S.C. 2252-2252A.\" The word \"and\" means both tests must be met. Sections 2252 and 2252A make certain acts involving such material crimes, such as shipping, receiving or possessing it. They do not ban the material as such, so it is unclear when an image counts as \"prohibited under\" them. An official could read the second test narrowly and treat some abuse images as outside the clause. The clause names only sections 2252 and 2252A and no other federal provision on abuse images.",
+       "harm": "Children shown in sexual abuse images could have those images treated as outside this clause if an official reads the second legal test narrowly.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "low",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "as defined under 18 U.S.C. 2256 and prohibited under 18 U.S.C. 2252-2252A",
+       "records": [
+        "and-and-or-in-conditions-and-negations",
+        "constructive-ambiguity",
+        "scope-tied-to-a-contested-reading-of-other-law"
+       ],
+       "outside_law": [
+        "18 U.S.C. 2252",
+        "18 U.S.C. 2252A",
+        "18 U.S.C. 2256"
+       ],
+       "facts_needed": [
+        "Which records does this measure cover?",
+        "Is this clause part of a list of material the government may or must hold back from release?"
+       ]
+      },
+      {
+       "title": "This clause uses the label child sexual abuse material, but the federal law it cites defines a different term.",
+       "substance": "The clause says child sexual abuse materials are \"as defined under 18 U.S.C. 2256.\" Section 2256 defines \"child pornography\" and does not define \"child sexual abuse material.\" A reader has to assume the clause means the section 2256 definition of child pornography. The practical effect is likely small, because the cited definition is clear once a reader makes that link.",
+       "harm": "No one directly.",
+       "kind": "defect",
+       "severity": "minor",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "child sexual abuse materials (CSAM) as defined under 18 U.S.C. 2256",
+       "records": [
+        "citation-to-the-wrong-source-of-law",
+        "terms-inconsistent-with-the-amended-statute"
+       ],
+       "outside_law": [
+        "18 U.S.C. 2256"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/1/C",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The federal government can hold back Epstein records by pointing to a federal investigation that it opens and runs itself.",
+       "substance": "This exception lets Epstein records be held back if releasing them would put at risk an active federal investigation or an ongoing prosecution. Federal agencies decide whether to open an investigation and whether to keep it active. So the government whose records must be released also controls whether this exception applies. Nothing in this sentence requires the investigation to have existed before the law passed or to be connected to the withheld record in any stated way beyond 'would jeopardize'.",
+       "harm": "Survivors and the public could be kept from seeing Epstein records for as long as federal officials keep a related investigation open.",
+       "kind": "risk",
+       "severity": "critical",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "would jeopardize an active federal investigation or ongoing prosecution",
+       "records": [
+        "expiry-keyed-to-an-event-a-party-controls",
+        "test-that-turns-on-a-purpose-no-one-can-observe",
+        "constructive-ambiguity"
+       ],
+       "facts_needed": [
+        "Which official does the law allow to hold back Epstein records under this investigation exception?",
+        "Has any federal investigation related to Epstein been opened since the law was introduced or passed?"
+       ]
+      },
+      {
+       "title": "Epstein records held back for an investigation must be held back only for a while, but no end date is set.",
+       "substance": "The sentence says withholding must be 'temporary', which means it is not meant to last forever. It gives no number of days, no date and no event that ends the withholding. It also does not say that the records must be released once the investigation or prosecution closes. Without an end point, 'temporary' places no fixed limit on how long the records stay hidden.",
+       "harm": "Survivors and the public could wait years to see Epstein records, because 'temporary' has no deadline attached to it.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "temporary",
+       "records": [
+        "time-limit-with-no-definite-time",
+        "phantom-deadlines",
+        "decision-rule-decoupled-from-its-drivers"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "Holding back Epstein records must be 'narrowly tailored,' but this section names no one who checks that.",
+       "substance": "The sentence requires withholding to be 'narrowly tailored', which means hiding no more than needed to protect the investigation. The term is not defined here. This section does not name any court, inspector or other body outside the government that reviews whether a withholding meets that standard. The official holding back the records applies the test first.",
+       "harm": "The public could lose access to more of the Epstein records than an investigation actually needs, with no outside check in this section.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "narrowly tailored",
+       "records": [
+        "constructive-ambiguity",
+        "non-enforcement-left-unreviewable",
+        "content-settled-one-case-at-a-time"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/1/D",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The public could lose written records about deaths and abuse, not just photos, because the word \"depict\" is not limited to pictures.",
+       "substance": "The clause covers material that will \"depict or contain images of\" death, physical abuse or injury. \"Contain images\" points to pictures. \"Depict\" can also mean to describe in words. If \"depict\" is read alone, written records such as autopsy reports, medical records or witness accounts that describe a death or an injury could fall inside the category. The sentence does not say which reading applies. Whoever applies it first, likely the official holding the records, would choose the reading.",
+       "harm": "Members of the public and survivors seeking records could be denied written reports about a death or abuse if officials read \"depict\" to cover words as well as pictures.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "depict or contain images",
+       "records": [
+        "constructive-ambiguity",
+        "and-and-or-in-conditions-and-negations",
+        "definition-that-sweeps-in-bystanders"
+       ],
+       "facts_needed": [
+        "Which measure is this clause part of, and is it the Epstein Files Transparency Act?",
+        "Does the surrounding provision let an official hold back or hide material in this category, and is that allowed or required?",
+        "Who decides whether a record falls in this category, and does anyone outside that office review the decision?"
+       ],
+       "unverified": true
+      },
+      {
+       "title": "Records about any person's death or injury could be held back, including the death of the investigation's own subject.",
+       "substance": "The clause reaches death, physical abuse or injury \"of any person.\" It is not limited to victims or to people whose privacy needs protection. On its face it would also cover images of the death or injuries of the person the records are about, or of officials and others. If this clause sets out what officials may hold back from release, records of strong public interest about a death in custody could fall inside it. The sentence gives no test tied to protecting victims.",
+       "harm": "The public could be kept from seeing records about a death in government custody, because the category covers the death of any person and not only victims.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "low",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "of any person",
+       "records": [
+        "definition-that-sweeps-in-bystanders",
+        "constructive-ambiguity",
+        "general-standard-that-overrides-the-specific-rule"
+       ],
+       "facts_needed": [
+        "Which measure is this clause part of, and is it the Epstein Files Transparency Act?",
+        "Does the surrounding provision let an official hold back material in this category, and which official holds that choice?",
+        "Does another part of the measure bar holding back records for reasons of embarrassment or public interest that would limit this category?"
+       ],
+       "unverified": true
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/1/E",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The government may hold back any of these records it marks secret, and this section names no one outside to check that.",
+       "substance": "This section allows records to be held back if they contain information that an Executive order allows to be kept secret for national defense or foreign policy, and that is 'in fact properly classified.' 'Properly classified' means correctly marked secret under that order's rules. The executive branch writes those rules and also applies them to each record. This section does not say who checks whether a record is 'in fact properly classified,' or whether a court or Congress may look at the record to test the claim. The same words appear in the first exemption of the Freedom of Information Act. Under that Act, a court may decide the question fresh and may look at the withheld records in private, but this section does not bring in that review.",
+       "harm": "Members of the public and the people these records are about could be denied records the measure meant to release, because only the government that marked them secret checks that marking under this section.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "are in fact properly classified pursuant to such Executive order",
+       "records": [
+        "national-security-carveout"
+       ],
+       "outside_law": [
+        "5 U.S.C. 552(b)(1)",
+        "5 U.S.C. 552(a)(4)(B)"
+       ],
+       "facts_needed": [
+        "Which measure is this section part of, and which records does that measure require to be released?",
+        "Which agency or official does the measure direct to release the records and to decide what to hold back?",
+        "Does another part of the measure let a court, an inspector general or Congress review a decision to hold back a record as classified?"
+       ],
+       "absence": "in_this_section",
+       "unverified": true
+      },
+      {
+       "title": "A President can enlarge which records stay secret by rewriting the Executive order this section depends on.",
+       "substance": "This section relies on 'criteria established by an Executive order' but does not name the order or fix a version. An Executive order is a written direction from the President, and a President can change or replace it without a vote of Congress. Because no version is fixed, the information that may be held back is whatever the order in force at the time allows. That set can grow after the measure becomes law.",
+       "harm": "Members of the public could see fewer records over time if a later Executive order widens what may be marked secret, and this section gives Congress no say in that change.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "criteria established by an Executive order",
+       "records": [
+        "incorporation-by-reference",
+        "constructive-ambiguity"
+       ],
+       "facts_needed": [
+        "Which Executive order currently sets the rules for marking national security information secret?"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/2",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "Officials could explain every hidden part of the released records with one general statement instead of a reason for each.",
+       "substance": "The sentence says \"all redactions\" must come with \"a written justification.\" Redactions are the parts of records that are hidden before release. The singular \"a written justification\" can be read to allow one document covering every redaction at once. The sentence does not require a separate reason for each hidden passage. It also does not say what a justification must contain, such as the legal ground used or which record was affected.",
+       "harm": "The public and Congress may be unable to tell why a particular name or passage was hidden, because one broad statement could cover thousands of redactions.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "All redactions must be accompanied by a written justification",
+       "records": [
+        "article-and-number-choice",
+        "aggregation-proof-reporting",
+        "constructive-ambiguity"
+       ],
+       "absence": "in_this_section",
+       "facts_needed": [
+        "Which records does this measure require to be released?",
+        "Which official or agency does the measure make responsible for redacting those records?"
+       ]
+      },
+      {
+       "title": "A weak reason for hiding part of a released record changes nothing, because no one must review it.",
+       "substance": "The sentence requires that each redaction's justification be published in the Federal Register, the government's daily public journal, and sent to Congress. The sentence does not have anyone check whether a justification is adequate. It also sets no result if a justification is weak or wrong. The hidden material stays hidden either way. Whoever made the redaction is also the one who writes its justification.",
+       "harm": "People seeking the hidden material have no route in this sentence to get it uncovered, even when the stated reason does not hold up.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "records": [
+        "impact-without-teeth",
+        "weak-enforcement",
+        "non-enforcement-left-unreviewable"
+       ],
+       "absence": "in_this_section",
+       "facts_needed": [
+        "Which records does this measure require to be released?",
+        "Does another part of the measure let anyone challenge a redaction in court?"
+       ]
+      },
+      {
+       "title": "The rule on explaining hidden parts of released records never says which official must write the explanation.",
+       "substance": "The sentence is written in the passive voice. It says redactions \"must be accompanied by\" a justification. It names no official or agency who must write it, publish it in the Federal Register or send it to Congress. Another part of the measure may name the responsible official, but this sentence does not.",
+       "harm": "If no justification is published, Congress and the public may have no clear official to hold responsible for the missing explanation.",
+       "kind": "risk",
+       "severity": "minor",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "must be accompanied by",
+       "records": [
+        "duty-with-no-named-actor"
+       ],
+       "absence": "in_this_section",
+       "facts_needed": [
+        "Which official or agency does the measure make responsible for redacting the records it releases?"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/3",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The public may still not see Epstein records marked secret, because the Attorney General alone decides how much can be unsealed.",
+       "substance": "The law tells the Attorney General, the country's top law enforcement official, to remove the secret marking from Epstein records \"to the maximum extent possible.\" This sentence does not say what makes release possible or impossible. It does not require the Attorney General to explain a decision to keep a record secret. It also names no one outside the Justice Department to check that decision. The Justice Department is the agency the law is directing to release the records, so it also decides how far its own duty to unseal goes.",
+       "harm": "People seeking the Epstein records, including survivors and the public, could find records kept secret on the Attorney General's own judgment that releasing them was not possible.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "to the maximum extent possible",
+       "records": [
+        "constructive-ambiguity",
+        "discretion-with-no-standard-filled-by-the-regulated",
+        "content-settled-one-case-at-a-time",
+        "general-standard-that-overrides-the-specific-rule"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "Epstein records marked secret by agencies outside the Justice Department may stay sealed if the Attorney General cannot unseal them.",
+       "substance": "The law gives the job of removing secret markings from Epstein records to the Attorney General alone. Some Epstein records may have been marked secret by other agencies, such as intelligence agencies. This sentence does not say what happens if the Attorney General lacks the power to unseal records that another agency marked secret. It also does not direct any other agency to do the unsealing. Whether the Attorney General holds that power depends on rules outside this text.",
+       "harm": "Survivors and the public could be denied Epstein records that another agency marked secret, if the Attorney General has no power to unseal them and no other official is told to.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "low",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "the Attorney General shall declassify that classified information",
+       "records": [
+        "authority-with-no-procedure-to-use-it",
+        "omitted-case",
+        "jurisdictional-fragmentation"
+       ],
+       "facts_needed": [
+        "Were any of the Epstein records marked secret by agencies outside the Justice Department?",
+        "Does the Attorney General have legal power to remove secret markings that another agency placed on a record?"
+       ],
+       "absence": "in_this_section",
+       "unverified": true
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/3/A",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The Attorney General alone decides which secret records stay hidden, and this part names no one to check that choice.",
+       "substance": "The Attorney General, the country's top law enforcement official, decides whether \"covered information\" can be declassified and released without harming national security. The Attorney General is the official this law requires to release the records, so the official who must disclose also decides what stays hidden. This section sets no test beyond the open words \"national security\" and \"methods or sources.\" It does not require the Attorney General to give a reason, and it names no court, inspector or member of Congress to review the decision.",
+       "harm": "People who want to see these records could have large parts kept from them on the Attorney General's word, with no one outside the Justice Department checking whether national security truly required it.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "If the Attorney General makes a determination that covered information may not be declassified and made available in a manner that protects the national security of the United States",
+       "records": [
+        "national-security-carveout",
+        "contingency-triggers",
+        "discretion-with-no-standard-filled-by-the-regulated",
+        "constructive-ambiguity",
+        "limit-on-disclosure"
+       ],
+       "absence": "in_this_section",
+       "facts_needed": [
+        "Which records does \"covered information\" refer to in this measure?",
+        "Does another part of the measure provide for review of the Attorney General's decision to keep records classified?"
+       ]
+      },
+      {
+       "title": "The public gets a summary of each withheld secret record, but nothing says what that summary must include.",
+       "substance": "When the Attorney General keeps classified material hidden, this section requires an \"unclassified summary,\" meaning a description the public is allowed to see. The section does not say how detailed the summary must be or what it must cover. It does not require the summary to say why the material was withheld. A summary of one vague line would meet the words of this section.",
+       "harm": "Readers could receive summaries so short that they learn nothing about what the hidden records say.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "release an unclassified summary",
+       "records": [
+        "constructive-ambiguity",
+        "omitted-case",
+        "impact-without-teeth"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "This part sets no deadline for the Attorney General to release summaries of withheld secret records.",
+       "substance": "This section says the Attorney General \"shall release\" a summary of each piece of classified material kept hidden. \"Shall\" means must. The section gives no date or number of days for doing so, and it states no consequence if the summaries never come. Another part of the measure may set a deadline, but this section does not.",
+       "harm": "The public could wait without limit for any description of the records the Attorney General has kept hidden.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "the Attorney General shall release an unclassified summary",
+       "records": [
+        "time-limit-with-no-definite-time",
+        "phantom-deadlines"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "It is unclear whether the Attorney General owes one summary per document, per hidden passage, or per batch.",
+       "substance": "This section requires a summary \"for each of the redacted or withheld classified information.\" \"Redacted\" means blacked out. \"Information\" is not a word that can be counted, so the phrase does not say what one unit is. The Attorney General could read it to require one summary per hidden line, per document, or per group of documents.",
+       "harm": "Readers could get one broad summary covering many hidden documents instead of a description of each one.",
+       "kind": "risk",
+       "severity": "minor",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "for each of the redacted or withheld classified information",
+       "records": [
+        "article-and-number-choice",
+        "drafting-slip-with-substantive-effect",
+        "constructive-ambiguity"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec2/c/4",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The law does not name which official must publish each decision to mark covered records secret.",
+       "substance": "The sentence says decisions to mark covered information secret \"shall be published\" in the Federal Register, the government's official daily notice journal. It also says they shall be sent to Congress. It never says who must do the publishing or the sending. No office answers for it if the notice never appears.",
+       "harm": "The public and Congress could get no notice that a covered record was made secret, because no office is named as responsible for telling them.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "shall be published in the Federal Register and submitted to Congress",
+       "records": [
+        "duty-with-no-named-actor"
+       ],
+       "absence": "in_this_section",
+       "facts_needed": [
+        "What information does the measure define as \"covered information\"?",
+        "Which agency or official holds the covered information under the measure?"
+       ]
+      },
+      {
+       "title": "The public could wait a long time to learn a record was made secret, since no publishing deadline exists.",
+       "substance": "The sentence requires each decision to mark covered information secret to be published and sent to Congress. It sets no number of days for doing so. It also states no consequence if the notice is late or never published. A notice could come long after the decision, or not at all, with nothing in this sentence to enforce it.",
+       "harm": "People seeking the covered records may not learn for a long time that the government made them secret or why.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "shall be published in the Federal Register and submitted to Congress",
+       "records": [
+        "time-limit-with-no-definite-time",
+        "phantom-deadlines",
+        "weak-enforcement"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "The public gets no notice under this rule about covered records marked secret on or before July 1, 2025.",
+       "substance": "The publishing rule reaches only decisions to mark covered information secret \"after July 1, 2025.\" Information marked secret on or before that date gets no published date, no named official and no public reason under this sentence. The sentence also does not say whether a later decision to keep earlier secret information secret counts as a new decision to classify.",
+       "harm": "People seeking covered records that were already marked secret by July 1, 2025 may get no public explanation of why those records stay hidden.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "after July 1, 2025",
+       "records": [
+        "omitted-case",
+        "anti-retroactivity-default"
+       ],
+       "absence": "in_this_section",
+       "facts_needed": [
+        "What information does the measure define as \"covered information\"?",
+        "How much covered information was marked secret on or before July 1, 2025?"
+       ]
+      },
+      {
+       "title": "The office that marks records secret writes its own public reason, and nothing sets how detailed it must be.",
+       "substance": "Each notice must include \"an unclassified summary of the justification.\" That means a public, non-secret version of the reason the information was made secret. The sentence does not say how much detail the summary must give or who writes it. It also names no one outside the classifying office to check that the summary is accurate. The office whose decision is being disclosed could give a one-line reason.",
+       "harm": "Congress and the public could receive reasons for hiding covered records that are too thin to judge whether the secrecy is justified.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "an unclassified summary of the justification",
+       "records": [
+        "constructive-ambiguity",
+        "who-conducts-assessment"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec3",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The Epstein files report may never reach Congress if the Attorney General never finishes releasing the records.",
+       "substance": "The Attorney General must send the report within 15 days of \"completion of the release required under Section 2.\" That phrase means the point when the Justice Department finishes putting out the Epstein records. The sentence does not say who decides that the release is complete, or by when it must be complete. The Attorney General runs the department that holds the records and that the law is aimed at. So the Attorney General controls the event that starts the 15-day clock. If the department releases records in pieces and never says it is done, the report deadline never begins.",
+       "harm": "The public and members of Congress could wait with no end date for the list of Epstein records the Justice Department released and held back, because the report deadline starts only when the department finishes the release.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "Within 15 days of completion of the release required under Section 2",
+       "records": [
+        "expiry-keyed-to-an-event-a-party-controls",
+        "time-computation-gaps"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "The public may not see the Epstein files report, because this sentence sends it only to two congressional committees.",
+       "substance": "This sentence tells the Attorney General to send the report to the House and Senate Committees on the Judiciary. The sentence does not require the Attorney General to publish the report or make it public in any other way. Whether people outside those two committees ever see the list of Epstein records released and held back depends on other text not shown here, or on what the committees choose to do.",
+       "harm": "Survivors, reporters and the public may not learn which Epstein records the Justice Department held back, because this sentence sends the report only to two committees of Congress.",
+       "kind": "risk",
+       "severity": "minor",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "submit to the House and Senate Committees on the Judiciary",
+       "records": [
+        "notice-published-where-no-one-will-find-it"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec3/1",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The public may learn only broad groups of withheld records, not which specific records were held back.",
+       "substance": "The sentence asks for 'all categories of records released and withheld.' 'Categories' means groups of records, not each record. The sentence does not say how narrow a group must be. Whoever writes the list decides that, and could use a few broad labels that do not show what was held back.",
+       "harm": "People checking whether records were wrongly held back may be unable to tell which ones are missing, because the list can use broad group labels.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "low",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "All categories",
+       "records": [
+        "constructive-ambiguity",
+        "aggregation-proof-reporting"
+       ],
+       "facts_needed": [
+        "Which records does this list cover, and which law or report is it part of?",
+        "Which official or agency must prepare the list of released and withheld records?",
+        "Does another part of the measure require a record-by-record account of withheld records?"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec3/2",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The public may not learn what was hidden in the records or why, because only a summary is required.",
+       "substance": "The section calls for \"a summary of redactions made, including legal basis.\" A redaction is a part of a record that officials hid before release. The wording does not say how detailed the summary must be. It does not require a list of each hidden passage, a count of them, or a link between each one and the legal reason for hiding it. Because \"legal basis\" is singular, one broad statement of legal authority covering every hidden passage could meet the wording. The officials who did the hiding write the summary, so they decide how much it reveals.",
+       "harm": "Members of the public and people named in the records may be unable to check whether any given passage was hidden for a lawful reason, because officials may describe all the hiding in one general statement.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "A summary of redactions made, including legal basis",
+       "records": [
+        "constructive-ambiguity",
+        "article-and-number-choice",
+        "aggregation-proof-reporting"
+       ],
+       "facts_needed": [
+        "Which records does this summary of redactions cover?",
+        "Which official or agency must prepare the summary, and who receives it?"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P04",
+    "unit": "sec3/3",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The Epstein files report must list \"politically exposed persons,\" but this section never says who counts as one.",
+       "substance": "The sentence requires a list of \"government officials and politically exposed persons\" named or referenced in the released Epstein materials. This section defines neither term. It does not say whether \"government officials\" means current or former officials, or United States or foreign officials. Whoever prepares the list decides how wide these terms reach, and a narrow reading would leave people off it.",
+       "harm": "The public and Congress could get a shorter list of officials tied to the Epstein files than the wording seems to promise, because the person writing the list decides who fits the undefined terms.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "government officials and politically exposed persons",
+       "records": [
+        "constructive-ambiguity",
+        "self-determined-coverage"
+       ],
+       "facts_needed": [
+        "Who prepares this list of officials named in the Epstein materials?",
+        "Does another part of the measure define \"politically exposed persons\" or \"government officials\"?"
+       ],
+       "absence": "in_this_section"
+      },
+      {
+       "title": "Officials' names on the Epstein list may still be hidden on grounds other than one cited exception.",
+       "substance": "The sentence says the list comes \"with no redactions permitted under subsection (b)(1).\" One reading is that nothing on the list may be hidden at all. Another reading is that only the one ground in subsection (b)(1) is ruled out, so names could still be hidden on other grounds the measure allows. The sentence also does not say which section's subsection (b)(1) it means.",
+       "harm": "Officials named in the Epstein materials could be kept off the public list on some other stated ground, which would defeat the purpose of naming them.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "with no redactions permitted under subsection (b)(1)",
+       "records": [
+        "constructive-ambiguity",
+        "broken-circular-or-chained-cross-reference"
+       ],
+       "facts_needed": [
+        "What does subsection (b)(1) allow or forbid, and which section of the measure contains it?",
+        "Does the measure allow information in the Epstein materials to be hidden on any grounds other than subsection (b)(1)?"
+       ]
+      },
+      {
+       "title": "Anyone in government mentioned even once in the Epstein files goes on the list, with no reason given.",
+       "substance": "The list covers every official \"named or referenced\" in the released materials. This reaches people mentioned only in passing, such as in a contact list or a news clipping. The sentence bars hiding their names. It also does not require the list to say why each person appears in the files. This is a deliberate choice to favor full disclosure.",
+       "harm": "An official who appears in the Epstein files only by chance could be publicly linked to Epstein's crimes, because the list gives no context for why each name appears.",
+       "kind": "tradeoff",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        1
+       ],
+       "phrase": "named or referenced in the released materials",
+       "records": [
+        "omitted-case",
+        "conduct-label-in-place-of-the-harm"
+       ],
+       "facts_needed": [
+        "Who receives this list of officials, and is it made public?"
+       ],
+       "absence": "in_this_section"
+      }
+     ]
+    }
+   },
+   {
+    "step": "P05",
+    "unit": "",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The public may never see Epstein records the government marks secret, because the release covers only unmarked records.",
+       "substance": "The release duty reaches only \"unclassified\" Epstein records, meaning records the government has not marked secret. Later sentences tell the Attorney General, the country's top law enforcement official, to declassify \"covered information\" as far as possible and to give summaries. The law never defines \"covered information.\" A court could read the declassify duty as reaching only records already inside the release, which leaves out secret records, or as widening the release to include them. The government both marks records secret and decides what can be declassified, and no one outside the government reviews those choices.",
+       "harm": "The public could be kept from Epstein records that the government has marked secret, with no one outside the government checking that choice.",
+       "kind": "risk",
+       "severity": "critical",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        8,
+        18,
+        20,
+        21,
+        22
+       ],
+       "phrase": "all unclassified records",
+       "records": [
+        "chevron-vacuum"
+       ],
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "Survivors' abuse images in the Epstein files may be hidden, but this law never requires it.",
+       "substance": "The law says the Attorney General \"may\" hide child sexual abuse material. \"May\" means allowed, not required. The law points to a federal definitions law for that term, but that law defines \"child pornography\" as images of a minor in sexually explicit conduct and does not use the words \"child sexual abuse material.\" The bar on sharing such images comes from a separate federal crimes law, while this law tells the Attorney General to release \"all\" Epstein records. Images of victims who were adults, or images that do not show sexually explicit conduct, fall outside that definition and are covered only by other optional exceptions.",
+       "harm": "Survivors whose abuse was photographed could have those images released, because this law allows but does not require hiding them.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "around_the_text",
+       "sentences": [
+        8,
+        18
+       ],
+       "phrase": "child sexual abuse materials (CSAM) as defined under 18 U.S.C. 2256",
+       "records": [
+        "restatement-of-other-law"
+       ],
+       "outside_law": [
+        "18 U.S.C. 2256",
+        "18 U.S.C. 2252A"
+       ]
+      },
+      {
+       "title": "The law does not say whether it overrides court sealing orders on Epstein settlements and grand jury secrecy.",
+       "substance": "The law orders release of \"all\" Epstein records, including \"sealed settlements,\" which are agreements kept from public view. It has no clause saying it applies despite other laws or court orders that keep such material secret. Courts would have to decide whether this law overrides those secrecy rules. That question could delay release or produce conflicting orders.",
+       "harm": "Survivors named in sealed settlements could see private agreements released, or the public could wait through court fights before sealed Epstein records come out.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "around_the_text",
+       "sentences": [
+        8,
+        13,
+        18
+       ],
+       "records": [
+        "silence-on-what-prior-law-is-replaced",
+        "boilerplate-relied-on-for-work-it-does-not-do"
+       ],
+       "facts_needed": [
+        "Which Epstein records held by the Justice Department are under court sealing orders or protective orders?",
+        "Do grand jury secrecy rules cover any of the Epstein records this law requires the Justice Department to release?"
+       ],
+       "absence": "in_this_measure",
+       "unverified": true
+      },
+      {
+       "title": "Names of people tied to Epstein who were not victims could still be hidden as private.",
+       "substance": "The privacy exception lets the Attorney General hide \"victims' personal and medical files and similar files\" when release would be a \"clearly unwarranted invasion of personal privacy.\" The words \"similar files\" may not be tied to victims, so they could reach files about anyone named, including people linked to Epstein. The Freedom of Information Act, the federal public records law, uses nearly the same words in its privacy exception, so a court may borrow its readings. The law also bans hiding records for \"reputational harm,\" and it does not say how that ban fits with a privacy claim about a non-victim.",
+       "harm": "The public could be kept from learning who was linked to Epstein if the Attorney General treats those people's files as private.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        17,
+        18
+       ],
+       "phrase": "victims' personal and medical files and similar files",
+       "records": [
+        "restatement-of-other-law",
+        "chevron-vacuum"
+       ],
+       "outside_law": [
+        "5 U.S.C. 552(b)(6)"
+       ],
+       "facts_needed": [
+        "Would courts read \"similar files\" in this law the same way they read those words in the Freedom of Information Act?"
+       ],
+       "unverified": true
+      },
+      {
+       "title": "The public may lose whole Epstein records with no published reason, since only redactions need a written reason.",
+       "substance": "The law requires a written reason for \"all redactions.\" Each reason is published in the Federal Register, the government's official daily notice, and sent to Congress. The law lets the Attorney General \"withhold or redact\" material, but the reason rule names only redactions. A court or the Justice Department could read \"redactions\" as covering only blacked out lines, so whole Epstein records held back would need no published reason.",
+       "harm": "The public could lose entire Epstein records without ever being told why, while partly hidden records do come with a reason.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        18,
+        19
+       ],
+       "phrase": "All redactions",
+       "records": [
+        "chevron-vacuum"
+       ]
+      },
+      {
+       "title": "Survivors and the public have no court or outside reviewer to check Epstein records the Justice Department holds back.",
+       "substance": "The Attorney General decides which Epstein records fit each exception. The only checks are publishing reasons and sending them to Congress. The law creates no review board and no right to sue to force release or to challenge a decision to hold records back. Whether anyone can go to court depends on other laws, such as the Freedom of Information Act, which this law does not mention.",
+       "harm": "If the Justice Department holds back Epstein records too broadly or misses the 30-day deadline, survivors and the public may have no way to make it comply.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "bigger_picture",
+       "sentences": [
+        8,
+        18,
+        19
+       ],
+       "records": [],
+       "facts_needed": [
+        "Could a person sue under the Freedom of Information Act or another law to enforce this law's release duty for Epstein records?"
+       ],
+       "absence": "in_this_measure",
+       "unverified": true
+      },
+      {
+       "title": "The Epstein report's ban on hiding officials' names points to a rule that does not exist.",
+       "substance": "The report to Congress must list government officials and \"politically exposed persons\" named in released Epstein records, \"with no redactions permitted under subsection (b)(1).\" The report part of the law has no subsection (b)(1). The nearest match is the ban on hiding records for embarrassment or political sensitivity, which permits no redactions at all. So the phrase does not clearly forbid any hiding. \"Politically exposed persons\" is not defined, so the Attorney General decides who goes on the list.",
+       "harm": "The House and Senate Judiciary Committees could get a list of officials named in the Epstein files with names left off, because the rule against hiding them is unclear.",
+       "kind": "defect",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        17,
+        28
+       ],
+       "phrase": "with no redactions permitted under subsection (b)(1)",
+       "records": []
+      },
+      {
+       "title": "Congress may never get the Epstein records report, because it is due only after a release with no fixed end.",
+       "substance": "The Attorney General's report to the House and Senate Judiciary Committees is due 15 days after \"completion of the release.\" The Justice Department could release Epstein records in batches. It could also keep some held back for an ongoing investigation and treat the release as unfinished. The report would then never fall due.",
+       "harm": "Congress could go without a list of released and withheld Epstein records for as long as the Justice Department calls the release unfinished.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        8,
+        18,
+        26
+       ],
+       "phrase": "Within 15 days of completion of the release",
+       "records": []
+      }
+     ]
+    }
+   },
+   {
+    "step": "P06",
+    "unit": "",
+    "status": "complete",
+    "output": {
+     "findings": [
+      {
+       "title": "The Justice Department may hide survivors' names and medical files in the Epstein records, but it does not have to.",
+       "substance": "The law tells the Attorney General, the head of the Justice Department, to release all Epstein records within 30 days. It says the Attorney General \"may\" hold back victims' personal information and medical files. \"May\" means allowed, not required. Even that permission only reaches details whose release would be a \"clearly unwarranted invasion of personal privacy,\" which is a high bar, and no one outside the Justice Department checks the choice.",
+       "harm": "Survivors' names, contact details and medical files could be made public, because hiding them is allowed but not required.",
+       "kind": "risk",
+       "severity": "critical",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        8,
+        18
+       ],
+       "phrase": "may withhold or redact",
+       "records": [],
+       "who_gains": "Justice Department officials who decide what to publish, since they could release survivors' details without breaking this law.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "The Justice Department can keep Epstein records marked secret out of public view, and no outside body checks that choice.",
+       "substance": "The release duty covers only \"unclassified\" records, meaning records the government has not marked secret, and the government decides which records get marked. Because classified records fall outside the release duty, the Justice Department could argue that the declassification and summary rules never apply to them. The law tells the Attorney General to declassify \"to the maximum extent possible,\" but the Attorney General alone decides what is possible. Only records marked secret after July 1, 2025 must be listed publicly, and no court or outside reviewer sees the secret records.",
+       "harm": "The public and Congress might never see Epstein records the government marked secret, especially records marked before July 1, 2025.",
+       "kind": "risk",
+       "severity": "critical",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        8,
+        18,
+        20,
+        21,
+        22
+       ],
+       "phrase": "all unclassified records",
+       "records": [
+        "coi-info-control"
+       ],
+       "who_gains": "The Attorney General and officials with power to mark records secret.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "The Justice Department can hold back Epstein records with no end date by pointing to an investigation it runs.",
+       "substance": "The law lets the Attorney General hold back parts of Epstein records that \"would jeopardize an active federal investigation or ongoing prosecution.\" It says the withholding must be \"narrowly tailored and temporary\" but defines neither term and sets no time limit. The Justice Department itself decides whether to open an investigation or keep one open. No outside body reviews the claim.",
+       "harm": "The public could be kept from Epstein records for an open-ended time, because the Justice Department controls both the investigation and the decision to withhold.",
+       "kind": "risk",
+       "severity": "critical",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        18
+       ],
+       "phrase": "would jeopardize an active federal investigation or ongoing prosecution, provided that such withholding is narrowly tailored and temporary",
+       "records": [
+        "trigger-event-the-regulated-party-controls",
+        "vague-limit-that-parties-discount-and-push"
+       ],
+       "facts_needed": [
+        "Is there an active federal investigation or prosecution related to Epstein or his associates?"
+       ],
+       "who_gains": "Justice Department officials and prosecutors who control which investigations are open.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "The law gives the Justice Department 30 days to release the Epstein files but sets no consequence for missing it.",
+       "substance": "The law gives the Attorney General 30 days to release the Epstein records but says nothing about what happens if the deadline passes. It gives no one a right to go to court. It names no judge, inspector or other office to check whether withheld records fit an allowed reason. The law forbids hiding records to avoid embarrassment, but only Congress, which receives written reasons and a report, sees how that rule is applied.",
+       "harm": "The public could wait indefinitely or get only part of the Epstein records, with no clear legal way to force full release.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        8,
+        17,
+        19,
+        26
+       ],
+       "records": [
+        "coi-sole-enforcer"
+       ],
+       "who_gains": "Justice Department officials responsible for the release.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "The Justice Department decides when the Epstein release is finished, and that decision starts the clock on its report to Congress.",
+       "substance": "The Attorney General must report to the House and Senate Judiciary Committees within 15 days of \"completion of the release.\" The law does not define completion or tie it to the 30-day deadline. The Justice Department alone decides when its release is complete. If the department treats the release as still under way, the report never comes due.",
+       "harm": "Congress could go without the list of withheld Epstein records, redactions and named officials for as long as the Justice Department calls the release unfinished.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        26
+       ],
+       "phrase": "Within 15 days of completion of the release",
+       "records": [
+        "trigger-event-the-regulated-party-controls",
+        "coi-self-review"
+       ],
+       "who_gains": "Justice Department officials who would otherwise have to report on what they held back.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "Officials must explain each blacked-out passage in the Epstein files but not records they hold back whole.",
+       "substance": "The law says \"all redactions\" must come with a written reason, published in the Federal Register, the government's daily public notice journal, and sent to Congress. \"Redactions\" are blacked-out passages, and the law does not plainly require the same reason for records held back entirely. It also does not require a list of each withheld record. The report to Congress lists only \"categories\" of records released and withheld.",
+       "harm": "The public and Congress could be unable to tell which Epstein records exist but were held back, or why.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        19,
+        26
+       ],
+       "phrase": "All redactions must be accompanied by a written justification",
+       "records": [
+        "coi-info-control"
+       ],
+       "who_gains": "Justice Department officials deciding which records to hold back.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "The Justice Department decides what to release about its own choices not to charge Epstein's associates.",
+       "substance": "The law asks for internal Justice Department records on decisions to charge or not charge Epstein or his associates. It also asks for records on destroying, deleting or hiding Epstein files. These records describe the Justice Department's own conduct. The same department decides what fits each category, what to hold back and when the release is done, and no outside office reviews those choices.",
+       "harm": "Records showing how prosecutors handled the Epstein case, or whether Epstein files were destroyed, could be held back by the office those records describe.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        14,
+        15,
+        18
+       ],
+       "records": [
+        "coi-self-disclosure",
+        "coi-self-review"
+       ],
+       "who_gains": "Current and former Justice Department officials whose decisions on the Epstein case appear in the records.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "Witnesses and other people named in the Epstein files get no privacy protection unless they are victims.",
+       "substance": "The law lets the Attorney General hide personal information only of \"victims.\" Witnesses, staff, pilots and others named in the Epstein records are not covered. The law also forbids holding back records to avoid \"reputational harm.\" People named but not accused of wrongdoing could have their names and personal details released.",
+       "harm": "Witnesses and other people named in Epstein records, including people not accused of anything, could have their names and personal details made public.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        11,
+        17,
+        18
+       ],
+       "phrase": "personally identifiable information of victims",
+       "records": [],
+       "who_gains": "Anyone seeking personal details about people who appear in the Epstein records.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "The Epstein law says child abuse images in the files may be held back, not that they must be.",
+       "substance": "The law lists child sexual abuse material as something the Attorney General \"may\" hold back, and \"may\" means allowed, not required. Federal criminal law separately makes it a crime to distribute such material. The Epstein law tells the Attorney General to release \"all\" records and does not say that this duty gives way to that criminal ban. The two texts can be read against each other.",
+       "harm": "Children shown in abuse images could be harmed if any of those images were released, because this law allows rather than requires holding them back.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        8,
+        18
+       ],
+       "phrase": "depict or contain child sexual abuse materials (CSAM)",
+       "records": [],
+       "outside_law": [
+        "18 U.S.C. 2252",
+        "18 U.S.C. 2252A",
+        "18 U.S.C. 2256"
+       ],
+       "who_gains": "No party gains in a legitimate way. The gap rests on how Justice Department officials read the word \"may\".",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "The Justice Department may hold back photos of Epstein's death, which the law also lists for release.",
+       "substance": "The law lists Epstein's death records, including autopsy reports and medical examiner files, as records to release. It also lets the Attorney General hold back any part of a record that shows images of \"death, physical abuse, or injury of any person.\" That second rule could cover autopsy photos and other images of Epstein's death. The law does not say which rule wins.",
+       "harm": "The public could be kept from seeing photos tied to how Epstein died, even though his death is one of the topics the law lists for release.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "medium",
+       "level": "text",
+       "sentences": [
+        16,
+        18
+       ],
+       "phrase": "depict or contain images of death, physical abuse, or injury of any person",
+       "records": [],
+       "who_gains": "Justice Department officials, including those responsible for Epstein's detention, who decide which images to hold back.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "Epstein records held only by agencies outside the Justice Department are not covered by this release law.",
+       "substance": "The law covers only records \"in the possession of the Department of Justice,\" including the FBI and United States Attorneys' Offices. Records held by other agencies are not covered unless the Justice Department also holds a copy. Records the Justice Department has sent elsewhere could also fall outside. The law does not reach records the department can get but does not hold.",
+       "harm": "The public could miss Epstein records on travel, money or other topics the law lists, if those records sit with an agency outside the Justice Department.",
+       "kind": "risk",
+       "severity": "significant",
+       "confidence": "low",
+       "level": "around_the_text",
+       "sentences": [
+        8
+       ],
+       "phrase": "in the possession of the Department of Justice",
+       "records": [],
+       "facts_needed": [
+        "Which agencies outside the Justice Department hold records about Epstein?",
+        "Has the Justice Department sent any Epstein records to other agencies or archives?"
+       ],
+       "who_gains": "Agencies outside the Justice Department that hold Epstein records.",
+       "absence": "in_this_measure"
+      },
+      {
+       "title": "The Epstein report to Congress points to a rule on hiding names that does not exist where the report sits.",
+       "substance": "The report must list government officials named in the released Epstein records \"with no redactions permitted under subsection (b)(1).\" The part of the law about the report has no subsection (b)(1). The nearest match is the rule against hiding records to avoid embarrassment, and that rule forbids redactions rather than permits them. The law also does not define \"politically exposed persons,\" one of the groups the list must include.",
+       "harm": "No one directly.",
+       "kind": "defect",
+       "severity": "minor",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        17,
+        28
+       ],
+       "phrase": "with no redactions permitted under subsection (b)(1)",
+       "records": [],
+       "who_gains": "Justice Department officials who write the report and would choose how to read the unclear phrase."
+      },
+      {
+       "title": "The Epstein law uses the term \"covered information\" for secret records but never says what it means.",
+       "substance": "The rules on declassifying Epstein records and summarizing secret ones refer to \"covered information.\" The law never defines that term. The Justice Department could read it narrowly and so limit which secret Epstein records must be declassified, summarized or listed.",
+       "harm": "No one directly.",
+       "kind": "defect",
+       "severity": "minor",
+       "confidence": "high",
+       "level": "text",
+       "sentences": [
+        20,
+        21,
+        22
+       ],
+       "phrase": "covered information",
+       "records": [],
+       "who_gains": "Justice Department officials who first decide what the term covers.",
+       "absence": "in_this_measure"
+      }
+     ]
+    }
+   }
+  ],
+  "seconds": 108.4,
+  "cost_usd": 5.0323,
+  "calls": 29
+ },
+ "whole": {
+  "output": {
+   "findings": [
+    {
+     "rank": 1,
+     "title": "Survivors' names and abuse images in the Epstein files may be hidden, but the law does not require it.",
+     "substance": "The Epstein Files Transparency Act orders the Attorney General, the nation's top law officer, to release all Epstein records in 30 days. The law says the Attorney General \"may\" hide survivors' personal details and images of child abuse, death or injury. \"May\" means allowed, and nothing in this law requires hiding any of them. A separate federal criminal law bans spreading child sexual abuse images, but this law still makes hiding them optional.",
+     "harm": "Survivors could have their names, medical files or abuse images made public, and children shown in abuse images could have those images released.",
+     "kind": "risk",
+     "severity": "critical",
+     "confidence": "high",
+     "sentences": [
+      8,
+      18
+     ],
+     "phrase": "may withhold or redact",
+     "who_gains": "Justice Department staff who release Epstein records quickly without a required review for survivors' details.",
+     "outside_law": [
+      "18 U.S.C. 2252",
+      "18 U.S.C. 2252A"
+     ],
+     "absence": "in_this_measure",
+     "patterns": [
+      "duty-used-where-a-condition-on-discretion-was-needed",
+      "omitted-case"
+     ]
+    },
+    {
+     "rank": 2,
+     "title": "The public cannot make the Justice Department release Epstein records if it misses the 30-day deadline.",
+     "substance": "The law gives the Justice Department 30 days to release the Epstein records. It sets no penalty for missing that deadline and gives no one a right to sue. No judge or outside office checks whether the Justice Department's reasons for hiding records are real. The Justice Department also decides alone what to release about its own past choices not to charge Epstein's associates.",
+     "harm": "Survivors and the public could wait with no end date and could not challenge Justice Department reasons for hiding Epstein records.",
+     "kind": "risk",
+     "severity": "critical",
+     "confidence": "high",
+     "sentences": [
+      8,
+      14,
+      17,
+      18,
+      19
+     ],
+     "phrase": "Not later than 30 days",
+     "who_gains": "Justice Department officials who would prefer to delay or hide records about the department's own past decisions.",
+     "absence": "in_this_measure",
+     "patterns": [
+      "phantom-deadlines",
+      "weak-enforcement",
+      "private-right-ambiguity",
+      "coi-self-disclosure",
+      "coi-sole-enforcer",
+      "non-enforcement-left-unreviewable"
+     ]
+    },
+    {
+     "rank": 3,
+     "title": "The public may never see Epstein records the Justice Department ties to an open investigation.",
+     "substance": "The law lets the Attorney General, head of the Justice Department, hold back Epstein records that would harm an open federal case. The law says this must be \"narrowly tailored and temporary,\" meaning small and short, but sets no size limit or end date. The Justice Department itself decides when an investigation or prosecution is open, and it can start new ones. Nothing in the law requires release once the case ends.",
+     "harm": "Survivors and the public may never see Epstein records about Epstein's associates if the Justice Department keeps an investigation open.",
+     "kind": "risk",
+     "severity": "critical",
+     "confidence": "medium",
+     "sentences": [
+      18
+     ],
+     "phrase": "would jeopardize an active federal investigation or ongoing prosecution",
+     "who_gains": "Justice Department officials who control when investigations open and close, and people named in records tied to an open case.",
+     "absence": "in_this_measure",
+     "patterns": [
+      "trigger-event-the-regulated-party-controls",
+      "expiry-keyed-to-an-event-a-party-controls",
+      "constructive-ambiguity",
+      "vague-limit-that-parties-discount-and-push"
+     ]
+    },
+    {
+     "rank": 4,
+     "title": "Epstein records the government has marked secret may never reach the public, and the law contradicts itself about them.",
+     "substance": "The release order covers only \"unclassified\" Epstein records, meaning records the government has not marked secret. Other parts order the Attorney General, head of the Justice Department, to unmark secret records as far as possible or summarize them. Because secret records sit outside the release order, those duties may never be triggered. Only decisions to mark Epstein records secret after July 1, 2025 must be published and sent to Congress.",
+     "harm": "The public could be denied Epstein records, even in summary form, once the government marks them secret.",
+     "kind": "defect",
+     "severity": "significant",
+     "confidence": "medium",
+     "sentences": [
+      8,
+      18,
+      20,
+      21,
+      22
+     ],
+     "phrase": "all unclassified records",
+     "who_gains": "Executive branch officials who decide which Epstein records are marked secret.",
+     "patterns": [
+      "conflicting-standards-for-one-question",
+      "two-scopes-within-one-bill",
+      "coi-info-control",
+      "definitional-bootstrapping"
+     ]
+    },
+    {
+     "rank": 5,
+     "title": "Witnesses and people only mentioned in Epstein records have no privacy protection under the release law.",
+     "substance": "The law orders the Attorney General, head of the Justice Department, to release records on anyone the Epstein files name or mention. Its privacy exception covers only victims. The law also bans hiding anything to avoid \"reputational harm,\" meaning damage to a person's good name. So the law gives no ground to hide a witness's home address or an unproven tip naming someone.",
+     "harm": "Witnesses, family members and people named in unproven tips could have their home details or unchecked accusations made public.",
+     "kind": "risk",
+     "severity": "significant",
+     "confidence": "medium",
+     "sentences": [
+      11,
+      17,
+      18
+     ],
+     "phrase": "reputational harm",
+     "who_gains": "Anyone seeking to publicize unproven accusations against people named in the Epstein files.",
+     "absence": "in_this_measure",
+     "patterns": [
+      "omitted-case",
+      "lists-and-canons"
+     ]
+    },
+    {
+     "rank": 6,
+     "title": "Survivors not formally named as victims may get no privacy protection in the Epstein files.",
+     "substance": "The law lets the Attorney General, head of the Justice Department, hide details that identify Epstein's victims. The law never says who counts as a victim. A later phrase limits hiding to a \"clearly unwarranted invasion of personal privacy,\" meaning a release that is plainly unjustified. The wording does not say whether that limit covers victims' names or only other similar files.",
+     "harm": "People abused by Epstein who never filed charges or testified could have their names released if officials say they are not victims.",
+     "kind": "risk",
+     "severity": "significant",
+     "confidence": "medium",
+     "sentences": [
+      18
+     ],
+     "phrase": "personally identifiable information of victims",
+     "who_gains": "Officials deciding which names in the Epstein files to hide.",
+     "patterns": [
+      "constructive-ambiguity",
+      "modifier-scope-after-a-list"
+     ]
+    },
+    {
+     "rank": 7,
+     "title": "The public may not learn why Epstein records are held back, because only blacked-out parts need written reasons.",
+     "substance": "The law lets the Attorney General, head of the Justice Department, hold back or black out parts of Epstein records. It requires a written reason, published and sent to Congress, only for \"redactions,\" meaning blacked-out parts. It does not say that holding back a record needs a reason. It also does not say what the written reason must contain.",
+     "harm": "The public and Congress could be unable to see or question why Epstein records were held back rather than blacked out.",
+     "kind": "risk",
+     "severity": "significant",
+     "confidence": "medium",
+     "sentences": [
+      18,
+      19
+     ],
+     "phrase": "All redactions must be accompanied by a written justification",
+     "who_gains": "Justice Department officials deciding which Epstein records to hold back.",
+     "absence": "in_this_measure",
+     "patterns": [
+      "varying-words-for-one-thing",
+      "unrecorded-waivers-and-exemptions",
+      "omitted-case"
+     ]
+    },
+    {
+     "rank": 8,
+     "title": "Congress may never get the Justice Department's report on Epstein records if the release is never called complete.",
+     "substance": "The law requires the Attorney General, head of the Justice Department, to report to the House and Senate Judiciary Committees. The report must list what Epstein records were released and held back, and why. It is due 15 days after the release is complete. The Justice Department decides when the release is complete, so it controls when the report comes due.",
+     "harm": "Congress and the public could lack any list of hidden Epstein records if the Justice Department keeps releasing records in batches.",
+     "kind": "risk",
+     "severity": "significant",
+     "confidence": "high",
+     "sentences": [
+      26,
+      27
+     ],
+     "phrase": "Within 15 days of completion of the release",
+     "who_gains": "Justice Department officials who would prefer to delay the report on hidden Epstein records.",
+     "patterns": [
+      "expiry-keyed-to-an-event-a-party-controls",
+      "trigger-event-the-regulated-party-controls"
+     ]
+    },
+    {
+     "rank": 9,
+     "title": "Sealed Epstein settlements and grand jury records may stay hidden, because the law is silent on court secrecy rules.",
+     "substance": "The law orders release of sealed settlements and other Epstein records held by the Justice Department. Many such records may be under court orders that keep them secret, or under grand jury secrecy rules. The law does not say it overrides those court orders or rules. The Justice Department could cite them to hold back records without using the law's listed exceptions.",
+     "harm": "The public could be kept from sealed Epstein settlements and grand jury records with no published reason under this law.",
+     "kind": "risk",
+     "severity": "significant",
+     "confidence": "medium",
+     "sentences": [
+      8,
+      13,
+      17,
+      18
+     ],
+     "phrase": "sealed settlements",
+     "who_gains": "Parties to sealed Epstein settlements and Justice Department officials deciding what to release.",
+     "outside_law": [
+      "Federal Rule of Criminal Procedure 6(e)"
+     ],
+     "absence": "in_this_measure",
+     "unverified": true,
+     "patterns": [
+      "silence-on-what-prior-law-is-replaced",
+      "omitted-case"
+     ]
+    },
+    {
+     "rank": 10,
+     "title": "The public may not see Epstein records held outside the Justice Department or moved before the release deadline.",
+     "substance": "The law covers only Epstein records \"in the possession of\" the Justice Department, meaning records it physically holds. It does not reach records the department controls but others hold, such as contractors or other agencies. It does not say on what date possession is measured. It does not stop the department from transferring records before the 30-day deadline.",
+     "harm": "The public could lose access to Epstein records that sit with other agencies or are moved away from the Justice Department.",
+     "kind": "risk",
+     "severity": "significant",
+     "confidence": "medium",
+     "sentences": [
+      8
+     ],
+     "phrase": "in the possession of the Department of Justice",
+     "who_gains": "Justice Department officials and other agencies holding Epstein records.",
+     "absence": "in_this_measure",
+     "patterns": [
+      "condition-tested-at-one-moment-and-not-maintained",
+      "omitted-case"
+     ]
+    },
+    {
+     "rank": 11,
+     "title": "The list of officials named in the Epstein files points to a rule that does not exist.",
+     "substance": "The report to Congress must list every government official and \"politically exposed person\" named in the released Epstein records. The law never says what \"politically exposed person\" means, so the Justice Department decides who goes on the list. The list must have \"no redactions permitted under subsection (b)(1),\" but the report part of the law has no such subsection. It is unclear whether officials may hide any names on this list.",
+     "harm": "Congress could receive an incomplete list of officials named in the Epstein files, or a list with names hidden.",
+     "kind": "defect",
+     "severity": "significant",
+     "confidence": "medium",
+     "sentences": [
+      28
+     ],
+     "phrase": "politically exposed persons",
+     "who_gains": "Officials named in the Epstein files who might be left off the list.",
+     "patterns": [
+      "broken-circular-or-chained-cross-reference",
+      "constructive-ambiguity"
+     ]
+    },
+    {
+     "rank": 12,
+     "title": "The Epstein release order points to the wrong part of the law when it lists its limits.",
+     "substance": "The release order says it is \"subject to subsection (b),\" the part that bans hiding records to avoid embarrassment. The exceptions that allow hiding survivors' details and secret records sit in a separate part. The release order never says it is limited by those exceptions. A court would likely still apply them, but the wording gives a party a basis to argue otherwise.",
+     "harm": "Survivors could face an argument that the Epstein release order overrides the exceptions that allow hiding their details.",
+     "kind": "defect",
+     "severity": "minor",
+     "confidence": "medium",
+     "sentences": [
+      8,
+      17,
+      18
+     ],
+     "phrase": "subject to subsection (b)",
+     "who_gains": "A party seeking release of every Epstein record without any exceptions.",
+     "patterns": [
+      "broken-circular-or-chained-cross-reference",
+      "drafting-slip-with-substantive-effect"
+     ]
+    },
+    {
+     "rank": 13,
+     "title": "Some abuse images of Epstein survivors may fall outside the law's child abuse image exception.",
+     "substance": "The law lets officials hide \"child sexual abuse materials\" as defined in a federal criminal code section. That section defines \"child pornography,\" not \"child sexual abuse materials,\" so the term has no exact match. The definition also covers only images of minors in sexually explicit conduct. Intimate images of adult survivors fall outside it and depend on other exceptions.",
+     "harm": "Survivors shown in intimate images that do not meet the federal child abuse image definition could rely only on other optional exceptions.",
+     "kind": "defect",
+     "severity": "minor",
+     "confidence": "medium",
+     "sentences": [
+      18
+     ],
+     "phrase": "as defined under 18 U.S.C. 2256",
+     "who_gains": "No one in particular.",
+     "outside_law": [
+      "18 U.S.C. 2256"
+     ],
+     "patterns": [
+      "terms-inconsistent-with-the-amended-statute",
+      "definitional-bootstrapping"
+     ]
+    }
+   ]
+  },
+  "seconds": 205.4,
+  "cost_usd": 0.6494,
+  "call": {
+   "step": "PW",
+   "unit": "",
+   "model": "claude-opus-5-5",
+   "seconds": 205.43,
+   "began": 1795130410.091,
+   "cost_usd": 0.649364,
+   "stop_reason": "end_turn",
+   "input_tokens": 6804,
+   "output_tokens": 23604,
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 37517,
+   "web_search_requests": 0,
+   "web_fetch_requests": 0,
+   "web_search_cost_usd": 0.0
+  }
+ },
+ "measure": "An Act To require the Attorney General to release all documents and records in possession of the Department of Justice relating to Jeffrey Epstein, and for other purposes.\nBe it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\nThis Act may be cited as the \"Epstein Files Transparency Act\".\nSEC. 2. RELEASE OF DOCUMENTS RELATING TO JEFFREY EPSTEIN.\n(a) In General.--Not later than 30 days after the date of enactment of this Act, the Attorney General shall, subject to subsection (b), make publicly available in a searchable and downloadable format all unclassified records, documents, communications, and investigative materials in the possession of the Department of Justice, including the Federal Bureau of Investigation and United States Attorneys' Offices, that relate to:\n(1) Jeffrey Epstein including all investigations, prosecutions, or custodial matters.\n(2) Ghislaine Maxwell.\n(3) Flight logs or travel records, including but not limited to manifests, itineraries, pilot records, and customs or immigration documentation, for any aircraft, vessel, or vehicle owned, operated, or used by Jeffrey Epstein or any related entity.\n(4) Individuals, including government officials, named or referenced in connection with Epstein's criminal activities, civil settlements, immunity or plea agreements, or investigatory proceedings.\n(5) Entities (corporate, nonprofit, academic, or governmental) with known or alleged ties to Epstein's trafficking or financial networks.\n(6) Any immunity deals, non-prosecution agreements, plea bargains, or sealed settlements involving Epstein or his associates.\n(7) Internal DOJ communications, including emails, memos, meeting notes, concerning decisions to charge, not charge, investigate, or decline to investigate Epstein or his associates.\n(8) All communications, memoranda, directives, logs, or metadata concerning the destruction, deletion, alteration, misplacement, or concealment of documents, recordings, or electronic data related to Epstein, his associates, his detention and death, or any investigative files.\n(9) Documentation of Epstein's detention or death, including incident reports, witness interviews, medical examiner files, autopsy reports, and written records detailing the circumstances and cause of death.\n(b) Prohibited Grounds for Withholding.--\n(1) No record shall be withheld, delayed, or redacted on the basis of embarrassment, reputational harm, or political sensitivity, including to any government official, public figure, or foreign dignitary.\n(c) Permitted Withholdings.--\n(1) The Attorney general may withhold or redact the segregable portions of records that--\n(A) contain personally identifiable information of victims or victims' personal and medical files and similar files the disclosure of which would constitute a clearly unwarranted invasion of personal privacy;\n(B) depict or contain child sexual abuse materials (CSAM) as defined under 18 U.S.C. 2256 and prohibited under 18 U.S.C. 2252-2252A;\n(C) would jeopardize an active federal investigation or ongoing prosecution, provided that such withholding is narrowly tailored and temporary;\n(D) depict or contain images of death, physical abuse, or injury of any person; or\n(E) contain information specifically authorized under criteria established by an Executive order to be kept secret in the interest of national defense or foreign policy and are in fact properly classified pursuant to such Executive order.\n(2) All redactions must be accompanied by a written justification published in the Federal Register and submitted to Congress.\n(3) To the extent that any covered information would otherwise be redacted or withheld as classified information under this section, the Attorney General shall declassify that classified information to the maximum extent possible.\n(A) If the Attorney General makes a determination that covered information may not be declassified and made available in a manner that protects the national security of the United States, including methods or sources related to national security, the Attorney General shall release an unclassified summary for each of the redacted or withheld classified information.\n(4) All decisions to classify any covered information after July 1, 2025 shall be published in the Federal Register and submitted to Congress, including the date of classification, the identity of the classifying authority, and an unclassified summary of the justification.\nSEC. 3. REPORT TO CONGRESS.\nWithin 15 days of completion of the release required under Section 2, the Attorney General shall submit to the House and Senate Committees on the Judiciary a report listing:\n(1) All categories of records released and withheld.\n(2) A summary of redactions made, including legal basis.\n(3) A list of all government officials and politically exposed persons named or referenced in the released materials, with no redactions permitted under subsection (b)(1)."
+}

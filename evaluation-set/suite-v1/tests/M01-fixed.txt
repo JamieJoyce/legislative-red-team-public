@@ -1,0 +1,23 @@
+A BILL To require public registration of liens on farm equipment, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Farm Equipment Lien Transparency Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to ensure that any person who buys farm equipment, or lends money against it, can learn of every existing lien on that equipment before the purchase or loan, so that no lien is kept secret from later buyers and creditors.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Farm equipment.--The term "farm equipment" means any tractor, combine, harvester, irrigation system, or other self-propelled or towed machine with a purchase price of $10,000 or more that is used primarily in agricultural production.
+(2) Security agreement.--The term "security agreement" means a written agreement by which a debtor grants a creditor a lien on farm equipment to secure payment of a debt.
+(3) Registry.--The term "Registry" means the Farm Equipment Lien Registry established under section 4.
+(4) Secretary.--The term "Secretary" means the Secretary of Agriculture.
+SEC. 4. FARM EQUIPMENT LIEN REGISTRY.
+(a) Establishment.--Not later than 1 year after the date of enactment of this Act, the Secretary shall establish and maintain a public, searchable online registry of security agreements covering farm equipment.
+(b) Free Search.--The Secretary shall make the Registry available for search by any person, by debtor name and by equipment serial number, without charge.
+SEC. 5. REGISTRATION REQUIREMENT.
+(a) In General.--A creditor that holds a lien on farm equipment under a security agreement shall register the security agreement in the Registry not later than 21 days after the date on which the creditor first acquires a lien on the farm equipment. A security agreement that replaces, renews, or modifies an earlier security agreement covering the same farm equipment shall be treated, for purposes of this subsection, as executed on the date of the earliest such agreement.
+(b) Contents.--A registration under subsection (a) shall include the name and address of the debtor, a description of the farm equipment including its serial number, and the maximum amount secured.
+(c) Effect of Failure To Register.--A lien under a security agreement that is not registered as required by subsection (a) is void as against any purchaser for value of the farm equipment and any later creditor of the debtor.
+SEC. 6. FEES.
+The Secretary may charge a creditor a fee of not more than $25 for each registration under section 5.
+SEC. 7. EFFECTIVE DATE.
+Section 5 shall apply to security agreements executed on or after the date that is 1 year after the date of enactment of this Act.

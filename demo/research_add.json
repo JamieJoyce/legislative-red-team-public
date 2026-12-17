@@ -1,0 +1,2082 @@
+{
+ "patterns": [
+  {
+   "id": "modifier-scope-after-a-list",
+   "name": "Modifier scope after a list",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "A qualifying phrase before or after a list can be read as applying to the nearest item or to every item.",
+   "src": "Lockhart; Duguid",
+   "url": "https://www.law.cornell.edu/supremecourt/text/14-8358",
+   "verified": true
+  },
+  {
+   "id": "and-and-or-in-conditions-and-negations",
+   "name": "\"And\" and \"or\" in conditions and negations",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "A list of conditions joined by \"and\" or \"or\", especially under a negative, can be read as requiring all or any one.",
+   "src": "Pulsifer; Senate manual sec. 302",
+   "url": "https://www.law.cornell.edu/supremecourt/text/22-340",
+   "verified": true
+  },
+  {
+   "id": "punctuation-dependent-meaning",
+   "name": "Punctuation-dependent meaning",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "The reach of a provision turns on a comma or its absence.",
+   "src": "O'Connor v. Oakhurst Dairy",
+   "url": "http://media.ca1.uscourts.gov/pdf.opinions/16-1901P-01A.pdf",
+   "verified": true
+  },
+  {
+   "id": "article-and-number-choice",
+   "name": "Article and number choice",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "\"A\", \"the\" or a plural leaves open whether one item or several, or one document or several, satisfies the rule.",
+   "src": "Niz-Chavez; HOLC manual sec. 351(g)",
+   "url": "https://www.law.cornell.edu/supremecourt/text/19-863",
+   "verified": true
+  },
+  {
+   "id": "tense-that-leaves-earlier-conduct-in-doubt",
+   "name": "Tense that leaves earlier conduct in doubt",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "A provision not written in the present tense leaves unclear whether it reaches conduct before enactment.",
+   "src": "HOLC manual sec. 351(f); 1 U.S.C. 1",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf",
+   "verified": true
+  },
+  {
+   "id": "duty-with-no-named-actor",
+   "name": "Duty with no named actor",
+   "family": "actors",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "A passive sentence states that something \"shall be done\" without saying who must do it.",
+   "src": "HOLC manual sec. 351(e)(2)",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf",
+   "verified": true
+  },
+  {
+   "id": "shall-used-to-state-a-rule-or-status",
+   "name": "\"Shall\" used to state a rule",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "\"Shall\" appears where no one has a duty, blurring commands with declarations.",
+   "src": "ULC rule 203(e) as quoted by MTC",
+   "url": "https://www.mtc.gov/wp-content/uploads/2023/02/Drafting-Rules-for-Uniform-Statutes-Regulations.pdf",
+   "verified": true
+  },
+  {
+   "id": "prohibition-silent-on-acts-done-in-violation",
+   "name": "Prohibition silent on acts done in violation",
+   "family": "enforcement",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "absence",
+   "plain": "A \"shall not\" or \"may not\" does not say whether an act done in violation is void.",
+   "src": "HOLC manual sec. 351(i)(2)(B)",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf",
+   "verified": true
+  },
+  {
+   "id": "proviso-of-uncertain-reach",
+   "name": "Proviso of uncertain reach",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "\"Provided that\" language leaves unclear whether it is a condition, an exception or a new rule, and what it attaches to.",
+   "src": "HOLC manual sec. 351(i)(5); CRS R45153",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf",
+   "verified": true
+  },
+  {
+   "id": "varying-words-for-one-thing",
+   "name": "Varying words for one thing",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "structure",
+   "plain": "Different words for the same idea, or one word in two senses, invite a court to presume different meanings.",
+   "src": "Senate manual sec. 105(a)",
+   "url": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "verified": true
+  },
+  {
+   "id": "surplus-words",
+   "name": "Surplus words",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "Redundant words or doublets let a party argue that a broad reading makes another clause meaningless.",
+   "src": "CRS 97-589",
+   "url": "https://www.everycrsreport.com/files/20111219_97-589_ecc097f4f874b4d55b934f53cbb035432bfba150.pdf",
+   "verified": true
+  },
+  {
+   "id": "time-computation-gaps",
+   "name": "Time computation gaps",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "\"Within\", \"before\" and \"after\" leave a start point or the named date itself uncovered.",
+   "src": "Senate manual sec. 325; U.S. Courts",
+   "url": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "verified": true
+  },
+  {
+   "id": "condition-placed-in-one-subpart",
+   "name": "Condition placed in one subpart",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "structure",
+   "plain": "Text inside one subparagraph, or flush text after a list, leaves unclear which sibling provisions it governs.",
+   "src": "UK drafting guidance, Part 3.6; CRS R45153",
+   "url": "https://assets.publishing.service.gov.uk/media/660407d091a320001a82b06b/2024.03.19.Drafting-guidance.pdf",
+   "verified": true
+  },
+  {
+   "id": "deem-used-for-a-judgment",
+   "name": "\"Deem\" used for a judgment",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "word",
+   "plain": "\"Deems\" is used for an exercise of judgment instead of a legal fiction, leaving the standard unclear.",
+   "src": "HOLC manual sec. 351(i)(10)",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf",
+   "verified": true
+  },
+  {
+   "id": "drafting-slip-with-substantive-effect",
+   "name": "Drafting slip with substantive effect",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "structure",
+   "plain": "A wrong cross-reference, omitted item or typographical error changes the result.",
+   "src": "Bloomberg Government; Bloomberg Law",
+   "url": "https://news.bgov.com/bloomberg-government-news/trump-tax-law-has-errors-but-congress-is-in-no-rush-to-fix-them",
+   "verified": true
+  },
+  {
+   "id": "inconsistent-base-in-parallel-clauses",
+   "name": "Inconsistent base in parallel clauses",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "structure",
+   "plain": "Two parallel provisions compute on different bases, such as gross against net.",
+   "src": "ITEP",
+   "url": "https://itep.org/unintended-consequences-of-the-new-tax-bill-keep-cropping-up/",
+   "verified": true
+  },
+  {
+   "id": "unreconciled-drafts-within-one-act",
+   "name": "Unreconciled drafts within one act",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "structure",
+   "plain": "A phrase in one section does not fit the structure of the rest of a long act assembled from separate drafts.",
+   "src": "King v. Burwell; Bagley",
+   "url": "https://www.law.cornell.edu/supremecourt/text/14-114",
+   "verified": true
+  },
+  {
+   "id": "title-or-heading-at-odds-with-the-text",
+   "name": "Heading at odds with the text",
+   "family": "symbolic",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "structure",
+   "plain": "A short title, heading or slogan describes more or less than the operative words do.",
+   "src": "CRS 97-589; Bipartisan Policy Center",
+   "url": "https://www.everycrsreport.com/files/20111219_97-589_ecc097f4f874b4d55b934f53cbb035432bfba150.pdf",
+   "verified": true
+  },
+  {
+   "id": "bill-text-length-that-hides-the-rule",
+   "name": "Bill-text length that hides the rule",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "structure",
+   "plain": "Excess length and nesting obscure the operative rule.",
+   "src": "Dickerson; 1 U.S.C. chapter 2",
+   "url": "https://www.repository.law.indiana.edu/facpub/1507",
+   "verified": true
+  },
+  {
+   "id": "canons-available-on-both-sides",
+   "name": "Canons available on both sides",
+   "family": "mechanics",
+   "cluster": "Cluster 1: sentence mechanics and drafting error",
+   "detect": "external",
+   "plain": "An ambiguous sentence can be argued under opposing canons, so the outcome cannot be predicted from the text.",
+   "src": "Krishnakumar and Nourse",
+   "url": "https://texaslawreview.org/the-canon-wars/",
+   "verified": true
+  },
+  {
+   "id": "means-where-an-open-list-was-intended",
+   "name": "\"Means\" where an open list was intended",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "word",
+   "plain": "A definition uses \"means\", which is exhaustive, although the drafter intended examples.",
+   "src": "HOLC manual sec. 351(i)(6)",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf",
+   "verified": true
+  },
+  {
+   "id": "operative-rule-inside-a-definition",
+   "name": "Operative rule inside a definition",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "word",
+   "plain": "A duty, exception or condition is placed in a definition where readers and codifiers do not expect it.",
+   "src": "EU Joint Practical Guide, guideline 14",
+   "url": "https://eur-lex.europa.eu/content/techleg/EN-legislative-drafting-guide.pdf",
+   "verified": true
+  },
+  {
+   "id": "context-escape-wording-in-a-definition",
+   "name": "Context-escape wording in a definition",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "word",
+   "plain": "\"Unless the context requires otherwise\" lets the defined meaning be set aside case by case.",
+   "src": "Senate manual sec. 125(c)",
+   "url": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "verified": true
+  },
+  {
+   "id": "defined-term-far-from-ordinary-meaning",
+   "name": "Defined term far from ordinary meaning",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "word",
+   "plain": "A label is given a meaning that departs from common usage, or is too bland to signal its content.",
+   "src": "Senate manual sec. 125(a)(1)",
+   "url": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "verified": true
+  },
+  {
+   "id": "reliance-on-dictionary-act-defaults",
+   "name": "Reliance on Dictionary Act defaults",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "word",
+   "plain": "The bill silently relies on, or collides with, Title 1 defaults such as \"person\" including corporations.",
+   "src": "1 U.S.C. 1",
+   "url": "https://www.law.cornell.edu/uscode/text/1/1",
+   "verified": true
+  },
+  {
+   "id": "status-label-without-a-functional-test",
+   "name": "Status label without a functional test",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "structure",
+   "plain": "Treatment turns on a label such as \"limited partner\" or \"corporation\" that a party can adopt without changing what it does.",
+   "src": "ProPublica; Cooley",
+   "url": "https://www.propublica.org/article/medicare-tax-loophole-steve-cohen",
+   "verified": true
+  },
+  {
+   "id": "definition-bound-to-older-technology",
+   "name": "Definition bound to older technology",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "external",
+   "plain": "An element or definition describes the technology of its day and does not fit what replaced it.",
+   "src": "Facebook v. Duguid; Levy and Narechania",
+   "url": "https://www.law.cornell.edu/supremecourt/text/19-511",
+   "verified": true
+  },
+  {
+   "id": "definition-that-sweeps-in-bystanders",
+   "name": "Definition that sweeps in bystanders",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "word",
+   "plain": "A definition is broad enough to reach people or everyday conduct outside the stated aim, with limits left to official assurance or prosecutorial choice.",
+   "src": "Van Buren; Reason",
+   "url": "https://www.law.cornell.edu/supremecourt/text/19-783",
+   "verified": true
+  },
+  {
+   "id": "general-term-beyond-expected-applications",
+   "name": "General term beyond expected applications",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "external",
+   "plain": "A broad word reaches cases the enacting legislature did not picture.",
+   "src": "Bostock",
+   "url": "https://www.law.cornell.edu/supremecourt/text/17-1618",
+   "verified": true
+  },
+  {
+   "id": "two-scopes-within-one-bill",
+   "name": "Two scopes within one bill",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "structure",
+   "plain": "Different sections of the same bill define the covered class differently.",
+   "src": "EFF",
+   "url": "https://www.eff.org/deeplinks/2025/02/take-it-down-act-flawed-attempt-protect-victims-will-lead-censorship",
+   "verified": true
+  },
+  {
+   "id": "terms-inconsistent-with-the-amended-statute",
+   "name": "Terms inconsistent with the amended statute",
+   "family": "mechanics",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "structure",
+   "plain": "Inserted text uses words that mean something different in the statute it amends or in a neighboring one.",
+   "src": "EU Joint Practical Guide, guideline 6; HOLC Guide",
+   "url": "https://eur-lex.europa.eu/content/techleg/EN-legislative-drafting-guide.pdf",
+   "verified": true
+  },
+  {
+   "id": "omitted-case",
+   "name": "Omitted case",
+   "family": "definitions",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "absence",
+   "plain": "The text is silent on a category or situation, and courts treat the silence as deliberate.",
+   "src": "KFF Health News; CRS R45153",
+   "url": "https://kffhealthnews.org/news/podcast/how-a-surprise-bill-can-hitch-a-ride-to-the-hospital/",
+   "verified": true
+  },
+  {
+   "id": "bright-line-that-invites-design-around",
+   "name": "Bright line that invites design-around",
+   "family": "response",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "external",
+   "plain": "A rule is so specific that conduct just outside it escapes.",
+   "src": "Dickerson",
+   "url": "https://www.repository.law.indiana.edu/facpub/1507",
+   "verified": true
+  },
+  {
+   "id": "self-determined-coverage",
+   "name": "Self-determined coverage",
+   "family": "design",
+   "cluster": "Cluster 2: definitions and coverage",
+   "detect": "structure",
+   "plain": "The regulated party decides whether it is covered, with no registry or record of the decision.",
+   "src": "Wright et al.",
+   "url": "https://www.arxiv.org/abs/2406.01399",
+   "verified": true
+  },
+  {
+   "id": "no-anti-evasion-clause",
+   "name": "No anti-evasion clause",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "Nothing reaches conduct that is restructured, relabeled or routed through another person to fall outside the mandate.",
+   "src": "15 U.S.C. 78t(b); 7 U.S.C. 2",
+   "url": "https://www.law.cornell.edu/uscode/text/15/78t",
+   "verified": true
+  },
+  {
+   "id": "no-substance-over-form-backstop",
+   "name": "No substance-over-form backstop",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "Compliance is judged by form alone, so arrangements with no purpose beyond avoiding the rule still qualify.",
+   "src": "26 U.S.C. 7701(o); McBarnet",
+   "url": "https://www.law.cornell.edu/uscode/text/26/7701",
+   "verified": true
+  },
+  {
+   "id": "thresholds-without-aggregation",
+   "name": "Thresholds without aggregation",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "A size, volume or notification threshold applies entity by entity or transaction by transaction, so splitting avoids it.",
+   "src": "26 U.S.C. 414; 31 U.S.C. 5324; State OIG",
+   "url": "https://www.law.cornell.edu/uscode/text/26/414",
+   "verified": true
+  },
+  {
+   "id": "blending-to-qualify",
+   "name": "Blending to qualify",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "Favored activity or property can be added so that a mixed whole meets a test.",
+   "src": "Kamin et al.",
+   "url": "https://core.ac.uk/download/269679691.pdf",
+   "verified": true
+  },
+  {
+   "id": "uncovered-close-substitute",
+   "name": "Uncovered close substitute",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "A rule names one item, asset type or instrument and a near-equivalent is left outside it.",
+   "src": "21 U.S.C. 813; Cato; The Lever",
+   "url": "https://www.law.cornell.edu/uscode/text/21/813",
+   "verified": true
+  },
+  {
+   "id": "recharacterization-into-a-favored-category",
+   "name": "Recharacterization into a favored category",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "Income, activity or a worker's status can be relabeled to enter a category with lighter treatment.",
+   "src": "CBPP",
+   "url": "https://www.cbpp.org/research/federal-tax/new-tax-law-is-fundamentally-flawed-and-will-require-basic-restructuring",
+   "verified": true
+  },
+  {
+   "id": "unequal-treatment-of-close-equivalents",
+   "name": "Unequal treatment of close equivalents",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "Two near-identical activities are treated very differently, so shifting between them pays.",
+   "src": "GAO-16-189; Kamin et al.",
+   "url": "https://www.gao.gov/products/gao-16-189",
+   "verified": true
+  },
+  {
+   "id": "round-trip-transactions",
+   "name": "Round-trip transactions",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "A transaction can be routed out and back to pick up a benefit.",
+   "src": "Kamin et al.",
+   "url": "https://core.ac.uk/download/269679691.pdf",
+   "verified": true
+  },
+  {
+   "id": "related-party-attribution-gap",
+   "name": "Related-party attribution gap",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "Family members, trusts or affiliates are not attributed to the covered person, so limits can be multiplied or sidestepped.",
+   "src": "POGO; Tax Foundation",
+   "url": "https://www.pogo.org/testimonies/congress-can-earn-back-public-trust-by-banning-stock-trading",
+   "verified": true
+  },
+  {
+   "id": "duty-on-one-link-in-a-chain",
+   "name": "Duty on one link in a chain",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "An obligation binds one actor while affiliates, intermediaries or controlling persons remain free to do the same thing.",
+   "src": "National Law Review; 15 U.S.C. 78t(a)",
+   "url": "https://natlawreview.com/article/trade-groups-urge-congress-address-genius-act-loopholes",
+   "verified": true
+  },
+  {
+   "id": "election-into-a-lighter-parallel-regime",
+   "name": "Election into a lighter parallel regime",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "A party can register or qualify under a second statute with lighter duties.",
+   "src": "POGO",
+   "url": "https://www.pogo.org/analyses/closing-loophole-on-foreign-influence",
+   "verified": true
+  },
+  {
+   "id": "timing-moves-around-a-date",
+   "name": "Timing moves around a date",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "Parties shift transactions across an effective date or holding period.",
+   "src": "Schneider Downs",
+   "url": "https://www.schneiderdowns.com/our-thoughts-on/irs-reacts-to-perceived-loopholes-under-the-tax-cuts-and-jobs-act",
+   "verified": true
+  },
+  {
+   "id": "netting-that-cancels-a-charge",
+   "name": "Netting that cancels a charge",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "Offset rules let a new tax or duty be reduced toward zero.",
+   "src": "Davis Polk",
+   "url": "https://www.davispolk.com/insights/client-update/senate-approves-tax-stock-buybacks-and-corporate-minimum-tax",
+   "verified": true
+  },
+  {
+   "id": "offsetting-response-by-another-government",
+   "name": "Offsetting response by another government",
+   "family": "response",
+   "cluster": "Cluster 3: restructuring by the regulated party",
+   "detect": "external",
+   "plain": "A state or other government can redesign its own law to neutralize the federal limit.",
+   "src": "Barclay Damon",
+   "url": "https://www.barclaydamon.com/alerts/new-york-state-lawmakers-finally-agree-to-salt-workaround",
+   "verified": true
+  },
+  {
+   "id": "single-enforcer",
+   "name": "Single enforcer",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "absence",
+   "plain": "Only one federal agency may enforce, with no parallel authority for state attorneys general.",
+   "src": "15 U.S.C. 15c; 12 U.S.C. 5552",
+   "url": "https://www.law.cornell.edu/uscode/text/15/15c",
+   "verified": true
+  },
+  {
+   "id": "no-reward-for-insiders",
+   "name": "No reward for insiders",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "absence",
+   "plain": "The bill at most protects whistleblowers and offers no relator suit or bounty.",
+   "src": "31 U.S.C. 3730; 15 U.S.C. 78u-6",
+   "url": "https://www.law.cornell.edu/uscode/text/31/3730",
+   "verified": true
+  },
+  {
+   "id": "private-right-without-economics",
+   "name": "Private right without economics",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "absence",
+   "plain": "A right to sue exists without statutory or multiplied damages or fee shifting, so small claims are not worth bringing.",
+   "src": "15 U.S.C. 1681n; 29 U.S.C. 216",
+   "url": "https://www.law.cornell.edu/uscode/text/15/1681n",
+   "verified": true
+  },
+  {
+   "id": "fees-lost-on-voluntary-compliance",
+   "name": "Fees lost on voluntary compliance",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "structure",
+   "plain": "Fee shifting applies only to judgments, so a defendant can comply after suit and avoid fees.",
+   "src": "5 U.S.C. 552",
+   "url": "https://www.law.cornell.edu/uscode/text/5/552",
+   "verified": true
+  },
+  {
+   "id": "non-enforcement-left-unreviewable",
+   "name": "Non-enforcement left unreviewable",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "absence",
+   "plain": "No standards or triggers say when the agency must enforce, so a decision not to enforce, including for a whole category, cannot be challenged.",
+   "src": "CRS LSB10536; Price",
+   "url": "https://www.everycrsreport.com/reports/LSB10536.html",
+   "verified": true
+  },
+  {
+   "id": "statutory-damages-without-concrete-harm",
+   "name": "Statutory damages without concrete harm",
+   "family": "constitutional",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "external",
+   "plain": "Fixed damages for a bare violation leave many plaintiffs without standing in federal court.",
+   "src": "CRS LSB10629",
+   "url": "https://www.everycrsreport.com/reports/LSB10629.html",
+   "verified": true
+  },
+  {
+   "id": "agency-penalties-without-a-court-path",
+   "name": "Agency penalties without a court path",
+   "family": "constitutional",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "external",
+   "plain": "Civil penalties can be imposed only in the agency's own tribunal, which is open to a jury-trial challenge.",
+   "src": "CRS LSB11229",
+   "url": "https://www.everycrsreport.com/reports/LSB11229.html",
+   "verified": true
+  },
+  {
+   "id": "funding-conditions-without-rights-language",
+   "name": "Funding conditions without rights language",
+   "family": "constitutional",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "external",
+   "plain": "Duties are written as conditions on grants without clear rights-creating terms, so beneficiaries cannot sue.",
+   "src": "CRS LSB11351",
+   "url": "https://www.everycrsreport.com/reports/LSB11351.html",
+   "verified": true
+  },
+  {
+   "id": "independence-resting-on-removal-protection",
+   "name": "Independence resting on removal protection",
+   "family": "constitutional",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "external",
+   "plain": "The design assumes enforcers cannot be removed at will.",
+   "src": "CRS LSB11448",
+   "url": "https://www.everycrsreport.com/reports/LSB11448.html",
+   "verified": true
+  },
+  {
+   "id": "missing-clear-statement-on-states",
+   "name": "Missing clear statement on states",
+   "family": "constitutional",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "absence",
+   "plain": "The bill alters the federal-state balance or subjects states to suit without the explicit statement courts require.",
+   "src": "CRS LSB11084; 42 U.S.C. 2000d-7",
+   "url": "https://www.everycrsreport.com/reports/LSB11084.html",
+   "verified": true
+  },
+  {
+   "id": "mental-state-unstated-or-set-high",
+   "name": "Mental state unstated or set high",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "word",
+   "plain": "A penalty provision is silent on mental state, or liability attaches only to \"willful\" or \"knowing\" violations.",
+   "src": "CRS R45153; 15 U.S.C. 1681n",
+   "url": "https://www.everycrsreport.com/reports/R45153.html",
+   "verified": true
+  },
+  {
+   "id": "ambiguity-in-a-penalty-provision",
+   "name": "Ambiguity in a penalty provision",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "word",
+   "plain": "Unclear words in a provision carrying criminal penalties are read for the defendant, and that reading can carry into civil cases.",
+   "src": "CRS R45153; Yates",
+   "url": "https://www.everycrsreport.com/reports/R45153.html",
+   "verified": true
+  },
+  {
+   "id": "narrowing-by-constitutional-doubt",
+   "name": "Narrowing by constitutional doubt",
+   "family": "constitutional",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "external",
+   "plain": "A party can win a narrow reading by raising a serious constitutional question without winning the constitutional claim.",
+   "src": "CRS R45153",
+   "url": "https://www.everycrsreport.com/reports/R45153.html",
+   "verified": true
+  },
+  {
+   "id": "gates-on-private-suits",
+   "name": "Gates on private suits",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "word",
+   "plain": "A mandatory notice period, a bar when the government is \"diligently prosecuting\", or a government power to dismiss lets a suit be headed off.",
+   "src": "42 U.S.C. 7604; 31 U.S.C. 3730",
+   "url": "https://www.law.cornell.edu/uscode/text/42/7604",
+   "verified": true
+  },
+  {
+   "id": "private-relator-open-to-challenge",
+   "name": "Private relator open to challenge",
+   "family": "constitutional",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "external",
+   "plain": "Enforcement by relators on the government's behalf faces unresolved Article II objections.",
+   "src": "Mayer Brown",
+   "url": "https://www.mayerbrown.com/en/insights/publications/2026/09/eleventh-circuit-holds-that-the-false-claim-acts-qui-tam-provisions-do-not-violate-the-appointments-clause",
+   "verified": true
+  },
+  {
+   "id": "past-violations-not-actionable",
+   "name": "Past violations not actionable",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "word",
+   "plain": "Private suits reach only ongoing or future violations, or only forward-looking relief.",
+   "src": "Citizen suit review",
+   "url": "https://www.environmentalprotectionnetwork.org/wp-content/uploads/2026/06/Citizen-Suit-Report_FINAL.pdf",
+   "verified": true
+  },
+  {
+   "id": "limitation-period-that-never-restarts",
+   "name": "Limitation period that never restarts",
+   "family": "timing",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "word",
+   "plain": "The period runs from the first act and does not restart with each continuing effect.",
+   "src": "42 U.S.C. 2000e-5",
+   "url": "https://www.law.cornell.edu/uscode/text/42/2000e-5",
+   "verified": true
+  },
+  {
+   "id": "no-time-limit-on-rule-challenges",
+   "name": "No time limit on rule challenges",
+   "family": "timing",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "absence",
+   "plain": "The bill relies on the general six-year limit, which restarts for each newly injured party.",
+   "src": "CRS LSB11197",
+   "url": "https://www.everycrsreport.com/reports/LSB11197.html",
+   "verified": true
+  },
+  {
+   "id": "filing-rule-readable-as-jurisdictional",
+   "name": "Filing rule readable as jurisdictional",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "word",
+   "plain": "A deadline or precondition is worded so that a court treats it as a limit on its power, not a waivable rule.",
+   "src": "CRS 97-589",
+   "url": "https://www.everycrsreport.com/files/20111219_97-589_ecc097f4f874b4d55b934f53cbb035432bfba150.pdf",
+   "verified": true
+  },
+  {
+   "id": "private-trigger-open-to-misuse",
+   "name": "Private trigger open to misuse",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "absence",
+   "plain": "A private notice or complaint compels action with no penalty for false notices, no counter-notice and too little time to verify.",
+   "src": "EFF",
+   "url": "https://www.eff.org/deeplinks/2025/02/take-it-down-act-flawed-attempt-protect-victims-will-lead-censorship",
+   "verified": true
+  },
+  {
+   "id": "enforcement-gated-by-a-vote-or-limited-to-profit",
+   "name": "Enforcement gated by vote or profit",
+   "family": "enforcement",
+   "cluster": "Cluster 4: who enforces, and whether the enforcement route survives in court",
+   "detect": "word",
+   "plain": "A penalty requires a political vote before it applies, or recovery is limited to realized profit.",
+   "src": "POGO",
+   "url": "https://www.pogo.org/testimonies/congress-can-earn-back-public-trust-by-banning-stock-trading",
+   "verified": true
+  },
+  {
+   "id": "dollar-figures-not-indexed",
+   "name": "Dollar figures not indexed",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "word",
+   "plain": "Penalties, caps and thresholds are fixed nominal amounts that erode or drift with inflation.",
+   "src": "28 U.S.C. 2461 note; 15 U.S.C. 18a",
+   "url": "https://www.law.cornell.edu/uscode/text/28/2461",
+   "verified": true
+  },
+  {
+   "id": "penalties-deductible-or-untracked",
+   "name": "Penalties deductible or untracked",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "absence",
+   "plain": "Nothing bars deducting penalties or directs where penalty money goes.",
+   "src": "26 U.S.C. 162(f); 12 U.S.C. 5497",
+   "url": "https://www.law.cornell.edu/uscode/text/26/162",
+   "verified": true
+  },
+  {
+   "id": "appropriated-funds-can-be-withheld",
+   "name": "Appropriated funds can be withheld",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "absence",
+   "plain": "Money is appropriated but nothing forces timely obligation or lets anyone sue if it is held back.",
+   "src": "CRS LSB11374; 2 U.S.C. 683",
+   "url": "https://www.everycrsreport.com/reports/LSB11374.html",
+   "verified": true
+  },
+  {
+   "id": "funding-that-depends-on-a-request",
+   "name": "Funding that depends on a request",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "word",
+   "plain": "Mandatory funding flows only when the agency head asks or a contested formula term is met.",
+   "src": "Cooley; 12 U.S.C. 5497",
+   "url": "https://finsights.cooley.com/judge-rules-cfpbs-refusal-to-request-funding-violates-preliminary-injunction/",
+   "verified": true
+  },
+  {
+   "id": "offsets-that-score-without-changing-outlays",
+   "name": "Offsets that score without changing outlays",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "external",
+   "plain": "Changes in mandatory programs, or the repeated delay of a rule never in force, are counted as savings.",
+   "src": "Taxpayers for Common Sense; NTU Foundation",
+   "url": "https://www.taxpayer.net/budget-appropriations-tax/budget-gimmicks-and-the-u-s-debt-problem/",
+   "verified": true
+  },
+  {
+   "id": "designations-and-timing-shifts-outside-caps",
+   "name": "Designations and timing shifts outside caps",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "external",
+   "plain": "Emergency designations, advance appropriations and timing shifts take spending outside budget limits.",
+   "src": "CRFB; Kysar",
+   "url": "https://crfb.org/papers/eight-gimmicks-look-out-budget-season",
+   "verified": true
+  },
+  {
+   "id": "spending-authority-outside-appropriations",
+   "name": "Spending authority outside appropriations",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "word",
+   "plain": "Contract or borrowing authority commits funds without an appropriation.",
+   "src": "OMB Circular A-19",
+   "url": "https://www.whitehouse.gov/wp-content/uploads/2017/11/Circular-019.pdf",
+   "verified": true
+  },
+  {
+   "id": "provision-shaped-to-a-reconciliation-test",
+   "name": "Provision shaped to a reconciliation test",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "external",
+   "plain": "A provision is sized, sunset or worded to survive the Byrd rule.",
+   "src": "CRS RL30862",
+   "url": "https://www.congress.gov/crs_external_products/RL/PDF/RL30862/RL30862.16.pdf",
+   "verified": true
+  },
+  {
+   "id": "serial-short-term-renewal",
+   "name": "Serial short-term renewal",
+   "family": "timing",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "external",
+   "plain": "Temporary provisions are renewed repeatedly instead of being made permanent or ended.",
+   "src": "Kysar",
+   "url": "https://core.ac.uk/download/228310639.pdf",
+   "verified": true
+  },
+  {
+   "id": "mandate-silent-on-who-pays",
+   "name": "Mandate silent on who pays",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "absence",
+   "plain": "A requirement is imposed without saying which party bears its cost.",
+   "src": "Loper Bright",
+   "url": "https://www.law.cornell.edu/supremecourt/text/22-451",
+   "verified": true
+  },
+  {
+   "id": "overlapping-benefits-with-no-offset",
+   "name": "Overlapping benefits with no offset",
+   "family": "money",
+   "cluster": "Cluster 5: money and budget presentation",
+   "detect": "absence",
+   "plain": "Two programs pay for the same period or need with no coordination clause.",
+   "src": "GAO-26-108896",
+   "url": "https://www.gao.gov/products/gao-26-108896",
+   "verified": true
+  },
+  {
+   "id": "amendatory-instruction-that-cannot-be-executed",
+   "name": "Amendatory instruction that cannot be executed",
+   "family": "mechanics",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "word",
+   "plain": "A strike, insert or redesignation instruction is ambiguous or does not match the text it amends.",
+   "src": "HOLC manual sec. 332",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf",
+   "verified": true
+  },
+  {
+   "id": "reference-inside-amendatory-text-to-the-wrong-law",
+   "name": "Amendatory reference to the wrong law",
+   "family": "mechanics",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "word",
+   "plain": "Inside quoted text, \"this Act\" or \"the date of enactment of this Act\" refers to the amended statute, not the new bill.",
+   "src": "HOLC Guide; Senate manual sec. 132(f)",
+   "url": "https://legcounsel.house.gov/holc-guide-legislative-drafting",
+   "verified": true
+  },
+  {
+   "id": "citation-to-the-wrong-source-of-law",
+   "name": "Citation to the wrong source of law",
+   "family": "mechanics",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "word",
+   "plain": "A bill amends the Code for a non-positive-law title, or the Act for a positive-law title.",
+   "src": "OLRC",
+   "url": "https://uscode.house.gov/codification/legislation.shtml",
+   "verified": true
+  },
+  {
+   "id": "broken-circular-or-chained-cross-reference",
+   "name": "Broken, circular or chained cross-reference",
+   "family": "mechanics",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "structure",
+   "plain": "A reference points to the wrong unit, to itself, or through a series of other references.",
+   "src": "EU Joint Practical Guide, guideline 16",
+   "url": "https://eur-lex.europa.eu/content/techleg/EN-legislative-drafting-guide.pdf",
+   "verified": true
+  },
+  {
+   "id": "repeal-or-sunset-with-unintended-survivors",
+   "name": "Repeal or sunset with unintended survivors",
+   "family": "timing",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "structure",
+   "plain": "A repeal does not revive prior law, and a sunset of authority leaves the Act's amendments in force.",
+   "src": "1 U.S.C. chapter 2; Senate manual sec. 127",
+   "url": "https://uscode.house.gov/view.xhtml?path=/prelim@title1/chapter2&edition=prelim",
+   "verified": true
+  },
+  {
+   "id": "repeal-silent-on-accrued-liabilities",
+   "name": "Repeal silent on accrued liabilities",
+   "family": "timing",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "absence",
+   "plain": "A repeal or expiry does not say whether penalties already incurred survive, leaving the general savings statute to decide.",
+   "src": "1 U.S.C. chapter 2",
+   "url": "https://uscode.house.gov/view.xhtml?path=/prelim@title1/chapter2&edition=prelim",
+   "verified": true
+  },
+  {
+   "id": "effective-date-confused-with-applicability",
+   "name": "Effective date confused with applicability",
+   "family": "timing",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "word",
+   "plain": "The date text takes effect is not distinguished from the persons, things or events it applies to.",
+   "src": "Senate manual sec. 132(e)",
+   "url": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "verified": true
+  },
+  {
+   "id": "no-transitional-rules",
+   "name": "No transitional rules",
+   "family": "timing",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "absence",
+   "plain": "The bill changes current programs or behavior without saying how existing cases move to the new rule.",
+   "src": "HOLC Introduction",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/evo-media-document/intro_to_drafting_6_10_26.pdf",
+   "verified": true
+  },
+  {
+   "id": "substantive-rule-stranded-in-an-amending-act",
+   "name": "Substantive rule stranded in an amending act",
+   "family": "mechanics",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "structure",
+   "plain": "A free-standing rule sits in an amending or temporary section where it will not be codified with the parent law.",
+   "src": "EU Joint Practical Guide, guideline 18",
+   "url": "https://eur-lex.europa.eu/content/techleg/EN-legislative-drafting-guide.pdf",
+   "verified": true
+  },
+  {
+   "id": "restatement-of-other-law",
+   "name": "Restatement of other law",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "structure",
+   "plain": "A provision repeats existing law, creating two sources that can diverge.",
+   "src": "EU Joint Practical Guide, guideline 12",
+   "url": "https://eur-lex.europa.eu/content/techleg/EN-legislative-drafting-guide.pdf",
+   "verified": true
+  },
+  {
+   "id": "conflict-with-international-obligations",
+   "name": "Conflict with international obligations",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "external",
+   "plain": "The measure collides with a treaty or trade commitment, which general override language does not reach.",
+   "src": "Senate manual sec. 314(b)(2)(B); Kamin et al.",
+   "url": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "verified": true
+  },
+  {
+   "id": "boilerplate-relied-on-for-work-it-does-not-do",
+   "name": "Boilerplate relied on beyond its function",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "word",
+   "plain": "Stock phrases such as a general override or a routine severability clause are treated as protective.",
+   "src": "Senate manual secs. 131, 314",
+   "url": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "verified": true
+  },
+  {
+   "id": "no-protection-from-later-implied-override",
+   "name": "No protection from later implied override",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "absence",
+   "plain": "Nothing requires a later law to refer to this one expressly before displacing it.",
+   "src": "5 U.S.C. 559; 42 U.S.C. 2000bb-3",
+   "url": "https://www.law.cornell.edu/uscode/text/5/559",
+   "verified": true
+  },
+  {
+   "id": "no-fallback-if-struck-down",
+   "name": "No fallback if struck down",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "absence",
+   "plain": "No substitute rule takes effect if a court invalidates the primary provision.",
+   "src": "52 U.S.C. 30104",
+   "url": "https://www.law.cornell.edu/uscode/text/52/30104",
+   "verified": true
+  },
+  {
+   "id": "linked-provisions-not-tied-together",
+   "name": "Linked provisions not tied together",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "absence",
+   "plain": "Provisions enacted as a package are not made inseverable, so a court can remove one side of the bargain.",
+   "src": "Senate manual sec. 131",
+   "url": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "verified": true
+  },
+  {
+   "id": "no-fast-track-for-validity-challenges",
+   "name": "No fast track for validity challenges",
+   "family": "constitutional",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "absence",
+   "plain": "Constitutional challenges follow ordinary procedure, so the law's status stays uncertain for years.",
+   "src": "52 U.S.C. 30110",
+   "url": "https://www.law.cornell.edu/uscode/text/52/30110",
+   "verified": true
+  },
+  {
+   "id": "savings-clause-that-does-not-stop-implied-preemption",
+   "name": "Savings clause not stopping implied preemption",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "word",
+   "plain": "A clause preserving state law does not prevent a finding of conflict preemption, and loose terms such as \"requirements\" sweep in common-law claims.",
+   "src": "CRS R45825",
+   "url": "https://www.everycrsreport.com/reports/R45825.html",
+   "verified": true
+  },
+  {
+   "id": "preemption-without-a-replacement-standard",
+   "name": "Preemption without a replacement standard",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "external",
+   "plain": "State rules are displaced while the federal level of regulation is left at zero.",
+   "src": "Nash; EPIC",
+   "url": "https://ndlawreview.org/wp-content/uploads/2013/07/Nash.pdf",
+   "verified": true
+  },
+  {
+   "id": "funding-conditions-that-deter-state-rules",
+   "name": "Funding conditions that deter state rules",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "word",
+   "plain": "Grant eligibility is used to discourage state or local regulation.",
+   "src": "Ropes and Gray",
+   "url": "https://www.ropesgray.com/en/insights/alerts/2026/03/examining-the-landscape-and-limitations-of-the-federal-push-to-override-state-ai-regulation",
+   "verified": true
+  },
+  {
+   "id": "no-anti-backsliding-rule",
+   "name": "No anti-backsliding rule",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "absence",
+   "plain": "Standards, permits or plans can be revised downward at renewal with no floor.",
+   "src": "33 U.S.C. 1342(o)",
+   "url": "https://www.law.cornell.edu/uscode/text/33/1342",
+   "verified": true
+  },
+  {
+   "id": "no-construction-rule-for-coverage",
+   "name": "No construction rule for coverage",
+   "family": "definitions",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "absence",
+   "plain": "No instruction says coverage terms are to be read broadly to serve the purpose.",
+   "src": "42 U.S.C. 12102",
+   "url": "https://www.law.cornell.edu/uscode/text/42/12102",
+   "verified": true
+  },
+  {
+   "id": "later-ratification-of-a-lenient-reading",
+   "name": "Later ratification of a lenient reading",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "external",
+   "plain": "Reenactment without change lets a party argue Congress accepted an agency's or court's narrow reading.",
+   "src": "CRS R45153",
+   "url": "https://www.everycrsreport.com/reports/R45153.html",
+   "verified": true
+  },
+  {
+   "id": "orphaned-functions-after-a-sunset",
+   "name": "Orphaned functions after a sunset",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "structure",
+   "plain": "The administering body expires while its contracts, licences or fee streams continue with no successor named.",
+   "src": "GAO-22-104915",
+   "url": "https://www.gao.gov/products/gao-22-104915",
+   "verified": true
+  },
+  {
+   "id": "no-authority-to-correct-a-known-flaw",
+   "name": "No authority to correct a known flaw",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "external",
+   "plain": "The agency cannot fix an acknowledged error or distortion without new legislation.",
+   "src": "GAO-16-189; Bloomberg Law",
+   "url": "https://www.gao.gov/products/gao-16-189",
+   "verified": true
+  },
+  {
+   "id": "eligibility-by-self-attestation",
+   "name": "Eligibility by self-attestation",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "word",
+   "plain": "A benefit or status is established by the applicant's own statement, with verification barred or not required.",
+   "src": "DOL OIG; GAO-24-107471",
+   "url": "https://www.oversight.gov/sites/default/files/oig-reports/19-21-001-03-315_COVID%2019%20Self%20Cert_Final%20Rpt_102120.pdf",
+   "verified": true
+  },
+  {
+   "id": "bar-on-sharing-data-between-agencies",
+   "name": "Bar on sharing data between agencies",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "word",
+   "plain": "A statute's wording or silence stops one agency from giving another the data it needs.",
+   "src": "GAO-22-105715",
+   "url": "https://www.gao.gov/products/gao-22-105715",
+   "verified": true
+  },
+  {
+   "id": "decision-rule-decoupled-from-its-drivers",
+   "name": "Decision rule decoupled from its drivers",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "structure",
+   "plain": "A decision is separated in time from the choices that make it necessary, and inaction produces an outcome no one intends.",
+   "src": "GAO-15-476",
+   "url": "https://www.gao.gov/products/gao-15-476",
+   "verified": true
+  },
+  {
+   "id": "no-backstop-for-delegated-implementers",
+   "name": "No backstop for delegated implementers",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "absence",
+   "plain": "States or other delegates carry out the program with no federal default if they do not.",
+   "src": "42 U.S.C. 7410(c)",
+   "url": "https://www.law.cornell.edu/uscode/text/42/7410",
+   "verified": true
+  },
+  {
+   "id": "no-scheduled-review-of-standards",
+   "name": "No scheduled review of standards",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "absence",
+   "plain": "Standards are set once and coverage shrinks as conditions change.",
+   "src": "42 U.S.C. 7411; Hacker",
+   "url": "https://www.law.cornell.edu/uscode/text/42/7411",
+   "verified": true
+  },
+  {
+   "id": "review-duty-with-a-built-in-exit",
+   "name": "Review duty with a built-in exit",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "word",
+   "plain": "A periodic review or report can be skipped on the agency's own determination.",
+   "src": "42 U.S.C. 7411",
+   "url": "https://www.law.cornell.edu/uscode/text/42/7411",
+   "verified": true
+  },
+  {
+   "id": "power-to-exempt-whole-classes",
+   "name": "Power to exempt whole classes",
+   "family": "delegation",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "word",
+   "plain": "An agency may exempt \"any entity or class of entities\" on a broad public-interest finding.",
+   "src": "31 U.S.C. 5336; Davis Wright Tremaine",
+   "url": "https://www.law.cornell.edu/uscode/text/31/5336",
+   "verified": true
+  },
+  {
+   "id": "unrecorded-waivers-and-exemptions",
+   "name": "Unrecorded waivers and exemptions",
+   "family": "information",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "absence",
+   "plain": "Waivers are granted with no public record of how many or to whom.",
+   "src": "Coglianese, Scheffler and Walters",
+   "url": "https://www.law.berkeley.edu/wp-content/uploads/2019/10/Coglianese-Scheffler-Walters-Unrules-Synopsis.pdf",
+   "verified": true
+  },
+  {
+   "id": "narrowing-or-deferral-after-enactment",
+   "name": "Narrowing or deferral after enactment",
+   "family": "delegation",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "external",
+   "plain": "Regulations under a general grant narrow the statute, or a later amendment postpones duties before they apply.",
+   "src": "ITEP; Freshfields",
+   "url": "https://itep.org/trump-goes-outside-the-law-to-give-even-more-tax-cuts-to-the-wealthy/",
+   "verified": true
+  },
+  {
+   "id": "agency-barred-from-supplying-a-definition",
+   "name": "Agency barred from supplying a definition",
+   "family": "delegation",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "external",
+   "plain": "Congress blocks the agency from issuing the rule that would fill a gap.",
+   "src": "ProPublica",
+   "url": "https://www.propublica.org/article/medicare-tax-loophole-steve-cohen",
+   "verified": true
+  },
+  {
+   "id": "advisory-only-or-removable-watchdog",
+   "name": "Advisory-only or removable watchdog",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "word",
+   "plain": "A review body can only recommend, or an inspector can be removed without notice and reasons.",
+   "src": "50 U.S.C. 3355a; 5 U.S.C. 403",
+   "url": "https://www.law.cornell.edu/uscode/text/50/3355a",
+   "verified": true
+  },
+  {
+   "id": "structural-checks-that-can-stall-the-agency",
+   "name": "Structural checks that can stall the agency",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "structure",
+   "plain": "Quorum or supermajority rules let unfilled seats halt the agency's work.",
+   "src": "CRS LSB11448",
+   "url": "https://www.everycrsreport.com/reports/LSB11448.html",
+   "verified": true
+  },
+  {
+   "id": "deadline-that-distorts-priorities",
+   "name": "Deadline that distorts priorities",
+   "family": "timing",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "word",
+   "plain": "A rigid deadline or automatic default forces action on one duty at the cost of rushed rules or neglect of others.",
+   "src": "CRS R45336; ACUS Recommendation 78-3",
+   "url": "https://sgp.fas.org/crs/misc/R45336.pdf",
+   "verified": true
+  },
+  {
+   "id": "many-independent-clearance-points",
+   "name": "Many independent clearance points",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "structure",
+   "plain": "Many separate sign-offs are required before anything happens.",
+   "src": "Pressman and Wildavsky, as summarized",
+   "url": "https://contemporarythinkers.org/aaron-wildavsky/book/implementation-how-great-expectation-in-washington-are-dashed-in-oakland-or-why-its-amazing-that-federal-programs-work-at-all/",
+   "verified": true
+  },
+  {
+   "id": "administrative-burden-on-beneficiaries",
+   "name": "Administrative burden on beneficiaries",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "external",
+   "plain": "Paperwork and friction keep eligible people from a right or benefit that exists on paper.",
+   "src": "Sunstein",
+   "url": "https://hls.harvard.edu/bibliography/sludge-audits",
+   "verified": true
+  },
+  {
+   "id": "no-built-in-evaluation-or-data-plan",
+   "name": "No built-in evaluation or data plan",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "absence",
+   "plain": "No clause requires review against purpose or secures the data to do it, and any review is done by the implementing body.",
+   "src": "ACUS Recommendation 2014-5; UK Cm 7320",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2014-12-17/pdf/2014-29546.pdf",
+   "verified": true
+  },
+  {
+   "id": "powers-never-commenced-or-used",
+   "name": "Powers never commenced or used",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "absence",
+   "plain": "Authority is granted and never brought into operation, with no duty to report why.",
+   "src": "UK Cm 7320",
+   "url": "https://assets.publishing.service.gov.uk/media/5a7c82caed915d48c24103d5/7320.pdf",
+   "verified": true
+  },
+  {
+   "id": "reform-that-codifies-existing-practice",
+   "name": "Reform that codifies existing practice",
+   "family": "design",
+   "cluster": "Cluster 7: program design and implementation",
+   "detect": "external",
+   "plain": "A new rule would have changed almost no past cases.",
+   "src": "Brennan Center",
+   "url": "https://www.brennancenter.org/our-work/research-reports/whats-next-reforming-section-702-foreign-intelligence-surveillance-act",
+   "verified": true
+  },
+  {
+   "id": "committee-review-bypassed",
+   "name": "Committee review bypassed",
+   "family": "process",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "process",
+   "plain": "Text passes under emergency or leadership procedure, or a draft is enacted without the expected cleanup stage.",
+   "src": "Gluck, O'Connell and Po; Bagley",
+   "url": "https://www.columbialawreview.org/?p=395",
+   "verified": true
+  },
+  {
+   "id": "externally-drafted-or-model-text",
+   "name": "Externally drafted or model text",
+   "family": "process",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "process",
+   "plain": "Bill text is drafted by, or copied closely from, an outside organization.",
+   "src": "Jansa and Garrett",
+   "url": "https://blogs.lse.ac.uk/usappblog/2015/08/13/how-states-plagiarize-interest-group-model-bills-on-many-issues",
+   "verified": true
+  },
+  {
+   "id": "automatic-effect-absent-disapproval",
+   "name": "Automatic effect absent disapproval",
+   "family": "delegation",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "word",
+   "plain": "A board's or official's recommendation takes effect unless Congress acts to stop it.",
+   "src": "Gluck, O'Connell and Po",
+   "url": "https://www.columbialawreview.org/?p=395",
+   "verified": true
+  },
+  {
+   "id": "expedited-procedure-that-limits-amendment",
+   "name": "Expedited procedure that limits amendment",
+   "family": "process",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "word",
+   "plain": "Fast-track rules restrict debate and amendment.",
+   "src": "Gluck, O'Connell and Po",
+   "url": "https://www.columbialawreview.org/?p=395",
+   "verified": true
+  },
+  {
+   "id": "authority-to-skip-public-comment",
+   "name": "Authority to skip public comment",
+   "family": "delegation",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "word",
+   "plain": "Rules can take effect before or without comment through good-cause, interim final or guidance routes.",
+   "src": "Gluck, O'Connell and Po",
+   "url": "https://www.columbialawreview.org/?p=395",
+   "verified": true
+  },
+  {
+   "id": "no-comparative-print",
+   "name": "No comparative print",
+   "family": "process",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "absence",
+   "plain": "The bill is drafted so that no document shows how it changes existing law.",
+   "src": "House Rules and Manual; Senate rules",
+   "url": "https://www.govinfo.gov/content/pkg/HMAN-118/html/HMAN-118-pg662.htm",
+   "verified": true
+  },
+  {
+   "id": "no-cost-or-regulatory-impact-statement",
+   "name": "No cost or regulatory impact statement",
+   "family": "process",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "absence",
+   "plain": "The accompanying report lacks a cost estimate or regulatory impact evaluation.",
+   "src": "Senate rules",
+   "url": "https://www.rules.senate.gov/download/the-rules-of-the-senate-117th",
+   "verified": true
+  },
+  {
+   "id": "no-agency-technical-review",
+   "name": "No agency technical review",
+   "family": "process",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "process",
+   "plain": "The bill was drafted without technical assistance from the agency that will administer it.",
+   "src": "ACUS Recommendation 2015-2",
+   "url": "https://www.ACUS.GOV/sites/default/files/documents/Recommendation%202015-2%20Agency%20Technical%20Assistance.pdf",
+   "verified": true
+  },
+  {
+   "id": "provision-added-or-dropped-late",
+   "name": "Provision added or dropped late",
+   "family": "process",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "process",
+   "plain": "A check, fix or shield is added to or removed from a must-pass vehicle late in the process.",
+   "src": "ProPublica; AEI; The Lever",
+   "url": "https://www.propublica.org/article/prenatal-screening-cancer-tests-regulation",
+   "verified": true
+  },
+  {
+   "id": "drafting-and-reading-conventions-differ",
+   "name": "Drafting and reading conventions differ",
+   "family": "process",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "process",
+   "plain": "Drafters do not follow several canons that courts apply, so text is read in ways its authors did not expect.",
+   "src": "Gluck and Bressman",
+   "url": "https://www.stanfordlawreview.org/print/article/statutory-interpretation-from-the-inside-an-empirical-study-of-congressional-drafting-delegation-and-the-canons-part-i/",
+   "verified": true
+  },
+  {
+   "id": "procedure-that-favors-a-constituency",
+   "name": "Procedure that favors a constituency",
+   "family": "process",
+   "cluster": "Cluster 8: process, documents and authorship",
+   "detect": "process",
+   "plain": "Procedural rules give particular groups information, standing or veto points.",
+   "src": "McCubbins, Noll and Weingast, from a scholar's notes",
+   "url": "https://adambrown.info/p/notes/mccubbins_noll_and_weingast_administrative_procedures_as_instruments_of_political_control",
+   "verified": true
+  },
+  {
+   "id": "cross-reference-rot",
+   "name": "Cross-reference that rots after enactment",
+   "family": "interaction",
+   "cluster": "Cluster 6: amendatory mechanics and relation to other law",
+   "detect": "word",
+   "plain": "A law can borrow a definition or a list by citing a numbered part of another law. The borrowing is right on the day it is enacted. A later law can then renumber the cited part, so the citation points at different words, or at nothing. Neither law has to change what it says, and no one amends the borrowing law, so its own text gives no sign that its reach has moved.",
+   "src": "Protecting Americans' Data from Foreign Adversaries Act of 2024, Public Law 118-50",
+   "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ50/html/PLAW-118publ50.htm",
+   "verified": true
+  }
+ ],
+ "conflicts": [
+  {
+   "pattern": "severability-strategy",
+   "topic": "Severability clause",
+   "says": "Include a clear severability clause (also add severability for litigation-friendly drafting).",
+   "but": "Both manuals call a general severability clause unnecessary because courts presume severability; the better practice is a specific nonseverability clause or fallback for provisions that form a package.",
+   "src": "Senate manual sec. 131; HOLC manual sec. 328",
+   "url": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf"
+  },
+  {
+   "pattern": "lists-and-canons",
+   "topic": "Illustrative lists",
+   "says": "Add a rule that lists are illustrative, with \"including but not limited to\" as a cue.",
+   "but": "Both manuals say \"includes\" already signals a partial list and \"but is not limited to\" is redundant; the risk they identify is \"means\" used where an open list was intended.",
+   "src": "HOLC manual; Senate manual sec. 316",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf"
+  },
+  {
+   "pattern": "findings-for-deference",
+   "topic": "Findings and purposes",
+   "says": "Include specific findings, specific findings on scope, and a statement that purposes guide interpretation.",
+   "but": "HOLC manual sec. 325 says to discourage findings and purposes, though HOLC and the Senate manual accept findings that help establish congressional power or clarity, and the ADA has an enacted rule of construction.",
+   "src": "HOLC manual sec. 325",
+   "url": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf"
+  },
+  {
+   "pattern": "standing-ambiguity",
+   "topic": "Statutory standing",
+   "says": "Allow community and organization standing.",
+   "but": "Under TransUnion v. Ramirez, Congress may not relieve federal courts of deciding whether a plaintiff has a concrete harm, so a statutory grant of standing does not by itself open the federal courthouse.",
+   "src": "CRS LSB10629",
+   "url": "https://www.everycrsreport.com/reports/LSB10629.html"
+  },
+  {
+   "pattern": "weak-enforcement",
+   "topic": "Penalties and private rights",
+   "says": "Add meaningful penalties, enforcement funding and a private right of action.",
+   "but": "CRS documents three limits: agency-tribunal civil penalties face the Jarkesy jury-trial holding, statutory damages without concrete harm face TransUnion, and spending-statute rights need rights-creating terms after Medina.",
+   "src": "CRS LSB11229; CRS LSB11351",
+   "url": "https://www.everycrsreport.com/reports/LSB11229.html"
+  },
+  {
+   "pattern": "choosing-regulator",
+   "topic": "Independent enforcers",
+   "says": "Rely on an independent regulator or assessor assumed to be insulated from removal.",
+   "but": "CRS reports that Trump v. Slaughter (29 June 2026) overruled Humphrey's Executor and held FTC commissioners removable at will, with Federal Reserve governors treated separately.",
+   "src": "CRS LSB11448",
+   "url": "https://www.everycrsreport.com/reports/LSB11448.html"
+  },
+  {
+   "pattern": "defunding-without-repealing",
+   "topic": "Dedicated funding",
+   "says": "Provide a dedicated funding source and pair authorizations with mandatory funding.",
+   "but": "The CFPB episode shows the limit: the 2025 law cut the funding cap from 12 to 6.5 percent and the Bureau declined to request funds until a court ruled; OMB A-19 and the manuals also disagree on \"such sums as may be necessary\".",
+   "src": "12 U.S.C. 5497; Cooley",
+   "url": "https://www.law.cornell.edu/uscode/text/12/5497"
+  },
+  {
+   "pattern": "phantom-deadlines",
+   "topic": "Rulemaking deadlines",
+   "says": "Add a default rule or a right to sue when a deadline is missed.",
+   "but": "CRS describes such hammers as self-enforcing but warns of hastily imposed rules, and ACUS Recommendation 78-3 says Congress ordinarily should not impose statutory time limits on rulemaking.",
+   "src": "CRS R45336; ACUS Recommendation 78-3",
+   "url": "https://sgp.fas.org/crs/misc/R45336.pdf"
+  },
+  {
+   "pattern": "vagueness-and-delegation",
+   "topic": "Open-textured standards",
+   "says": "Treat \"reasonable\" or \"appropriate\" as a weakness and give express discretion to the agency.",
+   "but": "Loper Bright recognizes that a statute may expressly delegate definitional authority or leave agencies flexibility, citing enacted formulas such as \"as such terms are defined and delimited by regulations of the Secretary\".",
+   "src": "Loper Bright; 29 U.S.C. 213",
+   "url": "https://www.law.cornell.edu/supremecourt/text/22-451"
+  }
+ ],
+ "sources": [
+  {
+   "n": "HOLC Manual on Drafting Style, 2022",
+   "k": "Drafting standards",
+   "u": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf",
+   "y": "House rules on tense, voice, shall and may, definitions, provisos, cross-references, amendatory form, effective dates, severability, findings",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "HOLC Guide, Quick Guide, Introduction",
+   "k": "Drafting standards",
+   "u": "https://legcounsel.house.gov/holc-guide-legislative-drafting",
+   "y": "Inside-the-quotes rule, positive law citation, drafter's question checklist",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "HOLC manual, 1995 edition (HLC 104-1)",
+   "k": "Drafting standards",
+   "u": "",
+   "y": "Earlier House rules",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "Senate Legislative Drafting Manual, 1997",
+   "k": "Drafting standards",
+   "u": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "y": "And/or, deadlines, notwithstanding, nonseverability, sunsets, repeals, appropriations",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "120 Yale L.J. 185",
+   "k": "Journals",
+   "u": "https://www.yalelawjournal.org/pdf/909_v5egw6x5.pdf",
+   "y": "Status and court use of the manuals",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "1 U.S.C. 1 and chapter 2",
+   "k": "Drafting standards",
+   "u": "https://www.law.cornell.edu/uscode/text/1/1",
+   "y": "Dictionary Act defaults, single proposition, non-revival, savings of liabilities",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "OLRC positive law page",
+   "k": "Drafting standards",
+   "u": "https://uscode.house.gov/codification/legislation.shtml",
+   "y": "Positive law titles; defects codification removes",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "House Rules and Manual, 118th",
+   "k": "Drafting standards",
+   "u": "https://www.govinfo.gov/content/pkg/HMAN-118/html/HMAN-118-pg662.htm",
+   "y": "Ramseyer rule",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "House Rule XXI via budgetcounsel.com",
+   "k": "Drafting standards",
+   "u": "",
+   "y": "Appropriations, tax, earmark and CUTGO limits",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Standing Rules of the Senate, 2022 print",
+   "k": "Drafting standards",
+   "u": "https://www.rules.senate.gov/download/the-rules-of-the-senate-117th",
+   "y": "Cordon rule, cost and impact statements, conference scope",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "CRS RL30862",
+   "k": "Oversight bodies",
+   "u": "https://www.congress.gov/crs_external_products/RL/PDF/RL30862/RL30862.16.pdf",
+   "y": "Byrd rule tests",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "OMB Circular A-19",
+   "k": "Drafting standards",
+   "u": "https://www.whitehouse.gov/wp-content/uploads/2017/11/Circular-019.pdf",
+   "y": "Required contents of agency legislative proposals",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Plain Writing Act; Document Drafting Handbook page",
+   "k": "Drafting standards",
+   "u": "https://www.govinfo.gov/content/pkg/PLAW-111publ274/html/PLAW-111publ274.htm",
+   "y": "Scope limited to agency documents",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "GPO Style Manual; Executive Order 12988; OMB M-25-19",
+   "k": "Drafting standards",
+   "u": "",
+   "y": "Style and clearance",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "CRS 97-589",
+   "k": "Oversight bodies",
+   "u": "https://www.everycrsreport.com/files/20111219_97-589_ecc097f4f874b4d55b934f53cbb035432bfba150.pdf",
+   "y": "How courts read drafting choices",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "CRS R45153",
+   "k": "Oversight bodies",
+   "u": "https://www.everycrsreport.com/reports/R45153.html",
+   "y": "Appendix of 33 semantic and 23 substantive canons",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "CRS legal sidebars LSB10536, LSB10629, LSB11084, LSB11197, LSB11229, LSB11351, LSB11374, LSB11448",
+   "k": "Oversight bodies",
+   "u": "https://www.everycrsreport.com/reports/LSB10536.html",
+   "y": "Drafting options after recent Supreme Court decisions",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "CRS R45336, R45825, R40785, IF11807",
+   "k": "Oversight bodies",
+   "u": "https://sgp.fas.org/crs/misc/R45336.pdf",
+   "y": "Deadlines and hammers, preemption, qui tam, recommendation tracking",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "About 50 U.S. Code sections on law.cornell.edu",
+   "k": "Data",
+   "u": "",
+   "y": "Enacted examples of each hardening device",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "ULC drafting rules via MTC deck",
+   "k": "Drafting standards",
+   "u": "https://www.mtc.gov/wp-content/uploads/2023/02/Drafting-Rules-for-Uniform-Statutes-Regulations.pdf",
+   "y": "Shall, and/or, definitions",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "UK OPC drafting guidance, 2024",
+   "k": "Drafting standards",
+   "u": "https://assets.publishing.service.gov.uk/media/660407d091a320001a82b06b/2024.03.19.Drafting-guidance.pdf",
+   "y": "Conjunctions, structure, definitions, repeals",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "EU Joint Practical Guide",
+   "k": "Drafting standards",
+   "u": "https://eur-lex.europa.eu/content/techleg/EN-legislative-drafting-guide.pdf",
+   "y": "References, amending acts, non-normative text",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Australian OPC Drafting Directions",
+   "k": "Drafting standards",
+   "u": "https://www.opc.gov.au/drafting-resources/drafting-directions",
+   "y": "Subject-specific directions",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "State drafting manuals (Oregon, Montana, Alabama, Massachusetts, Maine); NCSL list; Canadian guides",
+   "k": "Drafting standards",
+   "u": "",
+   "y": "State and Canadian rules",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "Filson and Strokoff; Xanthaki; Garner; Martineau; Kimble; Bennion; Sutherland; Reading Law; Eskridge; casebooks",
+   "k": "Books and treatises",
+   "u": "",
+   "y": "Topic lists and canon groupings",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "Thornton's, chapter 1 proofs; Allen chapter",
+   "k": "Books and treatises",
+   "u": "https://discovery.ucl.ac.uk/id/eprint/10178134/1/Xanthaki_2022%20Thornton%20Second%20proofs%20%282%29.pdf",
+   "y": "Hierarchy of drafting values; ambiguity tree",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Dickerson, Diseases of Legislative Language",
+   "k": "Journals",
+   "u": "https://www.repository.law.indiana.edu/facpub/1507",
+   "y": "Five diseases",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "Canon Wars review; Claremont review",
+   "k": "Journals",
+   "u": "https://texaslawreview.org/the-canon-wars/",
+   "y": "Critique of canon lists",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Law school syllabi (Vermont, George Mason, Minnesota, Harvard)",
+   "k": "Books and treatises",
+   "u": "https://www.vermontlaw.edu/sites/default/files/2023-05/SYLSU23_LegislationRegulation_Fregosi.pdf",
+   "y": "What courses cover",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Kamin et al.; Kysar; Nash; Gluck, O'Connell and Po",
+   "k": "Journals",
+   "u": "https://core.ac.uk/download/269679691.pdf",
+   "y": "Tax games; sunsets and budget rules; null preemption; unorthodox lawmaking",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "McBarnet; Carpenter and Moss introduction; Unrules",
+   "k": "Journals",
+   "u": "https://openresearch-repository.anu.edu.au/bitstream/1885/154916/1/18.pdf",
+   "y": "Creative compliance; capture standard; carveouts and dispensations",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Fleischer; Katz; Wagner; Barron and Rakoff; Price; Gersen and O'Connell; Sunstein; Hacker; Gluck and Bressman; Hooker; Wright et al.",
+   "k": "Journals",
+   "u": "",
+   "y": "Named mechanisms",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "McCubbins, Noll and Weingast; Pressman and Wildavsky; Bardach; Stigler; Wachter",
+   "k": "Journals",
+   "u": "",
+   "y": "Named mechanisms",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "Burbank, Farhang and Kritzer; Lemos; Adelman and Glicksman; Ezzell",
+   "k": "Journals",
+   "u": "https://core.ac.uk/download/151693781.pdf",
+   "y": "Private and state enforcement design; severability",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Liesenfeld and Dingemanse; Ropes and Gray; Freshfields",
+   "k": "Practitioner alerts",
+   "u": "https://facctconference.org/static/papers24/facct24-120.pdf",
+   "y": "Open-source label; state AI preemption; EU deferral",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "GAO products 26-108896, 22-104915, 16-189, 15-476, 22-105715, 26-107181, 05-458, 24-107471",
+   "k": "Oversight bodies",
+   "u": "https://www.gao.gov/products/gao-26-108896",
+   "y": "Matters for Congress; structural defects",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Inspector general reports: State ISP-I-20-19, DHS OIG-18-24, DOL 19-21-001-03-315",
+   "k": "Oversight bodies",
+   "u": "https://www.oversight.gov/sites/default/files/documents/reports/2020-08/ISP-I-20-19.pdf",
+   "y": "Lawful but unintended use of exceptions",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "U.S. Courts project page; Levy and Narechania",
+   "k": "Courts",
+   "u": "https://www.uscourts.gov/data-news/judiciary-news/2015/09/10/project-statutory-construction-promotes-inter-branch-communications",
+   "y": "Opinion transmission counts and categories",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Ten Supreme Court opinions and one First Circuit opinion",
+   "k": "Courts",
+   "u": "",
+   "y": "Single-word and structural defects",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "ACUS: Statutory Review Program, Rec. 2015-2, Rec. 78-3, Rec. 2014-5",
+   "k": "Oversight bodies",
+   "u": "https://acus.gov/node/3395",
+   "y": "Technical assistance, deadlines, retrospective review",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "CBO baseline page; Brookings; Peterson Foundation",
+   "k": "Policy institutes",
+   "u": "https://www.cbo.gov/publication/58916",
+   "y": "Scoring conventions",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "UK Cm 7320; Texas Sunset Commission",
+   "k": "Oversight bodies",
+   "u": "https://assets.publishing.service.gov.uk/media/5a7c82caed915d48c24103d5/7320.pdf",
+   "y": "Post-legislative scrutiny; agency sunset review",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "ProPublica, KFF Health News, Bloomberg Tax, Bloomberg Government, Roll Call, Lawfare, Just Security, Yale JREG, The Lever, The American Prospect, Reason, The Daily Signal, FactCheck.org, PolitiFact",
+   "k": "Investigative journalism",
+   "u": "",
+   "y": "Text-level case studies by beat",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "404 Media, Sludge, Washington Examiner",
+   "k": "Investigative journalism",
+   "u": "",
+   "y": "Case studies",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "National Review, The Dispatch, Heritage Foundation",
+   "k": "Investigative journalism",
+   "u": "",
+   "y": "Titles of relevant pieces",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "Tax Notes, Politico, SCOTUSblog, The Regulatory Review, The Markup, GovTrack",
+   "k": "Investigative journalism",
+   "u": "",
+   "y": "Possible case studies",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "Brennan, AFR, Better Markets, CBPP, ITEP, EFF, CDT, EPIC, AEI, AAF, NTU Foundation, Cato, CEI, R Street, Tax Foundation, Niskanen, CLC, POGO, CRFB, Taxpayers for Common Sense, BPC",
+   "k": "Policy institutes",
+   "u": "",
+   "y": "Provision-level critiques",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "Public Citizen, CREW, ACLU, Mercatus Center",
+   "k": "Policy institutes",
+   "u": "",
+   "y": "Possible critiques",
+   "o": "",
+   "st": "listed"
+  },
+  {
+   "n": "Davis Polk, EY, Cooley, Schneider Downs, Barclay Damon, Sheppard Mullin via National Law Review, Davis Wright Tremaine, Mayer Brown",
+   "k": "Practitioner alerts",
+   "u": "",
+   "y": "Planning routes and agency responses",
+   "o": "",
+   "st": "used"
+  },
+  {
+   "n": "KPMG, Sullivan and Cromwell, Deloitte, Bracewell",
+   "k": "Practitioner alerts",
+   "u": "",
+   "y": "Planning routes",
+   "o": "",
+   "st": "listed"
+  }
+ ],
+ "standards": [
+  {
+   "n": "House Legislative Counsel Manual on Drafting Style (2022 edition)",
+   "who": "House Office of the Legislative Counsel",
+   "u": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/documents/ManualDraftStyle_2022.pdf",
+   "says": "Use the present tense, singular and active voice, \"may\" for a power, \"shall\" for a duty and \"may not\" for a prohibition. Discourage findings and purposes (sec. 325), and a severability clause is unnecessary unless it says in detail which provisions fall (sec. 328).",
+   "public": true
+  },
+  {
+   "n": "House Legislative Counsel Guide to Legislative Drafting (web)",
+   "who": "House Office of the Legislative Counsel",
+   "u": "https://legcounsel.house.gov/holc-guide-legislative-drafting",
+   "says": "States the inside-the-quotes rule for amendatory text and the rule on citing positive law titles.",
+   "public": true
+  },
+  {
+   "n": "House Legislative Counsel Quick Guide (revised 10 June 2026)",
+   "who": "House Office of the Legislative Counsel",
+   "u": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/evo-media-document/quick_guide_6_10_26.pdf",
+   "says": "A short guide of House drafting conventions, revised 10 June 2026.",
+   "public": true
+  },
+  {
+   "n": "House Legislative Counsel Introduction to Legislative Drafting (revised 10 June 2026)",
+   "who": "House Office of the Legislative Counsel",
+   "u": "https://legcounsel.house.gov/sites/evo-subsites/legcounsel-evo.house.gov/files/evo-media-document/intro_to_drafting_6_10_26.pdf",
+   "says": "Lists drafter's questions: to whom the policy applies, what exceptions exist, who carries it out, \"What if the policy is not followed?\", whether penalties are civil or criminal, how much lead time is needed, and whether transitional rules are required.",
+   "public": true
+  },
+  {
+   "n": "Senate Legislative Drafting Manual (February 1997)",
+   "who": "Senate Office of the Legislative Counsel",
+   "u": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf",
+   "says": "\"'And/or' has not gained acceptance in legislative drafting\" (sec. 302), and \"Avoid the use of 'notwithstanding any other provision of law'\" (sec. 314). A severability clause \"is unnecessary\" (sec. 131), and a sunset of authority does not repeal amendments the Act made (sec. 127).",
+   "public": true
+  },
+  {
+   "n": "Title 1 of the U.S. Code (1 U.S.C. 1 and chapter 2)",
+   "who": "Congress, codified by the Office of the Law Revision Counsel",
+   "u": "https://www.law.cornell.edu/uscode/text/1/1",
+   "says": "Default meanings apply unless the context indicates otherwise: singular includes plural, present tense includes the future, and \"person\" includes corporations. Each section should contain, as nearly as may be, a single proposition of enactment, and a repealed Act is not revived by repeal of the repealer unless expressly provided.",
+   "public": true
+  },
+  {
+   "n": "Office of the Law Revision Counsel positive law codification page",
+   "who": "Office of the Law Revision Counsel",
+   "u": "https://uscode.house.gov/codification/legislation.shtml",
+   "says": "Explains that a positive law title is amended directly while a non-positive title is amended through the underlying Act.",
+   "public": true
+  },
+  {
+   "n": "House Rules and Manual, 118th Congress (Ramseyer rule)",
+   "who": "U.S. House of Representatives",
+   "u": "https://www.govinfo.gov/content/pkg/HMAN-118/html/HMAN-118-pg662.htm",
+   "says": "A committee report must print the text of each section to be repealed and \"a comparative print of each amendment\".",
+   "public": true
+  },
+  {
+   "n": "Standing Rules of the Senate (117th Congress print, 2022)",
+   "who": "U.S. Senate",
+   "u": "https://www.rules.senate.gov/download/the-rules-of-the-senate-117th",
+   "says": "Contains the Cordon rule, requires a cost estimate and a regulatory impact evaluation in committee reports, bars general legislation on appropriations bills and confines conferees to matter committed to them.",
+   "public": true
+  },
+  {
+   "n": "Byrd rule (CRS Report RL30862, 2016 version)",
+   "who": "U.S. Senate, as described by the Congressional Research Service",
+   "u": "https://www.congress.gov/crs_external_products/RL/PDF/RL30862/RL30862.16.pdf",
+   "says": "A reconciliation provision is extraneous on six grounds, including one that it \"does not produce a change in outlays or revenues\".",
+   "public": true
+  },
+  {
+   "n": "OMB Circular A-19 (1979)",
+   "who": "Office of Management and Budget",
+   "u": "https://www.whitehouse.gov/wp-content/uploads/2017/11/Circular-019.pdf",
+   "says": "Agency legislative proposals must carry a section-by-section analysis and budget and personnel impacts, and backdoor financing is limited.",
+   "public": true
+  },
+  {
+   "n": "Plain Writing Act of 2010",
+   "who": "Congress",
+   "u": "https://www.govinfo.gov/content/pkg/PLAW-111publ274/html/PLAW-111publ274.htm",
+   "says": "Covers executive agency documents only, excludes regulations and bars judicial review of compliance, so it does not reach bills.",
+   "public": true
+  },
+  {
+   "n": "Federal Register Document Drafting Handbook",
+   "who": "Office of the Federal Register",
+   "u": "https://www.archives.gov/federal-register/write/handbook",
+   "says": "Governs Federal Register documents.",
+   "public": true
+  },
+  {
+   "n": "Executive Order 12988, as described in CRS Report 97-589",
+   "who": "President of the United States",
+   "u": "https://www.everycrsreport.com/files/20111219_97-589_ecc097f4f874b4d55b934f53cbb035432bfba150.pdf",
+   "says": "Directs executive drafters to state limitations periods, preemptive effect, retroactivity, burdens of proof and key definitions in clear language.",
+   "public": true
+  },
+  {
+   "n": "Uniform Law Commission drafting rules (as quoted in a Multistate Tax Commission deck)",
+   "who": "Uniform Law Commission",
+   "u": "https://www.mtc.gov/wp-content/uploads/2023/02/Drafting-Rules-for-Uniform-Statutes-Regulations.pdf",
+   "says": "\"Do NOT use 'shall' or 'must' to state a rule of law\" and \"Do not include substantive provisions in a definition.\"",
+   "public": true
+  },
+  {
+   "n": "UK Office of the Parliamentary Counsel drafting guidance (March 2024)",
+   "who": "UK Office of the Parliamentary Counsel",
+   "u": "https://assets.publishing.service.gov.uk/media/660407d091a320001a82b06b/2024.03.19.Drafting-guidance.pdf",
+   "says": "Avoids the legislative \"shall\", warns against \"sandwich\" provisions and mixed conjunctions, and says to add \"or both\" where \"or\" is inclusive.",
+   "public": true
+  },
+  {
+   "n": "EU Joint Practical Guide on legislative drafting",
+   "who": "European Parliament, Council and Commission",
+   "u": "https://eur-lex.europa.eu/content/techleg/EN-legislative-drafting-guide.pdf",
+   "says": "Bars circular and serial references, requires a static reference to say so, and bars autonomous substantive provisions inside amending acts.",
+   "public": true
+  },
+  {
+   "n": "Australian Drafting Directions",
+   "who": "Australian Office of Parliamentary Counsel",
+   "u": "https://www.opc.gov.au/drafting-resources/drafting-directions",
+   "says": "Adds subject-specific directions on offences, regulatory powers, evidence and conferral of powers; only titles and dates were confirmed.",
+   "public": true
+  }
+ ]
+}

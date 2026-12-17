@@ -1,0 +1,11 @@
+# What the API needs beyond the standard library. Installed into var/venv locally
+# and into the runner's Python in continuous integration. Exact versions, so a
+# check that passes once passes again.
+anthropic==2.10.0
+fastapi==0.115.6
+uvicorn==0.32.1
+httpx==0.28.1
+# The database driver, imported only by api/store.py (M1 steps 1 and 3). The
+# binary package carries its own libpq, so nothing else needs installing.
+psycopg==3.2.13
+psycopg-binary==3.2.13

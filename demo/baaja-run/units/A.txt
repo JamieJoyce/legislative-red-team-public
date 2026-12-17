@@ -1,0 +1,206 @@
+b95	DIVISION A--COMMITTEE ON ENVIRONMENT AND PUBLIC WORKS
+b96	TITLE I--NATIONAL ENVIRONMENTAL POLICY ACT OF 1969
+b97	Subtitle A--Declaration of Environmental Policy
+b98	SEC. 1101. PURPOSES; PROCEDURE; SAVINGS PROVISION.
+b99	  Section 2 of the National Environmental Policy Act of 1969 (42 U.S.C. 4321) is amended--
+b100	    (1) by striking the section heading and designation and all that follows through "are: To declare" and inserting the following:
+b101	  "SEC. 2. PURPOSES; PROCEDURE; SAVINGS PROVISION.
+b102	  "(a) Purposes.--The purposes of this Act are--
+b103	    "(1) to declare";
+b104	    (2) in subsection (a) (as so designated)--
+b105	      (A) in paragraph (1) (as so designated), by striking "to promote" and inserting the following:
+b106	    "(2) to promote";
+b107	      (B) in paragraph (2) (as so designated), by striking "to enrich" and inserting the following:
+b108	    "(3) to enrich"; and
+b109	      (C) in paragraph (3) (as so designated), by striking "to establish a Council on Environmental Quality" and inserting the following:
+b110	    "(4) to establish a Council on Environmental Quality"; and
+b111	    (3) by adding at the end the following:
+b112	  "(b) Procedure.--This Act prescribes a procedure by which Federal agencies shall consider and inform the public about the reasonably foreseeable environmental effects of major Federal actions on the human environment of the United States, the result of which shall be an informational document for the purposes of consideration in Federal decisionmaking.
+b113	  "(c) Savings Provision.--Nothing in this Act mandates a particular outcome as a result of the use of the procedure described in subsection (b).".
+b114	SEC. 1102. DEFINITIONS.
+b115	  (a) In General.--The National Environmental Policy Act of 1969 is amended by inserting after section 2 (42 U.S.C. 4321) the following:
+b116	  "SEC. 3. DEFINITIONS.
+b117	  "In this Act:
+b118	    "(1) Agency cerpo.--The term `agency CERPO' means the chief environmental review and permitting officer of each key permitting agency, as appointed by the head of the key permitting agency.
+b119	    "(2) Authorization.--The term `authorization' means any lease, right-of-way, easement, license, permit, approval, finding, determination, or other administrative decision issued by a Federal agency or any interagency consultation that is required or authorized under Federal law to implement a proposed agency action.
+b120	    "(3) Categorical exclusion.--The term `categorical exclusion' means a category of actions that a Federal agency has determined, or Congress has deemed by statute, normally does not significantly affect the quality of the human environment, within the meaning of section 102(2)(C).
+b121	    "(4) Chairman.--The term `Chairman' means the Chairman of the Council.
+b122	    "(5) Cooperating agency.--The term `cooperating agency' means any Federal, State, Tribal, or local agency (including a county, borough, parish, city, and any other political subdivision of a State) that has been designated as a cooperating agency under section 107(a)(2)(A).
+b123	    "(6) Council.--The term `Council' means the Council on Environmental Quality established by section 202.
+b124	    "(7) ENEPA technologies.--The term `eNEPA technologies' means digital tools, applications, and other technological capabilities used by agencies to support the responsibilities of the agency with respect to environmental review or other types of authorizations.
+b125	    "(8) Environmental assessment.--The term `environmental assessment' means an environmental assessment prepared under section 106(b)(1)(A).
+b126	    "(9) Environmental document.--The term `environmental document' means an environmental impact statement, an environmental assessment, or a finding of no significant impact.
+b127	    "(10) Environmental impact statement.--The term `environmental impact statement' means a detailed written statement that is required by section 102(2)(C).
+b128	    "(11) Environmental infrastructure program or authority.--
+b129	      "(A) In general.--The term `environmental infrastructure program or authority' means a program or authority of the Secretary of the Army to provide assistance to a non-Federal interest for carrying out water-related environmental infrastructure or environmental assistance and resource protection and development projects.
+b130	      "(B) Inclusions.--The term `environmental infrastructure program or authority' includes--
+b131	        "(i) section 1113 of the Water Resources Development Act of 1986 (Public Law 99-662; 100 Stat. 4232; 110 Stat. 3719, 136 Stat. 3781; 138 Stat. 3161);
+b132	        "(ii) section 217 of the Water Resources Development Act of 1992 (43 U.S.C. 390h-4 note; Public Law 102-580);
+b133	        "(iii) section 218 of the Water Resources Development Act of 1992 (43 U.S.C. 390h-5 note; Public Law 102-580);
+b134	        "(iv) section 219 of the Water Resources Development Act of 1992 (Public Law 102-580; 106 Stat. 4835);
+b135	        "(v) section 220 of the Water Resources Development Act of 1992 (Public Law 102-580; 106 Stat. 4836);
+b136	        "(vi) section 313 of the Water Resources Development Act of 1992 (Public Law 102-580; 106 Stat. 4845);
+b137	        "(vii) section 324 of the Water Resources Development Act of 1992 (Public Law 102-580; 106 Stat. 4849);
+b138	        "(viii) section 340 of the Water Resources Development Act of 1992 (Public Law 102-580; 106 Stat. 4856);
+b139	        "(ix) section 522 of the Water Resources Development Act of 1996 (Public Law 104-303; 110 Stat. 3766);
+b140	        "(x) section 531 of the Water Resources Development Act of 1996 (Public Law 104-303; 110 Stat. 3773);
+b141	        "(xi) section 552 of the Water Resources Development Act of 1996 (Public Law 104-303; 110 Stat. 3779);
+b142	        "(xii) section 566 of the Water Resources Development Act of 1996 (Public Law 104-303; 110 Stat. 3786);
+b143	        "(xiii) section 584 of the Water Resources Development Act of 1996 (Public Law 104-303; 110 Stat. 3791);
+b144	        "(xiv) section 569 of the Water Resources Development Act of 1999 (Public Law 106-53; 113 Stat. 368);
+b145	        "(xv) section 570 of the Water Resources Development Act of 1999 (Public Law 106-53; 113 Stat. 369);
+b146	        "(xvi) section 571 of the Water Resources Development Act of 1999 (Public Law 106-53; 113 Stat. 371);
+b147	        "(xvii) section 573 of the Water Resources Development Act of 1999 (Public Law 106-53; 113 Stat. 372);
+b148	        "(xviii) section 592 of the Water Resources Development Act of 1999 (Public Law 106-53; 113 Stat. 379);
+b149	        "(xix) section 593 of the Water Resources Development Act of 1999 (Public Law 106-53; 113 Stat. 380);
+b150	        "(xx) section 594 of the Water Resources Development Act of 1999 (Public Law 106-53; 113 Stat. 381);
+b151	        "(xxi) section 595 of the Water Resources Development Act of 1999 (Public Law 106-53; 113 Stat. 383);
+b152	        "(xxii) section 528 of the Water Resources Development Act of 2000 (Public Law 106-541; 114 Stat. 2657);
+b153	        "(xxiii) section 542 of the Water Resources Development Act of 2000 (Public Law 106-541; 114 Stat. 2671);
+b154	        "(xxiv) section 5039 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1206);
+b155	        "(xxv) section 5061 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1215);
+b156	        "(xxvi) section 5065 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1217);
+b157	        "(xxvii) section 5074 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1223);
+b158	        "(xxviii) section 5082 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1226);
+b159	        "(xxix) section 5085 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1228);
+b160	        "(xxx) section 5113 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1237);
+b161	        "(xxxi) section 5130 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1247);
+b162	        "(xxxii) section 5138 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1250);
+b163	        "(xxxiii) section 5140 of the Water Resources Development Act of 2007 (Public Law 110-114; 121 Stat. 1251);
+b164	        "(xxxiv) section 8319 of the Water Resources Development Act of 2022 (Public Law 117-263; 136 Stat. 3784);
+b165	        "(xxxv) section 8353 of the Water Resources Development Act of 2022 (Public Law 117-263; 136 Stat. 3800);
+b166	        "(xxxvi) section 8359 of the Water Resources Development Act of 2022 (Public Law 117-263; 136 Stat. 3802);
+b167	        "(xxxvii) section 1332 of the Water Resources Development Act of 2024 (Public Law 118-272; 138 Stat. 3145);
+b168	        "(xxxviii) section 1340 of the Water Resources Development Act of 2024 (Public Law 118-272; 138 Stat. 3149);
+b169	        "(xxxix) section 1344 of the Water Resources Development Act of 2024 (Public Law 118-272; 138 Stat. 3153);
+b170	        "(xl) section 1348 of the Water Resources Development Act of 2024 (Public Law 118-272; 138 Stat. 3157);
+b171	        "(xli) section 1349 of the Water Resources Development Act of 2024 (Public Law 118-272; 138 Stat. 3158); and
+b172	        "(xlii) any other similar program or authority that the Secretary of the Army determines to be appropriate.
+b173	    "(12) Environmental review.--The term `environmental review' means the agency procedures and processes for preparing an environmental document for a proposed agency action under this Act.
+b174	    "(13) Finding of no significant impact.--The term `finding of no significant impact' means a determination that a proposed agency action does not require the issuance of an environmental impact statement.
+b175	    "(14) Indian tribe.--The term `Indian Tribe' has the meaning given the term in section 4 of the Indian Self- Determination and Education Assistance Act (25 U.S.C. 5304).
+b176	    "(15) Key permitting agency.--
+b177	      "(A) In general.--The term `key permitting agency' means a Federal agency that commonly engages in environmental review or other types of authorizations.
+b178	      "(B) Inclusions.--The term `key permitting agency' includes--
+b179	        "(i) the Department of Agriculture;
+b180	        "(ii) the Department of Commerce;
+b181	        "(iii) the Department of the Interior;
+b182	        "(iv) the Department of Energy;
+b183	        "(v) the Department of Transportation;
+b184	        "(vi) the Department of Defense;
+b185	        "(vii) the Environmental Protection Agency;
+b186	        "(viii) the Federal Energy Regulatory Commission;
+b187	        "(ix) the Nuclear Regulatory Commission;
+b188	        "(x) the Department of Homeland Security;
+b189	        "(xi) the Department of Housing and Urban Development;
+b190	        "(xii) the Corps of Engineers;
+b191	        "(xiii) the Advisory Council on Historic Preservation; and
+b192	        "(xiv) any other Federal agency, as determined by the Chairman.
+b193	    "(16) Lead agency.--The term `lead agency' means, with respect to a proposed agency action--
+b194	      "(A) the Federal agency that proposed such action under section 107(a)(1)(A)(i);
+b195	      "(B) the Federal agency designated under section 107(a)(1)(A)(ii); or
+b196	      "(C) the Federal agency designated by the Chairman under section 107(a)(1)(B)(ii).
+b197	    "(17) Made public; make public.--The terms `made public' and `make public', with respect to a document, mean that the document is published in a single location on the primary website of the applicable Federal agency with--
+b198	      "(A) hyperlinks to the document prominently displayed on the website; and
+b199	      "(B) the date of initial publication of the document displayed and maintained on the website.
+b200	    "(18) Major federal action.--
+b201	      "(A) In general.--The term `major Federal action' means a proposed agency action subject to the requirements of this Act that the agency carrying out the proposed agency action determines is subject to substantial Federal control and responsibility.
+b202	      "(B) Exclusions.--The term `major Federal action' does not include--
+b203	        "(i) a proposed agency action associated with a non-Federal project or undertaking--
+b204	          "(I) with no or minimal Federal funding;
+b205	          "(II) with no or minimal Federal involvement where a Federal agency cannot control the outcome of the project or undertaking; or
+b206	          "(III) for which the only Federal involvement is a loan guarantee or loan;
+b207	        "(ii) funding assistance solely in the form of general revenue-sharing funds which do not provide Federal agency compliance or enforcement responsibility over the subsequent use of such funds;
+b208	        "(iii) grants (including capitalization grants), cost-share awards, or other forms of financial assistance where a Federal agency does not exercise predominant control and responsibility over the subsequent use of such financial assistance or the environmental effect of the action;
+b209	        "(iv) business loan guarantees provided by the Small Business Administration pursuant to subsection (a) or (b) of section 7 of the Small Business Act (15 U.S.C. 636) or title V of the Small Business Investment Act of 1958 (15 U.S.C. 695 et seq.);
+b210	        "(v) bringing judicial or administrative civil or criminal enforcement actions;
+b211	        "(vi) extraterritorial activities or decisions, which means agency activities or decisions with effects located entirely outside of the territory of the United States or the outer Continental Shelf (as defined in section 2 of the Outer Continental Shelf Lands Act (43 U.S.C. 1331));
+b212	        "(vii) activities or decisions that are non-discretionary and made in accordance with the statutory authority of the agency;
+b213	        "(viii) routine agency actions that are administrative in nature, including actions relating to personnel and fiscal management, training, recordkeeping, procurement, budgeting, travel, the repair of Federal facilities to return those facilities to their previous condition, or the maintenance of Federal facilities, subject to the condition that the cost of the action does not exceed $10,000,000;
+b214	        "(ix) notwithstanding any other provision of law, any proposed agency action associated with a project to repair, reconstruct, restore, retrofit, or replace lifeline infrastructure (as defined in section 4 of the Earthquake Hazards Reduction Act of 1977 (42 U.S.C. 7703) and referred to in this clause as `lifeline infrastructure'), if the head of the relevant Federal agency determines the repair, reconstruction, restoration, retrofit, or replacement is in the immediate vicinity of the lifeline infrastructure and does not alter the function or increase the capacity of the lifeline infrastructure by more than 20 percent as compared to the capacity of the original condition of the lifeline infrastructure, subject to the condition that, in the case of lifeline infrastructure that is a highway or bridge, the repair, reconstruction, restoration, retrofit, or replacement of that highway or bridge does not result in additional through travel lanes;
+b215	        "(x) notwithstanding any other provision of law, any proposed agency action associated with a geothermal observation test project (as defined in section 30(a) of the Geothermal Steam Act of 1970);
+b216	        "(xi) notwithstanding any other provision of law, any proposed agency action associated with transmission activities described in section 216A(b) of the Federal Power Act;
+b217	        "(xii) notwithstanding any other provision of law, any proposed agency action associated with a covered activity (as defined in subsection (i)(1) of section 7 of the Natural Gas Act (15 U.S.C. 717f));
+b218	        "(xiii) a proposed agency action, the effects of which were previously evaluated by another agency in compliance with this Act; or
+b219	        "(xiv) any proposed agency action associated with a project--
+b220	          "(I) carried out under--
+b221	            "(aa) a continuing authority program (as defined in section 7001(c)(1)(D)(iii) of the Water Resources Reform and Development Act of 2014 (33 U.S.C. 2282d(c)(1)(D)(iii))); or
+b222	            "(bb) an environmental infrastructure program or authority; and
+b223	          "(II) for which the Federal share of the cost of that project does not exceed $50,000,000.
+b224	    "(19) Programmatic environmental document.--The term `programmatic environmental document' means an environmental assessment or environmental impact statement analyzing all or some of the environmental effects of a policy, program, plan, or group of related actions.
+b225	    "(20) Project sponsor.--The term `project sponsor' means an entity, including any Federal, private, public-private, State, local (including a county, borough, parish, city, and any other political subdivision of a State), or Tribal entity, that seeks an authorization for a proposed agency action.
+b226	    "(21) Record of decision.--The term `record of decision' means a document, which may be issued concurrent with or following a final environmental document, that explains the decision of an agency with respect to a proposed agency action.
+b227	    "(22) Record of stakeholder engagement.--The term `record of stakeholder engagement' means a document, not to exceed 20 pages, including any citations or appendices, detailing pre- application engagement of a project sponsor with local governmental, Tribal, and community entities relating to an authorization for a proposed agency action for which an environmental review is required under this Act that only includes the following:
+b228	      "(A) A brief list of pre-application engagement by the project sponsor with Federal agencies relating to the authorization for the proposed agency action, including the dates of meetings with the Federal agencies.
+b229	      "(B) A list of pre-application engagement by the project sponsor with State, local, and Tribal officials and local community entities relating to the authorization for the proposed agency action, including the date of meetings with those officials, a brief summary of any feedback received, and any ways in which feedback from stakeholders was incorporated into the proposed agency action.
+b230	    "(23) Special expertise.--The term `special expertise' means statutory responsibility, agency mission, or related program experience.
+b231	    "(24) State.--The term `State' means--
+b232	      "(A) each of the several States of the United States;
+b233	      "(B) the District of Columbia;
+b234	      "(C) the Commonwealth of Puerto Rico;
+b235	      "(D) Guam;
+b236	      "(E) American Samoa;
+b237	      "(F) the Commonwealth of the Northern Mariana Islands; and
+b238	      "(G) the United States Virgin Islands.
+b239	    "(25) State agency.--The term `State agency' means any agency, department, board, commission, or other government entity of a State.
+b240	    "(26) Statement of purpose and need.--The term `statement of purpose and need' means a brief summary by the lead agency that clearly explains--
+b241	      "(A) the underlying purpose of the proposed agency action;
+b242	      "(B) the need for the proposed agency action; and
+b243	      "(C) the goals of the project sponsor, as applicable.".
+b244	  (b) Conforming Amendments.--
+b245	    (1) The National Environmental Policy Act of 1969 is amended by striking section 111 (42 U.S.C. 4336e).
+b246	    (2) Section 9909(c)(1) of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. 4659(c)(1)) is amended by striking "section 111 of NEPA (42 U.S.C. 4336e)" and inserting "section 3 of NEPA".
+b247	    (3) Section 4(l)(2)(F)(i) of the Good Samaritan Remediation of Abandoned Hardrock Mines Act of 2024 (30 U.S.C. 1245 note; Public Law 118-155) is amended by striking "section 111 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336e)" and inserting "section 3 of the National Environmental Policy Act of 1969".
+b248	    (4) Section 2232(a) of the Economic Development Reauthorization Act of 2024 (42 U.S.C. 3211 note; Public Law 118-272) is amended by striking "section 111 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336e)" and inserting "section 3 of the National Environmental Policy Act of 1969".
+b249	    (5) The Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025 (Public Law 118-159) is amended--
+b250	      (A) in section 1412(b)(2) (50 U.S.C. 98b note), by striking "section 111 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336e)" and inserting "section 3 of the National Environmental Policy Act of 1969"; and
+b251	      (B) in section 3511(c)(3)(A) (46 U.S.C. 50505 note), by striking "section 111 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336e)" and inserting "section 3 of the National Environmental Policy Act of 1969".
+b252	SEC. 1103. IMPLEMENTING PROCEDURES.
+b253	  Section 103 of the National Environmental Policy Act of 1969 (42 U.S.C. 4333) is amended--
+b254	    (1) by striking the section designation and all that follows through "All agencies" and inserting the following:
+b255	  "SEC. 103. IMPLEMENTING PROCEDURES.
+b256	  "(a) Initial Review.--All agencies"; and
+b257	    (2) by adding at the end the following:
+b258	  "(b) Implementation Requirements.--Not later than 180 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, each agency of the Federal Government shall make any changes to the existing regulations, procedures, or policies of the agency that are necessary to implement the intent, purposes, and procedures set forth in this Act (including the amendments made to this Act by the Bipartisan American Affordability and Jobs Act of 2026).
+b259	  "(c) Consistency.--To the maximum extent practicable, the Chairman shall work to standardize the procedures of all agencies of the Federal Government to implement this Act.
+b260	  "(d) Technical Assistance.--At the request of an agency of the Federal Government, the Chairman may provide technical assistance to that agency in carrying out subsection (b).".
+b261	SEC. 1104. COOPERATION OF AGENCIES; REPORTS; AVAILABILITY OF INFORMATION; RECOMMENDATIONS; INTERNATIONAL AND NATIONAL COORDINATION OF EFFORTS.
+b262	  Section 102(2) of the National Environmental Policy Act of 1969 (42 U.S.C. 4332(2)) is amended--
+b263	    (1) by striking subparagraph (B) and inserting the following:
+b264	      "(B) identify and develop methods and procedures, to implement the requirements of this Act, in consultation with the Chairman, that--
+b265	        "(i) will ensure that presently unquantified environmental amenities and values may be given appropriate consideration in decisionmaking along with economic and technical considerations; and
+b266	        "(ii) are consistent with the requirements for minimum functional requirements and data and technology standards for agency implementation of eNEPA technologies;";
+b267	    (2) in subparagraph (C)--
+b268	      (A) in the matter preceding clause (i), by striking "responsible official" and inserting "lead agency";
+b269	      (B) by indenting clauses (i) through (v) appropriately;
+b270	      (C) in clause (ii), by striking "proposal" and inserting "proposed agency action";
+b271	      (D) in clause (v), by striking the period at the end and inserting a semicolon; and
+b272	      (E) in the undesignated matter following clause (v), in the second sentence--
+b273	        (i) by striking "Council on Environmental Quality" and inserting "Council"; and
+b274	        (ii) by striking "proposal" and inserting "proposed agency action"; and
+b275	    (3) in subparagraph (L), by striking "Council on Environmental Quality established by title II of this Act" and inserting "Council".
+b276	SEC. 1105. PROCEDURE FOR DETERMINATION OF LEVEL OF REVIEW.
+b277	  Section 106 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336) is amended--
+b278	    (1) in subsection (a)--
+b279	      (A) in paragraph (2)--
+b280	        (i) by striking "one of the agency's categorical exclusions" and inserting "1 or a combination of multiple categorical exclusions (excluding multiple applications of the same or similar categorical exclusions that are based on size, acreage, or dollar amount thresholds) of the agency"; and
+b281	        (ii) by inserting "a categorical exclusion established by Congress," after "section 109 of this Act,";
+b282	      (B) in paragraph (3), by striking "or" at the end;
+b283	      (C) in paragraph (4), by striking "proposed action." and inserting "proposed agency action;"; and
+b284	      (D) by adding at the end the following:
+b285	    "(5) the proposed agency action relates to a project or action that has been reviewed pursuant to a State environmental review statute or a Tribal environmental review statute, ordinance, resolution, regulation, or formally adopted policy and the lead agency determines that the review serves a similar function as Federal agency compliance with this Act; or
+b286	    "(6) the agency determines the proposed agency action is an action for which compliance by the agency with the requirements of another Federal law serves a similar function as compliance by the agency with this Act with respect to the action.";
+b287	    (2) in subsection (b)--
+b288	      (A) by redesignating paragraphs (1) and (2) as paragraphs (2) and (1), respectively, and moving the paragraphs so as to appear in numerical order; and
+b289	      (B) in paragraph (1) (as so redesignated)--
+b290	        (i) in the first sentence, by striking "An agency" and inserting the following:
+b291	      "(A) In general.--Except as provided in subparagraph (B), a lead agency";
+b292	        (ii) in subparagraph (A) (as so designated)--
+b293	          (I) in the first sentence--
+b294	            (aa) by striking "one of the agency's categorical exclusions" and inserting "1 or a combination of multiple categorical exclusions (excluding multiple applications of the same or similar categorical exclusions that are based on size, acreage, or dollar amount thresholds) of the agency"; and
+b295	            (bb) by inserting "a categorical exclusion established by Congress," after "section 109 of this Act,"; and
+b296	          (II) in the second sentence, by striking "a Federal" and inserting "the lead"; and
+b297	        (iii) by adding at the end the following:
+b298	      "(B) Project sponsor request.--At the request of a project sponsor, if a lead agency has begun the preparation of an environmental assessment pursuant to subparagraph (A), the lead agency shall discontinue the preparation of the environmental assessment and proceed to the preparation of an environmental impact statement for the applicable proposed agency action."; and
+b299	    (3) by adding at the end the following:
+b300	  "(c) Effect of Threshold Determination on Other Agencies.--If a lead agency determines that an environmental document is not required to be prepared with respect to a proposed agency action under subsection (a), no agency shall prepare an environmental document with respect to the proposed agency action.".

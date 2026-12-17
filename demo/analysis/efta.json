@@ -1,0 +1,1901 @@
+{
+ "id": "efta",
+ "short": "Epstein Files Transparency Act",
+ "cite": "H.R. 4405, Public Law 119-38",
+ "sponsor": "Rep. Ro Khanna, with Rep. Thomas Massie",
+ "status": "Enacted November 19, 2025",
+ "sourceUrl": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm",
+ "cls": {
+  "vehicle": "Bill (H.R.)",
+  "function": "Freestanding mandate on one official",
+  "stage": "Enacted public law",
+  "force": "binding",
+  "banner": "This is binding law. It orders the Attorney General to publish Justice Department records about Jeffrey Epstein within 30 days.",
+  "checks": "All families run. Definitions, enforcement and scope of who is bound come first for a freestanding mandate.",
+  "card": "It orders the Attorney General to publish Justice Department records about Jeffrey Epstein within 30 days."
+ },
+ "purpose": {
+  "stated": [
+   {
+    "t": "To require the Attorney General to release all documents and records in possession of the Department of Justice relating to Jeffrey Epstein, and for other purposes.",
+    "w": "Long title"
+   }
+  ],
+  "marketed": [
+   {
+    "t": "Records cannot be held back on the basis of embarrassment, reputational harm, or political sensitivity.",
+    "l": "CP24 summary of the bill text",
+    "u": "https://www.cp24.com/news/world/2025/11/19/how-one-major-exception-could-allow-the-us-to-withhold-parts-of-the-epstein-files"
+   },
+   {
+    "t": "The Attorney General told reporters the Department would follow the law with maximum transparency while protecting victims.",
+    "l": "CP24",
+    "u": "https://www.cp24.com/news/world/2025/11/19/how-one-major-exception-could-allow-the-us-to-withhold-parts-of-the-epstein-files"
+   }
+  ],
+  "ladder": {
+   "mechanism": "Order one official to publish one department's unclassified records within 30 days.",
+   "outcome": "The public can read the government's records on Epstein and the people connected to him.",
+   "aim": "Accountability for those involved and for the government's own handling of the case, without further harm to survivors."
+  }
+ },
+ "promises": [
+  {
+   "p": "Release all documents and records relating to Jeffrey Epstein",
+   "src": "Long title",
+   "v": "partly",
+   "prov": "Sec. 2(a)",
+   "why": "The operative text reaches only unclassified records in the possession of the Department of Justice. Records at other agencies and classified records are outside the mandate.",
+   "f": [
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "p": "Release within 30 days",
+   "src": "Sec. 2(a)",
+   "v": "paper",
+   "prov": "Sec. 2(a)",
+   "why": "The deadline is stated, but the Act attaches no consequence to missing it and has no enforcement clause of its own. The deadline passed with about half the pages unreleased.",
+   "f": [
+    "E4",
+    "E11"
+   ]
+  },
+  {
+   "p": "No withholding for embarrassment, reputational harm or political sensitivity",
+   "src": "Sec. 2(b)(1)",
+   "v": "paper",
+   "prov": "Sec. 2(b)(1)",
+   "why": "The prohibition is clear, but the five permitted grounds in subsection (c) are judged by the same official, and the Act builds in no outside review. A court began reviewing withheld documents only in July 2026, in a suit brought under a different statute.",
+   "f": [
+    "E8",
+    "E11",
+    "E13"
+   ]
+  },
+  {
+   "p": "Protect victims",
+   "src": "Statement by the Attorney General",
+   "v": "paper",
+   "prov": "Sec. 2(c)(1)(A)",
+   "why": "Redaction of victims' identifying information is permitted, not required.",
+   "f": [
+    "E1"
+   ]
+  },
+  {
+   "p": "Name the government officials and politically exposed persons in the files",
+   "src": "Sec. 3(3)",
+   "v": "partly",
+   "prov": "Sec. 3(3)",
+   "why": "The list is due only after the release is complete, goes to two committees and not the public, and uses a term the Act does not define.",
+   "f": [
+    "E6",
+    "E7",
+    "E10"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "ty": "Language",
+   "q": "Section 2(a) says the Attorney General \"shall\" publish. Where does the Act switch to \"may\", and what does each \"may\" leave to that official's choice?",
+   "a": "One place carries most of the weight: section 2(c)(1), where the Attorney General \"may withhold or redact\" five categories. The first category is victims' identifying information. Release is commanded; protecting victims is optional.",
+   "f": [
+    "E1"
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Which words narrow \"all documents and records\", and what sits on the other side of each word?",
+   "a": "Two limiters do the narrowing. \"Unclassified\" excludes anything the executive branch has classified, and the executive controls classification. \"In the possession of the Department of Justice\" excludes records held anywhere else.",
+   "f": [
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "ty": "Actors",
+   "q": "Who else in government would hold records about this person?",
+   "a": "A financier with international travel, a federal prosecution and a death in federal custody leaves records well beyond one department: Treasury and its financial crimes bureau, the IRS, customs and immigration agencies, the State Department, intelligence agencies, the Bureau of Prisons (inside Justice) and the National Archives. Only Justice is named.",
+   "f": [
+    "E2"
+   ],
+   "s": [
+    {
+     "l": "Draft Title VII, listing additional sources",
+     "u": "https://www.jamiejoyce.com/in-the-news/2026/6/29/jamie-speaks-in-dc-endorsed-by-epstein-survivors"
+    }
+   ]
+  },
+  {
+   "ty": "Enforcement",
+   "q": "If the Attorney General publishes nothing by day 30, what happens next, and who can make it happen?",
+   "a": "The Act provides nothing. Its sponsors asked one court to appoint a monitor and were told the Act gives the court no such authority. A journalist later obtained an injunction under the Administrative Procedure Act, more than six months after the deadline.",
+   "f": [
+    "E4",
+    "E11"
+   ],
+   "s": [
+    {
+     "l": "United States v. Maxwell, opinion of January 21, 2026",
+     "u": "https://www.nysd.uscourts.gov/sites/default/files/2026-01/Maxwell%2020cr330%20-%20Opinion%20&%20Order%201.21.26.pdf"
+    },
+    {
+     "l": "Account of the June 2026 injunction",
+     "u": "https://joycevance.substack.com/p/finally-a-judge-orders-the-government"
+    }
+   ]
+  },
+  {
+   "ty": "Affected people",
+   "q": "Who is affected if this works exactly as written, including the people it is meant to protect?",
+   "a": "Survivors. A statute that mandates publication at speed and makes redaction of their information optional exposes them to the errors of a rushed review. Survivors and their lawyers reported names appearing in released files and asked the Department's inspector general to step in.",
+   "f": [
+    "E1",
+    "E12"
+   ],
+   "s": [
+    {
+     "l": "Survivors on failure to redact victim identities",
+     "u": "https://www.mediaite.com/media/news/read-jeffrey-epstein-survivors-slam-doj-for-failing-to-redact-victim-ids-in-files-release"
+    },
+    {
+     "l": "Survivors urge DOJ watchdog review",
+     "u": "https://www.scrippsnews.com/us-news/crime/epstein-files/epstein-survivors-urge-doj-watchdog-to-review-and-oversee-future-file-releases"
+    }
+   ]
+  },
+  {
+   "ty": "Route-around",
+   "q": "For an official who preferred to release less, what is the cheapest lawful path?",
+   "a": "Three are open on the face of the text: classify or keep classified; open or point to an active investigation, since the Act lets that official decide what would \"jeopardize\" one; or use the broad category for images of death, abuse or injury \"of any person\".",
+   "f": [
+    "E3",
+    "E8",
+    "E9"
+   ],
+   "s": [
+    {
+     "l": "How one major exception could allow withholding",
+     "u": "https://www.cp24.com/news/world/2025/11/19/how-one-major-exception-could-allow-the-us-to-withhold-parts-of-the-epstein-files"
+    }
+   ]
+  },
+  {
+   "ty": "History",
+   "q": "How did the closest earlier records law handle the same problems?",
+   "a": "The 1992 law on Kennedy assassination records reached records across the federal government and created an independent review board to decide postponements. This Act has neither feature.",
+   "f": [
+    "E2",
+    "E13"
+   ],
+   "s": [
+    {
+     "l": "National Archives: JFK Assassination Records background",
+     "u": "https://www.archives.gov/research/jfk/background"
+    }
+   ]
+  },
+  {
+   "ty": "Promise to provision",
+   "q": "Do the Act's internal references point where they need to?",
+   "a": "Two do not. Section 2(a) is made \"subject to subsection (b)\", the prohibited grounds, and never mentions subsection (c), the permitted withholdings. Section 3(3) cites \"subsection (b)(1)\" although section 3 has no subsections.",
+   "f": [
+    "E5",
+    "E6"
+   ]
+  },
+  {
+   "ty": "Time",
+   "q": "What starts the clock on the report to Congress?",
+   "a": "\"Completion of the release.\" If the release is never declared complete, the report is never due.",
+   "f": [
+    "E10"
+   ]
+  },
+  {
+   "ty": "Best design",
+   "q": "What is the smallest set of changes that would deliver the stated purpose?",
+   "a": "Make victim redaction mandatory in its own paragraph; extend the mandate to every agency holding responsive records; put withholding decisions in front of someone other than the official making them; and give the deadline a consequence.",
+   "f": [
+    "E1",
+    "E2",
+    "E11",
+    "E13"
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Is the list of five permitted withholdings in section 2(c)(1) the only lawful basis for holding back a record, or do privileges and other laws still apply?",
+   "a": "The Act does not say. One federal court read the five grounds as the complete list when it held that the Act overrides grand jury secrecy for the Maxwell and Epstein materials. The Justice Department later withheld documents as privileged, citing the rule that privileges survive unless Congress clearly says otherwise, and a second court found it had likely violated the Act.",
+   "f": [
+    "E18"
+   ],
+   "s": [
+    {
+     "l": "United States v. Maxwell, S.D.N.Y. opinion of December 9, 2025",
+     "u": "https://nysd.uscourts.gov/sites/default/files/2025-12/PAE%20Maxwell%20Opinion%202025.12.09%20%28As%20Docketed%29.pdf"
+    },
+    {
+     "l": "Justice Department Section 3 report to Congress, February 14, 2026",
+     "u": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/efta-final-letter.pdf"
+    },
+    {
+     "l": "USA Today via The Spokesman-Review, July 2, 2026",
+     "u": "https://www.spokesman.com/stories/2026/jul/02/doj-defends-decision-to-withhold-millions-of-epste/"
+    }
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Whose privacy does the phrase \"similar files\" in section 2(c)(1)(A) protect: victims only, or anyone named in a record?",
+   "a": "The phrase is copied from the Freedom of Information Act, where the Supreme Court reads it broadly to cover records about any identifiable person. Whether it is tied to victims in this Act has not been decided.",
+   "f": [
+    "E19"
+   ],
+   "s": [
+    {
+     "l": "Department of State v. Washington Post Co., 456 U.S. 595 (1982)",
+     "u": "https://supreme.justia.com/cases/federal/us/456/595/"
+    },
+    {
+     "l": "5 U.S.C. 552(b)(6)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/552"
+    }
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Does \"ongoing prosecution\" in section 2(c)(1)(C) include appeals, habeas petitions or related civil cases?",
+   "a": "The text does not say. Section 2(c)(1)(C) protects material that \"would jeopardize an active federal investigation or ongoing prosecution\" and defines neither term. A reading that counts appeals, post-conviction proceedings such as Ghislaine Maxwell's, or civil matters would widen the exception; a reading limited to pending criminal trials would narrow it.",
+   "f": [
+    "E23"
+   ],
+   "s": [
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Whom do \"government officials\" in sections 2(a)(4) and 3(3) and \"custodial matters\" in section 2(a)(1) cover?",
+   "a": "The text does not say. \"Government officials\" could be read to include foreign officials and former officials, or only current United States officials; section 2(b)(1) separately mentions a \"foreign dignitary\", which suggests the drafters treated foreign figures as a distinct group. \"Custodial matters\" most naturally refers to Epstein's detention, but the Act does not define it.",
+   "f": [],
+   "s": [
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ]
+  },
+  {
+   "ty": "Constitutional",
+   "q": "Could the executive branch withhold records under the Act by claiming executive privilege?",
+   "a": "The Act does not address it. Executive privilege rests on the Constitution, so a statute cannot simply abolish it, but the Supreme Court has held that \"the privilege is a qualified one\" and, in upholding a statute that took control of presidential records, that \"the claims of Presidential privilege clearly must yield to the important congressional purposes\" of that law (Nixon v. Administrator of General Services, 433 U.S. at 446 and 454). No source was found in which the privilege has been claimed under this Act.",
+   "f": [
+    "E26"
+   ],
+   "s": [
+    {
+     "l": "Nixon v. Administrator of General Services, 433 U.S. 425 (1977)",
+     "u": "https://supreme.justia.com/cases/federal/us/433/425/"
+    }
+   ]
+  },
+  {
+   "ty": "Affected people",
+   "q": "Does the Crime Victims' Rights Act apply when the Justice Department publishes records under this Act?",
+   "a": "The text does not say. The Crime Victims' Rights Act directs Justice Department employees \"engaged in the detection, investigation, or prosecution of crime\" to \"make their best efforts\" to accord victims rights that include \"respect for the victim's dignity and privacy\". Whether that duty applies to a statutory publication mandate, rather than a criminal case, has not been decided.",
+   "f": [
+    "E24"
+   ],
+   "s": [
+    {
+     "l": "18 U.S.C. 3771",
+     "u": "https://www.law.cornell.edu/uscode/text/18/3771"
+    }
+   ]
+  },
+  {
+   "ty": "History",
+   "q": "Why does section 2(c)(4) reach classification decisions made after July 1, 2025?",
+   "a": "The text does not say. On July 7, 2025, the Justice Department and FBI released a memo concluding that \"no further disclosure would be appropriate or warranted\" (OPB). The plain review suggests the date was chosen to capture classification decisions around that memo; no source was found that confirms the drafters' reason.",
+   "f": [],
+   "s": [
+    {
+     "l": "OPB (NPR report), July 7, 2025",
+     "u": "https://www.opb.org/article/2025/07/07/doj-releases-memo-on-sex-offender-jeffrey-epstein-files/"
+    }
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Must records the Department already made public be released again, and how are duplicates handled?",
+   "a": "The text does not say. Section 2(a) reaches \"all\" covered records in the Department's possession, which on its face includes records released before. On February 27, 2025, the Department published a first set of Epstein files that it said \"largely contains documents that have been previously leaked\" (Court TV). The Act gives no rule on re-release, duplicates or versions.",
+   "f": [
+    "E30"
+   ],
+   "s": [
+    {
+     "l": "Court TV, February 28, 2025",
+     "u": "https://www.courttv.com/news/justice-department-releases-jeffrey-epstein-flight-logs-contact-book/"
+    },
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "E1",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "obligation",
+   "pat": "Shall versus may",
+   "det": "word",
+   "a": {
+    "q": "may",
+    "ctx": "The Attorney general may withhold or redact"
+   },
+   "title": "Redaction of victims' identifying information is permitted but not required.",
+   "plain": "The law orders the files released but only allows, and does not require, the Attorney General to black out victims' names and personal details. One word makes the difference between a duty and a choice.",
+   "tech": "Section 2(a) uses \"shall\" for publication. Section 2(c)(1) uses \"may\" for all five withholding categories, including (A), victims' personally identifiable information. The Department read it the same way, telling a federal court the Act \"does not require withholding or redacting of victim information\".",
+   "use": "An official under a 30-day mandate can publish first and redact imperfectly, and a survivor whose information is released has no statutory duty to point to.",
+   "s": [
+    {
+     "l": "Department of Justice letter, S.D.N.Y.",
+     "u": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.813.0.pdf"
+    },
+    {
+     "l": "Survivors on failure to redact",
+     "u": "https://www.mediaite.com/media/news/read-jeffrey-epstein-survivors-slam-doj-for-failing-to-redact-victim-ids-in-files-release"
+    }
+   ],
+   "am": [
+    {
+     "id": "E1a",
+     "label": "Minimal: one word",
+     "instr": "Section 2(c)(1) of the Epstein Files Transparency Act (Public Law 119-38) is amended by striking \"may\" and inserting \"shall\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "may",
+       "ctx": "The Attorney general may withhold or redact",
+       "w": "shall"
+      }
+     ],
+     "cost": "Re-testing this fix shows a side effect. The same \"may\" governs all five categories, so one word would also require withholding everything that touches an active investigation, images of injury and classified material. It protects victims and mandates more secrecy at once."
+    },
+    {
+     "id": "E1b",
+     "label": "Targeted: separate the victim protection",
+     "instr": "Section 2(c) is amended (1) in paragraph (1), by striking subparagraph (A) and redesignating subparagraphs (B) through (E) as subparagraphs (A) through (D); and (2) by inserting before paragraph (1) a new paragraph requiring redaction of victim information.",
+     "ops": [
+      {
+       "t": "insert",
+       "before": "The Attorney general may withhold or redact",
+       "w": "(1) REQUIRED REDACTION.--The Attorney General shall redact from any record made publicly available under subsection (a) the personally identifiable information of any victim, and shall withhold victims' personal and medical files and similar files the disclosure of which would constitute a clearly unwarranted invasion of personal privacy, unless the victim consents in writing to disclosure."
+      },
+      {
+       "t": "replace",
+       "q": "(A) contain personally identifiable information of victims or victims' personal and medical files and similar files the disclosure of which would constitute a clearly unwarranted invasion of personal privacy;",
+       "w": ""
+      }
+     ],
+     "cost": "Mandatory redaction slows release and needs staff. It also needs a definition of \"victim\", which the Act lacks. The consent clause lets survivors who want to be named be named."
+    }
+   ],
+   "inq": {
+    "q": "What happened to survivors' information when the files were released under this wording?",
+    "items": [
+     {
+      "h": "Several thousand documents taken down",
+      "d": "On February 2, 2026 the Justice Department told a court it had removed several thousand documents and media that may have included victim-identifying information because of technical or human error.",
+      "s": [
+       {
+        "l": "ABC News, February 2, 2026",
+        "u": "https://abcnews.com/US/epstein-files-doj-thousand-documents-mistakenly-identified-victims/story?id=129787942"
+       }
+      ]
+     },
+     {
+      "h": "Nearly 100 survivors affected, by their lawyers' count",
+      "d": "Attorneys for victims told the court that nearly 100 individual survivors were affected. The Department gave no number.",
+      "s": [
+       {
+        "l": "ABC News, February 2, 2026",
+        "u": "https://abcnews.com/US/epstein-files-doj-thousand-documents-mistakenly-identified-victims/story?id=129787942"
+       }
+      ]
+     },
+     {
+      "h": "Scale and speed of the release",
+      "d": "The Deputy Attorney General said about 3 million pages were being released out of roughly 6 million, with nearly 3 million withheld. Review at that volume against a 30-day clock is where an optional redaction duty gives way.",
+      "s": [
+       {
+        "l": "ABC News, February 2, 2026",
+        "u": "https://abcnews.com/US/epstein-files-doj-thousand-documents-mistakenly-identified-victims/story?id=129787942"
+       }
+      ]
+     },
+     {
+      "h": "The reverse problem appeared too",
+      "d": "CBS News found names of prominent individuals redacted while victims' names were not, with no specific justification given. Because the same sentence makes all redaction discretionary, the Act constrains neither failure.",
+      "s": [
+       {
+        "l": "CBS News: what is missing from the Epstein files",
+        "u": "https://www.cbsnews.com/news/epstein-files-whats-missing/"
+       }
+      ]
+     },
+     {
+      "h": "Survivors turned to other law",
+      "d": "Survivors sued the Justice Department and Google in March 2026 over the release of private information. The Act itself gave them no claim.",
+      "s": [
+       {
+        "l": "CNN, March 27, 2026",
+        "u": "https://www.cnn.com/2026/03/27/us/epstein-survivors-sue-doj-google-hnk"
+       }
+      ]
+     }
+    ],
+    "open": "The legal claims in the survivors' suit were not reviewed for this analysis."
+   },
+   "two": {
+    "m": "discretion",
+    "keep": [],
+    "close": [],
+    "dec": "Should discretion over redacting victims' information rest with the official who is also subject to the 30-day release deadline?",
+    "views": [
+     {
+      "r": "surv",
+      "pos": "close",
+      "why": "Want redaction of their information required. Their lawyers counted nearly 100 survivors affected.",
+      "s": [
+       {
+        "l": "ABC News, February 2, 2026",
+        "u": "https://abcnews.com/US/epstein-files-doj-thousand-documents-mistakenly-identified-victims/story?id=129787942"
+       }
+      ]
+     },
+     {
+      "r": "doj",
+      "pos": "keep",
+      "why": "Treats the discretion as enough, saying it intends to redact to the fullest extent permitted.",
+      "s": [
+       {
+        "l": "Justice Department letter to the court",
+        "u": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.813.0.pdf"
+       }
+      ]
+     },
+     {
+      "r": "trans",
+      "pos": "depends",
+      "why": "Want victims protected, and object that the victim label has been used to justify redacting other names.",
+      "s": [
+       {
+        "l": "Forbes, July 27, 2026",
+        "u": "https://www.forbes.com/sites/alisondurkee/2026/07/27/could-more-epstein-files-be-released-soon-redacted-docs-will-be-reviewed-by-judge-this-week/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "E2",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "actors",
+   "pat": "Mandate aimed at one holder",
+   "det": "external",
+   "a": {
+    "q": "in the possession of the Department of Justice, including the Federal Bureau of Investigation and United States Attorneys' Offices"
+   },
+   "title": "The disclosure requirement is limited to records in the possession of the Department of Justice.",
+   "plain": "The law reaches records held by the Justice Department, and the only offices it names, the FBI and the U.S. Attorneys, are parts of that Department. Records about the same people held anywhere else in the government are not covered.",
+   "tech": "Section 2(a) limits the mandate to records \"in the possession of the Department of Justice, including the Federal Bureau of Investigation and United States Attorneys' Offices\". The \"including\" clause lists components of that Department; it does not extend the mandate to other agencies. A record transferred out of the Department, or never held by it, is outside the Act.",
+   "use": "A record's location decides whether it is published. Material at Treasury, Homeland Security, State or an intelligence agency stays where it is, and material the Department passes to another agency leaves the Act's reach.",
+   "s": [
+    {
+     "l": "National Archives: the 1992 JFK records law reached records government-wide",
+     "u": "https://www.archives.gov/research/jfk/background"
+    }
+   ],
+   "am": [
+    {
+     "id": "E2a",
+     "label": "Extend to every agency",
+     "instr": "Section 2(a) is amended by striking \"in the possession of the Department of Justice, including the Federal Bureau of Investigation and United States Attorneys' Offices,\" and inserting \"in the possession, custody, or control of any Federal agency (as defined in section 551 of title 5, United States Code), including the Department of Justice, the Department of the Treasury, the Department of State, the Department of Homeland Security, each element of the intelligence community, and the National Archives and Records Administration,\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "in the possession of the Department of Justice, including the Federal Bureau of Investigation and United States Attorneys' Offices,",
+       "w": "in the possession, custody, or control of any Federal agency (as defined in section 551 of title 5, United States Code), including the Department of Justice, the Department of the Treasury, the Department of State, the Department of Homeland Security, each element of the intelligence community, and the National Archives and Records Administration,"
+      }
+     ],
+     "cost": "The Attorney General cannot compel other agency heads, so each head needs to be made responsible for that agency's records. Some record types, such as tax returns and suspicious activity reports, are protected by other statutes that would need to be addressed by name."
+    }
+   ],
+   "inq": {
+    "q": "Where else in the federal government are records about Jeffrey Epstein documented or likely to exist, and does the Act reach them?",
+    "items": [
+     {
+      "h": "Treasury: bank reports of suspicious activity",
+      "d": "Sen. Wyden has described Treasury records showing 4,725 wire transfers totaling nearly $1.1 billion through one Epstein account, and introduced a separate bill to force their release. CBS News reports that suspicious activity reports in the Justice Department release were posted, pulled and re-posted fully redacted.",
+      "s": [
+       {
+        "l": "Mediaite on the Produce Epstein Treasury Records Act",
+        "u": "https://www.mediaite.com/media/news/top-senate-dem-announces-bill-to-force-treasury-dept-to-disclose-epstein-wire-transfers/"
+       },
+       {
+        "l": "CBS News: what is missing from the Epstein files",
+        "u": "https://www.cbsnews.com/news/epstein-files-whats-missing/"
+       }
+      ]
+     },
+     {
+      "h": "CIA: existence of records neither confirmed nor denied",
+      "d": "When Epstein's own lawyers asked the CIA in 2011 for records of any affiliation, the agency answered that the existence or nonexistence of such records was classified. In February 2026 Rep. Mace asked the CIA director to search classified and unclassified holdings on Epstein and Maxwell. Whether the agency holds anything is not public.",
+      "s": [
+       {
+        "l": "Rep. Mace letter to the CIA, February 17, 2026",
+        "u": "https://mace.house.gov/media/press-releases/rep-nancy-mace-demands-cia-disclosure-jeffrey-epstein-ghislaine-maxwell"
+       }
+      ]
+     },
+     {
+      "h": "Homeland Security: immigration and customs investigations",
+      "d": "A 2015 Drug Enforcement Administration report in the release cites three investigations by Immigration and Customs Enforcement, two closed and one pending. That agency is part of Homeland Security and is outside the Act. Customs and Border Protection separately lists Epstein records in its own public records library.",
+      "s": [
+       {
+        "l": "CBS News: what is missing from the Epstein files",
+        "u": "https://www.cbsnews.com/news/epstein-files-whats-missing/"
+       },
+       {
+        "l": "CBP records library: Jeffrey Epstein Records",
+        "u": "https://www.cbp.gov/document/foia-record/jeffrey-epstein-records"
+       }
+      ]
+     },
+     {
+      "h": "The Act asks for records that other agencies create",
+      "d": "Section 2(a)(3) lists \"customs or immigration documentation\" among the records to be released. Those records are created by Homeland Security components. The Act reaches only the copies the Justice Department happens to possess.",
+      "s": []
+     },
+     {
+      "h": "State Department and the National Security Agency",
+      "d": "CBS News identifies State, Treasury, the CIA and the NSA as agencies outside the Act that may hold related material. This is a statement of scope, not a finding that they do.",
+      "s": [
+       {
+        "l": "CBS News: what is missing from the Epstein files",
+        "u": "https://www.cbsnews.com/news/epstein-files-whats-missing/"
+       }
+      ]
+     }
+    ],
+    "open": "No public source confirms what intelligence agencies hold. The Drug Enforcement Administration is part of the Justice Department, so the absence of its underlying case files from the release is a compliance question, not a scope one."
+   },
+   "two": {
+    "m": "narrow_scope",
+    "keep": [],
+    "close": [],
+    "dec": "What share of the relevant records is held by agencies outside the Department of Justice?",
+    "views": [
+     {
+      "r": "trans",
+      "pos": "close",
+      "why": "Reporting identifies State, Treasury, the CIA and the NSA as outside the Act.",
+      "s": [
+       {
+        "l": "CBS News",
+        "u": "https://www.cbsnews.com/news/epstein-files-whats-missing/"
+       }
+      ]
+     },
+     {
+      "r": "oth",
+      "pos": "close",
+      "why": "A separate bill would force release of Treasury records.",
+      "s": [
+       {
+        "l": "Coverage of the Treasury records bill",
+        "u": "https://www.mediaite.com/media/news/top-senate-dem-announces-bill-to-force-treasury-dept-to-disclose-epstein-wire-transfers/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "E3",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Limiter word controlled by the regulated party",
+   "det": "word",
+   "a": {
+    "q": "unclassified",
+    "ctx": "all unclassified records"
+   },
+   "title": "The disclosure requirement applies only to unclassified records, and classification authority rests with the executive branch.",
+   "plain": "Only unclassified records must be released. The executive branch decides what is classified, so the official ordered to release also has a say over what counts as releasable.",
+   "tech": "Section 2(a) covers \"all unclassified records\". Section 2(c)(3) softens this by directing declassification \"to the maximum extent possible\" and unclassified summaries, and 2(c)(4) requires notice of classification decisions after July 1, 2025. But \"maximum extent possible\" is a feasibility qualifier judged by the same official, and notice of a new classification does not undo it.",
+   "use": "Material can be classified, or left classified, and replaced with a summary written by the withholding agency.",
+   "s": [
+    {
+     "l": "Draft Title VII on congressional declassification",
+     "u": "https://www.themadact.com/about-epstein"
+    }
+   ],
+   "am": [
+    {
+     "id": "E3a",
+     "label": "Require a classified annex to Congress and independent review",
+     "instr": "Section 2(c)(3) is amended by adding at the end the following: \"(B) Not later than 30 days after making a determination under subparagraph (A), the Attorney General shall transmit the unredacted covered information to the Select Committee on Intelligence of the Senate and the Permanent Select Committee on Intelligence of the House of Representatives, and shall refer the determination to the Public Interest Declassification Board for review.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "the Attorney General shall release an unclassified summary",
+       "w": "(B) Not later than 30 days after making a determination under subparagraph (A), the Attorney General shall transmit the unredacted covered information to the Select Committee on Intelligence of the Senate and the Permanent Select Committee on Intelligence of the House of Representatives, and shall refer the determination to the Public Interest Declassification Board for review."
+      }
+     ],
+     "cost": "This adds oversight but not public release. A stronger version, in which Congress itself orders declassification, raises a separation of powers dispute and would be litigated."
+    }
+   ],
+   "two": {
+    "m": "confidentiality",
+    "keep": [],
+    "close": [],
+    "dec": "Should classification decisions affecting these records be subject to review by a court or an independent body?",
+    "views": [
+     {
+      "r": "oth",
+      "pos": "close",
+      "why": "One member has asked the CIA to search classified holdings.",
+      "s": [
+       {
+        "l": "Rep. Mace letter to the CIA",
+        "u": "https://mace.house.gov/media/press-releases/rep-nancy-mace-demands-cia-disclosure-jeffrey-epstein-ghislaine-maxwell"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "E4",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "timing",
+   "pat": "Deadline with no consequence",
+   "det": "structure",
+   "a": {
+    "q": "Not later than 30 days after the date of enactment of this Act"
+   },
+   "title": "The Act sets a 30-day deadline for release and specifies no consequence for missing it.",
+   "plain": "The law sets a 30-day deadline, but says nothing about what happens if it is missed. No one is given the power to enforce it.",
+   "tech": "The deadline in 2(a) is not paired with a penalty, a default rule, a reporting trigger or a cause of action anywhere in the Act. Courts are generally reluctant to compel agency action on a statutory timetable without a clear enforcement provision.",
+   "use": "Release can proceed in batches on the Department's own schedule.",
+   "s": [
+    {
+     "l": "DOJ missing deadline to publish all files",
+     "u": "https://weartv.com/news/nation-world/justice-department-faces-deadline-to-release-the-jeffrey-epstein-files-birthday-book-epstein-files-transparency-act"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E5",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "Cross-reference points to the wrong provision",
+   "det": "structure",
+   "a": {
+    "q": "subject to subsection (b)"
+   },
+   "title": "The release requirement is made subject to the subsection listing prohibited grounds, not the subsection listing permitted withholdings.",
+   "plain": "The release requirement says it is \"subject to subsection (b)\". Subsection (b) lists reasons that cannot be used to withhold. The reasons that can be used are in subsection (c), which the release requirement never mentions.",
+   "tech": "As enacted, 2(a) is \"subject to subsection (b)\" (prohibited grounds). The permitted withholdings are in 2(c). A Senate companion text made the release duty subject to its permitted-withholdings subsection, which suggests the reference was not updated when subsections were reordered. Read literally, the relationship between the \"shall\" in (a) and the \"may\" in (c) is left to inference.",
+   "use": "Either side can argue from the gap: that (c) does not qualify (a) at all, or that (c) is a free-standing discretion not bounded by (a).",
+   "s": [
+    {
+     "l": "Senate companion text, S. 2557",
+     "u": "https://www.govinfo.gov/content/pkg/BILLS-119s2557is/xhtml/BILLS-119s2557is.html"
+    }
+   ],
+   "am": [
+    {
+     "id": "E5a",
+     "label": "Correct the reference",
+     "instr": "Section 2(a) is amended by striking \"subject to subsection (b)\" and inserting \"subject to subsections (b) and (c)\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "subject to subsection (b)",
+       "w": "subject to subsections (b) and (c)"
+      }
+     ],
+     "cost": "None beyond confirming the intended reading."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "E6",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Dangling cross-reference",
+   "det": "structure",
+   "a": {
+    "q": "subsection (b)(1)",
+    "ctx": "no redactions permitted under subsection (b)(1)"
+   },
+   "title": "The reporting section cites a subsection that does not exist in the Act.",
+   "plain": "Section 3 points to \"subsection (b)(1)\", but section 3 has no subsections. It almost certainly means section 2(b)(1).",
+   "tech": "Under ordinary drafting convention an unqualified \"subsection (b)(1)\" refers to the section in which it appears. Section 3 has paragraphs (1) through (3) only. The phrase \"no redactions permitted under subsection (b)(1)\" is also ambiguous: 2(b)(1) prohibits grounds for withholding; it does not permit redactions.",
+   "use": "Whether names in the list to Congress can be redacted on the 2(c) grounds is unclear.",
+   "s": [],
+   "am": [
+    {
+     "id": "E6a",
+     "label": "Fix the reference and the meaning",
+     "instr": "Section 3(3) is amended by striking \"with no redactions permitted under subsection (b)(1)\" and inserting \"with no name withheld or redacted on any ground described in section 2(b)(1)\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "with no redactions permitted under subsection (b)(1)",
+       "w": "with no name withheld or redacted on any ground described in section 2(b)(1)"
+      }
+     ],
+     "cost": "None."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "E7",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Undefined key term",
+   "det": "word",
+   "a": {
+    "q": "politically exposed persons"
+   },
+   "title": "The Act requires a list of \"politically exposed persons\" and does not define the term.",
+   "plain": "The report to Congress must list \"politically exposed persons\" named in the files. The law does not say who counts.",
+   "tech": "The term comes from anti-money-laundering practice, where it generally refers to senior foreign officials and their close associates. Without a definition or a cross-reference, the compiler of the list chooses its breadth.",
+   "use": "A narrow reading shortens the list.",
+   "s": [],
+   "am": [],
+   "aud": "pro"
+  },
+  {
+   "id": "E8",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Exception controlled by the regulated party",
+   "det": "word",
+   "a": {
+    "q": "narrowly tailored and temporary"
+   },
+   "title": "The exception for active investigations has no stated standard, duration or external review.",
+   "plain": "Records can be held back if release would jeopardize an active investigation, as long as the withholding is \"narrowly tailored and temporary\". The law does not say how narrow, how long, or who checks.",
+   "tech": "Section 2(c)(1)(C) conditions the exception on tailoring and temporariness but supplies no time limit, no periodic re-justification and no reviewer. The Department that decides whether an investigation is active is the same Department applying the exception.",
+   "use": "An open investigation can support withholding for as long as it stays open.",
+   "s": [
+    {
+     "l": "How one major exception could allow withholding",
+     "u": "https://www.cp24.com/news/world/2025/11/19/how-one-major-exception-could-allow-the-us-to-withhold-parts-of-the-epstein-files"
+    }
+   ],
+   "am": [
+    {
+     "id": "E8a",
+     "label": "Add a clock and a re-justification",
+     "instr": "Section 2(c)(1)(C) is amended by striking \"narrowly tailored and temporary\" and inserting \"narrowly tailored, expires not later than 180 days after it begins unless the Attorney General certifies in writing to the Committees on the Judiciary of the House of Representatives and the Senate the specific investigation or prosecution that continued withholding would jeopardize, and is renewed only by a new certification every 180 days\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "narrowly tailored and temporary",
+       "w": "narrowly tailored, expires not later than 180 days after it begins unless the Attorney General certifies in writing to the Committees on the Judiciary of the House of Representatives and the Senate the specific investigation or prosecution that continued withholding would jeopardize, and is renewed only by a new certification every 180 days"
+      }
+     ],
+     "cost": "Certifications can become routine. The 180-day figure is a policy choice."
+    }
+   ]
+  },
+  {
+   "id": "E9",
+   "kind": "tradeoff",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Exception broader than its reason",
+   "det": "word",
+   "a": {
+    "q": "depict or contain images of death, physical abuse, or injury of any person"
+   },
+   "title": "The exception for images of death, abuse or injury extends to any record that contains such an image.",
+   "plain": "Any record that depicts or contains images of death, abuse or injury \"of any person\" may be withheld or redacted. That protects dignity, and it also reaches a large amount of evidence.",
+   "tech": "Section 2(c)(1)(D) is not limited to victims or to images whose release would be an invasion of privacy. Because (c)(1) speaks of \"segregable portions\", the better reading confines withholding to the images themselves, but \"contain\" invites withholding of the surrounding record.",
+   "use": "Reports that include a photograph can be treated as withholdable records.",
+   "s": [],
+   "am": []
+  },
+  {
+   "id": "E10",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Trigger that may never occur",
+   "det": "structure",
+   "a": {
+    "q": "Within 15 days of completion of the release"
+   },
+   "title": "The reporting deadline runs from completion of the release, which the Act does not require anyone to certify.",
+   "plain": "The Attorney General must report to Congress within 15 days of finishing the release. If the release is never declared finished, the report is never due.",
+   "tech": "Section 3 keys the reporting duty to \"completion of the release required under Section 2\" and not to the 30-day deadline. A rolling release has no completion date unless the Department announces one. The report also goes to two committees, with no requirement that it be public.",
+   "use": "The list of categories withheld, the legal basis for redactions and the list of named officials can be deferred indefinitely.",
+   "s": [],
+   "am": [
+    {
+     "id": "E10a",
+     "label": "Tie the report to a date",
+     "instr": "Section 3 is amended by striking \"Within 15 days of completion of the release required under Section 2\" and inserting \"Not later than 45 days after the date of enactment of this Act, and every 30 days thereafter until the release required under section 2 is complete\", and by adding at the end: \"Each report under this section shall be made publicly available.\"",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "Within 15 days of completion of the release required under Section 2",
+       "w": "Not later than 45 days after the date of enactment of this Act, and every 30 days thereafter until the release required under section 2 is complete"
+      }
+     ],
+     "cost": "Recurring reports add workload. Publication of the named-persons list raises reputational questions for people named but not accused."
+    }
+   ]
+  },
+  {
+   "id": "E14",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "information",
+   "pat": "Justification duty narrower than the discretion",
+   "det": "word",
+   "a": {
+    "q": "All redactions must be accompanied by a written justification"
+   },
+   "title": "Published justifications are required for redactions but not for records withheld in full.",
+   "plain": "Redactions need a written justification published in the Federal Register. The law lets records be withheld or redacted, but the justification rule mentions only redactions and sets no deadline.",
+   "tech": "Section 2(c)(1) permits the Attorney General to \"withhold or redact\". Section 2(c)(2) requires justification for \"redactions\" only, uses \"must\" where the rest of the Act uses \"shall\", and gives no timing or level of detail.",
+   "use": "A record withheld entirely arguably needs no published justification.",
+   "s": [],
+   "am": [
+    {
+     "id": "E14a",
+     "label": "Cover withholdings and set timing",
+     "instr": "Section 2(c)(2) is amended by striking \"All redactions must be accompanied by a written justification\" and inserting \"Each withholding and each redaction shall be accompanied, at the time of release, by a written justification identifying the specific subparagraph of paragraph (1) relied upon, and such justification shall be\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "All redactions must be accompanied by a written justification",
+       "w": "Each withholding and each redaction shall be accompanied, at the time of release, by a written justification identifying the specific subparagraph of paragraph (1) relied upon, and such justification shall be"
+      }
+     ],
+     "cost": "Per-item justifications for millions of pages are costly; category-level justifications may be the workable form."
+    }
+   ]
+  },
+  {
+   "id": "E15",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Drafting inconsistency",
+   "det": "word",
+   "a": {
+    "q": "general",
+    "ctx": "The Attorney general may"
+   },
+   "title": "The Attorney General's title is capitalized inconsistently in one provision.",
+   "plain": "\"Attorney general\" appears once with a lowercase g. It does not change the meaning, but it is a sign the text was not proofread against itself before passage.",
+   "tech": "The officer is \"Attorney General\" everywhere else in the Act. Harmless, and the kind of error the enrolled text carries forward permanently.",
+   "use": "",
+   "s": [],
+   "am": [
+    {
+     "id": "E15a",
+     "label": "Correct the capitalization",
+     "instr": "Section 2(c)(1) is amended by striking \"Attorney general\" and inserting \"Attorney General\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "general",
+       "ctx": "The Attorney general may",
+       "w": "General"
+      }
+     ],
+     "cost": "None."
+    }
+   ],
+   "note": true,
+   "aud": "pro"
+  },
+  {
+   "id": "E11",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "enforcement",
+   "pat": "No enforcement mechanism in the statute",
+   "det": "absence",
+   "where": "After section 3",
+   "title": "The Act contains no penalty, no judicial review provision and no private right of action.",
+   "plain": "The Act contains no penalty, no court review and no stated right to sue. When the deadline passed, its own sponsors were turned away by one court. A different court later allowed a journalist's suit under a general law, six months after the deadline.",
+   "tech": "There is no cause of action, no grant of jurisdiction, no inspector general role and no consequence for noncompliance in the text. Enforcement has depended on finding a general statute that fits and a plaintiff with standing. A later bill, H.R. 9694, would add enforcement by state attorneys general and by victims.",
+   "use": "Each attempt to enforce starts with a fight over whether any court can hear it. That fight consumed the months in which the release was supposed to happen.",
+   "s": [
+    {
+     "l": "H.R. 9694, Epstein Files Transparency Act II",
+     "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr9694ih/html/BILLS-119hr9694ih.htm"
+    }
+   ],
+   "am": [
+    {
+     "id": "E11a",
+     "label": "Add judicial enforcement",
+     "instr": "The Act is amended by adding at the end the following: \"SEC. 4. ENFORCEMENT. (a) Any person may bring a civil action in the United States District Court for the District of Columbia to compel compliance with section 2 or 3. (b) The court shall examine withheld or redacted material in camera and shall determine de novo whether each withholding is authorized by section 2(c). (c) The court may award reasonable attorney fees and costs to a plaintiff who substantially prevails.\"",
+     "ops": [
+      {
+       "t": "append",
+       "w": "SEC. 4. ENFORCEMENT.\n(a) Any person may bring a civil action in the United States District Court for the District of Columbia to compel compliance with section 2 or 3.\n(b) The court shall examine withheld or redacted material in camera and shall determine de novo whether each withholding is authorized by section 2(c).\n(c) The court may award reasonable attorney fees and costs to a plaintiff who substantially prevails."
+      }
+     ],
+     "cost": "\"Any person\" standing invites a constitutional standing challenge; H.R. 9694 takes a narrower route through state attorneys general and victims. Litigation takes time the 30-day design did not contemplate."
+    }
+   ],
+   "inq": {
+    "q": "What happened when people tried to enforce the Act?",
+    "items": [
+     {
+      "h": "The sponsors were turned away",
+      "d": "Reps. Massie and Khanna asked the judge in the Maxwell criminal case to appoint a special master to oversee compliance, citing the missed December 19, 2025 deadline, a report that was never filed and excessive redactions. On January 21, 2026 Judge Engelmayer denied the request, writing that the Act is a civil records statute and no provision of it gives the court that authority.",
+      "s": [
+       {
+        "l": "United States v. Maxwell, opinion of January 21, 2026",
+        "u": "https://www.nysd.uscourts.gov/sites/default/files/2026-01/Maxwell%2020cr330%20-%20Opinion%20&%20Order%201.21.26.pdf"
+       }
+      ]
+     },
+     {
+      "h": "A journalist got further under a general statute",
+      "d": "Katie Phang sued under the Administrative Procedure Act in the federal court in Washington. The government argued the Freedom of Information Act was the only remedy. Judge Sullivan rejected that, found she had standing because she was denied information, and in late June 2026 ordered specific redactions lifted and redaction logs published.",
+      "s": [
+       {
+        "l": "Account of the June 2026 injunction",
+        "u": "https://joycevance.substack.com/p/finally-a-judge-orders-the-government"
+       }
+      ]
+     },
+     {
+      "h": "Court review of withheld documents began in July 2026",
+      "d": "On July 25, 2026 the judge ordered the Department to hand over disputed documents for private review. The plaintiff asked for a fine of $1,000 a day. An appeal was expected.",
+      "s": [
+       {
+        "l": "Forbes, July 27, 2026",
+        "u": "https://www.forbes.com/sites/alisondurkee/2026/07/27/could-more-epstein-files-be-released-soon-redacted-docs-will-be-reviewed-by-judge-this-week/"
+       }
+      ]
+     },
+     {
+      "h": "Redactions are being audited after the fact",
+      "d": "The Government Accountability Office is reviewing the redactions at the request of members of Congress. The Act did not require that review.",
+      "s": [
+       {
+        "l": "CBS News: what is missing from the Epstein files",
+        "u": "https://www.cbsnews.com/news/epstein-files-whats-missing/"
+       }
+      ]
+     }
+    ],
+    "open": "Whether the Administrative Procedure Act route survives appeal is not settled. If it does not, the Act returns to having no judicial enforcement."
+   }
+  },
+  {
+   "id": "E17",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "conflict",
+   "pat": "The current holder has a tie to an affected person",
+   "det": "structure",
+   "a": {
+    "q": "the Attorney General shall"
+   },
+   "where": "Section 2",
+   "title": "The Epstein Files Transparency Act assigns release and withholding decisions to the Attorney General, and both Attorneys General since enactment previously served as lawyers for President Trump.",
+   "plain": "Sections 2 and 3 of the Epstein Files Transparency Act give the Attorney General the duty to release the Epstein records, the discretion to withhold them and the duty to report on what was withheld. Both people who have held that office since enactment previously served as lawyers for President Trump: Pam Bondi until April 2026, and Todd Blanche since then. News reports state that Pam Bondi told the President in May 2025 that his name appeared in the Epstein files, at a briefing that Todd Blanche attended. The Act has no recusal rule and names no other decision-maker.",
+   "tech": "The President appoints the Attorney General and may remove that official, and he removed Pam Bondi in April 2026. The reports of the May 2025 briefing say the significance of the references to the President is not clear, and the Department of Justice said that nothing in the files warranted further investigation. A separate, structural conflict exists whoever holds the office, because section 2(a) of the Act covers the Department's own internal communications about decisions to charge or not charge Epstein. Congress has addressed comparable conflicts before, through the independent counsel provisions of the Ethics in Government Act of 1978, which lapsed in 1999, and through the independent review board in the 1992 Kennedy records law.",
+   "use": "An Attorney General who previously represented the President can apply the withholding categories in section 2(c) of the Act to Epstein records that concern the President, and no independent body is positioned to test those decisions.",
+   "s": [
+    {
+     "l": "Star Tribune (New York Times report), July 2025",
+     "u": "https://www.startribune.com/attorney-general-told-trump-his-name-appeared-in-epstein-files/601441885"
+    },
+    {
+     "l": "Fortune, November 22, 2024",
+     "u": "https://fortune.com/2024/11/22/who-is-pam-bondi-trumps-new-ag-pick-and-former-impeachment-trial-lawyer"
+    },
+    {
+     "l": "The Week, August 10, 2026",
+     "u": "https://theweek.com/politics/todd-blanche-attorney-general-doj-trump"
+    },
+    {
+     "l": "Congressional Research Service, Special Counsel Investigations (R44857)",
+     "u": "https://www.everycrsreport.com/reports/R44857.html"
+    },
+    {
+     "l": "National Archives: JFK Assassination Records background",
+     "u": "https://www.archives.gov/research/jfk/background"
+    }
+   ],
+   "inq": {
+    "q": "Which relationships and records put the independence of the Attorney General in question under the Epstein Files Transparency Act?",
+    "items": [
+     {
+      "h": "Both Attorneys General since the Act took effect previously served as lawyers for President Trump.",
+      "d": "Pam Bondi joined the President's legal team during his first impeachment trial in 2020 and served as Attorney General until April 2026. Todd Blanche, described in news reports as the President's former personal lawyer, has been acting or confirmed Attorney General since then.",
+      "s": [
+       {
+        "l": "Fortune, November 22, 2024",
+        "u": "https://fortune.com/2024/11/22/who-is-pam-bondi-trumps-new-ag-pick-and-former-impeachment-trial-lawyer"
+       },
+       {
+        "l": "The Week, August 10, 2026",
+        "u": "https://theweek.com/politics/todd-blanche-attorney-general-doj-trump"
+       },
+       {
+        "l": "Star Tribune (New York Times report), July 2025",
+        "u": "https://www.startribune.com/attorney-general-told-trump-his-name-appeared-in-epstein-files/601441885"
+       }
+      ]
+     },
+     {
+      "h": "News reports state that the Attorney General told the President that his name appeared in the Epstein files.",
+      "d": "The New York Times and the Wall Street Journal reported that the briefing took place in May 2025 and that Deputy Attorney General Todd Blanche attended. The reports say it is not clear how significant the references to the President are. Pam Bondi and Todd Blanche said that nothing in the files warranted further investigation or prosecution.",
+      "s": [
+       {
+        "l": "Star Tribune (New York Times report), July 2025",
+        "u": "https://www.startribune.com/attorney-general-told-trump-his-name-appeared-in-epstein-files/601441885"
+       }
+      ]
+     },
+     {
+      "h": "The Epstein records to be released include the Department of Justice's own internal communications about charging decisions.",
+      "d": "Section 2(a)(7) of the Act lists internal Department communications about decisions to charge, not charge, investigate or decline to investigate Epstein or his associates. Section 2(a)(6) lists non-prosecution agreements, and section 2(a)(9) lists records of Epstein's detention and death.",
+      "s": [
+       {
+        "l": "Text of Public Law 119-38",
+        "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+       }
+      ]
+     },
+     {
+      "h": "From 1978 to 1999, Congress provided for prosecutors independent of the Department of Justice to investigate senior executive branch officials.",
+      "d": "The Ethics in Government Act of 1978 created the independent counsel because conflicts of interest can arise when the executive branch investigates its own officials. Congress let those provisions lapse in 1999 after debate over their scope and cost.",
+      "s": [
+       {
+        "l": "Congressional Research Service, Special Counsel Investigations (R44857)",
+        "u": "https://www.everycrsreport.com/reports/R44857.html"
+       }
+      ]
+     },
+     {
+      "h": "The 1992 law on Kennedy assassination records gave decisions about postponing release to an independent review board.",
+      "d": "Congress did not leave those decisions to the agencies that held the Kennedy assassination records. The Epstein Files Transparency Act has no comparable board.",
+      "s": [
+       {
+        "l": "National Archives: JFK Assassination Records background",
+        "u": "https://www.archives.gov/research/jfk/background"
+       }
+      ]
+     }
+    ],
+    "open": "It is not publicly known which Epstein records the Department of Justice withheld because they concern the President or the Department's own conduct."
+   },
+   "am": [
+    {
+     "id": "E17a",
+     "label": "Outside decision-maker for records about the Department or the President",
+     "instr": "Section 2 of the Epstein Files Transparency Act (Public Law 119-38) is amended by adding at the end the following: \"(d) Independent Determination.--Any determination under subsection (c) to withhold or redact a record that refers to the President, the Vice President, the Attorney General, or the conduct of an officer or employee of the Department of Justice shall be made by the Inspector General of the Department of Justice, who shall provide any written justification that this section requires.\".",
+     "ops": [
+      {
+       "t": "append",
+       "w": "(d) Independent Determination.--Any determination under subsection (c) to withhold or redact a record that refers to the President, the Vice President, the Attorney General, or the conduct of an officer or employee of the Department of Justice shall be made by the Inspector General of the Department of Justice, who shall provide any written justification that this section requires."
+      }
+     ],
+     "cost": "Moving these determinations to the Inspector General of the Department of Justice adds a reviewer outside the chain of command for the release, at a cost in speed. The President appoints the Inspector General and may remove that official after 30 days' notice to Congress, so this option reduces the conflict without removing it. A review board modeled on the 1992 Kennedy records law would be more independent and would take longer to establish."
+    }
+   ]
+  },
+  {
+   "id": "E12",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "No definitions section",
+   "det": "absence",
+   "where": "After section 1",
+   "title": "The Act does not define \"victim\", \"associate\" or \"related entity\".",
+   "plain": "The Act has no definitions. It does not say who is a \"victim\", who counts as one of Epstein's \"associates\", or what a \"related entity\" is.",
+   "tech": "\"Victims\" controls the reach of the privacy protection in 2(c)(1)(A). \"Associates\" controls the scope of categories (6), (7) and (8) in 2(a). Neither is defined or cross-referenced to an existing statutory definition.",
+   "use": "A narrow reading of \"victim\" exposes people who were never formally identified as victims in a charging document. A narrow reading of \"associates\" shrinks the release.",
+   "s": [],
+   "am": [
+    {
+     "id": "E12a",
+     "label": "Add a definition of victim",
+     "instr": "The Act is amended by inserting after section 1 the following: \"SEC. 1A. DEFINITIONS. In this Act, the term 'victim' means any individual who was, or who is described in a covered record as having been, subjected to sexual abuse, trafficking, or exploitation by Jeffrey Epstein or any associate of Jeffrey Epstein, whether or not the individual was identified in any charging document, and includes any individual who was a minor at the time of the events described.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "before": "SEC. 2. RELEASE OF DOCUMENTS RELATING TO JEFFREY EPSTEIN.",
+       "w": "SEC. 1A. DEFINITIONS.\nIn this Act, the term \"victim\" means any individual who was, or who is described in a covered record as having been, subjected to sexual abuse, trafficking, or exploitation by Jeffrey Epstein or any associate of Jeffrey Epstein, whether or not the individual was identified in any charging document, and includes any individual who was a minor at the time of the events described."
+      }
+     ],
+     "cost": "A broad definition increases redaction work and could be used to shield names of adults who were participants; the drafting has to separate the two."
+    }
+   ],
+   "two": {
+    "m": "open_term",
+    "keep": [],
+    "close": [],
+    "dec": "Which official applies the undefined terms, and does that official have an incentive to construe them narrowly?",
+    "views": [
+     {
+      "r": "doj",
+      "pos": "keep",
+      "why": "An undefined term leaves the Department to decide who counts. It has cited victim status as a reason for redactions.",
+      "s": [
+       {
+        "l": "Forbes, July 27, 2026",
+        "u": "https://www.forbes.com/sites/alisondurkee/2026/07/27/could-more-epstein-files-be-released-soon-redacted-docs-will-be-reviewed-by-judge-this-week/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "E13",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "delegation",
+   "pat": "The regulated official is the only decision-maker",
+   "det": "absence",
+   "where": "Section 2(c)",
+   "title": "Withholding decisions are made and reported by the Attorney General without independent review.",
+   "plain": "The Attorney General decides what to withhold, writes the justification and reports on it. No one outside the Department checks those decisions.",
+   "tech": "Compare the 1992 Kennedy records law, which placed postponement decisions with an independent review board. Here the prohibited-grounds rule in 2(b)(1) depends on the good faith of the official who might be embarrassed.",
+   "use": "A withholding made for a prohibited reason can be labeled with a permitted one.",
+   "s": [
+    {
+     "l": "National Archives: JFK Assassination Records background",
+     "u": "https://www.archives.gov/research/jfk/background"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E18",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Exception list not stated to be exclusive",
+   "det": "structure",
+   "a": {
+    "q": "the segregable portions of records that"
+   },
+   "title": "The Epstein Files Transparency Act lists five grounds for withholding records but never says whether that list is the only basis for withholding.",
+   "plain": "The law names five reasons the Attorney General may hold back Epstein records. It does not say those are the only reasons, and it does not say it overrides other legal protections. A federal judge read the list as complete when ordering grand jury records released, while the Justice Department later withheld documents on legal privileges that are not on the list.",
+   "tech": "Section 2(c)(1) permits withholding of five categories, and section 2(b)(1) bars three motives, but the Act has no \"only\" and no \"notwithstanding any other provision of law\" clause. Two readings followed. In United States v. Maxwell (S.D.N.Y., December 9, 2025) the court reasoned that \"the Act does not exempt grand jury materials from disclosure,\" \"in contrast to its exceptions permitting the withholding or redaction of five other categories of materials,\" and held: \"The Court thus holds that, in passing the Act, Congress overrode Rule 6(e),\" \"in the very limited context of the Maxwell and Epstein grand jury materials.\" The Department's Section 3 report of February 14, 2026 took the opposite approach for common-law privileges. It said privileged material that could not be segregated was withheld, citing \"Fed. R. Evid. 501\" and arguing that a privilege \"should not be held to have been abrogated or limited unless Congress has at least used clear statutory language.\" CP24, reporting CNN, described the withheld material as \"documents showing deliberative process, work product and attorney-client communications that would be privileged.\" USA Today reported that the Attorney General later said \"the DOJ withheld documents for some reasons that were not explicitly allowed,\" \"such as to shield internal department deliberations tied to Epstein.\" USA Today reported that Judge Emmet Sullivan, in a suit brought by journalist Katie Phang, concluded on June 25, 2026 \"that Blanche had likely violated the transparency law\". The ruling concerned material withheld or redacted, not a failure to protect victims. Phang alleged that the Department redacted the names of senders and recipients in Epstein emails and of potential co-defendants in a draft indictment, and withheld FBI interview notes. The judge based his conclusion on the Department's failure to respond to those claims on the merits, and ordered it to release more material or explain why it would not. The collision is sharpest for section 2(a)(7), which by its terms covers internal communications \"concerning decisions to charge, not charge, investigate, or decline to investigate\", the material the deliberative-process privilege is meant to protect.",
+   "use": "An official can withhold whole categories of responsive records, including the internal charging deliberations the Act lists in section 2(a)(7), by citing a privilege outside section 2(c), and the dispute goes to whichever court a requester can reach.",
+   "s": [
+    {
+     "l": "United States v. Maxwell, S.D.N.Y. opinion of December 9, 2025",
+     "u": "https://nysd.uscourts.gov/sites/default/files/2025-12/PAE%20Maxwell%20Opinion%202025.12.09%20%28As%20Docketed%29.pdf"
+    },
+    {
+     "l": "Justice Department Section 3 report to Congress, February 14, 2026",
+     "u": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/efta-final-letter.pdf"
+    },
+    {
+     "l": "CP24 (CNN report), February 15, 2026",
+     "u": "https://www.cp24.com/news/world/2026/02/15/justice-department-lists-hundreds-of-prominent-people-named-in-epstein-files-in-letter-to-congress/"
+    },
+    {
+     "l": "USA Today via The Spokesman-Review, July 2, 2026",
+     "u": "https://www.spokesman.com/stories/2026/jul/02/doj-defends-decision-to-withhold-millions-of-epste/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E19",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Borrowed statutory phrase imports its case law",
+   "det": "word",
+   "a": {
+    "q": "victims' personal and medical files and similar files the disclosure of which would constitute a clearly unwarranted invasion of personal privacy"
+   },
+   "title": "The Epstein Files Transparency Act's privacy ground copies the Freedom of Information Act phrase \"similar files\", which the Supreme Court reads broadly to cover anyone's personal information.",
+   "plain": "The privacy reason for holding back Epstein records uses words taken from the federal Freedom of Information Act. The Supreme Court has said those words cover almost any government record about an identifiable person, and that they protect people from embarrassment. If courts read the Act the same way, the privacy ground could reach people who are not victims, even though the Act separately bans withholding to spare anyone embarrassment.",
+   "tech": "Section 2(c)(1)(A) tracks 5 U.S.C. 552(b)(6), which exempts \"personnel and medical files and similar files the disclosure of which would constitute\" \"a clearly unwarranted invasion of personal privacy.\" In Department of State v. Washington Post Co., 456 U.S. 595 (1982), the Court held that \"similar files\" \"was to have a broad, rather than a narrow, meaning\" (at 600), reaching \"detailed Government records on an individual which can be identified as applying to that individual\" (at 602), and described the exemption's purpose as \"to protect individuals from the injury and embarrassment that can result from the unnecessary disclosure of personal information\" (at 599). Whether \"similar files\" in the Act is tied to \"victims'\" is not settled by the grammar. If it is not, the Exemption 6 reading lets a third party's privacy support withholding. That sits against section 2(b)(1), which bars withholding on the basis of \"embarrassment, reputational harm, or political sensitivity\": the same interest can be presented as privacy under (c)(1)(A). No court has yet construed this clause of the Act, so the reading is uncertain.",
+   "use": "A redaction of a named associate's information can be justified as protecting personal privacy under section 2(c)(1)(A) rather than avoiding reputational harm, which section 2(b)(1) forbids.",
+   "s": [
+    {
+     "l": "5 U.S.C. 552(b)(6)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/552"
+    },
+    {
+     "l": "Department of State v. Washington Post Co., 456 U.S. 595 (1982)",
+     "u": "https://supreme.justia.com/cases/federal/us/456/595/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E20",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "Provision with no object",
+   "det": "word",
+   "a": {
+    "q": "To the extent that any covered information would otherwise be redacted or withheld as classified information under this section"
+   },
+   "title": "The Epstein Files Transparency Act directs declassification of \"covered information\" without defining the term, while its release duty reaches only unclassified records.",
+   "plain": "The law orders release of unclassified records only. It then tells the Attorney General to declassify \"covered information\" that would otherwise be withheld as classified, but never says what covered information is. Read literally, classified records were never inside the release duty, so the declassification rule may have nothing to act on.",
+   "tech": "Section 2(a) reaches \"all unclassified records\". Section 2(c)(3) applies to \"covered information\" that \"would otherwise be redacted or withheld as classified information under this section\", and 2(c)(4) to classification of \"covered information\" after July 1, 2025. \"Covered information\" is not defined anywhere in the Act. The Senate companion, S. 2557, used the phrase only in a heading and in its operative text referred to \"any information that would otherwise be required to be made publicly available under subsection (a)\", which also points back to the unclassified-only mandate. If \"covered information\" means what section 2(a) requires, a classified record is outside 2(a) and is never \"withheld as classified information under this section\", so 2(c)(3) and 2(c)(1)(E) would apply only to records classified after they fell within the mandate. The broader reading, that covered information means any record in the nine categories, is the one existing finding E3 assumes. In practice the Department reported that it \"did not redact or withhold any material on that basis\" (Straight Arrow News summary of the Section 3 report), which is consistent with either reading.",
+   "use": "An official can treat records classified before the Act as simply outside its scope, with no declassification review, no unclassified summary and nothing to report under section 2(c).",
+   "s": [
+    {
+     "l": "S. 2557, Senate companion bill as introduced",
+     "u": "https://www.govinfo.gov/content/pkg/BILLS-119s2557is/xhtml/BILLS-119s2557is.html"
+    },
+    {
+     "l": "Straight Arrow News on the Section 3 report",
+     "u": "https://san.com/cc/bondi-tells-congress-she-released-all-epstein-files-explains-redactions/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E21",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "One-time duty with no continuing obligation",
+   "det": "word",
+   "a": {
+    "q": "make publicly available in a searchable and downloadable format"
+   },
+   "title": "The Epstein Files Transparency Act does not say when the Justice Department's possession of records is measured or whether records it obtains later must be released.",
+   "plain": "The law requires release of the Epstein records the Justice Department holds, within 30 days. It does not say whether records the Department finds or receives afterward must also be released. Once the Department declared the release complete, it told Congress no more files would be published.",
+   "tech": "Section 2(a) imposes a single duty, due \"Not later than 30 days after the date of enactment\", on records \"in the possession of\" the Department, with no date on which possession is fixed and no continuing or supplemental release clause. Section 3 runs from \"completion of the release\". After its February 14, 2026 report, UPI reported that the Department said it \"has released all the Jeffrey Epstein files it plans to.\" Records that reach the Department later, for example by transfer from another agency outside the reach described in E2, have no clear path into the release.",
+   "use": "Declaring the release complete closes the Act's duty, and material that arrives afterward can be held under ordinary rules rather than the Act.",
+   "s": [
+    {
+     "l": "UPI via Yahoo News, February 15, 2026",
+     "u": "https://www.yahoo.com/news/articles/no-more-epstein-files-released-231848652.html"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E22",
+   "kind": "tradeoff",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "information",
+   "pat": "Disclosure list without context",
+   "det": "word",
+   "a": {
+    "q": "named or referenced in the released materials"
+   },
+   "title": "The Epstein Files Transparency Act requires the Attorney General to list every official named in the Epstein files without stating the context of each mention.",
+   "plain": "The report to Congress must name every government official and politically exposed person who appears in the released files. The law does not ask why each person appears. The Justice Department's list of roughly 300 names mixed people who wrote to Epstein with people mentioned only in news clippings.",
+   "tech": "Section 3(3) asks only whether a person is \"named or referenced\". The Department's report of February 14, 2026 stated that \"Names appear in the files released under the Act in a wide variety of contexts\" and that some people are mentioned only in part of a document, including press reporting. CP24, reporting CNN, noted that some names were \"merely featured in news articles and newsletters\" and quoted Rep. Ro Khanna that the Department was \"purposefully muddying the waters on who was a predator and who was mentioned in an email.\" The breadth is a design choice: it makes the list hard to shorten, which serves the Act's disclosure purpose, at the cost of placing people with no connection to the conduct beside people who had extensive contact.",
+   "use": "The compiler can satisfy section 3(3) with an undifferentiated list, which can be read either as overstating or as obscuring who had real contact with Epstein.",
+   "s": [
+    {
+     "l": "Justice Department Section 3 report to Congress, February 14, 2026",
+     "u": "https://static.foxnews.com/foxnews.com/content/uploads/2026/02/efta-final-letter.pdf"
+    },
+    {
+     "l": "CP24 (CNN report), February 15, 2026",
+     "u": "https://www.cp24.com/news/world/2026/02/15/justice-department-lists-hundreds-of-prominent-people-named-in-epstein-files-in-letter-to-congress/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E23",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "exceptions",
+   "pat": "Protected class missing from exception list",
+   "det": "absence",
+   "a": null,
+   "where": "Section 2(c)(1)",
+   "title": "The Epstein Files Transparency Act gives no ground for withholding the identities of witnesses or confidential informants who are not victims.",
+   "plain": "The law lets the Attorney General hold back victims' personal information, but it names no protection for witnesses or informants who are not victims. A person who gave information to investigators could appear in the released files. If the Justice Department withholds that information anyway, it has to rely on a reason the law does not list.",
+   "tech": "Section 2(c)(1) permits withholding of five categories: victims' personally identifiable information and similar files (A), child sexual abuse material (B), material that \"would jeopardize an active federal investigation or ongoing prosecution\" (C), images of death, abuse or injury (D), and properly classified information (E). None of them names witnesses, cooperators or confidential sources. Ground (A) is tied to \"victims\", and ground (C) protects only an \"active\" investigation or \"ongoing\" prosecution, so a closed case's informant files fall outside both unless the \"similar files\" phrase in (A) is read to reach non-victims. Interview notes are squarely in scope: section 2(a)(9) lists \"witness interviews\" and section 2(a)(4) reaches individuals \"named or referenced in connection with\" investigatory proceedings. Because the Act does not say whether the five grounds are exclusive, an official who withholds informant identities is relying on authority outside section 2(c).",
+   "use": "An official can either release witness and informant identities from closed files or withhold them on a basis the Act does not list, and either choice can be challenged.",
+   "s": [
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E24",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "obligation",
+   "pat": "No notice or consultation of affected people",
+   "det": "absence",
+   "a": null,
+   "where": "Section 2",
+   "title": "The Epstein Files Transparency Act does not require the Justice Department to notify or consult victims before publishing records that concern them.",
+   "plain": "The law sets a 30-day release and makes protecting victims' information optional. It does not require anyone to tell victims what is about to be released or to ask them to check for their names. A separate federal law gives crime victims a right to privacy and directs Justice Department staff to make their best efforts to honor it, but the Act does not mention that law.",
+   "tech": "Sections 2 and 3 contain no notice, consultation or review step for victims, and no reference to the Crime Victims' Rights Act. That Act gives a crime victim \"The right to be treated with fairness and with respect for the victim's dignity and privacy\" (18 U.S.C. 3771(a)(8)) and provides that \"Officers and employees of the Department of Justice and other departments and agencies of the United States\" \"engaged in the detection, investigation, or prosecution of crime shall make their best efforts\" \"to see that crime victims are notified of, and accorded, the rights described in subsection (a)\" (3771(c)(1)). A \"crime victim\" is \"a person directly and proximately harmed as a result of the commission of a Federal offense\" (3771(e)(2)(A)). Whether that duty reaches a statutory publication mandate, as opposed to a criminal case, is not settled by either statute. The release Act's silence leaves the question to the Department.",
+   "use": "The Department can publish without first contacting survivors, and a survivor's only statutory hook is a general best-efforts duty in another law whose application here is uncertain.",
+   "s": [
+    {
+     "l": "18 U.S.C. 3771",
+     "u": "https://www.law.cornell.edu/uscode/text/18/3771"
+    },
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E25",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Undefined term with a broader standard definition",
+   "det": "word",
+   "a": {
+    "q": "personally identifiable information of victims"
+   },
+   "title": "The Epstein Files Transparency Act does not define \"personally identifiable information\", leaving open whether details that identify a victim only indirectly may be withheld.",
+   "plain": "The law lets victims' personally identifiable information be withheld but never says what that phrase covers. A name is plainly covered. Details that identify someone only when combined, such as a school, a date and a hometown, may or may not be. The federal government's standard definition does include such combinations, but the Act does not adopt it.",
+   "tech": "Section 2(c)(1)(A) uses \"personally identifiable information of victims\" without a definition or cross-reference. OMB Circular A-130 (2016), as quoted in the NIST glossary, defines the term as \"Information that can be used to distinguish or trace an individual's identity, either alone\" or when combined with other information linked to that individual. If that definition is read in, indirect identifiers are covered. If the phrase is read narrowly, as names and direct identifiers only, contextual details that let a reader identify a victim fall outside ground (A) unless they qualify as \"similar files\".",
+   "use": "A reviewer working to the 30-day deadline can redact names and leave contextual details, and still claim to have applied ground (A).",
+   "s": [
+    {
+     "l": "NIST glossary, personally identifiable information (citing OMB Circular A-130)",
+     "u": "https://csrc.nist.gov/glossary/term/personally_identifiable_information"
+    },
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E26",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "Unaddressed overlap with a general disclosure statute",
+   "det": "external",
+   "a": null,
+   "where": "Section 2(c)",
+   "title": "The Epstein Files Transparency Act does not say how it relates to the Privacy Act, which bars agencies from disclosing certain records about individuals without consent.",
+   "plain": "A 1974 federal law, the Privacy Act, limits what agencies can disclose about U.S. citizens and permanent residents from their record systems. The Epstein law does not say it overrides that limit. The Justice Department could argue that some records still need the person's consent, or a court could treat the newer, more specific law as controlling.",
+   "tech": "5 U.S.C. 552a(b) provides: \"No agency shall disclose any record which is contained in a system of records by any means of communication to any person,\" \"or to another agency, except pursuant to a written request by, or with the prior written consent of,\" \"the individual to whom the record pertains, unless disclosure of the record would be\" within a listed exception. One exception is disclosure \"required under section 552 of this title\" (552a(b)(2)), the Freedom of Information Act; the release Act is not section 552. The Privacy Act protects only an \"individual\", defined as \"a citizen of the United States or an alien lawfully admitted for permanent residence\", and only records in a \"system of records\", \"a group of any records under the control of any agency from which information is retrieved by the name of the individual\". The release Act has no \"notwithstanding any other provision of law\" clause. No source was found in which a court or the Department has addressed the Privacy Act under this Act, so its effect here is an open question.",
+   "use": "An official can cite the Privacy Act as a further reason to withhold name-retrieved records about U.S. persons, and a requester can answer that the later, specific Act controls.",
+   "s": [
+    {
+     "l": "5 U.S.C. 552a",
+     "u": "https://www.law.cornell.edu/uscode/text/5/552a"
+    },
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E27",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "exceptions",
+   "pat": "Permitted ground overlaps a prohibited motive",
+   "det": "word",
+   "a": {
+    "q": "in the interest of national defense or foreign policy"
+   },
+   "title": "The Epstein Files Transparency Act bars withholding to spare a foreign dignitary embarrassment but permits withholding of records properly classified on foreign policy grounds.",
+   "plain": "The law forbids holding back records to protect a foreign dignitary from embarrassment. It also allows records about foreign relations to be withheld if they are properly classified. The classification order itself forbids classifying to prevent embarrassment, so the two rules line up on paper, but the same official decides which reason applies.",
+   "tech": "Section 2(b)(1) forbids withholding \"on the basis of embarrassment, reputational harm, or political sensitivity, including to any government official, public figure, or foreign dignitary.\" Section 2(c)(1)(E) permits withholding information kept secret \"in the interest of national defense or foreign policy\" and \"in fact properly classified\". Executive Order 13526 allows classification of \"foreign government information\" (sec. 1.4(b)) and \"foreign relations or foreign activities of the United States, including confidential sources\" (sec. 1.4(d)), and provides: \"In no case shall information be classified, continue to be maintained as classified, or fail to be declassified in order to:\" \"(2) prevent embarrassment to a person, organization, or agency\" (sec. 1.7(a)). So a record about a foreign dignitary can be withheld only if its classification rests on a genuine foreign relations ground, but the Act gives no one outside the executive branch a role in checking that.",
+   "use": "A record that would embarrass a foreign official can be withheld if it is also classified on foreign relations grounds, and the classification decision is made inside the executive branch.",
+   "s": [
+    {
+     "l": "Executive Order 13526",
+     "u": "https://www.archives.gov/isoo/policy-documents/cnsi-eo.html"
+    },
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E28",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "obligation",
+   "pat": "No preservation duty in the measure itself",
+   "det": "word",
+   "a": {
+    "q": "concerning the destruction, deletion, alteration, misplacement, or concealment of documents"
+   },
+   "title": "The Epstein Files Transparency Act asks for records about past destruction of Epstein files but adds no duty to preserve records before they are released.",
+   "plain": "The law requires release of records about any destruction or concealment of Epstein files. It does not itself forbid destroying, moving or altering records before the release. General federal records law and a criminal statute already cover unlawful destruction of government records.",
+   "tech": "Section 2(a)(8) reaches records \"concerning the destruction, deletion, alteration, misplacement, or concealment of documents\" related to Epstein, but neither section 2 nor section 3 contains a preservation or litigation-hold requirement. Existing law supplies one. 44 U.S.C. 3106(a) provides that \"The head of each Federal agency shall notify the Archivist of any actual, impending, or threatened unlawful removal,\" and requires the agency head to seek recovery of records through the Attorney General. 18 U.S.C. 2071(a) punishes \"Whoever willfully and unlawfully conceals, removes, mutilates, obliterates, or destroys\" a record in a public office, with a fine, up to three years in prison, or both. Both depend on the conduct being unlawful under records schedules and on the Department enforcing them against itself.",
+   "use": "Records can be transferred or disposed of under ordinary schedules between enactment and release without breaching the Act, which sets no preservation rule of its own.",
+   "s": [
+    {
+     "l": "44 U.S.C. 3106",
+     "u": "https://www.law.cornell.edu/uscode/text/44/3106"
+    },
+    {
+     "l": "18 U.S.C. 2071",
+     "u": "https://www.law.cornell.edu/uscode/text/18/2071"
+    },
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E29",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "money",
+   "pat": "Unfunded mandate with no extension procedure",
+   "det": "absence",
+   "a": null,
+   "where": "Section 2(a)",
+   "title": "The Epstein Files Transparency Act provides no funding for the review and no procedure for extending its 30-day deadline.",
+   "plain": "The law gives the Justice Department 30 days to review and publish a very large collection of records. It provides no money for the work and no way to ask for more time. The Department pays from its existing budget, and when the deadline passes, the law says nothing about what comes next.",
+   "tech": "Sections 2 and 3 contain no authorization or appropriation and no extension or waiver process. Section 2(a) fixes the deadline at \"Not later than 30 days after the date of enactment of this Act\". Without a formal extension, a release that is not finished in 30 days continues on whatever schedule the Department sets, and section 3's report waits for \"completion of the release\".",
+   "use": "The Department can treat the deadline as a target and release in stages, since the Act neither funds faster review nor sets a process for later deadlines.",
+   "s": [
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E30",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "information",
+   "pat": "Format requirement without a standard",
+   "det": "absence",
+   "a": null,
+   "where": "Section 2(a)",
+   "title": "The Epstein Files Transparency Act requires a \"searchable and downloadable format\" but sets no technical standard, index or numbering rule for the released records.",
+   "plain": "The law says the records must be searchable and downloadable. It does not say how: there is no requirement for an index, a single website, consistent document numbers or removal of duplicates. Those choices decide how easily the public can find what was released.",
+   "tech": "Section 2(a) requires the Attorney General to \"make publicly available in a searchable and downloadable format\" the covered records. The Act defines neither term, names no file standard (for example, text-searchable files), and requires no index, document control numbers, deduplication or single location. Section 3(1) asks only for \"All categories of records released and withheld\", not an item-level list.",
+   "use": "The Department can meet the format requirement with any searchable file set, and the public's ability to locate a record depends on design choices the Act leaves open.",
+   "s": [
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "E31",
+   "kind": "tradeoff",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "information",
+   "pat": "No notice or response for named third parties",
+   "det": "word",
+   "a": {
+    "q": "named or referenced in connection with Epstein's criminal activities"
+   },
+   "title": "The Epstein Files Transparency Act gives people named in the Epstein files no notice before release and no way to respond.",
+   "plain": "The law reaches records about anyone named or mentioned in connection with Epstein's crimes, settlements or investigations, including unproven claims. It gives those people no warning and no chance to respond. That keeps the release fast and complete, and it also means a passing mention is published with the government's records.",
+   "tech": "Section 2(a)(4) reaches \"Individuals, including government officials, named or referenced in connection with Epstein's criminal activities, civil settlements, immunity or plea agreements, or investigatory proceedings\", and section 2(a)(5) reaches entities with \"known or alleged ties\". Section 3(3) requires a list of officials and politically exposed persons \"named or referenced\". Neither section provides notice, a response, or a label separating allegation from finding. Section 2(b)(1) bars withholding for \"reputational harm\", which rules out withholding on that basis alone. The omission is a design choice consistent with the Act's disclosure purpose.",
+   "use": "Records containing untested allegations about a named person are released without that person being told or heard, and the person cannot use reputational harm as a ground to hold them back.",
+   "s": [
+    {
+     "l": "Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "am": []
+  }
+ ],
+ "bigger": {
+  "issue": "Government transparency and accountability in the Epstein case",
+  "lead": "Even if the Act worked exactly as written, it would deliver the Justice Department's unclassified files. The questions the public has asked about the case reach further than that.",
+  "map": [
+   {
+    "part": "Justice Department investigative and prosecution files",
+    "reach": "reached",
+    "note": "The core of the mandate in section 2(a)."
+   },
+   {
+    "part": "Records at other agencies: financial, tax, immigration, intelligence, archives",
+    "reach": "untouched",
+    "note": "Outside the phrase \"in the possession of the Department of Justice\"."
+   },
+   {
+    "part": "Classified material",
+    "reach": "partly",
+    "note": "Declassification is directed \"to the maximum extent possible\"; summaries otherwise."
+   },
+   {
+    "part": "Protection of survivors during release",
+    "reach": "partly",
+    "note": "Permitted, not required."
+   },
+   {
+    "part": "Court-sealed records",
+    "reach": "untouched",
+    "note": "The Act does not address sealing orders; the Department sought court permission separately.",
+    "s": [
+     {
+      "l": "DOJ letter, S.D.N.Y.",
+      "u": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.813.0.pdf"
+     }
+    ]
+   },
+   {
+    "part": "Independent review of what is withheld",
+    "reach": "untouched",
+    "note": "None in the Act. A court began reviewing withheld documents in July 2026 in a suit under a different statute, and the Government Accountability Office is auditing redactions."
+   },
+   {
+    "part": "Consequences for anyone the records implicate",
+    "reach": "untouched",
+    "note": "The Act is a disclosure law. It creates no investigation, referral or prosecution duty."
+   },
+   {
+    "part": "Estate, financial institution and private party records",
+    "reach": "untouched",
+    "note": "Only government records are covered."
+   },
+   {
+    "part": "Grand jury material in the Maxwell and Epstein cases",
+    "reach": "reached",
+    "note": "On December 9, 2025 the federal court in Manhattan held that, \"in passing the Act, Congress overrode Rule 6(e)\" for the Maxwell and Epstein grand jury materials, so those materials are subject to release under the Act's own withholding rules.",
+    "s": [
+     {
+      "l": "United States v. Maxwell, S.D.N.Y. opinion of December 9, 2025",
+      "u": "https://nysd.uscourts.gov/sites/default/files/2025-12/PAE%20Maxwell%20Opinion%202025.12.09%20%28As%20Docketed%29.pdf"
+     }
+    ]
+   },
+   {
+    "part": "Records the Justice Department obtains after it declares the release complete",
+    "reach": "untouched",
+    "note": "The Act sets one 30-day duty and no continuing obligation; the Department told Congress in February 2026 that it had released all the files it planned to.",
+    "s": [
+     {
+      "l": "UPI via Yahoo News, February 15, 2026",
+      "u": "https://www.yahoo.com/news/articles/no-more-epstein-files-released-231848652.html"
+     }
+    ]
+   },
+   {
+    "part": "Records already public before the Act (the Department's February 2025 release and civil case unsealings)",
+    "reach": "partly",
+    "note": "Still within section 2(a) if the Department holds them, but the Act says nothing about re-release, duplicates or matching versions. The Department's February 27, 2025 release \"largely contains documents that have been previously leaked\".",
+    "s": [
+     {
+      "l": "Court TV, February 28, 2025",
+      "u": "https://www.courttv.com/news/justice-department-releases-jeffrey-epstein-flight-logs-contact-book/"
+     }
+    ]
+   }
+  ],
+  "others": [
+   {
+    "l": "H.R. 9694, Epstein Files Transparency Act II",
+    "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr9694ih/html/BILLS-119hr9694ih.htm",
+    "n": "Would add enforcement by state attorneys general and by victims, and victim access to unredacted records."
+   },
+   {
+    "l": "President John F. Kennedy Assassination Records Collection Act of 1992",
+    "u": "https://www.archives.gov/research/jfk/background",
+    "n": "Government-wide scope with an independent review board."
+   },
+   {
+    "l": "Draft Title VII of the MAD Act",
+    "u": "https://www.themadact.com/about-epstein",
+    "n": "A published draft that makes redaction of survivor information mandatory, widens the request beyond one department and invokes congressional authority over classification."
+   }
+  ]
+ },
+ "stake": [
+  {
+   "id": "surv",
+   "role": "Survivors and their lawyers",
+   "g": "Subject",
+   "want": "Release of the record without exposure of their identities. Their lawyers reported thousands of redaction failures.",
+   "s": [
+    {
+     "l": "ABC News, February 2, 2026",
+     "u": "https://abcnews.com/US/epstein-files-doj-thousand-documents-mistakenly-identified-victims/story?id=129787942"
+    }
+   ]
+  },
+  {
+   "id": "trans",
+   "role": "Journalists and transparency advocates",
+   "g": "Subject",
+   "want": "The fullest release, with powerful people's names unredacted and every withholding justified.",
+   "s": [
+    {
+     "l": "CBS News",
+     "u": "https://www.cbsnews.com/news/epstein-files-whats-missing/"
+    }
+   ]
+  },
+  {
+   "id": "doj",
+   "role": "The Justice Department",
+   "g": "Subject",
+   "want": "Has said it will redact victim information to the fullest extent the Act permits.",
+   "s": [
+    {
+     "l": "Justice Department letter to the court",
+     "u": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.539612/gov.uscourts.nysd.539612.813.0.pdf"
+    }
+   ]
+  },
+  {
+   "id": "named",
+   "role": "People named in the files but not accused",
+   "g": "Subject",
+   "want": "Not to be publicly associated with crimes they were not charged with.",
+   "s": []
+  },
+  {
+   "id": "pros",
+   "role": "Prosecutors with open cases",
+   "g": "Subject",
+   "want": "No disclosure that could damage a live investigation.",
+   "s": []
+  },
+  {
+   "id": "ic",
+   "role": "Intelligence agencies",
+   "g": "Subject",
+   "want": "No precedent for statutory release of their holdings. The CIA has declined to confirm or deny records.",
+   "s": [
+    {
+     "l": "Rep. Mace letter to the CIA",
+     "u": "https://mace.house.gov/media/press-releases/rep-nancy-mace-demands-cia-disclosure-jeffrey-epstein-ghislaine-maxwell"
+    }
+   ]
+  },
+  {
+   "id": "spon",
+   "role": "The Act's sponsors",
+   "g": "Politics",
+   "want": "Asked a court to appoint a monitor when the deadline was missed.",
+   "s": [
+    {
+     "l": "Court opinion of January 21, 2026",
+     "u": "https://www.nysd.uscourts.gov/sites/default/files/2026-01/Maxwell%2020cr330%20-%20Opinion%20&%20Order%201.21.26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "oth",
+   "role": "Members seeking records the Act did not reach",
+   "g": "Politics",
+   "want": "Separate bills and letters aimed at Treasury and the CIA.",
+   "s": [
+    {
+     "l": "Coverage of the Treasury records bill",
+     "u": "https://www.mediaite.com/media/news/top-senate-dem-announces-bill-to-force-treasury-dept-to-disclose-epstein-wire-transfers/"
+    }
+   ]
+  },
+  {
+   "id": "ct",
+   "role": "Courts that have ruled so far",
+   "g": "Law",
+   "want": "One held the Act gives a criminal court no power to supervise compliance. Another allowed a suit under a general statute.",
+   "s": [
+    {
+     "l": "Court opinion of January 21, 2026",
+     "u": "https://www.nysd.uscourts.gov/sites/default/files/2026-01/Maxwell%2020cr330%20-%20Opinion%20&%20Order%201.21.26.pdf"
+    }
+   ]
+  },
+  {
+   "id": "tex",
+   "role": "A judge who reads statutes by their text",
+   "g": "Law",
+   "want": "Applies the words as written and will not supply what Congress left out.",
+   "s": []
+  },
+  {
+   "id": "pur",
+   "role": "A judge who reads statutes by their purpose",
+   "g": "Law",
+   "want": "Resolves doubt in favor of what the law was trying to do.",
+   "s": []
+  },
+  {
+   "id": "olc",
+   "role": "A legislative drafter",
+   "g": "Law",
+   "want": "Wants every key term defined, every reference checked and every relationship to existing law stated.",
+   "s": []
+  }
+ ],
+ "conflicts": [
+  {
+   "who": "Todd Blanche, Attorney General since April 2026",
+   "level": "person",
+   "claim": "Attorney General Todd Blanche, who now holds the authority to withhold Epstein records, is President Trump's former personal lawyer.",
+   "detail": "Todd Blanche was Deputy Attorney General when the Epstein Files Transparency Act took effect. He became acting Attorney General in April 2026 and was confirmed by the Senate, 50 to 49, in August 2026. News reports describe him as the President's former personal lawyer and close ally. News reports also state that he attended the May 2025 briefing at which the President was told that his name appeared in the Epstein files. Those reports say the significance of the references is not clear. The Act contains no recusal rule for an official with such a tie.",
+   "s": [
+    {
+     "l": "The Week, August 10, 2026",
+     "u": "https://theweek.com/politics/todd-blanche-attorney-general-doj-trump"
+    },
+    {
+     "l": "Star Tribune (New York Times report), July 2025",
+     "u": "https://www.startribune.com/attorney-general-told-trump-his-name-appeared-in-epstein-files/601441885"
+    }
+   ],
+   "f": [
+    "E17"
+   ]
+  },
+  {
+   "who": "Pam Bondi, Attorney General until April 2026",
+   "level": "person",
+   "claim": "Pam Bondi, who was Attorney General when the Act took effect and during the first releases of Epstein records, had previously served as a lawyer for President Trump.",
+   "detail": "Pam Bondi joined President Trump's legal team during his first impeachment trial in 2020. News reports state that she told the President in May 2025 that his name appeared in the Epstein files, and that she and her deputy said nothing in the files warranted further investigation or prosecution. The President removed her as Attorney General in April 2026.",
+   "s": [
+    {
+     "l": "Fortune, November 22, 2024",
+     "u": "https://fortune.com/2024/11/22/who-is-pam-bondi-trumps-new-ag-pick-and-former-impeachment-trial-lawyer"
+    },
+    {
+     "l": "Star Tribune (New York Times report), July 2025",
+     "u": "https://www.startribune.com/attorney-general-told-trump-his-name-appeared-in-epstein-files/601441885"
+    },
+    {
+     "l": "The Week, August 10, 2026",
+     "u": "https://theweek.com/politics/todd-blanche-attorney-general-doj-trump"
+    }
+   ],
+   "f": [
+    "E17"
+   ]
+  },
+  {
+   "who": "The President",
+   "level": "office",
+   "claim": "President Trump, whose name news reports say appears in the Epstein files, appoints the Attorney General and may remove the Attorney General at any time.",
+   "detail": "The Epstein Files Transparency Act gives the Attorney General sole authority over the release and withholding of Epstein records. The President removed one Attorney General in April 2026 and nominated her successor. The Act has no separate procedure for Epstein records that concern the President.",
+   "s": [
+    {
+     "l": "Star Tribune (New York Times report), July 2025",
+     "u": "https://www.startribune.com/attorney-general-told-trump-his-name-appeared-in-epstein-files/601441885"
+    },
+    {
+     "l": "The Week, August 10, 2026",
+     "u": "https://theweek.com/politics/todd-blanche-attorney-general-doj-trump"
+    }
+   ],
+   "f": [
+    "E17"
+   ]
+  },
+  {
+   "who": "The Department of Justice",
+   "level": "body",
+   "claim": "The Department of Justice decides what to release from records that document its own decisions in the Epstein case.",
+   "detail": "Section 2(a) of the Epstein Files Transparency Act covers internal Department communications about decisions to charge or not charge Epstein, non-prosecution agreements and records of his death in federal custody. The Act names no decision-maker outside the Department and requires no outside review of what is withheld.",
+   "s": [
+    {
+     "l": "Text of Public Law 119-38",
+     "u": "https://www.congress.gov/119/plaws/publ38/PLAW-119publ38.htm"
+    }
+   ],
+   "f": [
+    "E13",
+    "E17"
+   ]
+  }
+ ],
+ "conf_note": "The Act places the Epstein records under one official, and both holders of that office since enactment previously served as lawyers for the President."
+}

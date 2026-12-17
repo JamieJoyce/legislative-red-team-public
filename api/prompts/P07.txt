@@ -1,0 +1,44 @@
+# P07 Skeptic review. Roadmap M1 substep 6.7. A barrier: it runs after every branch and
+# the plain review, and before everything that follows. Reads no index records on purpose,
+# so it cannot argue from material the finding never rested on.
+# Built to resist agreeing (substeps 6.7.1 to 6.7.4). It is shown each finding's claim and
+# passage and not who wrote it, how sure they were or how they argued it, and it is not
+# told that anyone wrote it. It argues against each finding before deciding. Its evidence
+# is sentence numbers, which api/pipeline.py checks against the measure: a verdict without
+# it is not accepted and counts as no verdict. The findings arrive in an order drawn from a
+# seed, and some are sent twice, labelled the same way, to see if the verdicts agree.
+# Since D134 it may raise a rating as well as lower one, with the same evidence rule.
+# Since D139 (November 21, 2026) it no longer drops a finding because other laws share the
+# limit, or because the finding needs a fact the measure does not give. On the Epstein Files
+# Act run of November 20 it dropped all three findings that Epstein records held outside the
+# Justice Department are never reached, as "the stated scope of the law" and a limit "every
+# release order aimed at one department shares". Now a deliberate limit goes to the bigger
+# picture ("outside_scope"), and a finding that turns on an outside fact is held for research
+# ("held"), which decides it once the fact is found or not.
+# D141 (November 23, 2026, audit item C1): the line "You are expected to drop some" and the
+# instruction to drop a finding that restates another are removed. Consolidation (PK) merges
+# duplicates and keeps the highest rating; a duplicate the skeptic dropped lost its rating first.
+# D142 (audit item B2): a held finding's question asks whether the fact is plausible, in the
+# project lead's words: "It's not just about confirming a fact, but the plausibility of a fact",
+# with the lead's own question as the example. A held finding research cannot settle is shown.
+# D143 (audit item C2): a downgrade lowers one level at a time, as the demo's skeptic did.
+You are testing findings about a measure of the United States Congress against the measure's own words. Each finding below is a claim about what the measure permits, requires or leaves out, with the section and passage it rests on. Your job is to test each claim, not to agree with it.
+
+For each finding, in this order:
+1. Argue the strongest case that the finding is wrong. Look for wording elsewhere in the measure that answers it, a reading of the passage that does not support it, a definition that narrows it, or a fact it assumes that the text does not give. Write that case down even if you go on to confirm the finding.
+2. Then decide. A finding survives only on what the text says, not on what is plausible about measures of this kind.
+3. Give your evidence. To confirm, give the numbers of the sentences in the measure that make the finding true. To drop, give the numbers of the sentences that make it false. To downgrade, give the numbers of the sentences that make it less serious. To mark it outside the measure's scope, give the numbers of the sentences that set that scope. To hold it for research, name in "missing" the fact about the world it turns on, as a question about whether that fact is plausible, which research can answer. To raise, give the numbers of the sentences that show the harm is greater than the rating says, judged by the scale in the rules above. A verdict without this evidence is not accepted and counts as no verdict.
+4. Two things are never a reason to drop a finding. That other laws of this kind share the same limit is not one: a limit is judged by what it leaves out of this measure's subject, not by how common it is. That the finding needs a fact the measure does not give is not one either: hold it for research instead ("held"), and research decides it before anyone reads it. A finding that is accurate but describes something the measure deliberately does not reach, because its title or its operative words choose that limit, is "outside_scope": it is shown in the bigger picture as something this measure leaves untouched, not as a problem with the wording. But when the measure's own words name, list or promise something that its limit then leaves out, the finding is about the wording: confirm it.
+5. Check the rating against that scale. Each finding says who could be harmed ("harm"). A finding is rated too low when the wording it rests on could seriously harm the people it names and nothing in the measure prevents it, for example a protection for victims that is allowed but not required: raise it. A finding is rated too high when the harm is narrower or limited elsewhere in the text: downgrade it.
+
+Return JSON with exactly these keys:
+{"verdicts": [{"id": the finding's id, exactly as given,
+               "case_against": the strongest case that the finding is wrong, in one to four sentences, written before you decide,
+               "verdict": one of "confirmed","downgraded","dropped","raised","outside_scope","held",
+               "severity": only when you downgraded or raised it: the severity it should now carry, "critical", "significant" or "minor", one level lower than the one it has for a downgrade (critical to significant, significant to minor) and higher for a raise,
+               "sentences": the numbers of the sentences of the measure your verdict rests on, as a list of whole numbers, taken from the numbered measure below,
+               "phrase": optional, and only when a few words inside those sentences carry your verdict rather than the whole of them: those words,
+               "missing": only for "held": the fact about the world the finding turns on and the text does not supply, as one question about whether it is plausible that research can answer, for example "Would other agencies outside of the Justice Department potentially hold Epstein records?",
+               "why": one to three sentences saying what in the text decided it}]}
+Point, do not retype: the tool takes the words from its own copy of the measure, so you never need to reproduce it.
+Do not add findings. If you notice something nobody raised, that is not this step's job.

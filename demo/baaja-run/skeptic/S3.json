@@ -1,0 +1,184 @@
+{
+ "verdicts": [
+  {
+   "id": "J1",
+   "verdict": "confirmed",
+   "why": "Section 2215(d)(2)(B) deposits acquired-lands hardrock lease receipts into the fund 'established by section 205(d)' of the Act, but the bill has no section 205 and the Abandoned Hardrock Mine Fund is created in section 2215(d)(1).",
+   "where": "Sec. 2215(d)",
+   "fix": ""
+  },
+  {
+   "id": "J2",
+   "verdict": "downgraded",
+   "severity": "minor",
+   "why": "New Geothermal Steam Act section 31(b) does copy the oil and gas notice rule from section 2211(b) and so imposes no notice duty for geothermal permits. But new section 31(a)(2) makes the permit exemption available only if the operator 'submits to the Secretary a State permit', so the Interior Department does learn of each State geothermal permit before an operator relies on the exemption.",
+   "where": "Sec. 2225 (new GSA sec. 31(a)(2), (b))",
+   "fix": "Plain, last sentence: 'So nobody has to tell the Interior Department about State geothermal permits that tap federal geothermal resources' is wrong given section 31(a)(2). Rewrite as: the operator must hand the State permit to the Interior Department, but no one must give the earlier application notice or the 45-day approval notice that oil and gas lessees give. Use should likewise drop the implication of no notice at all."
+  },
+  {
+   "id": "J3",
+   "verdict": "confirmed",
+   "why": "Section 2201(b) runs the 150-day limit from the date the decision 'is required to be made public under subsection (c)', and section 2201(c) sets only a 3-day deadline with no method of publication and no consequence for missing it.",
+   "where": "Sec. 2201(b), (c)",
+   "fix": ""
+  },
+  {
+   "id": "J4",
+   "verdict": "confirmed",
+   "why": "Section 2201(a)(3)(B)(i) limits 'project' to one requiring that 'an environmental document be prepared', and section 2201(a)(2) lists only an environmental assessment, finding of no significant impact, environmental impact statement and record of decision 'as prepared under' NEPA. Activities that section 2229 removes from NEPA altogether also fall outside the 150-day limit, and section 2201 has no comment-exhaustion requirement.",
+   "where": "Sec. 2201(a)(2), (a)(3)(B)",
+   "fix": ""
+  },
+  {
+   "id": "J5",
+   "verdict": "confirmed",
+   "why": "Section 2213(b)(2)(B)(ii) allows deferral with agency-set 'timelines and deadlines' and nothing after; section 2223(b) (new GSA sec. 4(h)(2)) caps those timelines at the NEPA section 107(g) deadlines and adds a 10-day decision rule after deferral, so the contrast drawn in the finding is in the text.",
+   "where": "Sec. 2213(b)(2)(B); Sec. 2223(b)",
+   "fix": "Plain, 'Once they do, no later deadline applies' is slightly too strong: the deferral notice itself must list agency deadlines, and NEPA section 107(g) (42 U.S.C. 4336a(g)) deadlines still govern any environmental assessment or impact statement. Say instead that the bill sets no deadline for the final right-of-way decision after a deferral and no cap on the agency's own timelines. Use, 'without any further statutory deadline', should read 'without any statutory deadline for the final decision'."
+  },
+  {
+   "id": "J6",
+   "verdict": "confirmed",
+   "why": "Section 2211(a)(1) carries the under-50-percent Federal ownership test, but paragraphs (2) and (3) carry none, and section 2211(e) (new MLA sec. 17(g)(2)) withdraws bonding, mitigation and reclamation-approval authority for the same three categories.",
+   "where": "Sec. 2211(a), (e)",
+   "fix": ""
+  },
+  {
+   "id": "J7",
+   "verdict": "downgraded",
+   "severity": "significant",
+   "why": "Section 2229 does replace the section 390(a) rebuttable presumption with a rule that the action 'shall not be considered a major Federal action', adds geothermal and a 20-mile line category, and new 390(c)(2) miscites the Mineral Leasing Act as '30 U.S.C. 1001 et seq.'. Critical overstates the shift, because the listed activities are already handled by statutory categorical exclusions under current section 390, and the finding's premise that those exclusions are subject to extraordinary-circumstances review is contested.",
+   "where": "Sec. 2229 (new EPAct 2005 sec. 390(a), (b)(5), (c)(2))",
+   "fix": "Tech, 'A categorical exclusion is subject to extraordinary-circumstances review; a statutory exclusion from major Federal action is not' should not be stated as settled for section 390 exclusions: a Federal district court (Western Energy Alliance v. Salazar, D. Wyo. 2011) held that BLM could not require extraordinary-circumstances review for section 390 exclusions. Verify and hedge. Plain, 'Opponents can try to show special harm, like to endangered species, to require a study' should be softened to say the current presumption can be rebutted, without promising a specific route. Keep the 30 U.S.C. 1001 miscitation point."
+  },
+  {
+   "id": "J8",
+   "verdict": "dropped",
+   "why": "The finding's core claim is wrong. The Energy Department rule that removed 10 CFR 1021.410 (Federal Register document 2025-12383, 'Revision of National Environmental Policy Act Implementing Procedures') was published and took effect on July 3, 2025, so the definition was in force on July 2, 2025; the eCFR '2025-07-02 removed' entry is a versioning artifact, and the bill's date picks the last day the old text applied.",
+   "where": "Sec. 2213(a)(2)",
+   "fix": "If any part is kept, the separate point that section 2214(a) uses '(or successor regulations)' while section 2213(a)(2) freezes the text is accurate, but it is a different and minor issue. The plain sentence 'The official record shows the Energy Department removed that rule that same day' is false; eCFR is an unofficial compilation and the Federal Register gives July 3, 2025."
+  },
+  {
+   "id": "J9",
+   "verdict": "dropped",
+   "why": "New section 8(b)(3)(C) of the 1948 Act copies word for word the HEARTH Act extension clause in 25 U.S.C. 415(h)(4)(C), which the finding itself quotes. An uncapped, consultation-only extension of a Secretarial review period is the standard term in this family of Tribal self-approval statutes, and the result of delay (the existing section 1 Secretarial grant process stays available, and new section 8(g) preserves Tribal consent to such grants) is the status quo, not a new loss.",
+   "where": "Sec. 2212(3) (new 1948 Act sec. 8(b)(3)(C), 8(g))",
+   "fix": ""
+  },
+  {
+   "id": "J10",
+   "verdict": "confirmed",
+   "why": "Section 2212(2) strikes the qualifier naming the 1934 and 1936 Acts from 25 U.S.C. 324, so the statutory consent rule reaches lands of every tribe.",
+   "where": "Sec. 2212(2)",
+   "fix": "Tech should note that Interior's right-of-way regulations (25 CFR 169.107) already require Tribal consent for rights-of-way across all tribal land, so the practical change is codification; the use line should say tribes gain a statutory backing for a consent right they already hold by regulation. The complaint that the heading does not describe the change is weak, since 'Rights-of-way across Indian land' covers it."
+  },
+  {
+   "id": "J11",
+   "verdict": "confirmed",
+   "why": "Section 2222(b)(1)(C) strikes 'the first 10 years of production under the lease' and keys the lower royalty to each facility's in-service date, and new section 2(3)(B) treats a plant as separate if it shares no turbines.",
+   "where": "Sec. 2222(a)(1)(H), (b)",
+   "fix": ""
+  },
+  {
+   "id": "J12",
+   "verdict": "confirmed",
+   "why": "New 30 U.S.C. 42(c)(2)(A) allows 'as many mill site claims ... as are reasonably necessary', and new (c)(1)(D) extends 'public land' to mineral-in-character land and land of undetermined character.",
+   "where": "Sec. 2215(a) (new R.S. 2337(c))",
+   "fix": "Tech, last sentence: 'the bill does not say who decides it beyond approval of the plan of operations' understates the gate. New (c)(1)(C) requires the Interior or Agriculture Secretary to approve the plan of operations before operations begin, and new (c)(1)(A) ties a mill site to land 'included in a plan of operations'. Say that the approving Secretary decides, under no stated standard."
+  },
+  {
+   "id": "K1",
+   "verdict": "downgraded",
+   "severity": "significant",
+   "why": "New 54 U.S.C. 306108(a)(7)(A) does require a 'Federal permit, license, or approval', but the same amended section still speaks of 'a proposed Federal or federally assisted undertaking' in its retained first sentence and of 'an undertaking initiated by the Federal Government' in new (c)(4)(C)(ii), which supports reading agency projects as covered. The gap is a real ambiguity, not a likely exclusion, so critical overstates it.",
+   "where": "Sec. 2301(c)(2), (c)(3) (new 54 U.S.C. 306108(a)(7), (b)(1), (c)(4)(C))",
+   "fix": "Tech should quote the retained phrase 'proposed Federal or federally assisted undertaking' in the first sentence, which cuts against the inference. Title 'may fall outside review' is acceptably hedged; plain 'So its own projects could fall outside the review' is fine but should add that other words in the same section point the other way."
+  },
+  {
+   "id": "K2",
+   "verdict": "confirmed",
+   "why": "New 306108(c)(9)(C)(i) limits the remedy for a violation of 'this division' to remand 'without vacatur or issuance of an injunction', and clause (ii)(I)(aa) allows a preliminary injunction only for a violation of a law other than this division or NEPA, while new (c)(5)(B)(iii)(II) gives applicants injunctive relief.",
+   "where": "Sec. 2301(c)(4) (new 54 U.S.C. 306108(c)(5)(B)(iii), (c)(9)(C))",
+   "fix": ""
+  },
+  {
+   "id": "K3",
+   "verdict": "confirmed",
+   "why": "New 306108(c)(5)(B)(ii) is missing a verb after 'the consultation requirement for purposes of this subsection' and directs each State and Tribal Historic Preservation Officer to 'spend not less than 50 percent of the workweek' remedying a missed deadline, as a direct command and not a grant condition.",
+   "where": "Sec. 2301(c)(4) (new 54 U.S.C. 306108(c)(5)(B)(ii))",
+   "fix": ""
+  },
+  {
+   "id": "K4",
+   "verdict": "confirmed",
+   "why": "New 306108(c)(3)(A)(i)(II) lets the official end the process 'in the sole discretion of the Federal official' and declares obligations 'satisfied', Council comments arise only under (c)(3)(B)(ii) after failed agreement, and section 2301(c)(1) keeps the duty to 'afford the Council a reasonable opportunity to comment' as new (b)(2).",
+   "where": "Sec. 2301(c)(1), (c)(4) (new 54 U.S.C. 306108(b)(2), (c)(3))",
+   "fix": ""
+  },
+  {
+   "id": "K5",
+   "verdict": "confirmed",
+   "why": "New 54 U.S.C. 302302(b)(2) and 302707(b)(2) use 'regularly', 'expeditiously' and 'required metrics under this division' without definition, the word 'metrics' appears nowhere else in title 54 amendments in the bill, and new paragraphs (3) and (4) make grant suspension and Secretarial takeover mandatory.",
+   "where": "Sec. 2301(b)(1)(B), (b)(2)(A)",
+   "fix": ""
+  },
+  {
+   "id": "K6",
+   "verdict": "downgraded",
+   "severity": "minor",
+   "why": "The new sentence in 16 U.S.C. 803(b) does exempt temporary variances from approval with no time limit, but the exemption is confined to variances 'necessitated by circumstances beyond the reasonable control of the licensee', and section 2233(d)(1) preserves the Commission's authority to require notice under section 10(a) and (b) and to enforce license terms on dam safety. Significant overstates a narrowly conditioned exemption from prior approval only.",
+   "where": "Sec. 2233(a), (d)",
+   "fix": "Tech, 'The new variance exemption has no protective purpose test' should say it has a causation test (beyond the licensee's reasonable control) but no purpose test or end date. Plain, 'or require the owner to tell anyone', should add that the Commission keeps power to require notice. Use, 'would learn of it only if the Commission requires notice', is accurate and should stay."
+  },
+  {
+   "id": "K7",
+   "verdict": "confirmed",
+   "why": "Section 2232 inserts 'and are reasonably related to the effects of the project' into the first proviso of 16 U.S.C. 797(e), and the Escondido quotations in tech match the opinion text.",
+   "where": "Sec. 2232",
+   "fix": ""
+  },
+  {
+   "id": "K8",
+   "verdict": "confirmed",
+   "why": "New 54 U.S.C. 302707(b)(4) ends with 'the Tribal Historic Preservation Officer demonstrates that the State program is consistent', a copying error from new 302302(b)(4).",
+   "where": "Sec. 2301(b)(2)(A) (new 54 U.S.C. 302707(b)(4))",
+   "fix": ""
+  },
+  {
+   "id": "K9",
+   "verdict": "confirmed",
+   "why": "Section 2252(a)(1) says 'offshore transmission substitutions'; the term 'backbone line' appears only in section 2252(a)(4)(B), which also covers 'any transmission line', so the finding's minor severity and low-effect description are accurate.",
+   "where": "Sec. 2252(a)(1), (a)(4)",
+   "fix": ""
+  },
+  {
+   "id": "K10",
+   "verdict": "confirmed",
+   "why": "Section 2251(a)(1) replaces 'prevention of interference with reasonable uses' with 'prevention of unreasonable interference with other uses' in 43 U.S.C. 1337(p)(4)(I), and section 2251(a)(2) and (3) add the marine sanctuary transmission exception and permit-term rule.",
+   "where": "Sec. 2251(a)",
+   "fix": ""
+  },
+  {
+   "id": "K11",
+   "verdict": "downgraded",
+   "severity": "minor",
+   "why": "Section 2302(a) is an ordinary authorization of appropriations, and current law already makes Fund money 'available for expenditure only when appropriated by Congress' while its mandatory deposits ended with fiscal year 2023. The bill does not drop a live revenue source; it adds an authorization and, in new section 303103, makes deposited money available without a second appropriation, which loosens current law.",
+   "where": "Sec. 2302(a), (b)",
+   "fix": "Tech, 'the offshore revenue source is dropped' should say the expired fiscal year 2012 to 2023 deposit language is replaced. Use, 'the offices face the bill's shorter deadlines with no added funding', should say 'no new funding beyond what Congress appropriates each year', since annual appropriations to the Fund continue under current practice."
+  },
+  {
+   "id": "K12",
+   "verdict": "confirmed",
+   "why": "Section 2243 authorizes Commission employees to 'perform law enforcement duties as needed' and lists no powers, training, or limits.",
+   "where": "Sec. 2243",
+   "fix": ""
+  },
+  {
+   "id": "K13",
+   "verdict": "dropped",
+   "why": "New Federal Power Act section 37(c)(3) sets a one-year deadline with no stated consequence, which is how nearly every statutory agency deadline in permitting bills of this kind is written, including several others in this bill, and the finding itself notes the ordinary 5 U.S.C. 706(1) remedy for unreasonable delay. Nothing in section 2234 makes this deadline weaker than the general pattern.",
+   "where": "Sec. 2234 (new FPA sec. 37(c)(3), (c)(4))",
+   "fix": ""
+  }
+ ]
+}

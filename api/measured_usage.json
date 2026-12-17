@@ -1,0 +1,182 @@
+{
+ "caveat": "One run on one measure, so every figure here is n=1. The two steps that fan out over findings, P08 and P10, produced no units at all on this measure: nothing was rated critical and no claim reached past the bill, which is D95 working as designed. A single run cannot turn that into a general rate, so credits.py still quotes those two on a stated bound and not on this.",
+ "how_to_add_a_run": "var/venv/bin/python tools/live_run.py <measure>, which writes to work/live-runs/ and prints the path, then python3 tools/record_usage.py <that file>. Keep the run itself under evaluation-set/live-runs/ so the measurement has its evidence beside it.",
+ "runs": [
+  {
+   "actual_cost_usd": 4.294559,
+   "characters": 5003,
+   "claims_produced": 105,
+   "claims_reaching_past_the_measure": 0,
+   "critical_findings": 1,
+   "finding_step_calls": 31,
+   "findings_per_finding_call": 3.39,
+   "measure": "efta",
+   "model_calls": 41,
+   "per_step": {
+    "P01": {
+     "calls": 1,
+     "cost_usd_per_call": 0.0008,
+     "output_tokens_per_call": 754,
+     "seconds_per_call": 3.9,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    },
+    "P02": {
+     "calls": 1,
+     "cost_usd_per_call": 0.003,
+     "output_tokens_per_call": 3168,
+     "seconds_per_call": 14.0,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    },
+    "P03": {
+     "calls": 1,
+     "cost_usd_per_call": 0.1446,
+     "output_tokens_per_call": 6463,
+     "seconds_per_call": 58.0,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    },
+    "P04": {
+     "calls": 27,
+     "cost_usd_per_call": 0.0499,
+     "output_tokens_per_call": 1936,
+     "seconds_per_call": 19.9,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    },
+    "P05": {
+     "calls": 1,
+     "cost_usd_per_call": 0.2307,
+     "output_tokens_per_call": 10067,
+     "seconds_per_call": 93.9,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    },
+    "P06": {
+     "calls": 1,
+     "cost_usd_per_call": 0.1384,
+     "output_tokens_per_call": 5313,
+     "seconds_per_call": 50.2,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    },
+    "P07": {
+     "calls": 2,
+     "cost_usd_per_call": 0.3051,
+     "output_tokens_per_call": 11922,
+     "seconds_per_call": 118.7,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    },
+    "P08": {
+     "calls": 3,
+     "cost_usd_per_call": 0.2982,
+     "output_tokens_per_call": 5231,
+     "seconds_per_call": 50.1,
+     "web_fetches_per_call": 5.33,
+     "web_searches_per_call": 2.0
+    },
+    "P09": {
+     "calls": 1,
+     "cost_usd_per_call": 0.188,
+     "output_tokens_per_call": 7268,
+     "seconds_per_call": 67.4,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    },
+    "P11": {
+     "calls": 1,
+     "cost_usd_per_call": 0.0099,
+     "output_tokens_per_call": 15725,
+     "seconds_per_call": 48.8,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    },
+    "PC": {
+     "calls": 1,
+     "cost_usd_per_call": 0.6503,
+     "output_tokens_per_call": 13543,
+     "seconds_per_call": 124.9,
+     "web_fetches_per_call": 2.0,
+     "web_searches_per_call": 2.0
+    },
+    "PR": {
+     "calls": 1,
+     "cost_usd_per_call": 0.0761,
+     "output_tokens_per_call": 3384,
+     "seconds_per_call": 33.1,
+     "web_fetches_per_call": 0.0,
+     "web_searches_per_call": 0.0
+    }
+   },
+   "seconds": 589.1,
+   "sections": 27,
+   "source_file": "efta-20261119.json",
+   "started_at": "2026-11-19T01:22:35"
+  },
+  {
+   "actual_cost_usd": 1.935704,
+   "characters": 2548,
+   "claims_produced": 17,
+   "claims_reaching_past_the_measure": 0,
+   "critical_findings": 0,
+   "finding_step_calls": 12,
+   "findings_per_finding_call": 1.42,
+   "measure": "granite",
+   "model_calls": 16,
+   "per_step": {
+    "P01": {
+     "calls": 1,
+     "cost_usd_per_call": 0.0007,
+     "output_tokens_per_call": 790
+    },
+    "P02": {
+     "calls": 1,
+     "cost_usd_per_call": 0.0025,
+     "output_tokens_per_call": 2244
+    },
+    "P03": {
+     "calls": 1,
+     "cost_usd_per_call": 0.1521,
+     "output_tokens_per_call": 6972
+    },
+    "P04": {
+     "calls": 8,
+     "cost_usd_per_call": 0.1229,
+     "output_tokens_per_call": 1582
+    },
+    "P05": {
+     "calls": 1,
+     "cost_usd_per_call": 0.2273,
+     "output_tokens_per_call": 10035
+    },
+    "P06": {
+     "calls": 1,
+     "cost_usd_per_call": 0.2454,
+     "output_tokens_per_call": 10766
+    },
+    "P07": {
+     "calls": 1,
+     "cost_usd_per_call": 0.1374,
+     "output_tokens_per_call": 5137
+    },
+    "P09": {
+     "calls": 1,
+     "cost_usd_per_call": 0.1838,
+     "output_tokens_per_call": 7196
+    },
+    "P11": {
+     "calls": 1,
+     "cost_usd_per_call": 0.0034,
+     "output_tokens_per_call": 5924
+    }
+   },
+   "seconds": 246.2,
+   "sections": 8,
+   "source_file": "granite-20261117.json",
+   "started_at": "2026-11-17T21:19:58"
+  }
+ ],
+ "what_this_is": "Real token usage per pipeline step, recorded from live runs by tools/live_run.py. api/credits.py reads it so that a quote rests on measurement where one exists and on a named assumption where it does not. This is M1 step 11 of docs/roadmap.md."
+}

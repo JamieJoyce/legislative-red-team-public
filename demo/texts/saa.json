@@ -1,0 +1,382 @@
+{
+ "blocks": [
+  {
+   "id": "b1",
+   "indent": 0,
+   "kind": "text",
+   "text": "A BILL To amend title 18, United States Code, to ensure that all searches that significantly impinge on the privacy or security of a person require a warrant based on probable cause, to provide a right of action for violations of Fourth Amendment rights, and for other purposes."
+  },
+  {
+   "id": "b2",
+   "indent": 0,
+   "kind": "text",
+   "text": "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,"
+  },
+  {
+   "id": "b3",
+   "indent": 0,
+   "kind": "heading",
+   "text": "SECTION 1. SHORT TITLE."
+  },
+  {
+   "id": "b4",
+   "indent": 1,
+   "kind": "text",
+   "text": "This Act may be cited as the \"Surveillance Accountability Act\"."
+  },
+  {
+   "id": "b5",
+   "indent": 0,
+   "kind": "heading",
+   "text": "SEC. 2. WARRANT REQUIREMENT FOR SEARCHES."
+  },
+  {
+   "id": "b6",
+   "indent": 1,
+   "kind": "text",
+   "text": "(a) In General.--Chapter 205 of title 18, United States Code, is amended by adding at the end the following new section:"
+  },
+  {
+   "id": "b7",
+   "indent": 1,
+   "kind": "heading",
+   "text": "\"Sec. 3119. Searches to accord with the Fourth Amendment"
+  },
+  {
+   "id": "b8",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(a) Warrant Requirement.--"
+  },
+  {
+   "id": "b9",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(1) In general.--Except as provided in subsection (b), no search may be conducted without a warrant issued by a neutral and detached magistrate upon probable cause, supported by oath or affirmation, and particularly describing the place to be searched and the persons or things to be seized."
+  },
+  {
+   "id": "b10",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(2) Third-party data.--"
+  },
+  {
+   "id": "b11",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(A) Presumption of privacy.--The government shall not access any data, metadata, or personal information held by a third party, including financial services providers, telecommunication service providers, internet service providers, cloud storage companies, or data brokers, without a valid warrant, regardless of whether the third party consents or cooperates."
+  },
+  {
+   "id": "b12",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(B) Exception invalidated.--No contractual agreement between a user and a third party may be interpreted as waiving the government's warrant requirement for access to the data of that user, unless such waiver is knowing, voluntary, and explicit."
+  },
+  {
+   "id": "b13",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(b) Exceptions.--The following may be conducted without a warrant:"
+  },
+  {
+   "id": "b14",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(1) Plain-view searches."
+  },
+  {
+   "id": "b15",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(2) The verification of government-issued primary photo identification documents during a stop of a motor vehicle, travel, or other interactions with law enforcement, including the verification of--"
+  },
+  {
+   "id": "b16",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(A) a State identification card;"
+  },
+  {
+   "id": "b17",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(B) a driver's license;"
+  },
+  {
+   "id": "b18",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(C) a passport;"
+  },
+  {
+   "id": "b19",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(D) a passport card;"
+  },
+  {
+   "id": "b20",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(E) a military identification; or"
+  },
+  {
+   "id": "b21",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(F) a permanent resident card."
+  },
+  {
+   "id": "b22",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(3) The collection or analysis of information that is lawfully published or voluntarily made available by a person or entity to a public audience, and which requires no circumvention of privacy settings, encryption, or other access controls."
+  },
+  {
+   "id": "b23",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(4) The use of lawful investigative techniques to collect data from publicly available sources such as new outlets, official government publications, public records, or user-posted content that is clearly accessible to the general public without special access or tools."
+  },
+  {
+   "id": "b24",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(5) Searches conducted with consent."
+  },
+  {
+   "id": "b25",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(6) Searched conducted under exigent circumstances."
+  },
+  {
+   "id": "b26",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(c) Limitations.--The exceptions described in subsection (b) shall not be construed to permit the warrantless collection, retention, querying, or analysis of data exposed to public view or accessible to a third party if the person associated with the collected identifiers did not express informed and voluntary consent to such collection with respect to data gathered by entering a public place, operating a motor vehicle on a public roadway, or patronizing a private establishment open to the public, including--"
+  },
+  {
+   "id": "b27",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(1) biometric data, including facial images, faceprints, gait, voice recognition, or other unique physical identifiers, obtained through facial recognition systems or comparable surveillance technologies; or"
+  },
+  {
+   "id": "b28",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(2) license plate images, vehicle metadata, or vehicle movement patterns obtained through automated license plate readers or similar systems."
+  },
+  {
+   "id": "b29",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(d) Definitons.--In this section:"
+  },
+  {
+   "id": "b30",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(1) Search.--The term 'search' means any government-initiated act that intrudes upon an individual's reasonable expectation of privacy, including the following:"
+  },
+  {
+   "id": "b31",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(A) Investigatory acts.--Any investigatory act purposefully directed at a specific person or entity, or the property of a specific person or entity, with the intent of obtaining information not otherwise available to the public."
+  },
+  {
+   "id": "b32",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(B) Government surveillance and monitoring.--Any non-consensual surveillance, monitoring, or inquiry conducted by a government entity or its agents, whether through human, digital, or automated means, that collects information on a specific individual or entity, including information on that individual or entity's--"
+  },
+  {
+   "id": "b33",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(i) communications;"
+  },
+  {
+   "id": "b34",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(ii) associations;"
+  },
+  {
+   "id": "b35",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(iii) employment;"
+  },
+  {
+   "id": "b36",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(iv) social media usage;"
+  },
+  {
+   "id": "b37",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(v) internet usage;"
+  },
+  {
+   "id": "b38",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(vi) financial transactions; or"
+  },
+  {
+   "id": "b39",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(vii) travel."
+  },
+  {
+   "id": "b40",
+   "indent": 4,
+   "kind": "text",
+   "text": "\"(C) Collection of personal data.--The acquisition and analysis of any data, metadata, or information pertaining to a person's digital or physical life, including--"
+  },
+  {
+   "id": "b41",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(i) geolocation;"
+  },
+  {
+   "id": "b42",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(ii) communication records;"
+  },
+  {
+   "id": "b43",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(iii) personal device activity;"
+  },
+  {
+   "id": "b44",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(iv) assets;"
+  },
+  {
+   "id": "b45",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(v) liabilities;"
+  },
+  {
+   "id": "b46",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(vi) biometric identifiers;"
+  },
+  {
+   "id": "b47",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(vii) behavioral signals data; or"
+  },
+  {
+   "id": "b48",
+   "indent": 5,
+   "kind": "text",
+   "text": "\"(viii) financial transactions."
+  },
+  {
+   "id": "b49",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(2) Plain-view searches defined.--In this section, the term 'plain-view searches' means the observation or seizure of evidence by a law enforcement officer who is lawfully present at a location, where the incriminating nature of the evidence is immediately apparent, and where such observation is incidental to the officer's lawful presence and does not involve the use of enhanced surveillance technology or systematic monitoring."
+  },
+  {
+   "id": "b50",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(e) Rule of Construction.--Nothing in this section shall be construed to--"
+  },
+  {
+   "id": "b51",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(1) modify, supersede, or limit any existing constitutional protection, or to authorize surveillance that would otherwise be unlawful;"
+  },
+  {
+   "id": "b52",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(2) eliminate or restrict constitutionally recognized exceptions permitting brief investigatory detentions or protective frisks based on reasonable suspicion; or"
+  },
+  {
+   "id": "b53",
+   "indent": 3,
+   "kind": "text",
+   "text": "\"(3) eliminate or restrict the authority of law enforcement officers to conduct brief investigatory detentions, protective frisks, arrests, or searches incident to ordinary criminal law enforcement encounters.\"."
+  },
+  {
+   "id": "b54",
+   "indent": 1,
+   "kind": "text",
+   "text": "(b) Clerical Amendment.--The table of sections for chapter 205 of title 18, United States Code, amended by adding at the end the following:"
+  },
+  {
+   "id": "b55",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"3119. Searches to accord with the Fourth Amendment.\"."
+  },
+  {
+   "id": "b56",
+   "indent": 0,
+   "kind": "heading",
+   "text": "SEC. 3. RIGHT OF ACTION FOR VIOLATIONS OF FOURTH AMENDMENT RIGHTS."
+  },
+  {
+   "id": "b57",
+   "indent": 1,
+   "kind": "text",
+   "text": "(a) In General.--The Revised Statutes are amended by inserting after section 1979 the following:"
+  },
+  {
+   "id": "b58",
+   "indent": 1,
+   "kind": "heading",
+   "text": "\"SEC. 1979A. DEPRIVATION OF FOURTH AMENDMENT RIGHTS."
+  },
+  {
+   "id": "b59",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(a) In General.--Every person, including a Federal employee, who, under color of any statute, ordinance, regulation, custom, or usage, of the United States, subjects, or causes to be subjected, any citizen of the United States or any person within the jurisdiction thereof to the deprivation of any rights, privileges, or immunities secured by the Fourth Amendment, shall be liable to the party injured in an action at law, suit in equity, or other proper proceeding for redress."
+  },
+  {
+   "id": "b60",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(b) Attorney's Fees.--In any action, suit, or proceeding to enforce this Act, the court, in its discretion, may allow the prevailing party, other than the United States, a reasonable attorney's fee as part of the costs."
+  },
+  {
+   "id": "b61",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(c) Federal Employee Defined.--In this section, the term 'Federal employee' means an individual other than the President or the Vice President, who occupies a position in any agency or instrumentality of the executive branch (including any independent agency)."
+  },
+  {
+   "id": "b62",
+   "indent": 2,
+   "kind": "text",
+   "text": "\"(d) Rule of Construction.--Nothing in this section shall be construed to authorize a Federal employee to bring a suit against their Federal employer or the Federal Government for conduct that is within the scope of the employment relationship.\"."
+  },
+  {
+   "id": "b63",
+   "indent": 1,
+   "kind": "text",
+   "text": "(b) Severability.--If any provision of this Act or the application of such provision to any person or circumstance is held to be unconstitutional, the remainder of this Act, and the application of this Act, to any other person or circumstance, shall not be affected thereby."
+  }
+ ]
+}

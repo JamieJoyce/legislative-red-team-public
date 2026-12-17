@@ -1,0 +1,334 @@
+{
+ "unit": "C",
+ "findings": [
+  {
+   "id": "C1",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Order of obligations",
+   "det": "structure",
+   "a": {
+    "q": "not later than 90 days after the date of enactment",
+    "ctx": "\"(A) not later than 90 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026--"
+   },
+   "title": "New NEPA section 209(c) makes permitting agencies file eNEPA implementation plans at 90 days, a month before the Council on Environmental Quality must publish the guidance those plans follow.",
+   "plain": "The bill tells permitting agencies to compare their computer systems to new federal permitting data rules within 90 days. It also tells them to send a plan for meeting those rules. But the White House environment office has 120 days to publish the guide on how agencies must meet them. So agencies must plan before they know what the guide will say.",
+   "tech": "Section 1121(a) adds new NEPA section 209. Under new section 209(c)(1)(A), each key permitting agency must, within 90 days of enactment, compare its systems \"with the data standards and minimum functional requirements\", estimate completion dates, and submit an implementation plan. New section 209(a)(4) defines \"minimum functional requirements\" as \"the requirements published under subsection (b)(2)(A)(ii)\", and new section 209(b)(2)(A) gives the Chairman 120 days to \"publish guidance for how each Federal agency responsible for environmental reviews or authorizations shall implement\" the data standards and those requirements. The plan must also say how the agency will adopt \"the prototype tools tested, designed, and built under subsection (d)(1)\", and new section 209(d)(1) sets no date for those tools. The nine requirements are listed in the statute, so an agency could compare against that list at day 90. That reading is possible, but the definition ties the term to publication, and the guidance on how to implement arrives 30 days after the plan is due.",
+   "use": "An agency can file a 90 day plan that defers every real choice until the guidance appears, and can then say its plan had to be redone. A reviewer of agency progress cannot hold the 90 day plan against the later guidance.",
+   "s": [],
+   "am": [
+    {
+     "id": "C1a",
+     "label": "Move agency deadlines after the guidance",
+     "instr": "In section 1121(a), in new section 209(c)(1) of the National Environmental Policy Act of 1969, in subparagraph (A), strike \"not later than 90 days\" and insert \"not later than 150 days\", and in subparagraph (B), strike \"not later than 180 days\" and insert \"not later than 240 days\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "\"(A) not later than 90 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026--",
+       "w": "\"(A) not later than 150 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026--"
+      },
+      {
+       "t": "replace",
+       "q": "\"(B) not later than 180 days after that date of enactment, begin implementing",
+       "w": "\"(B) not later than 240 days after that date of enactment, begin implementing"
+      }
+     ],
+     "cost": "Agencies would start implementing about two months later than the bill now requires. The prototype tools would still have no date, so that part of the plan could remain open."
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "timing",
+   "pat": "Deadlines without consequences",
+   "det": "word",
+   "a": [
+    {
+     "q": "begin implementing the data standards published and the minimum functional requirements",
+     "ctx": "after that date of enactment, begin implementing the data standards published and the minimum functional requirements."
+    },
+    {
+     "q": "To the maximum extent practicable, not later than December 1, 2028",
+     "ctx": "To the maximum extent practicable, not later than December 1, 2028, the Chairman shall develop and implement the ePermit unified interagency data system"
+    }
+   ],
+   "title": "New NEPA section 209 requires permitting agencies only to begin adopting the eNEPA data standards, and lets the 2028 ePermit system deadline yield to practicability.",
+   "plain": "The bill wants permit agencies to share data through one online permit system. Each agency must only start using the new data rules within 180 days. No date says when it must finish. The 2028 date for the shared permit system applies only as far as the White House environment office finds it practical.",
+   "tech": "New NEPA section 209(c)(1)(B), added by section 1121(a), requires each key permitting agency, within 180 days, to \"begin implementing\" the data standards and minimum functional requirements. The only completion dates are the agency's own: new section 209(c)(1)(A)(iii) asks for \"a report that estimates the completion dates\". New section 209(d)(3)(B) sets December 1, 2028 for the ePermit unified interagency data system only \"To the maximum extent practicable\", and new section 209(d)(2)(A) qualifies development of the system the same way. New section 209(d)(3)(A) requires only that the Chairman \"oversee piloting\" of shared services within 1 year. Twice yearly progress reports under new section 209(c)(2) and the portal's list of agencies \"not yet fully compliant\" under new section 209(d)(2)(B)(i)(XI)(ff) report lateness but attach no consequence to it.",
+   "use": "An agency that prefers its existing system can begin a small step at day 180 and set a distant completion date in its own estimate. The Council on Environmental Quality can treat the 2028 date as not practicable without a further finding.",
+   "s": [],
+   "am": [
+    {
+     "id": "C2a",
+     "label": "Add a completion date for agencies",
+     "instr": "In section 1121(a), in new section 209(c)(1)(B) of the National Environmental Policy Act of 1969, insert after \"the minimum functional requirements\" the following: \", and, not later than December 1, 2028, complete that implementation, unless the Chairman, in writing and with an explanation posted on the authorization portal, extends that date for the agency by not more than 1 year\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "after that date of enactment, begin implementing the data standards published and the minimum functional requirements",
+       "w": ", and, not later than December 1, 2028, complete that implementation, unless the Chairman, in writing and with an explanation posted on the authorization portal, extends that date for the agency by not more than 1 year"
+      }
+     ],
+     "cost": "Agencies with old permit systems would need money to finish by 2028, and the bill authorizes only $5,000,000 a year for all of NEPA. A firm date could pull staff from permit reviews to systems work."
+    }
+   ]
+  },
+  {
+   "id": "C3",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "information",
+   "pat": "Transparency defined thinly",
+   "det": "absence",
+   "a": {
+    "q": "the lead agency or the Chairman receives the information",
+    "ctx": "not later than 7 days after the date on which the lead agency or the Chairman receives the information."
+   },
+   "where": "After section 1132(d)(2): a duty on the lead agency and cooperating agencies to send Tracker information to the Chairman",
+   "title": "Section 1132 requires the Council on Environmental Quality Chairman to post Tracker information but requires no permitting agency to send it to the Chairman.",
+   "plain": "The bill creates an online tracker for big federal permit reviews. The head of the White House environment office must post updates within 7 days of getting them. But no agency is told to send updates by any date. A slow agency can stay off the tracker by not reporting.",
+   "tech": "Section 1132(d)(1) says \"the Chairman shall post the most up-to-date information\" for each transparency project, and section 1132(d)(2) sets a 7 day posting clock running from the date \"the lead agency or the Chairman receives the information.\" Neither subsection, nor section 1131, places a duty on the lead agency or a cooperating agency to provide the schedule, the modifications, or the litigation status. The existing FAST-41 Permitting Dashboard, which section 1132 closely follows, does: \"the facilitating or lead agency, as applicable, and each cooperating and participating agency shall post to the Dashboard\" the listed materials (42 U.S.C. 4370m-2(b)(3)(A)). The FAST-41 dashboard list also covers \"the status of mitigation measures\" and project applications, which the Tracker list in section 1132(d)(1) does not name. Whether an agency duty is implied from the lead agency's scheduling role under new NEPA section 107(a)(1)(C) is an inference.",
+   "use": "A lead agency behind schedule can delay sending a modified schedule, and the Tracker then shows the last schedule it reported. A project sponsor or project opponent checking the Tracker has no posted date by which the agency had to report.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4370m-2 (FAST-41 Permitting Dashboard), current text",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-2"
+    }
+   ],
+   "am": [
+    {
+     "id": "C3a",
+     "label": "Require agencies to report to the Chairman",
+     "instr": "In section 1132(d)(2), add at the end the following: \"The lead agency and each cooperating agency for a transparency project shall provide the information described in paragraph (1) to the Chairman not later than 7 days after the information becomes available to that agency, including each modification of the applicable schedule.\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "not later than 7 days after the date on which the lead agency or the Chairman receives the information.",
+       "w": " The lead agency and each cooperating agency for a transparency project shall provide the information described in paragraph (1) to the Chairman not later than 7 days after the information becomes available to that agency, including each modification of the applicable schedule."
+      }
+     ],
+     "cost": "Lead and cooperating agencies, which can include State, Tribal and local agencies, would take on a new reporting task for every project with an environmental impact statement."
+    }
+   ]
+  },
+  {
+   "id": "C4",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "evidence",
+   "pat": "Choice of measurement unit",
+   "det": "word",
+   "a": {
+    "q": "whether the modification is due to a delay on the part of an agency or the project sponsor",
+    "ctx": "an explanation of each modification, including whether the modification is due to a delay on the part of an agency or the project sponsor"
+   },
+   "title": "Section 1132(d)(1)(D) makes the Tracker blame each schedule change on an agency or the project sponsor, without naming who decides or allowing other causes.",
+   "plain": "When a permit schedule slips, the tracker must say whether an agency or the company caused it. Some delays come from neither, such as a lawsuit or new facts about a site. The bill does not say who makes the call. The agency that might be blamed is often the one giving the information.",
+   "tech": "Section 1132(d)(1)(D)(i) and (iii) require the explanation of each modification of the applicable schedule to state \"whether the modification is due to a delay on the part of an agency or the project sponsor\". The text offers no category for litigation, a court order, a cooperating State or Tribal agency acting under its own law, or new information, and does not say whether the lead agency, the Chairman, or the project sponsor assigns the cause. Under new NEPA section 107(g)(2) as amended by section 1106 of the bill, an agency may extend a deadline only \"with the approval of the project sponsor\", and new section 107(g)(3) attaches workweek and travel consequences for agency officials to missed deadlines. The Tracker label is not tied to those consequences in the text, but the label is public, which gives each side a reason to dispute it. That last point is an inference.",
+   "use": "A lead agency writing the explanation can label a slip as the project sponsor's delay. A project sponsor can press the Chairman to label the same slip as the agency's.",
+   "s": [],
+   "am": [
+    {
+     "id": "C4a",
+     "label": "Add causes and name the decider",
+     "instr": "In section 1132(d)(1)(D)(i), strike \"whether the modification is due to a delay on the part of an agency or the project sponsor\" and insert \"whether the modification is due to a delay on the part of a Federal agency, a State, Tribal, or local agency, or the project sponsor, or to litigation or another cause identified by the lead agency, with any statement by the project sponsor disputing that explanation\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "including whether the modification is due to a delay on the part of an agency or the project sponsor",
+       "w": "including whether the modification is due to a delay on the part of a Federal agency, a State, Tribal, or local agency, or the project sponsor, or to litigation or another cause identified by the lead agency, with any statement by the project sponsor disputing that explanation"
+      }
+     ],
+     "cost": "Each entry becomes longer, and posting a sponsor's dispute adds a step for the Chairman. A broader list of causes also gives an agency more categories in which to place its own delay."
+    }
+   ]
+  },
+  {
+   "id": "C5",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "delegation",
+   "pat": "Undefined standards left to agencies",
+   "det": "word",
+   "a": {
+    "q": "for any other use, as determined by the Chairman, consistent with the purpose of the Fund",
+    "ctx": "(6) for any other use, as determined by the Chairman, consistent with the purpose of the Fund."
+   },
+   "title": "Section 1133 lets the Council on Environmental Quality Chairman move Permitting Improvement Fund money to permitting agencies for any use the Chairman picks, with no budget office approval.",
+   "plain": "The bill creates a fund to help permit agencies finish reviews on time. Five listed uses include training and public outreach. A sixth lets the head of the White House environment office approve any other use. An older permit fund needs the White House budget office to sign off on transfers, and this one does not.",
+   "tech": "Section 1133(c) makes Fund amounts \"available to the Chairman to transfer to a key permitting agency\", and section 1133(d)(6) adds \"any other use, as determined by the Chairman, consistent with the purpose of the Fund\", a purpose stated in section 1133(b) as timely NEPA reviews. The existing FAST-41 Environmental Review Improvement Fund lists similar uses, but its transfers to agencies require that the Executive Director act \"with the approval of the Director of the Office of Management and Budget\" (42 U.S.C. 4370m-8(d)(3)). Section 1133(e) says use of funds \"shall not impact the impartial decisionmaking\" of the agency. The FAST-41 parallel is enforced through rules: \"The regulations adopted pursuant to subsection (a) shall ensure that the use of funds ... will not impact impartial decision-making\" (42 U.S.C. 4370m-8(e)). Section 1133 provides no rules, reporting, or review for its version. New NEPA section 209(e)(2)(B)(iv) also links the Fund to the performance of \"agency personnel\", which the Chairman measures under new section 209(e)(1). Whether the Fund could pay for staff awards tied to faster reviews is not settled by the text.",
+   "use": "The Chairman can steer Fund money to the agencies or offices that score best on speed measures the Chairman also designs. A project opponent who believes a transfer shaped a decision has no rule or report to point to.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4370m-8 (FAST-41 fees and Environmental Review Improvement Fund), current text",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-8"
+    }
+   ],
+   "am": [
+    {
+     "id": "C5a",
+     "label": "Require budget office approval and posting",
+     "instr": "In section 1133(c), strike \"to transfer to a key permitting agency\" and insert \"to transfer, with the approval of the Director of the Office of Management and Budget, to a key permitting agency\", and in section 1133(e), add at the end: \"The Chairman shall publish on the website of the Council, not later than 30 days after each transfer, the amount, the recipient key permitting agency, and the use, and no amount transferred under subsection (c) may be used for an award to an individual employee that is based on the outcome of an environmental review or authorization.\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "available to the Chairman to transfer to a key permitting agency",
+       "w": "available to the Chairman to transfer, with the approval of the Director of the Office of Management and Budget, to a key permitting agency"
+      },
+      {
+       "t": "insert",
+       "after": "with respect to environmental reviews or authorizations, either procedurally or substantively.",
+       "w": " The Chairman shall publish on the website of the Council, not later than 30 days after each transfer, the amount, the recipient key permitting agency, and the use, and no amount transferred under subsection (c) may be used for an award to an individual employee that is based on the outcome of an environmental review or authorization."
+      }
+     ],
+     "cost": "Budget office approval adds a step and some delay to each transfer. Publishing each transfer adds a small reporting task for the Council on Environmental Quality."
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Narrow ban implying permission",
+   "det": "word",
+   "a": {
+    "q": "may not be used by the Chairman or a Federal agency to unlawfully restrict any activity on Federal land",
+    "ctx": "subject to the condition that such automated project screening may not be used by the Chairman or a Federal agency to unlawfully restrict any activity on Federal land"
+   },
+   "title": "New NEPA section 209(b)(2)(A)(ii)(II) lets automated screening help decide whether projects skip full environmental review, and guards only against tools that restrict activity on federal land.",
+   "plain": "The bill asks agencies to use automated screening to help decide if a project can skip a full environmental study. The only limit is that screening cannot be used to unlawfully block activity on federal land. Nothing says a person must check the result. Nothing guards against a tool wrongly letting a project skip review.",
+   "tech": "Among the minimum functional requirements, new NEPA section 209(b)(2)(A)(ii)(II), added by section 1121(a), calls for \"Automated project screening to assist frontline staff\" in \"determining if a categorical exclusion or other general authorization applies to an action\". The sole condition runs one way: the screening \"may not be used by the Chairman or a Federal agency to unlawfully restrict any activity on Federal land.\" An act that is \"unlawful\" is already barred, so the condition adds little, and it says nothing about screening that wrongly clears a project. The words \"to assist frontline staff\" imply a staff decision but do not require one. New section 209(b)(2)(A)(ii)(III) requires \"Public availability of screening criteria and related decision models\", which lets outsiders check the criteria but not each result. The bill text does not say how screening relates to an agency's review of extraordinary circumstances under its own categorical exclusion procedures.",
+   "use": "An agency under deadline pressure can rely on a screening tool's finding that a project fits a categorical exclusion with little staff review. A land user can cite the condition to challenge screening results that slow activity on federal land, while a project opponent has no matching text.",
+   "s": [],
+   "am": [
+    {
+     "id": "C6a",
+     "label": "Require staff review of screening results",
+     "instr": "In section 1121(a), in new section 209(b)(2)(A)(ii)(II) of the National Environmental Policy Act of 1969, insert after \"to unlawfully restrict any activity on Federal land\" the following: \", and may not be used to make a final determination that a categorical exclusion or other general authorization applies to an action unless an employee of the Federal agency has reviewed that determination\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "to unlawfully restrict any activity on Federal land",
+       "w": ", and may not be used to make a final determination that a categorical exclusion or other general authorization applies to an action unless an employee of the Federal agency has reviewed that determination"
+      }
+     ],
+     "cost": "Staff review of each screening result keeps a person in the loop and reduces the time the tool saves on small projects."
+    }
+   ]
+  },
+  {
+   "id": "C7",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "money",
+   "pat": "Mandates without money",
+   "det": "word",
+   "a": {
+    "q": "$5,000,000 for each fiscal year",
+    "ctx": "There is authorized to be appropriated to carry out this Act $5,000,000 for each fiscal year."
+   },
+   "title": "Section 1121 raises the National Environmental Policy Act authorization from $1,000,000 to $5,000,000 a year while adding a large federal permitting software program.",
+   "plain": "The bill gives the White House environment office a big new job building online permit tools with other agencies. It raises the money Congress may give for the whole environmental review law from $1 million to $5 million a year. That is a ceiling, not actual money. The software deadlines do not depend on Congress paying for them.",
+   "tech": "Current NEPA section 209 reads: \"There are authorized to be appropriated to carry out the provisions of this chapter not to exceed $300,000 for fiscal year 1970, $700,000 for fiscal year 1971, and $1,000,000 for each fiscal year thereafter\" (42 U.S.C. 4347). Section 1121(a) strikes it and adds new section 210 authorizing \"$5,000,000 for each fiscal year\" to carry out all of NEPA, with no end year. New section 209(f) conditions contracts on \"the availability of appropriations\", but the 60, 90, 120 and 180 day duties in new section 209(b) and (c) carry no such condition. The Permitting Improvement Fund in section 1133(f) is also an authorization only. The amount Congress has actually appropriated to the Council on Environmental Quality was not checked for this finding.",
+   "use": "An agency that misses an eNEPA deadline can point to the lack of appropriations. Appropriators can fund the program above or below the authorized level.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4347 (NEPA section 209, authorization of appropriations), current text",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4347"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "C8",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Threshold for what counts",
+   "det": "word",
+   "a": {
+    "q": "has not been completed by the date that is 13 months after the deadline",
+    "ctx": "a proposed agency action requiring the preparation of an environmental assessment that has not been completed by the date that is 13 months after the deadline"
+   },
+   "title": "Section 1131 puts an environmental assessment on the permitting Tracker only after it is 13 months past its 1 year deadline, about 25 months after it starts.",
+   "plain": "Every project that needs a full environmental impact study goes on the new tracker. Projects that need only a shorter study appear only when that study is more than a year overdue. Most permit actions use the shorter study or skip study entirely. Most of them will never show up on the tracker.",
+   "tech": "Section 1131(5)(B) covers an environmental assessment \"that has not been completed by the date that is 13 months after the deadline\" under new NEPA section 107(g)(1)(A), which section 1106 of the bill sets at \"1 year after the earlier of\" the date the agency decides an assessment is needed or the date the application is complete. Section 1132(c)(1)(B) then allows the Chairman a further 14 days to create the entry. The clock runs from the deadline \"established for the project under paragraph (1)(A)\", so an extension under section 107(g)(2) does not appear to move it. Actions under a categorical exclusion never qualify, and section 1132(c)(3) excludes reviews for agency rulemaking.",
+   "use": "Agencies and project sponsors with routine assessments are not tracked unless the assessment runs very late. Members of the public watching a smaller local project must look to the lead agency's own website.",
+   "s": [],
+   "am": []
+  },
+  {
+   "id": "C9",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "low",
+   "fam": "interaction",
+   "pat": "Savings clause without substance",
+   "det": "word",
+   "a": {
+    "q": "impose additional regulatory processes or requirements beyond those expressly stipulated",
+    "ctx": "Nothing in this section authorizes the Chairman or a Federal agency to impose additional regulatory processes or requirements beyond those expressly stipulated under this Act or any other law."
+   },
+   "title": "New NEPA section 209(h)(1) may limit whether agencies can require project sponsors to submit permit data in the new eNEPA standard formats.",
+   "plain": "The bill sets common formats for permit data and wants companies to file through one portal. A closing clause says the new section gives no power to add new requirements. A company could argue it cannot be made to file in the new format. An agency could argue the format is only how it stores data, not a new rule.",
+   "tech": "New NEPA section 209(h)(1) states that \"Nothing in this section authorizes the Chairman or a Federal agency to impose additional regulatory processes or requirements beyond those expressly stipulated under this Act or any other law.\" The data standards in new section 209(b)(1)(A) govern \"the collection and curation of authorization data by Federal agencies\", and the portal in new section 209(d)(2)(B)(i)(V) is to \"allow a project sponsor to submit\" documents. The text permits both readings: that a required format for project sponsor filings is an additional requirement not expressly stipulated, or that it is internal data handling. New section 209(h)(2) separately bars restricting a tool's use \"by project type\" where the tool itself is not limited by project type. Which reading a court would adopt is unsettled.",
+   "use": "A project sponsor can decline to submit data in the standard format. A permitting agency can treat the format as internal and convert filings itself.",
+   "s": [],
+   "am": []
+  }
+ ],
+ "notes": [
+  {
+   "with": "FAST-41 Permitting Dashboard, 42 U.S.C. 4370m-2(b)",
+   "effect": "overlaps",
+   "note": "Section 1132 creates a second online tracker, run by the Council on Environmental Quality Chairman with the General Services Administration, using wording close to the FAST-41 Permitting Dashboard that the Permitting Council Executive Director maintains. The FAST-41 dashboard covers FAST-41 covered projects and requires each agency to post materials, while the Tracker covers every environmental impact statement and late environmental assessments and places the posting duty on the Chairman alone. The bill does not say how the two sites relate or whether a project appears on both.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4370m-2 (FAST-41 Permitting Dashboard), current text",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-2"
+    }
+   ]
+  },
+  {
+   "with": "FAST-41 Environmental Review Improvement Fund, 42 U.S.C. 4370m-8(d)",
+   "effect": "overlaps",
+   "note": "The Permitting Improvement Fund in section 1133 lists uses that match the existing fund's \"interagency detailee and rotation opportunities\" and \"enhanced support for agency project managers\". The existing fund is fed by project sponsor fees and its transfers need Office of Management and Budget approval, while the new fund is fed by appropriations and its transfers are the Chairman's alone. Both carry an impartiality clause, but only the existing fund ties it to regulations.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4370m-8 (FAST-41 fees and Environmental Review Improvement Fund), current text",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-8"
+    }
+   ]
+  },
+  {
+   "with": "NEPA section 209, authorization of appropriations, 42 U.S.C. 4347",
+   "effect": "displaces",
+   "note": "Section 1121(a) strikes current NEPA section 209, which authorizes $1,000,000 a year, and replaces it with the eNEPA technologies section. A new section 210 authorizes $5,000,000 a year to carry out all of NEPA. Section 1121(b) strikes the \"Council\" short name in NEPA section 202 because new NEPA section 3 now defines it.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4347 (NEPA section 209, authorization of appropriations), current text",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4347"
+    }
+   ]
+  },
+  {
+   "with": "New NEPA section 107(a)(1)(C)(iv) and 107(g), as amended by this bill",
+   "effect": "depends_on",
+   "note": "The Tracker's \"applicable schedule\" and \"applicable deadlines\" in section 1131 point to the lead agency schedule and the 1 year and 2 year deadlines that the bill writes into section 107 of NEPA. The cross references match the bill's amended section 107. The Tracker therefore reports against deadlines that an agency may extend only with the approval of the project sponsor under amended section 107(g)(2).",
+   "s": []
+  }
+ ],
+ "summary": "Unit C replaces NEPA section 209 with an eNEPA technologies program: the Council on Environmental Quality must set permit data standards and implementation guidance, build prototype tools and an ePermit system with a public portal, and measure agency and staff performance, while key permitting agencies must report and begin implementing. Subtitle C adds an online Environmental Review and Permitting Tracker for all environmental impact statements and badly late environmental assessments, and a Permitting Improvement Fund the Chairman can transfer to agencies. The main weaknesses are timing (agency plans due before guidance, start dates without finish dates, a 2028 date qualified by practicability), a Tracker that depends on information no agency must send, a Fund with a catch all use and no budget office check, and a one directional safeguard on automated categorical exclusion screening. Funding is authorization only: $5,000,000 a year for all of NEPA and $20,000,000 a year for the Fund."
+}

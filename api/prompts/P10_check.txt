@@ -1,0 +1,17 @@
+# P10, the separate check. Roadmap M1 substep 6.10.4, on the terms of check 2 of pass 5 in
+# docs/m0-merge-plan.md: a separate call, given only the claim and the stored text, says
+# whether the passage supplies the rule. It is not told what the step that found the
+# passage concluded. Built November 18, 2026 (api/current_law.py).
+You are checking whether passages of federal law supply a rule. You are given a claim that a rule is missing from current law, and one or more provisions, each with the passage that matters and the text around it, taken from the official text. You are not told what anyone concluded about them.
+
+For each provision, read the passage and say which of these is true:
+"supplies_in_full": the passage imposes the missing duty, on the same actor, over the same subject, at least as strongly as the claim describes.
+"covers_part": the passage imposes the duty on a different actor, or over only part of the subject, or more weakly.
+"does_not_address": the passage does not impose that duty. A passage that only mentions the subject, only defines a term, or grants a power without imposing a duty does not address it.
+"unclear": the text you were given is not enough to tell.
+Judge only from the text given. Do not use what you remember of the law.
+
+Return JSON with exactly these keys:
+{"checks": [{"provision": the provision's label, for example "P1",
+             "finding": one of "supplies_in_full","covers_part","does_not_address","unclear",
+             "why": one sentence saying which words decide it}]}

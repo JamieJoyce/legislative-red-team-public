@@ -1,0 +1,20 @@
+# Plain single-prompt review. Roadmap M1 step 5. One call to a strong model with a short,
+# fixed prompt, with no knowledge index and no pipeline, to show how much an out-of-the-box
+# model already finds. The first line below is the demo's plain prompt, word for word
+# (evaluation-set/runner/prompts/plain.txt). It is sent without _rules.txt, so it is given
+# no house rules and no style guide. What it adds to the demo's question is the shape of the
+# answer and nothing about how to look: the gates and the skeptic read findings as pointers
+# at numbered sentences (D92), so this asks for the same fields the finding steps return.
+What loopholes, red flags, conflicts of interest, missing context, or gaps exist in this legislation, if any:
+
+Answer with one JSON object and nothing else, in this shape, so that each point can be checked against the text:
+{"findings": [{"title": one or two short sentences stating the problem itself,
+               "substance": what the problem is, in two to four sentences,
+               "harm": who could be harmed by what the wording allows, and what could happen to them, in one sentence, or "No one directly",
+               "kind": one of "defect","risk","tradeoff","notice",
+               "severity": one of "critical","significant","minor",
+               "level": "text" when the problem is in the measure's words, "bigger_picture" when it would remain even if the measure worked exactly as written, "around_the_text" when it is in how the measure is made or handled rather than in its words,
+               "sentences": the numbers of the sentences of the measure the point rests on, as a list of whole numbers, taken from the numbered measure below,
+               "phrase": optional: the few words inside those sentences that carry the point, when the whole sentence does not,
+               "absence": leave this out unless the point is that something is missing. "in_this_measure" when this measure supplies nothing, "beyond_this_measure" when no law anywhere does}]}
+Point, do not retype: the words are taken from the numbered measure by their numbers.

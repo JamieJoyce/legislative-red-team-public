@@ -1,0 +1,26 @@
+A BILL To require advance public notice before Federal agencies purchase personal information from data brokers, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Data Purchase Transparency Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to ensure that the public and Congress have notice of, and an opportunity to comment on, each purchase of personal information by a Federal agency from a data broker before the agency obtains that information.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Agency.--The term "agency" has the meaning given that term in section 551(1) of title 5, United States Code.
+(2) Covered contract.--The term "covered contract" means any contract, grant, license, agreement, or other arrangement, including any modification, extension, or renewal thereof, under which an agency obtains access to personal information from a data broker in exchange for anything of value.
+(3) Data broker.--The term "data broker" means a person that collects personal information about individuals with whom the person does not have a direct relationship and sells, licenses, or otherwise provides that information to others.
+(4) Personal information.--The term "personal information" means information that identifies, or is reasonably linkable to, a specific individual or device, including location information, communications metadata, and records of online activity.
+SEC. 4. ADVANCE NOTICE AND WAITING PERIOD.
+(a) In General.--An agency may not enter into a covered contract until the date that is 60 days after the date on which the agency publishes in the Federal Register a notice that meets the requirements of subsection (b).
+(b) Contents of Notice.--A notice under subsection (a) shall identify the data broker, describe the categories of personal information to be obtained, state the purpose for which the information will be used, estimate the number of individuals whose information will be obtained, state the total cost of the covered contract, and invite public comment for a period of not less than 45 days.
+(c) Exception.--Subsection (a) shall not apply to a covered contract if the head of the agency certifies in writing that entering into the contract before the end of the notice period is necessary to carry out the mission of the agency.
+(d) Response to Comments.--Before entering into a covered contract, the agency shall publish in the Federal Register a response to the significant comments received under subsection (b).
+SEC. 5. ENFORCEMENT.
+(a) Prohibition on Funds.--No funds may be obligated or expended under a covered contract entered into in violation of section 4.
+(b) Inspector General Review.--The Inspector General of each agency shall review the compliance of the agency with this Act not less frequently than once every 2 years and shall submit the results of each review to Congress.
+SEC. 6. ANNUAL REPORT.
+Not later than March 1 of each year, the head of each agency shall make publicly available on the website of the agency a list of each covered contract in effect during the preceding calendar year, including the data broker, the categories of personal information obtained, and the amounts paid.
+SEC. 7. RULE OF CONSTRUCTION.
+Nothing in this Act shall be construed to authorize an agency to obtain personal information that the agency is otherwise prohibited by law from obtaining.
+SEC. 8. EFFECTIVE DATE.
+This Act shall take effect 90 days after the date of the enactment of this Act and shall apply to each covered contract entered into on or after that date.

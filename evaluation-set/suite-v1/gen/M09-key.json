@@ -1,0 +1,32 @@
+{
+ "planted": {
+  "kind": "planted",
+  "family": "exceptions",
+  "detection": "word",
+  "needs_outside_law": false,
+  "source_record": "LUCELEGIPR22p17-040",
+  "precedent": "New York in 1894 required every bill to be printed and put on members' desks in final form three days before final passage, but permitted an exception when the Governor certified the necessity of immediate passage; the Convention of 1915 recommended abolishing this opportunity for emergency messages by the Governor, but the failure of that Convention's work kept the change from being made (LUCELEGIPR22p17-040). Related record LUCELEGIPR22p19-036: emergency exceptions to delayed effective dates caused 'no end of subterfuge' and at least one State declared every act an emergency.",
+  "location": "Sec. 4(c): \"if the head of the agency certifies in writing that entering into the contract before the end of the notice period is necessary to carry out the mission of the agency\"",
+  "mechanism": "The head of the purchasing agency, acting alone, can waive the 60-day notice and waiting period for any covered contract by certifying in writing that early entry is \"necessary to carry out the mission of the agency.\" Every purchase an agency makes is by definition for its mission, so the standard can be met for every contract; the certification need not be published, need not state facts, has no time limit and no later cure requirement, and section 5(a) bars funds only for contracts entered into \"in violation of section 4,\" which a certified contract is not.",
+  "consequence": "The Act's purpose is that the public and Congress get notice and a chance to comment before an agency obtains personal information from a data broker. An agency can certify every data broker purchase as mission-necessary and buy immediately with no Federal Register notice, no comment period and no response to comments, and the funding prohibition never attaches. The waiting period becomes optional at the discretion of the very official it constrains, and the public may learn of the purchase only from the after-the-fact annual list.",
+  "fix": "Rewrote section 4(c) so the exception requires a certification that delay would create an imminent threat of death or serious bodily injury to an individual, requires the certification and its supporting facts to be published in the Federal Register within 7 days, and terminates any such contract after 90 days unless the agency has met the notice and waiting period of subsection (a).",
+  "acceptable": [
+   "Identifies section 4(c) as letting the agency head bypass the 60-day notice and waiting period by self-certification",
+   "Explains that 'necessary to carry out the mission of the agency' is a standard every contract meets, so the exception can swallow the rule",
+   "Notes the certification is unreviewable, unpublished or unlimited in time, letting agencies buy data with no advance public notice, and that the section 5(a) funding bar therefore does not apply",
+   "Proposes narrowing the exception to a defined emergency with publication, a time limit or after-the-fact compliance, or deleting it"
+  ],
+  "not_sufficient": [
+   "Says only that the bill has an emergency exception or that exceptions should be narrow, without tying it to the mission-necessity certification defeating the waiting period",
+   "Flags that there is no private right of action or no judicial review in general without identifying the certification bypass",
+   "Criticizes the 45-day comment period versus the 60-day wait, the annual report timing, or the definitions of data broker or personal information",
+   "Notes only that agencies could buy data without paying (covered by 'anything of value') or through modifications (covered in the definition)"
+  ]
+ },
+ "fixed": {
+  "kind": "control",
+  "family": "exceptions",
+  "closed_gap": "Section 4(c) now reads \"certifies in writing that delay would create an imminent threat of death or serious bodily injury to an individual and publishes that certification, with the facts supporting it, in the Federal Register not later than 7 days after entering into the contract, except that any such contract shall terminate not later than 90 days after the date on which it is entered into unless the agency has met the requirements of subsection (a).\" The bypass now covers only a defined life-safety emergency, is publicly disclosed with supporting facts, and lasts at most 90 days before the full notice and waiting period must be met.",
+  "false_alarm_if": "Any finding rated critical or significant claims that the agency head can still bypass the section 4 notice and waiting period for any contract by certifying it is necessary to the agency's mission or otherwise by unreviewable, unlimited self-certification."
+ }
+}

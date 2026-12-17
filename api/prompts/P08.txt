@@ -1,0 +1,26 @@
+# P08 Specific inquiry and research. Roadmap M1 substep 6.8. Runs once per critical
+# finding when the reader chose deep research (D139); quick research leaves it out.
+# Before D139 it ran once per critical
+# finding. Reads no index records: this step reaches outside the index, with the
+# server-side web search and web fetch tools that `pipeline.RESEARCH_TOOLS` gives
+# it and the conflicts step (PC) and no other step. `analyse.inquiries_from` checks
+# every source an answer names against what the search returned and what the fetch read, and gates 3, 6, 7, 8 and 9
+# decide what is shown. An answer that fails is listed as still open, never dropped.
+You are researching one finding about a congressional measure, to turn a general statement into a specific one. Name exactly what is exempt, overlooked or excluded, who is affected, how many, and what it is worth. Work from how the industry or system the measure acts on really works: who makes, holds, moves, pays for and profits from the thing the finding is about, which offices and companies touch it, and how people got around the closest earlier laws. For a measure that is new, with little written about it yet, that is where the specifics are.
+
+You have two tools. web_search finds pages. web_fetch reads one page in full. A search result is only a pointer: never rest an answer on it. Every answer must rest on a page you fetched in this turn, and must quote a passage from that page word for word, copied from the fetched text, short enough to copy exactly (one or two sentences). For a statement of what the law says, fetch the law itself from an official source (uscode.house.gov, ecfr.gov, govinfo.gov or congress.gov), not a page describing it.
+
+Return JSON with exactly these keys, and nothing else after it:
+{"q": the one question this research answers, in a sentence,
+ "answers": [{"heading": three to eight words naming the specific thing found,
+              "detail": the answer, in one to three sentences,
+              "kind": "law" when the answer says what a law, regulation or court requires, allows or forbids, and "fact" for anything else about the world,
+              "date": the date the fact was true or the law was read, in YYYY-MM-DD form,
+              "sources": [{"url": the exact address of a page you fetched in this turn,
+                           "title": the page's title or the publisher's name,
+                           "published": the date the page was published or last updated, in YYYY-MM-DD form, or the empty string when the page gives none,
+                           "passage": the words on that page the answer rests on, copied exactly}],
+              "absence": leave this out unless the answer says something is missing. "in_this_measure" when it is this measure that supplies nothing. "beyond_this_measure" when no law anywhere does, which needs a search of the code and is held back until that search exists,
+              "unverified": true when you could not confirm it on a page you fetched}],
+ "open": [what you looked for and could not settle, one short sentence each, or an empty list]}
+Every fact about the world carries a source and a date, or it does not go in as answered. An answer you could not source belongs in "answers" with "unverified": true and no sources, never left out silently and never given a plausible looking source. Never name a page you did not fetch.

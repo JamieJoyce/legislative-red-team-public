@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><?xml-stylesheet type="text/css" href="uslm.css"?><statutesAtLarge xmlns="http://schemas.gpo.gov/xml/uslm" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" xsi:schemaLocation="http://schemas.gpo.gov/xml/uslm https://www.govinfo.gov/schemas/xml/uslm/uslm-2.0.17.xsd">
+<meta><dc:publisher>United States Government Publishing Office</dc:publisher>
+<dc:creator>Office of the Federal Register</dc:creator><dc:creator>National Archives and Records Administration</dc:creator>
+<dc:format>text/xml</dc:format><dc:language>EN</dc:language>
+<dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+<processedBy>Stage2.20250613</processedBy><processedDate>2026-04-15</processedDate>
+<congress>118</congress><session>1</session>
+<dc:date>2023</dc:date><volume>137</volume></meta>
+<main><collection role="statutesParts"><component role="statutesPart"><pLaw>
+
+<?I97 137 STAT. ?>
+<?I98 137 STAT. ?>
+<?I99 137 STAT. ?>
+<?I50 PUBLIC LAW 118–2—MAR. 20, 2023?>
+<?I51 PUBLIC LAW 118–2—MAR. 20, 2023?>
+<?I52 PUBLIC LAW 118–2—MAR. 20, 2023?>
+
+
+<!--Disclaimer: Legislative measures that include compacts or other non-standard data structures will require additional modeling and may contain inconsistencies in the converted USLM XML.-->
+<meta><dc:title>Public Law 118–2: To require the Director of National Intelligence to declassify information relating to the origin of COVID–19, and for other purposes.</dc:title>
+<dc:type>Public Law</dc:type><docNumber>2</docNumber>
+<citableAs>Public Law 118–2</citableAs><citableAs>137 Stat. 4</citableAs>
+<approvedDate>2023-03-20</approvedDate>
+<dc:date>2023-03-20</dc:date>
+<dc:publisher>United States Government Publishing Office</dc:publisher><dc:creator>National Archives and Records Administration</dc:creator><dc:creator>Office of the Federal Register</dc:creator><dc:format>text/xml</dc:format><dc:language>EN</dc:language><dc:rights>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</dc:rights>
+<processedBy>GPO Locator to USLM Converter 4.15.31;Stage2.20250702</processedBy><processedDate>2026-04-15</processedDate>
+<congress>118</congress><publicPrivate>public</publicPrivate>
+</meta>
+<preface><centerRunningHead>PUBLIC LAW 118–2—MAR. 20, 2023</centerRunningHead>
+<page identifier="/us/stat/137/4">137 STAT. 4</page>
+<dc:type>Public Law</dc:type><docNumber>118–2</docNumber>
+<congress value="118">118th Congress</congress>
+</preface>
+<main>
+<longTitle>
+<docTitle class="centered fontsize12" style="-uslm-lc:I658005">An Act</docTitle>
+<officialTitle class="indentUp0 firstIndent1 fontsize8" style="-uslm-lc:I658011">To require the Director of National Intelligence to declassify information relating to the origin of COVID–19, and for other purposes.<sidenote><p class="centered fontsize8" id="x09ad3962-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658076"><approvedDate date="2023-03-20">Mar. 20, 2023</approvedDate></p><p class="centered fontsize8" id="x09ad3963-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658076">[<ref href="/us/bill/118/s/619">S. 619</ref>]<?GPOvSpace 08?></p></sidenote></officialTitle>
+</longTitle>
+<enactingFormula style="-uslm-lc:I658120"><i>  Be it enacted by the Senate and House of Representa­tives of the United States of America in Congress assembled,</i></enactingFormula><sidenote><p class="leftAlign firstIndent0 fontsize8" id="x09ad3964-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658180">COVID–19 Origin Act of 2023.</p><p class="leftAlign firstIndent0 fontsize8" id="x09ad3965-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658180"><ref href="/us/usc/t50/s3161">50 USC 3161 note</ref>.</p></sidenote>
+<section style="-uslm-lc:I658146"><num class="bold" value="1">SECTION 1. </num><heading>SHORT TITLE.</heading><content style="-uslm-lc:I658120">  This Act may be cited as the “<shortTitle role="act">COVID–19 Origin Act of 2023</shortTitle>”.</content></section>
+<section style="-uslm-lc:I658141"><num class="fontsize12" value="2">SEC. 2. </num><heading>SENSE OF CONGRESS.</heading><chapeau class="indentUp0 firstIndent0 fontsize10" id="x09ad8786-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658120">  It is the sense of Congress that—</chapeau><paragraph class="fontsize10" id="y09ad8787-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="1">(1) </num><content>identifying the origin of Coronavirus Disease 2019 (COVID–19) is critical for preventing a similar pandemic from occurring in the future;</content></paragraph>
+<paragraph class="fontsize10" id="y09ad8788-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="2">(2) </num><content>there is reason to believe the COVID–19 pandemic may have originated at the Wuhan Institute of Virology; and</content></paragraph>
+<paragraph class="fontsize10" id="y09ad8789-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="3">(3) </num><chapeau>the Director of National Intelligence should declassify and make available to the public as much information as possible about the origin of COVID–19 so the United States and like-minded countries can—</chapeau><subparagraph class="fontsize10" id="y09ad878a-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658124"><num class="fontsize10" style="-uslm-lc:emspace2" value="A">(A) </num><content>identify the origin of COVID–19 as expeditiously as possible, and</content></subparagraph>
+<subparagraph class="fontsize10" id="y09ad878b-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658124"><num class="fontsize10" style="-uslm-lc:emspace2" value="B">(B) </num><content>use that information to take all appropriate measures to prevent a similar pandemic from occurring again.</content></subparagraph>
+</paragraph>
+</section>
+<section style="-uslm-lc:I658141"><num class="fontsize12" value="3">SEC. 3. </num><heading>DECLASSIFICATION OF INFORMATION RELATED TO THE ORIGIN OF COVID–19.</heading><chapeau class="indentUp0 firstIndent0 fontsize10" id="x09adfcbc-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658120">  <sidenote><p class="leftAlign firstIndent0 fontsize8" id="x09adfcbd-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658180">Deadline.</p></sidenote>Not later than 90 days after the date of the enactment of this Act, the Director of National Intelligence shall—</chapeau><paragraph class="fontsize10" id="y09adfcbe-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="1">(1) </num><chapeau>declassify any and all information relating to potential links between the Wuhan Institute of Virology and the origin of the Coronavirus Disease 2019 (COVID–19), including—</chapeau><subparagraph class="fontsize10" id="y09adfcbf-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658124"><num class="fontsize10" style="-uslm-lc:emspace2" value="A">(A) </num><content>activities performed by the Wuhan Institute of Virology with or on behalf of the People’s Liberation Army;</content></subparagraph>
+<subparagraph class="fontsize10" id="y09adfcc0-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658124"><num class="fontsize10" style="-uslm-lc:emspace2" value="B">(B) </num><content>coronavirus research or other related activities performed at the Wuhan Institute of Virology prior to the outbreak of COVID–19; and</content></subparagraph>
+<subparagraph class="fontsize10" id="y09adfcc1-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658124"><num class="fontsize10" style="-uslm-lc:emspace2" value="C">(C) </num><chapeau>researchers at the Wuhan Institute of Virology who fell ill in autumn 2019, including for any such researcher—</chapeau><clause class="fontsize10" id="y09adfcc2-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658126"><num class="fontsize10" style="-uslm-lc:emspace2" value="i">(i) </num><content>the researcher’s name;</content></clause>
+<clause class="fontsize10" id="y09adfcc3-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658126"><num class="fontsize10" style="-uslm-lc:emspace2" value="ii">(ii) </num><content>the researcher’s symptoms;</content></clause>
+<clause class="fontsize10" id="y09adfcc4-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658126"><num class="fontsize10" style="-uslm-lc:emspace2" value="iii">(iii) </num><content>the date of the onset of the researcher’s symptoms;<page identifier="/us/stat/137/5">137 STAT. 5</page></content></clause>
+<clause class="fontsize10" id="y09adfcc5-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658126"><num class="fontsize10" style="-uslm-lc:emspace2" value="iv">(iv) </num><content>the researcher’s role at the Wuhan Institute of Virology;</content></clause>
+<clause class="fontsize10" id="y09adfcc6-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658126"><num class="fontsize10" style="-uslm-lc:emspace2" value="v">(v) </num><content>whether the researcher was involved with or exposed to coronavirus research at the Wuhan Institute of Virology;</content></clause>
+<clause class="fontsize10" id="y09adfcc7-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658126"><num class="fontsize10" style="-uslm-lc:emspace2" value="vi">(vi) </num><content>whether the researcher visited a hospital while they were ill; and</content></clause>
+<clause class="fontsize10" id="y09adfcc8-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658126"><num class="fontsize10" style="-uslm-lc:emspace2" value="vii">(vii) </num><content>a description of any other actions taken by the researcher that may suggest they were experiencing a serious illness at the time; and</content></clause>
+</subparagraph>
+</paragraph>
+<paragraph class="fontsize10" id="y09adfcc9-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658122"><num class="fontsize10" style="-uslm-lc:emspace2" value="2">(2) </num><sidenote><p class="leftAlign firstIndent0 fontsize8" id="x09adfcca-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658180">Reports.</p></sidenote><chapeau>submit to Congress an unclassified report that contains—</chapeau><subparagraph class="fontsize10" id="y09adfccb-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658124"><num class="fontsize10" style="-uslm-lc:emspace2" value="A">(A) </num><content>all of the information described under paragraph (1); and</content></subparagraph>
+<subparagraph class="fontsize10" id="y09adfccc-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658124"><num class="fontsize10" style="-uslm-lc:emspace2" value="B">(B) </num><content>only such redactions as the Director determines necessary to protect sources and methods.</content></subparagraph>
+</paragraph>
+</section>
+<action>
+<actionDescription style="-uslm-lc:I658030">Approved</actionDescription> <date date="2023-03-20">March 20, 2023</date>.</action>
+</main>
+<legislativeHistory>
+<heading style="-uslm-lc:I658031"><inline class="underline">LEGISLATIVE HISTORY</inline>—<ref href="/us/bill/118/s/619">S. 619</ref>:</heading>
+<note>
+<heading style="-uslm-lc:I658032">CONGRESSIONAL RECORD, Vol. 169 (2023):</heading>
+<p class="indentUp4 firstIndent-1" id="x09adfccd-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658035">Mar. 1, considered and passed Senate.</p><p class="indentUp4 firstIndent-1" id="x09adfcce-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658035">Mar. 10, considered and passed House.</p></note>
+<note>
+<heading style="-uslm-lc:I658032">DAILY COMPILATION OF PRESIDENTIAL DOCUMENTS (2023):</heading>
+<p class="indentUp4 firstIndent-1" id="x09adfccf-38fb-11f1-850e-1d8f7df6e243" style="-uslm-lc:I658035">Mar. 20, Presidential statement.</p></note>
+</legislativeHistory>
+</pLaw></component></collection></main></statutesAtLarge>

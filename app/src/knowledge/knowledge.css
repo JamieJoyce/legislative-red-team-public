@@ -1,0 +1,478 @@
+/* The Knowledge base (D180, D188): the demo's layout and look (demo/template.html), lightly
+   restyled to sit inside the front page's top bar and footer. Scoped to .kb so nothing here
+   reaches another screen. */
+.kb {
+  --ink: #2a3343;
+  --ink-2: #5d6676;
+  --soft: #f1f3f6;
+  --soft-2: #e2e7ee;
+  --tray: rgba(255, 255, 255, 0.09);
+  --risk: #94600f;
+  --tag-bg: #fbf1e2;
+  --neu: 0 1px 0 rgba(0, 0, 0, 0.35), 0 12px 28px rgba(0, 6, 14, 0.55);
+  --kf-ui: 'Public Sans', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --kf-head: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  color: #fff;
+  font: 400 14.5px/1.55 var(--kf-ui);
+}
+.kb .kin {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 34px 28px 80px;
+  display: grid;
+  gap: 18px;
+}
+.kb h1 {
+  font: 600 34px/1.15 var(--kf-head);
+  margin: 0;
+}
+.kb .lead {
+  font: 400 16px/1.5 var(--kf-head);
+  max-width: 72ch;
+  margin: 0;
+}
+.kb .small {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.76);
+}
+.kb .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+}
+.kb .ktab {
+  border: 0;
+  background: var(--tray);
+  color: #fff;
+  border-radius: 4px;
+  padding: 7px 12px;
+  font: 500 13.5px/1.2 var(--kf-ui);
+  white-space: nowrap;
+  text-decoration: none;
+}
+.kb .ktab:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+.kb .ktab[aria-current='page'] {
+  background: #fff;
+  color: #092e47;
+  font-weight: 600;
+}
+.kb input,
+.kb select {
+  font: 400 15px var(--kf-ui);
+  padding: 9px 11px;
+  border-radius: 4px;
+  border: 1px solid var(--soft-2);
+  background: #fff;
+  color: var(--ink);
+}
+.kb input {
+  max-width: 320px;
+  width: 100%;
+}
+.kb select {
+  max-width: 220px;
+}
+.kb .kgroup {
+  display: grid;
+  gap: 9px;
+}
+.kb h2,
+.kb h3 {
+  font: 600 11.5px/1.3 var(--kf-ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.76);
+  margin: 0;
+}
+.kb .sheet {
+  background: #fff;
+  color: var(--ink);
+  border-radius: 4px;
+  box-shadow: var(--neu);
+  padding: 14px 16px;
+  display: grid;
+  gap: 9px;
+}
+.kb .sheet h2,
+.kb .sheet h3 {
+  color: var(--ink-2);
+}
+.kb .sheet .small {
+  color: var(--ink-2);
+}
+.kb .sheet a {
+  color: #3b5f9e;
+}
+.kb .sheet h4 {
+  font: 600 13px/1.3 var(--kf-ui);
+  margin: 10px 0 2px;
+}
+.kb .sheet p,
+.kb .sheet ul {
+  margin: 0;
+}
+.kb .grid2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 16px;
+}
+.kb .pat {
+  background: #fff;
+  color: var(--ink);
+  border-radius: 4px;
+  padding: 12px 14px;
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  box-shadow: var(--neu);
+}
+.kb .pat > b {
+  font: 600 16px/1.3 var(--kf-head);
+}
+.kb .pat .small {
+  color: var(--ink-2);
+}
+.kb .pat p {
+  margin: 0;
+}
+.kb .pat a {
+  color: #3b5f9e;
+}
+.kb .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.kb .chip {
+  font: 600 10.5px/1 var(--kf-ui);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 6px;
+  border-radius: 3px;
+  background: var(--soft);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.kb .src {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 13px;
+}
+.kb .scroll-x {
+  overflow-x: auto;
+}
+.kb .tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.kb .tbl th {
+  font: 600 11px var(--kf-ui);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  text-align: left;
+  padding: 6px 8px 6px 0;
+  border-bottom: 1px solid var(--soft-2);
+}
+.kb .tbl td {
+  padding: 8px 8px 8px 0;
+  border-bottom: 1px solid var(--soft-2);
+  vertical-align: top;
+}
+.kb .tbl tr:last-child td {
+  border-bottom: 0;
+}
+.kb .steps {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+}
+/* The Method tab in five stages (D208): a menu for its three parts, the steps as stage cards
+   left to right, the checks as a grid of cards, and the writing guide's examples as cards. */
+.kb .method {
+  display: grid;
+  gap: 0;
+}
+.kb .msub {
+  display: flex;
+  flex-wrap: wrap;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  margin: 8px 0 30px;
+  font-size: 14.5px;
+}
+.kb .msub a {
+  color: #c9d6e3;
+  padding: 10px 18px 12px;
+  text-decoration: none;
+}
+.kb .msub a:hover {
+  color: #fff;
+}
+.kb .msub a[aria-current] {
+  color: #fff;
+  font-weight: 600;
+  border-bottom: 2px solid #fff;
+  margin-bottom: -1px;
+}
+.kb .mblk {
+  margin: 0 0 54px;
+  scroll-margin-top: 20px;
+}
+.kb .mh {
+  font: 600 26px/1.2 var(--kf-head);
+  letter-spacing: normal;
+  text-transform: none;
+  color: #fff;
+  margin: 0 0 6px;
+}
+.kb .ml {
+  color: #c9d6e3;
+  font-size: 15.5px;
+  margin: 0 0 20px;
+  max-width: 80ch;
+}
+.kb .mflow {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+.kb .mstage {
+  position: relative;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 6px;
+  padding: 14px 14px 10px;
+  box-shadow: var(--neu);
+}
+.kb .mstage:not(:last-child)::after {
+  content: '\2192';
+  position: absolute;
+  right: -13px;
+  top: 18px;
+  color: #9fb3c6;
+  font-size: 15px;
+}
+.kb .mstage-n {
+  font: 700 11px/1 var(--kf-ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #3b5f9e;
+  margin: 0 0 6px;
+}
+.kb .mstage h3 {
+  font: 600 17px/1.25 var(--kf-head);
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+.kb .mstage-l {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink-2);
+  margin: 0 0 10px;
+}
+.kb .mstep {
+  border-top: 1px solid var(--soft-2);
+  padding: 8px 0;
+}
+.kb .mstep summary {
+  font: 600 13.5px/1.3 var(--kf-head);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+.kb .mstep summary::-webkit-details-marker {
+  display: none;
+}
+.kb .mstep summary::after {
+  content: '+';
+  color: #3b5f9e;
+  font: 700 14px/1 var(--kf-ui);
+}
+.kb .mstep[open] summary::after {
+  content: '\2212';
+}
+.kb .mstep summary:focus-visible {
+  outline: 2px solid #9cc2ff;
+  outline-offset: 2px;
+}
+.kb .mstep p {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--ink-2);
+  margin: 6px 0 2px;
+}
+.kb .mchecks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+.kb .mcheck {
+  background: #fff;
+  color: var(--ink);
+  border-radius: 6px;
+  padding: 14px 16px;
+  box-shadow: var(--neu);
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 10px;
+  align-content: start;
+}
+.kb .mcheck b {
+  font: 600 15px/1.3 var(--kf-head);
+}
+.kb .mcheck p {
+  grid-column: 2;
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.kb .mtick {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #e6eefb;
+  color: #3b5f9e;
+  font-weight: 700;
+  font-size: 12px;
+  grid-row: span 3;
+}
+.kb .mnum {
+  font: 700 10.5px/1.4 var(--kf-ui);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #3b5f9e;
+}
+.kb .mtest {
+  margin: 0 0 20px;
+  padding: 16px 22px;
+  border-left: 3px solid #e3aa46;
+  background: rgba(255, 255, 255, 0.06);
+  font: 400 17px/1.55 var(--kf-head);
+  color: #fff;
+  max-width: 95ch;
+}
+.kb .mrules {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 14px;
+  align-items: start;
+  margin-bottom: 28px;
+}
+.kb .mrules .sheet {
+  padding: 18px 20px;
+  display: block;
+}
+.kb .mrules ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.kb .mrules li {
+  margin: 0 0 7px;
+  line-height: 1.5;
+}
+.kb .mrules-h {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 12px;
+}
+.kb .mrules-h span {
+  color: #3b5f9e;
+}
+.kb .mex-h {
+  margin: 0 0 12px;
+}
+.kb .mexs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.kb .mex {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: var(--neu);
+}
+.kb .mex-bad {
+  background: #fbeeee;
+  padding: 14px 16px;
+}
+.kb .mex-good {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 14px 16px;
+}
+.kb .mex p {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.kb .mex p.mex-said {
+  font: italic 15px/1.45 var(--kf-head);
+}
+.kb .mex-said del {
+  text-decoration-color: rgba(162, 61, 72, 0.5);
+}
+.kb .mex p.mex-why {
+  color: #7a3540;
+  font-size: 12.5px;
+}
+.kb .mlab {
+  font: 700 10.5px/1 var(--kf-ui);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a23d48;
+}
+.kb .mlab.ok {
+  color: #2f6b45;
+}
+@media (max-width: 1000px) {
+  .kb .mstage:not(:last-child)::after {
+    display: none;
+  }
+  .kb .mrules,
+  .kb .mex,
+  .kb .mex-good {
+    grid-template-columns: 1fr;
+  }
+}
+.kb .ktab:focus-visible,
+.kb input:focus-visible,
+.kb select:focus-visible,
+.kb a:focus-visible {
+  outline: 2px solid #9cc2ff;
+  outline-offset: 2px;
+}
+@media (max-width: 640px) {
+  .kb .kin {
+    padding: 22px 16px 60px;
+  }
+  .kb h1 {
+    font-size: 28px;
+  }
+}

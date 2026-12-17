@@ -1,0 +1,12 @@
+# Never sent to the container build: keys, local data, other checkouts, build output.
+.git
+.lrt-*
+**/.env
+infra/.env
+var
+work
+tmp
+.codecast
+**/node_modules
+app/dist
+**/__pycache__

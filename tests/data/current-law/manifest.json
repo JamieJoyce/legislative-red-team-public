@@ -1,0 +1,56 @@
+{
+ "about": "Real sections saved from the official files on November 18, 2026, for tests of api/current_law.py and tools/build_corpus.py. The U.S. Code sections are cut from xml_uscAll@119-142.zip (uscode.house.gov, release point 119-142); the CFR sections from the eCFR versioner API full XML of 2026-11-17. The section elements are copied whole and unedited; only the wrapper around them is new. The Statutes at Large sample is Public Law 118-2 cut whole and unedited from STATUTE-137.xml (GovInfo bulk data, downloaded November 19, 2026), in its volume wrapper (D130).",
+ "meta": {
+  "built_at": "2026-11-18T00:00:00Z",
+  "builder_version": "1",
+  "sources": [
+   "usc",
+   "cfr",
+   "stat"
+  ],
+  "usc_release_point": "119-142",
+  "usc_label": "current through Public Law 119-142 (November 10, 2026)",
+  "usc_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/142/xml_uscAll@119-142.zip",
+  "usc_file_sha256": "a216a8b0fc4ebc8500ae3c7dc626d9731804c00def2ba2e6e7900a0e34e856f0",
+  "ecfr_dates": {
+   "1": "2026-11-17",
+   "16": "2026-11-17",
+   "28": "2026-11-17"
+  },
+  "ecfr_date": "2026-11-17",
+  "ecfr_oldest": "2026-11-17",
+  "stat_volumes": "137 to 137",
+  "stat_date": "2026-11-19"
+ },
+ "files": [
+  {
+   "file": "usc-sections.xml",
+   "source": "usc",
+   "source_version": "119-142"
+  },
+  {
+   "file": "cfr-title-1.xml",
+   "source": "cfr",
+   "title": 1,
+   "source_version": "2026-11-17"
+  },
+  {
+   "file": "cfr-title-16.xml",
+   "source": "cfr",
+   "title": 16,
+   "source_version": "2026-11-17"
+  },
+  {
+   "file": "cfr-title-28.xml",
+   "source": "cfr",
+   "title": 28,
+   "source_version": "2026-11-17"
+  },
+  {
+   "file": "stat-137-sample.xml",
+   "source": "stat",
+   "volume": 137,
+   "source_version": "volume 137"
+  }
+ ]
+}

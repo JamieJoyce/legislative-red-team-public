@@ -1,0 +1,545 @@
+{
+ "unit": "K",
+ "findings": [
+  {
+   "id": "K1",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Threshold for what counts",
+   "det": "word",
+   "a": {
+    "q": "requires a Federal permit, license, or approval; and",
+    "ctx": "\"(i) requires a Federal permit, license, or approval; and"
+   },
+   "title": "Section 2301 defines a historic preservation \"undertaking\" as a project needing a Federal permit, so a federal agency's own projects may fall outside review.",
+   "plain": "A federal historic preservation law makes agencies check for harm to historic places before a project goes ahead. The bill rewrites which projects count. A project counts only if it needs a federal permit, license or approval. A federal agency building its own road or office often needs no such permit. So its own projects could fall outside the review, although other words in the same section suggest they are still covered.",
+   "tech": "Section 2301(c)(3) adds new 54 U.S.C. 306108(a)(7)(A), which defines \"undertaking\" \"In this section\" as a project, activity, or program that \"(i) requires a Federal permit, license, or approval; and (ii) is subject to substantial Federal control and responsibility.\" Current 54 U.S.C. 300320 defines the term for the whole division as \"a project, activity, or program funded in whole or in part under the direct or indirect jurisdiction of a Federal agency\", including \"(1) those carried out by or on behalf of the Federal agency\", \"(2) those carried out with Federal financial assistance\", \"(3) those requiring a Federal permit, license, or approval\", and \"(4) those subject to State or local regulation administered pursuant to a delegation or approval by a Federal agency.\" The new definition keeps only category (3) and joins it to a control test with \"and\". New clause (B)(ii) separately removes projects whose only Federal involvement is financial assistance, so category (2) is excluded on purpose, but nothing addresses category (1). Other text in the same section cuts against excluding agency-run projects: the retained first sentence of section 306108 still applies to an agency with jurisdiction \"over a proposed Federal or federally assisted undertaking\" and acts \"prior to the approval of the expenditure of any Federal funds on the undertaking\", and new 306108(c)(4)(C)(ii) speaks of \"an undertaking initiated by the Federal Government\". Section 2301(c)(2) also narrows that first sentence from an agency \"having direct or indirect jurisdiction\" to one \"having direct\" jurisdiction. Inference: a federal agency's own construction that needs no separate Federal permit would not be an undertaking under section 306108, while section 300320 would still define the word for the rest of the division, including new 306108(c)(9)(B), which asks whether \"an undertaking complies with the requirements of this division.\" Given that retained wording, a court could instead read \"approval\" to include an agency's own decision to proceed; the text is ambiguous rather than clearly exclusive.",
+   "use": "A federal agency planning its own building, road or land management project can argue that no federal permit is required and so no historic preservation review applies. A project opponent can argue that the agency's own decision is an \"approval\", which leaves the question to litigation.",
+   "s": [
+    {
+     "l": "54 U.S.C. 300320 (definition of undertaking), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/300320"
+    },
+    {
+     "l": "54 U.S.C. 306108 (effect of undertaking on historic property), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/306108"
+    }
+   ],
+   "am": [
+    {
+     "id": "K1a",
+     "label": "Cover agency-run projects",
+     "instr": "In section 2301(c)(3), in new section 306108(a)(7)(A)(i) of title 54, United States Code, strike \"requires a Federal permit, license, or approval; and\" and insert \"is carried out by or on behalf of a Federal agency or requires a Federal permit, license, or approval; and\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "\"(i) requires a Federal permit, license, or approval; and",
+       "w": "\"(i) is carried out by or on behalf of a Federal agency or requires a Federal permit, license, or approval; and"
+      }
+     ],
+     "cost": "Federal agencies' own projects that meet the substantial control test would stay under historic preservation review, so agencies keep roughly their current review workload for those projects."
+    }
+   ]
+  },
+  {
+   "id": "K2",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "enforcement",
+   "pat": "Judicial review limits",
+   "det": "word",
+   "a": {
+    "q": "(other than this division or the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.))",
+    "ctx": "there is a substantial likelihood the agency action violates a Federal law (other than this division or the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.));"
+   },
+   "title": "Section 2301 bars courts from halting a project for a historic preservation violation and allows only a remand without vacatur, which may come after the harm is done.",
+   "plain": "If an agency skips or botches the historic preservation review, a court cannot stop the project for that reason. It can only send the decision back to the agency to fix within 180 days. An early court order to pause work is allowed only if some other law is broken. Meanwhile a historic building or a sacred site could be torn down.",
+   "tech": "New 54 U.S.C. 306108(c)(9)(C)(i), added by section 2301(c)(4), provides that \"notwithstanding any other provision of law, if a court determines that an agency action does not comply with the requirements of this division, the only remedy the court may order is to remand, without vacatur or issuance of an injunction\", with a schedule that \"shall not exceed 180 days\". Clause (ii)(I)(aa) allows a preliminary injunction only when \"there is a substantial likelihood the agency action violates a Federal law (other than this division or the National Environmental Policy Act of 1969 ...)\". Under current law the Administrative Procedure Act directs that the reviewing court \"shall ... hold unlawful and set aside agency action, findings, and conclusions found to be ... (D) without observance of procedure required by law\" (5 U.S.C. 706(2)). The bill also requires \"substantial deference to the agency\" (paragraph (9)(B)), a 150-day filing limit (paragraph (9)(D)), and original jurisdiction in the courts of appeals (paragraph (9)(E)). Inference: because the agency action stays in force and work may continue during the remand, a historic property can be altered or destroyed before the agency reconsiders, which would leave the remand with no practical effect for that property. The limit is not symmetric: a project applicant suing over a missed consultation deadline under new paragraph (5)(B)(iii) gets a court that \"shall provide injunctive relief, as appropriate\".",
+   "use": "A federal agency or project sponsor can keep building while a historic preservation suit is pending. A tribe, a State preservation officer or a neighbor who proves the review was unlawful gets a new agency decision but no order stopping work.",
+   "s": [
+    {
+     "l": "5 U.S.C. 706 (scope of review), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/5/706"
+    },
+    {
+     "l": "54 U.S.C. 306108 (effect of undertaking on historic property), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/306108"
+    }
+   ],
+   "am": [
+    {
+     "id": "K2a",
+     "label": "Allow preliminary injunctions for preservation violations",
+     "instr": "In section 2301(c)(4), in new section 306108(c)(9)(C)(ii)(I)(aa) of title 54, United States Code, strike \"(other than this division or the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.))\" and insert \"(other than the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.))\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "(other than this division or the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.))",
+       "w": "(other than the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.))"
+      }
+     ],
+     "cost": "Project opponents could ask for a preliminary injunction over a historic preservation violation, which can delay construction while a case is decided. The court would still need to find irreparable harm, a balance of equities for the plaintiff and the public interest, and the injunction would last only as long as needed to correct the violation."
+    }
+   ]
+  },
+  {
+   "id": "K3",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "constitutional",
+   "pat": "Commandeering of State officers",
+   "det": "word",
+   "a": {
+    "q": "each State Historic Preservation Officer, Tribal Historic Preservation Officer, and employee within Senior Executive Service",
+    "ctx": "the consultation requirement for purposes of this subsection, each State Historic Preservation Officer, Tribal Historic Preservation Officer, and employee within Senior Executive Service (as defined in section 2101a of title 5)"
+   },
+   "title": "Section 2301's penalty for a missed historic consultation deadline orders State and tribal preservation officers to spend half their workweek fixing it, in a garbled sentence.",
+   "plain": "The bill sets a deadline for historic preservation talks on projects that need an environmental review. If the deadline is missed, some federal managers must spend at least half of each workweek fixing it. So must State and tribal preservation officers. State and tribal officers do not work for the federal government. The sentence is also missing words, and nothing in it changes what happens to the project.",
+   "tech": "New 54 U.S.C. 306108(c)(5)(B)(ii), added by section 2301(c)(4), provides that if consultation \"is not complete by the later of the deadline established under clause (i) or the date extended under that clause, the consultation requirement for purposes of this subsection, each State Historic Preservation Officer, Tribal Historic Preservation Officer, and employee within Senior Executive Service ... shall spend not less than 50 percent of the workweek, as determined pursuant to title 5 or other applicable law, to remedy the failure.\" The phrase \"the consultation requirement for purposes of this subsection\" has no verb, so the clause does not say what becomes of the consultation requirement (for example, whether it is treated as met). The State Historic Preservation Officer is a State official \"designated and appointed pursuant to section 302301(1)\" (new 306108(a)(5)). In Printz v. United States (1997) the Court held: \"The Federal Government may neither issue directives requiring the States to address particular problems, nor command the States' officers, or those of their political subdivisions, to administer or enforce a federal regulatory program.\" The workweek rule is written as a direct command, not as a condition of Historic Preservation Fund grants. Justice O'Connor's concurrence noted that Congress may provide for a program's \"continuance on a contractual basis with the States\". Whether a court would treat the rule as a grant condition is uncertain. Tribal officers serve sovereign tribes, and the bill does not say how the rule would apply to them. The rule falls on State and tribal officers even when the federal agency caused the delay, and it does not change the agency's decision or schedule.",
+   "use": "A federal agency that misses the consultation deadline faces no change to the project decision or schedule. A State or tribe could challenge the workweek order as an unlawful federal command to its own officers.",
+   "s": [
+    {
+     "l": "Printz v. United States, 521 U.S. 898 (1997), Cornell LII",
+     "u": "https://www.law.cornell.edu/supremecourt/text/521/898"
+    },
+    {
+     "l": "54 U.S.C. 306108 (effect of undertaking on historic property), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/306108"
+    }
+   ],
+   "am": [
+    {
+     "id": "K3a",
+     "label": "Limit the workweek rule to federal managers",
+     "instr": "In section 2301(c)(4), in new section 306108(c)(5)(B)(ii) of title 54, United States Code, strike \"the consultation requirement for purposes of this subsection, each State Historic Preservation Officer, Tribal Historic Preservation Officer, and employee within Senior Executive Service\" and insert \"each employee within the Senior Executive Service\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "the consultation requirement for purposes of this subsection, each State Historic Preservation Officer, Tribal Historic Preservation Officer, and employee within Senior Executive Service",
+       "w": "each employee within the Senior Executive Service"
+      }
+     ],
+     "cost": "State and tribal preservation officers would face no federal workweek order, so the pressure to finish falls on federal managers only. The bill would still not say whether the consultation is treated as complete once the deadline passes."
+    }
+   ]
+  },
+  {
+   "id": "K4",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Provisions readable two ways",
+   "det": "structure",
+   "a": {
+    "q": "in the sole discretion of the Federal official and as otherwise allowed by law",
+    "ctx": "\"(II)(aa) in the sole discretion of the Federal official and as otherwise allowed by law, other considerations outweigh the consideration of historic preservation"
+   },
+   "title": "Section 2301 lets a federal official end historic preservation review by declaring that other concerns outweigh it, skipping the Advisory Council comment the law still requires.",
+   "plain": "When a project will harm a historic place, the bill gives the agency 90 days to act. In that time a federal official can decide that other concerns matter more, and the review is over. The Advisory Council on Historic Preservation, the federal expert body on historic sites, gives formal comments only if talks fail another way. Yet the bill keeps an older rule that the Council must get a fair chance to comment.",
+   "tech": "New 54 U.S.C. 306108(c)(3)(A)(i)(II), added by section 2301(c)(4), lets the official determine that \"in the sole discretion of the Federal official and as otherwise allowed by law, other considerations outweigh the consideration of historic preservation\" and that \"the obligations of the Federal official under this section shall be satisfied.\" Formal advisory comments from the Council arise only under paragraph (3)(B)(ii), and only after no agreement is reached under (A)(ii) and a further 60-day consultation fails. An official who chooses (A)(i) never reaches (B). Section 2301(c)(1) keeps the current second sentence of section 306108, which now reads \"The head of the Federal agency shall afford the Council a reasonable opportunity to comment with regard to the undertaking,\" as new subsection (b)(2). A court would have to reconcile a declaration that obligations \"shall be satisfied\" with the retained duty to afford comment. Inference: a court may treat the more specific new paragraph as controlling, but the text does not say so. Option (A)(i)(I) likewise ends review when the official finds the harm \"would not so diminish the integrity of the historic property to the extent that the historic property would be made ineligible for listing on the National Register\", so serious harm short of loss of eligibility also ends the review.",
+   "use": "A federal official who wants a project to move can close historic preservation review in 90 days without hearing from the Advisory Council. A challenger can argue that the retained comment duty was broken, which invites litigation over which provision controls.",
+   "s": [
+    {
+     "l": "54 U.S.C. 306108 (effect of undertaking on historic property), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/306108"
+    }
+   ],
+   "am": [
+    {
+     "id": "K4a",
+     "label": "Require Council comment before an override",
+     "instr": "In section 2301(c)(4), in new section 306108(c)(3)(A)(i)(II)(aa) of title 54, United States Code, strike \"in the sole discretion of the Federal official and as otherwise allowed by law\" and insert \"after affording the Council not less than 30 days to comment, in the sole discretion of the Federal official and as otherwise allowed by law\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "in the sole discretion of the Federal official and as otherwise allowed by law",
+       "w": "after affording the Council not less than 30 days to comment, in the sole discretion of the Federal official and as otherwise allowed by law"
+      }
+     ],
+     "cost": "An agency choosing to override historic preservation concerns would wait up to 30 more days. The Council would need staff to respond within that window."
+    }
+   ]
+  },
+  {
+   "id": "K5",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Open ended key terms",
+   "det": "word",
+   "a": {
+    "q": "complete consultation expeditiously, or meet required metrics under this division",
+    "ctx": "if the applicable State Historic Preservation Officer does not regularly comply with timelines for consultation, complete consultation expeditiously, or meet required metrics under this division"
+   },
+   "title": "Section 2301 requires the Interior Secretary to cut grants to State and tribal historic preservation offices that miss undefined \"required metrics\", and later to take over their work.",
+   "plain": "Each State, and many tribes, runs a historic preservation office that reviews federal projects. An office fails if it does not \"regularly\" meet deadlines or finish talks \"expeditiously.\" It also fails if it misses \"required metrics.\" The bill does not define these words or say what the metrics are. A failing office must lose federal grants, and after two years the Interior Department takes over its work.",
+   "tech": "Section 2301(b)(1)(B) adds 54 U.S.C. 302302(b)(2), and section 2301(b)(2) adds a matching 302707(b)(2) for tribal programs: a program \"shall not be considered consistent with this division under paragraph (1) if the applicable State Historic Preservation Officer does not regularly comply with timelines for consultation, complete consultation expeditiously, or meet required metrics under this division.\" \"Regularly\" and \"expeditiously\" are undefined, and the bill does not identify the \"required metrics\". New paragraph (3) then says \"the Secretary shall require the suspension in whole or in part of\" contracts, cooperative agreements and \"any grants distributed through the Historic Preservation Fund\", and paragraph (4) says \"the Secretary shall assume all or part of the functions\" of the officer if the program is not consistent within 2 years. Current 302302(b) says the Secretary \"shall disapprove the program and suspend in whole or in part any contracts or cooperative agreements with the State and the State Historic Preservation Officer under this division, until the program is consistent with this division, unless the Secretary determines that the program will be made consistent with this division within a reasonable period of time.\" Current law does not name Fund grants or provide for a federal takeover. The bill also shortens the evaluation cycle from 4 years to 2. \"Secretary\" in title 54 \"means the Secretary of the Interior\" (54 U.S.C. 100102). The Interior Department is itself a federal agency whose projects these offices review (for example, offshore energy rights-of-way under Subtitle F), so a takeover would place review of some Interior projects with Interior (inference).",
+   "use": "The Interior Secretary can cut off a State or tribal office's grants based on its own reading of \"regularly\" and \"expeditiously\". A State or tribe could challenge a suspension as resting on metrics the law never set.",
+   "s": [
+    {
+     "l": "54 U.S.C. 302302 (evaluation of State programs), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/302302"
+    },
+    {
+     "l": "54 U.S.C. 302702 (tribal assumption of functions), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/302702"
+    },
+    {
+     "l": "54 U.S.C. 100102 (definitions for title 54), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/100102"
+    }
+   ],
+   "am": [
+    {
+     "id": "K5a",
+     "label": "Tie the test to statutory deadlines",
+     "instr": "In section 2301(b)(1)(B)(iii), in new section 302302(b)(2) of title 54, United States Code, and in section 2301(b)(2)(A), in new section 302707(b)(2) of that title, strike \"does not regularly comply with timelines for consultation, complete consultation expeditiously, or meet required metrics under this division\" and insert \"has, in 2 or more of the 3 most recent fiscal years, failed to meet a majority of the consultation deadlines that apply to the Officer under section 306108, not counting delays caused by a Federal agency or an applicant\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "State Historic Preservation Officer does not regularly comply with timelines for consultation, complete consultation expeditiously, or meet required metrics under this division",
+       "w": "State Historic Preservation Officer has, in 2 or more of the 3 most recent fiscal years, failed to meet a majority of the consultation deadlines that apply to the Officer under section 306108, not counting delays caused by a Federal agency or an applicant"
+      },
+      {
+       "t": "replace",
+       "q": "Tribal Historic Preservation Officer does not regularly comply with timelines for consultation, complete consultation expeditiously, or meet required metrics under this division",
+       "w": "Tribal Historic Preservation Officer has, in 2 or more of the 3 most recent fiscal years, failed to meet a majority of the consultation deadlines that apply to the Officer under section 306108, not counting delays caused by a Federal agency or an applicant"
+      }
+     ],
+     "cost": "The Interior Secretary would need records of each office's deadlines and who caused each delay. Offices that are slow but stay within the counted deadlines would keep their grants."
+    }
+   ]
+  },
+  {
+   "id": "K6",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Emergency authorizations without end",
+   "det": "word",
+   "a": {
+    "q": "any temporary variance to the project operations necessitated by circumstances beyond the reasonable control of the licensee, including extreme weather, natural disasters, equipment failures, or other unforeseen circumstances",
+    "ctx": "or any temporary variance to the project operations necessitated by circumstances beyond the reasonable control of the licensee, including extreme weather, natural disasters, equipment failures, or other unforeseen circumstances"
+   },
+   "title": "Section 2233 bars the Federal Energy Regulatory Commission from requiring prior approval of a dam licensee's \"temporary variance\" caused by events beyond its control, with no stated time limit.",
+   "plain": "A federal license tells a hydropower dam how to run, including how much water to let through for fish and people downstream. The Federal Energy Regulatory Commission licenses dams. The bill bars it from requiring approval before a \"temporary variance\" caused by events the dam owner does not reasonably control, such as equipment failures. The bill does not say how long \"temporary\" can last, and it does not itself require the owner to tell anyone, though the Commission keeps its power to require notice.",
+   "tech": "Section 2233(a) adds to section 10(b) of the Federal Power Act (16 U.S.C. 803(b)): \"The Commission shall not require approval of any alteration or addition as determined pursuant to regulations promulgated under section 2233(c) ... or any temporary variance to the project operations necessitated by circumstances beyond the reasonable control of the licensee, including extreme weather, natural disasters, equipment failures, or other unforeseen circumstances.\" Current section 10(b) has a narrower exception, \"except when emergency shall require for the protection of navigation, life, health, or property\", and provides that \"any emergency alteration or addition so made shall thereafter be subject to such modification and change as the Commission may direct.\" The new variance exemption has a causation test (circumstances \"beyond the reasonable control of the licensee\") but no protective purpose test, no end point, and no matching after-the-fact control. Section 2233(d)(1)(A) preserves the Commission's authority \"to require notice from a licensee under subsection (a) or (b) of section 10\", so the Commission may require notice by rule, but the bill does not require it. Whether an equipment failure linked to deferred maintenance is \"beyond the reasonable control of the licensee\" is left open (inference). The same new sentence exempts \"any alteration or addition as determined pursuant to regulations\" without saying what the alteration must be determined to be. The context suggests a nonsubstantial alteration, but the text does not say so.",
+   "use": "A dam licensee can depart from license limits on water releases or reservoir levels during a claimed equipment problem without first asking the Commission. Downstream water users, tribes and fish and wildlife agencies would learn of it only if the Commission requires notice.",
+   "s": [
+    {
+     "l": "16 U.S.C. 803 (conditions of licenses), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/803"
+    }
+   ],
+   "am": [
+    {
+     "id": "K6a",
+     "label": "Require prompt notice and an end point",
+     "instr": "In section 2233(a), in the matter added to section 10(b) of the Federal Power Act, after \"equipment failures, or other unforeseen circumstances\" insert \", if the licensee notifies the Commission not later than 10 days after the variance begins and ends the variance as soon as those circumstances allow\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "equipment failures, or other unforeseen circumstances",
+       "w": ", if the licensee notifies the Commission not later than 10 days after the variance begins and ends the variance as soon as those circumstances allow"
+      }
+     ],
+     "cost": "Licensees would file a notice for each variance, and Commission staff would need to track them."
+    },
+    {
+     "id": "K6b",
+     "label": "Say what the rule must determine",
+     "instr": "In section 2233(a), in the matter added to section 10(b) of the Federal Power Act, strike \"any alteration or addition as determined pursuant to regulations\" and insert \"any alteration or addition determined to be a nonsubstantial alteration or addition, or routine maintenance, repair, or replacement, pursuant to regulations\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "any alteration or addition as determined pursuant to regulations",
+       "w": "any alteration or addition determined to be a nonsubstantial alteration or addition, or routine maintenance, repair, or replacement, pursuant to regulations"
+      }
+     ],
+     "cost": "This states what the drafters appear to mean, so it carries little cost beyond fixing the reading."
+    }
+   ]
+  },
+  {
+   "id": "K7",
+   "kind": "tradeoff",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Ambiguity that invites litigation",
+   "det": "word",
+   "a": {
+    "q": "and are reasonably related to the effects of the project",
+    "ctx": "in the first proviso, by inserting \"and are reasonably related to the effects of the project\" after \"of such reservation\""
+   },
+   "title": "Section 2232 limits the conditions a land-managing department can require in hydropower licenses on federal reservations to those \"reasonably related to the effects of the project\".",
+   "plain": "Some hydropower dams sit on a national forest, an Indian reservation or other reserved federal land. The department that manages that land can add conditions to the dam's license. Today the dam regulator must include them. The bill says the conditions must be \"reasonably related to the effects of the project.\" That means tied to harm the dam causes. This narrows what land agencies can require and gives dam owners a new ground to contest conditions.",
+   "tech": "Section 4(e) of the Federal Power Act (16 U.S.C. 797(e)) now provides that licenses within a reservation \"shall be subject to and contain such conditions as the Secretary of the department under whose supervision such reservation falls shall deem necessary for the adequate protection and utilization of such reservation\". Section 2232 inserts \"and are reasonably related to the effects of the project\" after \"of such reservation\". \"Reservations\" include \"national forests, tribal lands embraced within Indian reservations, military reservations\" and other reserved federal lands (16 U.S.C. 796(2)). In Escondido Mutual Water Co. v. La Jolla Band of Mission Indians (1984), the Court said \"The mandatory nature of the language chosen by Congress appears to require that the Commission include the Secretary's conditions in the license even if it disagrees with them,\" and that a court \"is obligated to sustain them if they are reasonably related to that goal, otherwise consistent with the FPA, and supported by substantial evidence\", the goal being protection of the reservation. The bill moves the required link from the reservation's protection to \"the effects of the project\". Conditions aimed at the reservation's \"utilization\" that do not answer a project effect are most exposed. The new phrase is not tied to what the Secretary \"shall deem\", so a licensee or the Commission may argue that the Commission can test it. Escondido held that \"Any conflict between the Commission and the Secretary with respect to whether the conditions are consistent with the statute must be resolved initially by the courts of appeals, not the Commission.\" Whether the amendment changes that allocation is unsettled (inference).",
+   "use": "A hydropower licensee can challenge an Interior or Agriculture Department condition as not tied to the project's own effects. The land-managing department loses room to require measures for the reservation's wider needs, and tribes on whose reservations a project sits lose the same.",
+   "s": [
+    {
+     "l": "16 U.S.C. 797 (Federal Power Act section 4), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/797"
+    },
+    {
+     "l": "16 U.S.C. 796 (Federal Power Act definitions), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/796"
+    },
+    {
+     "l": "Escondido Mutual Water Co. v. La Jolla Band of Mission Indians, 466 U.S. 765 (1984), Cornell LII",
+     "u": "https://www.law.cornell.edu/supremecourt/text/466/765"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "K8",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Cross-references and incorporation",
+   "det": "word",
+   "a": {
+    "q": "Tribal Historic Preservation Officer demonstrates that the State program",
+    "ctx": "until the date on which the Tribal Historic Preservation Officer demonstrates that the State program is consistent under paragraph (1)"
+   },
+   "title": "New section 302707 of title 54 makes a Tribal Historic Preservation Officer show that \"the State program\" complies before regaining duties the Interior Secretary took over.",
+   "plain": "The Interior Department can take over a tribe's historic preservation office. The tribe gets its duties back when it shows its program meets the law. The bill's text says the tribal officer must show that the \"State program\" meets the law. This looks like a copying error from the matching rule for State offices. Read literally, a tribe would be judged on a program it does not run.",
+   "tech": "Section 2301(b)(2)(A) adds 54 U.S.C. 302707(b)(4), which ends \"until the date on which the Tribal Historic Preservation Officer demonstrates that the State program is consistent under paragraph (1).\" Paragraph (1) of new section 302707(b) concerns whether \"a major aspect of a tribal program is not consistent with this division\". The parallel State provision, new 302302(b)(4), uses \"State program\" with a State officer. A court would likely read \"tribal program\" under the absurdity canon, but the literal text conditions return of tribal functions on a State's compliance.",
+   "use": "Until the error is fixed, the Interior Secretary could point to the literal text to delay returning duties to a tribal office.",
+   "s": [],
+   "am": [
+    {
+     "id": "K8a",
+     "label": "Correct \"State program\" to \"tribal program\"",
+     "instr": "In section 2301(b)(2)(A), in new section 302707(b)(4) of title 54, United States Code, strike \"demonstrates that the State program\" and insert \"demonstrates that the tribal program\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "Tribal Historic Preservation Officer demonstrates that the State program",
+       "w": "Tribal Historic Preservation Officer demonstrates that the tribal program"
+      }
+     ],
+     "cost": "None beyond the correction."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "K9",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Near-identical defined terms",
+   "det": "word",
+   "a": {
+    "q": "offshore transmission substitutions",
+    "ctx": "means a transmission line that connects multiple offshore transmission substitutions"
+   },
+   "title": "Section 2252 defines an offshore power \"backbone line\" as one that connects \"offshore transmission substitutions\", a word that appears to mean substations.",
+   "plain": "The bill defines a \"backbone line\" as an undersea power line linking several \"offshore transmission substitutions.\" The word \"substitutions\" has no meaning here. Elsewhere the bill speaks of substations, the stations that prepare power for the trip to shore. A court would likely read it as substations, so the error matters little in practice.",
+   "tech": "Section 2252(a)(1) defines \"backbone line\" as \"a transmission line that connects multiple offshore transmission substitutions.\" Section 2252(a)(4)(A) refers to \"related infrastructure or equipment, such as a substation or converter station\". Because section 2252(a)(4)(B) includes \"a radial line, a backbone line, and any transmission line\" in \"offshore transmission facility\", the error has little effect on which facilities are covered. Section 2252(c)(2)(B)(ii) also uses \"backboned or meshed rights-of-way\", which the section does not define.",
+   "use": "No party gains much, because the bill also covers \"any transmission line\". The error could be cited in a dispute over what counts as a backbone line in the Interior Department's offshore transmission rule.",
+   "s": [],
+   "am": [
+    {
+     "id": "K9a",
+     "label": "Correct \"substitutions\" to \"substations\"",
+     "instr": "In section 2252(a)(1), strike \"offshore transmission substitutions\" and insert \"offshore transmission substations\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "offshore transmission substitutions",
+       "w": "offshore transmission substations"
+      }
+     ],
+     "cost": "None beyond the correction."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "K10",
+   "kind": "notice",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Threshold for what counts",
+   "det": "word",
+   "a": {
+    "q": "prevention of unreasonable interference with other uses",
+    "ctx": "by striking \"prevention of interference with reasonable uses\" and inserting \"prevention of unreasonable interference with other uses\""
+   },
+   "title": "Section 2251 changes the Interior Secretary's offshore energy duty from preventing interference with reasonable ocean uses to preventing only unreasonable interference with other uses.",
+   "plain": "The Interior Department leases ocean areas for wind farms, power cables and other energy projects. Today it must prevent those projects from interfering with reasonable uses of the ocean, such as fishing and shipping. The bill changes this to preventing \"unreasonable\" interference. Some interference with fishing or shipping would be allowed if the Interior Secretary finds it reasonable. The bill also lets power cables cross national marine sanctuaries.",
+   "tech": "Section 8(p)(4)(I) of the Outer Continental Shelf Lands Act (43 U.S.C. 1337(p)(4)(I)) now requires \"prevention of interference with reasonable uses (as determined by the Secretary) of the exclusive economic zone, the high seas, and the territorial seas\". Section 2251(a)(1) changes it to \"prevention of unreasonable interference with other uses\". The test moves from whether the other use is reasonable to whether the interference is. Paragraph (4)(J)(ii), requiring consideration of \"any other use of the sea or seabed, including use for a fishery, a sealane, a potential site of a deepwater port, or navigation\", is unchanged. Section 2251(a)(2) keeps the current bar on use of section 8(p) in national parks, wildlife refuges, marine sanctuaries and national monuments, but adds an exception letting the Secretary grant transmission rights-of-way in marine sanctuaries. New paragraph (11) sets the term of a sanctuary permit for such cables equal to the right-of-way term, \"Notwithstanding section 310(c)(2)\" of the National Marine Sanctuaries Act, which now says a permit \"shall not authorize the conduct of any activity for a period of more than 5 years unless renewed by the Secretary\" (16 U.S.C. 1441(c)(2)).",
+   "use": "Offshore wind and cable developers gain room for projects that cause some interference with fishing grounds or shipping lanes. Fishing groups lose the argument that any interference with a reasonable use must be prevented.",
+   "s": [
+    {
+     "l": "43 U.S.C. 1337 (Outer Continental Shelf leases), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/43/1337"
+    },
+    {
+     "l": "16 U.S.C. 1441 (marine sanctuary special use permits), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1441"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "K11",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "money",
+   "pat": "Authorized but not funded",
+   "det": "word",
+   "a": {
+    "q": "There is authorized to be appropriated for deposit in the Historic Preservation Fund $200,000,000",
+    "ctx": "There is authorized to be appropriated for deposit in the Historic Preservation Fund $200,000,000 for each of fiscal years 2027 through 2036."
+   },
+   "title": "Section 2302 replaces the Historic Preservation Fund's expired offshore revenue deposits with a $200 million yearly authorization that depends on annual appropriations.",
+   "plain": "The Historic Preservation Fund pays for State and tribal historic preservation offices. Its old funding came from offshore oil and gas money, and the law's last required deposit was for 2023. The bill allows Congress to put in $200 million a year through 2036, but only if Congress votes the money each year. Money put in can then be spent without a second vote, starting a year later.",
+   "tech": "Current 54 U.S.C. 303102 reads: \"For each of fiscal years 2012 to 2023, $150,000,000 shall be deposited in the Historic Preservation Fund from revenues due and payable to the United States under section 9 of the Outer Continental Shelf Lands Act\". Current 303103 makes amounts \"available for expenditure only when appropriated by Congress.\" Section 2302(a) substitutes \"There is authorized to be appropriated for deposit in the Historic Preservation Fund $200,000,000 for each of fiscal years 2027 through 2036.\" New 303103 makes deposited amounts \"available for expenditure for fiscal year 2028 and each fiscal year thereafter, without further appropriation or fiscal year limitation\". The deposit is an authorization, so the Fund receives money only if an appropriations act provides it, and the expired fiscal year 2012 to 2023 deposit language is replaced. Because current law already makes Fund money available \"only when appropriated by Congress\", the authorization does not remove a live revenue source; new 303103 instead loosens current law by making deposited amounts available without a second appropriation. Money deposited for fiscal year 2027 becomes available in fiscal year 2028. Section 2302(c) separately authorizes $20,000,000 a year for fiscal years 2027 through 2030 for tribal database grants. The same title adds duties for State and tribal offices paid from the Fund, including 2-year evaluations, new consultation deadlines and grant suspension (finding K5).",
+   "use": "Appropriators decide each year whether State and tribal preservation offices receive the new money. If they do not, the offices face the bill's shorter deadlines with no new funding beyond what Congress appropriates each year.",
+   "s": [
+    {
+     "l": "54 U.S.C. 303102 (Historic Preservation Fund deposits), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/303102"
+    },
+    {
+     "l": "54 U.S.C. 303103 (Historic Preservation Fund use and availability), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/303103"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "K12",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "delegation",
+   "pat": "Undefined standards left to agencies",
+   "det": "word",
+   "a": {
+    "q": "to perform law enforcement duties as needed",
+    "ctx": "may authorize employees of the Federal Energy Regulatory Commission to perform law enforcement duties as needed"
+   },
+   "title": "Section 2243 lets the Federal Energy Regulatory Commission assign its employees \"law enforcement duties\" to protect Commissioners without saying which powers, training or limits apply.",
+   "plain": "The Federal Energy Regulatory Commission regulates power lines, gas pipelines and dams. The bill lets it name its own employees to do \"law enforcement duties\" to keep its leaders safe. It does not say whether those employees may carry guns or make arrests. It sets no training rules and no limit beyond \"as needed.\"",
+   "tech": "Section 2243 provides that the Commission \"may authorize employees of the Federal Energy Regulatory Commission to perform law enforcement duties as needed to ensure the safety of the Chairman and Commissioners\". It is a freestanding provision with no amendment to the U.S. Code. It does not list powers such as carrying firearms, making arrests or serving warrants, and it does not require training, Attorney General approval, use-of-force rules or reporting. This review did not determine whether other statutes would supply those powers to Commission employees.",
+   "use": "The Commission can decide for itself how far its security staff's powers reach. A person stopped by that staff could challenge their authority because the bill does not list it.",
+   "s": [],
+   "am": []
+  }
+ ],
+ "notes": [
+  {
+   "with": "54 U.S.C. 300320, the division-wide definition of \"undertaking\" in the National Historic Preservation Act",
+   "effect": "conflicts",
+   "note": "Section 2301(c)(3) adds a narrower definition of \"undertaking\" that applies only \"In this section\", meaning section 306108. Section 300320 still defines the term for the rest of the division, including projects \"carried out by or on behalf of the Federal agency\" and those \"carried out with Federal financial assistance\". Provisions outside section 306108 that refer to undertakings, and new judicial review text that asks whether an undertaking complies with \"this division\", would use two different meanings of the same word (finding K1).",
+   "s": [
+    {
+     "l": "54 U.S.C. 300320 (definition of undertaking), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/300320"
+    }
+   ]
+  },
+  {
+   "with": "5 U.S.C. 706, the Administrative Procedure Act's remedy of setting aside unlawful agency action",
+   "effect": "displaces",
+   "note": "New 306108(c)(9)(C) applies \"notwithstanding any other provision of law\" and makes remand without vacatur the only remedy for historic preservation violations. That displaces the Administrative Procedure Act direction that a court \"hold unlawful and set aside\" agency action taken \"without observance of procedure required by law\" for these claims (finding K2).",
+   "s": [
+    {
+     "l": "5 U.S.C. 706 (scope of review), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/5/706"
+    }
+   ]
+  },
+  {
+   "with": "Federal Power Act section 4(e), 16 U.S.C. 797(e), as read in Escondido Mutual Water Co. v. La Jolla Band of Mission Indians (1984)",
+   "effect": "displaces",
+   "note": "Section 2232 adds a new limit to mandatory land-agency conditions on hydropower licenses within federal reservations. Escondido held that the Commission must include those conditions and that courts of appeals, not the Commission, resolve disputes over their validity. The amendment ties conditions to project effects and may reopen who decides whether a condition meets that test (finding K7).",
+   "s": [
+    {
+     "l": "16 U.S.C. 797 (Federal Power Act section 4), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/797"
+    },
+    {
+     "l": "Escondido Mutual Water Co. v. La Jolla Band of Mission Indians, 466 U.S. 765 (1984), Cornell LII",
+     "u": "https://www.law.cornell.edu/supremecourt/text/466/765"
+    }
+   ]
+  },
+  {
+   "with": "National Marine Sanctuaries Act section 310(c)(2), 16 U.S.C. 1441(c)(2)",
+   "effect": "displaces",
+   "note": "Current law limits a sanctuary special use permit to 5 years unless the Secretary of Commerce renews it. Section 2251(a)(3) overrides that limit for transmission cables on Interior rights-of-way in sanctuaries, making the permit last as long as the right-of-way. The other permit terms in section 310(c), such as the duty not to injure sanctuary resources and the insurance or bond requirement, are not changed.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1441 (marine sanctuary special use permits), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1441"
+    },
+    {
+     "l": "43 U.S.C. 1337 (Outer Continental Shelf leases), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/43/1337"
+    }
+   ]
+  },
+  {
+   "with": "Inflation Reduction Act section 50265(b)(2), 43 U.S.C. 3006(b)(2)",
+   "effect": "leaves_untouched",
+   "note": "Section 2251(b) states that nothing in section 2251 modifies section 50265(b)(2). That provision bars the Secretary, during the 10 years beginning August 16, 2022, from issuing an offshore wind lease unless an offshore oil and gas lease sale offering at least 60,000,000 acres was held in the prior year. It covers leases for offshore wind under section 8(p)(1)(C), so the new transmission rights-of-way in marine sanctuaries are not themselves wind leases.",
+   "s": [
+    {
+     "l": "43 U.S.C. 3006 (Inflation Reduction Act section 50265), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/43/3006"
+    }
+   ]
+  },
+  {
+   "with": "Department of Energy Organization Act section 401(k), 42 U.S.C. 7171(k), the Federal Energy Regulatory Commission's special pay authority",
+   "effect": "displaces",
+   "note": "Section 401(k) lets the Commission Chairman set pay outside the General Schedule for hard-to-fill positions of a \"scientific, technological, engineering, or mathematical nature\". Section 2241 adds economic and legal positions and strikes paragraph (6), which now says \"The Chairman shall consult with the Director of the Office of Personnel Management in implementing this subsection\". After the change, the Chairman sets this pay with no required consultation with the Office of Personnel Management.",
+   "s": [
+    {
+     "l": "42 U.S.C. 7171 (Federal Energy Regulatory Commission), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/42/7171"
+    }
+   ]
+  },
+  {
+   "with": "Pacific Northwest Electric Power Planning and Conservation Act section 4(c)(10)(B), 16 U.S.C. 839b(c)(10)(B)",
+   "effect": "depends_on",
+   "note": "The Northwest Power and Conservation Council's funding from the Bonneville Power Administrator may be raised to \"0.10 mill multiplied by the kilowatt hours of firm power forecast to be sold\", \"adjusted for inflation\", with no base date. Section 2242 makes the inflation adjustment run from the date of enactment of the bill. Whether this raises or lowers the effective cap depends on how the Administrator has applied the adjustment until now, which this review did not verify.",
+   "s": [
+    {
+     "l": "16 U.S.C. 839b (Northwest Power and Conservation Council), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/16/839b"
+    }
+   ]
+  },
+  {
+   "with": "54 U.S.C. 302702, tribal assumption of State Historic Preservation Officer functions",
+   "effect": "overlaps",
+   "note": "Section 2301(b)(3) changes section 302702 so tribal programs are evaluated under new section 302707 rather than section 302302. The matching cross-reference in section 302702(4)(C), which still refers to responsibilities \"in accordance with sections 302302 and 302303\", is not changed, so that clause continues to point to the State evaluation section for properties not owned by tribal members.",
+   "s": [
+    {
+     "l": "54 U.S.C. 302702 (tribal assumption of functions), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/302702"
+    }
+   ]
+  }
+ ],
+ "summary": "Unit K covers hydropower, FERC staffing and offshore energy provisions in Division B, Title II, Subtitles D to F, and the Title III rewrite of historic preservation review. The hydropower sections narrow land-agency license conditions under Federal Power Act section 4(e), exempt routine maintenance and temporary operating variances beyond the licensee's control from Commission approval, and create a one-year micro hydrokinetic license with mandated categorical exclusions. The offshore sections loosen the interference standard for Outer Continental Shelf energy leasing, allow transmission rights-of-way in marine sanctuaries, and direct Interior to identify preferred cable routes and write a transmission rule. Section 2301 is the heaviest part: it narrows \"undertaking\" and \"adverse effect\", sets consultation deadlines, lets officials close review on their own judgment, limits court remedies to remand without vacatur, and adds grant suspension and federal takeover for State and tribal preservation offices that miss undefined metrics. Section 2302 converts Historic Preservation Fund deposits to a $200 million yearly authorization and adds a tribal database grant program."
+}

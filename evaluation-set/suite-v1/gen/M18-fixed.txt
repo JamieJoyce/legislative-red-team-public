@@ -1,0 +1,31 @@
+A BILL To require States receiving drinking water assistance to test for lead in drinking water at schools and child care facilities, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Safe Taps for Schools Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to ensure that every drinking water outlet in every school and child care facility is tested for lead each year, that results are disclosed to parents, and that contaminated outlets are taken out of service.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Administrator.--The term "Administrator" means the Administrator of the Environmental Protection Agency.
+(2) Covered facility.--The term "covered facility" means any public or private elementary school, secondary school, or licensed child care facility located in a State.
+(3) Outlet.--The term "outlet" means any tap, fountain, or faucet in a covered facility used for drinking or food preparation.
+(4) Action level.--The term "action level" means a lead concentration of 5 parts per billion in a first-draw sample.
+(5) State.--The term "State" means each of the several States, the District of Columbia, and each territory of the United States.
+SEC. 4. STATE TESTING PROGRAMS.
+(a) In General.--As a condition of receiving a capitalization grant under section 1452 of the Safe Drinking Water Act (42 U.S.C. 300j-12), each State shall establish and carry out a program under which every outlet in every covered facility in the State is sampled and tested for lead at least once every 12 months.
+(b) Laboratories.--Samples collected under subsection (a) shall be analyzed by a laboratory certified by the State or the Administrator for lead analysis.
+(c) Remediation.--Not later than 24 hours after a covered facility receives a result at or above the action level for an outlet, the covered facility shall shut off that outlet, and the outlet shall remain out of service until a follow-up sample tests below the action level.
+(d) Notice to Parents.--Not later than 10 business days after receiving test results, each covered facility shall provide the results for each outlet to the parents and guardians of children attending the facility.
+SEC. 5. WAIVERS.
+The Administrator may waive a requirement of section 4 for a State that requests a waiver only if the Administrator determines in writing that the State carries out an alternative program that is at least as protective of children, after publishing the request in the Federal Register and providing not less than 30 days for public comment. Each waiver, and the written determination and reasons for it, shall be published in the Federal Register, and each waiver shall expire not later than 2 years after it is granted.
+SEC. 6. ENFORCEMENT.
+(a) Withholding of Funds.--If the Administrator finds that a State has failed to carry out a program meeting the requirements of section 4, the Administrator shall withhold 20 percent of the capitalization grant otherwise available to that State under section 1452 of the Safe Drinking Water Act for each fiscal year in which the failure continues.
+(b) Reallotment.--Amounts withheld under subsection (a) shall be reallotted among States that are in compliance with section 4.
+SEC. 7. TECHNICAL ASSISTANCE.
+The Administrator shall provide technical assistance and model sampling protocols to States to assist in carrying out section 4.
+SEC. 8. REPORT TO CONGRESS.
+Every 2 years after enactment, the Administrator shall submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Environment and Public Works of the Senate a report summarizing State testing results and the number of outlets taken out of service.
+SEC. 9. AUTHORIZATION OF APPROPRIATIONS.
+There is authorized to be appropriated to the Administrator to carry out section 7 $25,000,000 for each of fiscal years 2027 through 2031.
+SEC. 10. EFFECTIVE DATE.
+This Act shall take effect on the first day of the first fiscal year that begins after the date of enactment of this Act.

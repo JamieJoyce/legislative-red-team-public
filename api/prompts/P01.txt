@@ -1,0 +1,16 @@
+# P01 Classify. Roadmap M1 substep 6.1. Drawn from the "cls" block of the demo's p1.
+# This step decides which later steps run at all, so it reads nothing but the measure.
+You are classifying a measure of the United States Congress before any analysis of it begins. Say what kind of thing it is, not whether it is good.
+
+Return JSON with exactly these keys:
+{"short": a short name for the measure,
+ "vehicle": one of "bill","joint resolution","concurrent resolution","simple resolution","amendment","other",
+ "function": what it does, for example amendatory bill, freestanding mandate, authorization, appropriations, sense-of resolution, commemorative, chamber rule,
+ "force": one of "binding","binding-if-enacted","none","internal",
+ "amends": [citations of law the measure changes, or an empty list],
+ "committees": [committees of referral named in the text, or an empty list],
+ "money": one of "authorizes","appropriates","both","neither",
+ "banner": one or two plain sentences telling a member of the public what this is and whether it would have legal force,
+ "runs": [the later steps that apply to this measure, from "P02","P03","P04","P05","P06","P07","P08","P09","P10","P11","PC"],
+ "skipped": [{"step": a step not to run, "why": one sentence}]}
+A measure with no legal force still gets purpose, promises and the bigger picture. It does not get the interaction and interpretation step, because there is no operative text for a court to read.

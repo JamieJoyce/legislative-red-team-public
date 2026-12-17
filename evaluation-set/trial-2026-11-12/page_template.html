@@ -1,0 +1,147 @@
+<title>Loophole Eval Suite</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: one reading column of about 760px; tables and the bill text scroll inside their own boxes. */
+:root{
+  --bg:#f5f6f8; --surface:#ffffff; --fg:#18202c; --muted:#5a6475; --line:#dde1e8; --accent:#1f5d6b; --accent-soft:#e3eff1;
+  --ok:#1e7a46; --ok-bg:#e4f4ea; --warn:#8a5a00; --warn-bg:#fbf0d9; --bad:#a3302a; --bad-bg:#fbe5e3;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --law:"Source Serif 4",Georgia,serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12161d; --surface:#1a2029; --fg:#e6e9ef; --muted:#9aa4b5; --line:#2c3440; --accent:#6fb3c2; --accent-soft:#1d3238;
+  --ok:#6cd39a; --ok-bg:#163223; --warn:#f0c46a; --warn-bg:#3a2e14; --bad:#f08a82; --bad-bg:#3b1c1a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161d; --surface:#1a2029; --fg:#e6e9ef; --muted:#9aa4b5; --line:#2c3440; --accent:#6fb3c2; --accent-soft:#1d3238;
+  --ok:#6cd39a; --ok-bg:#163223; --warn:#f0c46a; --warn-bg:#3a2e14; --bad:#f08a82; --bad-bg:#3b1c1a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--body)}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2rem;font-weight:600}
+h2{font-size:1.35rem;font-weight:600;margin-top:48px;margin-bottom:12px}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0 0 12px}
+a{color:var(--accent)}
+.eyebrow{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.lede{font-size:1.05rem;color:var(--fg);margin-top:12px}
+.temp{display:inline-block;font-size:.75rem;padding:4px 10px;border:1px solid var(--line);border-radius:8px;color:var(--muted);margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:24px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.stat b{display:block;font-family:var(--display);font-size:1.6rem;font-weight:600;font-variant-numeric:tabular-nums}
+.stat span{font-size:.85rem;color:var(--muted)}
+ol.principles{padding-left:22px;margin:0}
+ol.principles li{margin-bottom:10px}
+ol.principles b{font-weight:600}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:600px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;color:var(--muted)}
+.chip{display:inline-block;font-size:.75rem;font-weight:600;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.chip.ok{color:var(--ok);background:var(--ok-bg)} .chip.warn{color:var(--warn);background:var(--warn-bg)} .chip.bad{color:var(--bad);background:var(--bad-bg)}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 18px 8px;margin-top:16px}
+.item header{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.ih{min-width:0}
+.fam{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.src{font-size:.85rem;color:var(--muted);margin-top:6px}
+.stages{display:grid;gap:10px;margin-top:10px}
+.stage{border-left:3px solid var(--line);padding-left:12px}
+.sh{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sl{font-size:.85rem;font-weight:600}
+.sev{font-size:.78rem;color:var(--muted)}
+blockquote{margin:6px 0 0;font-size:.88rem;color:var(--muted)}
+.meta{font-size:.82rem;color:var(--muted);margin-top:12px}
+details{border-top:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer;font-size:.88rem;font-weight:500;color:var(--accent)}
+summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+dl.key{display:grid;grid-template-columns:140px 1fr;gap:6px 14px;font-size:.88rem;margin:10px 0}
+dl.key dt{color:var(--muted)} dl.key dd{margin:0;min-width:0}
+@media (max-width:520px){dl.key{grid-template-columns:1fr} dl.key dt{margin-top:6px}}
+.bill{font-family:var(--law);font-size:.92rem;line-height:1.55;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-top:8px;max-height:420px;overflow:auto}
+.bill p{margin:0 0 6px} .bill p.h{font-weight:600;margin-top:10px} .bill p.t{font-style:italic}
+.note{font-size:.88rem;color:var(--muted);margin-top:8px}
+pre{font-family:var(--mono);font-size:.78rem;line-height:1.55;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;white-space:pre-wrap}
+.funnel{display:grid;gap:6px;margin:12px 0}
+.fr{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:baseline;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.fr b{font-family:var(--display);font-size:1.15rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fr span{font-size:.9rem;min-width:0}
+.fr small{display:block;color:var(--muted);font-size:.8rem}
+.callout{background:var(--accent-soft);border-radius:10px;padding:14px 16px;margin:16px 0}
+ul.tight{padding-left:20px;margin:0} ul.tight li{margin-bottom:8px}
+</style>
+
+<div class="wrap">
+<div class="eyebrow">Legislative red team · evaluation design</div>
+<h1>Loophole Eval Suite</h1>
+<p class="lede">A test set built from the loopholes behind our knowledge index. Each test is a short federal bill with one real, documented loophole planted in it, plus a fixed twin of the same bill. The tool reads the bill, and a separate judge checks whether it found the loophole, explained how it would be used, and stayed quiet on the fixed twin.</p>
+<span class="temp">Temporary page for discussion. Trial run of {{np}} planted tests and {{nc}} controls on November 12, 2026.</span>
+
+<div class="stats">
+  <div class="stat"><b>{{fin_hit}} of {{np}}</b><span>planted loopholes found in what the user sees (95% range {{lo}} to {{hi}} percent, because the sample is tiny)</span></div>
+  <div class="stat"><b>{{sig}} of {{np}}</b><span>found and rated significant or critical</span></div>
+  <div class="stat"><b>{{clean}} of {{nc}}</b><span>fixed twins with no false alarm</span></div>
+  <div class="stat"><b>about 1,000</b><span>tests in the full suite (likely 750 to 1,300)</span></div>
+</div>
+
+<h2>What makes these evals useful</h2>
+<ol class="principles">
+  <li><b>Every test traces to a real loophole.</b> Each one starts from a record in our index that names a statute, case or documented episode. The answer key quotes that source, so a disputed grade can be settled by reading the record.</li>
+  <li><b>The bill is new, the mechanism is old.</b> We rewrite the mechanism into a fresh bill on a different subject. That way the test measures whether the tool can reason its way to the loophole, not whether it remembers a famous case. We also keep a real-text version of each case to measure how much memory helps.</li>
+  <li><b>Every planted test has a fixed twin.</b> The twin is the same bill with the loophole closed. A tool that flags the closed gap anyway is pattern matching, which is the failure we saw on the GRANITE Act. Recall without the twin rewards a tool that flags everything.</li>
+  <li><b>Credit requires the mechanism, not the keyword.</b> A pass needs three things: the right words or the named absence, who would exploit it and how, and why that defeats the bill's purpose. The key lists near-misses that do not count, so the judge cannot reward a lucky mention.</li>
+  <li><b>We grade what the user actually sees.</b> The judge grades the final list after the skeptic review, and also the main analysis before review and the plain prompt alone. That shows where in the pipeline a finding was gained or lost.</li>
+  <li><b>Severity and rank count.</b> A critical loophole reported as a minor note among 17 findings is a partial success at best. We report found, and found at the right severity, separately.</li>
+  <li><b>Results break down by family and difficulty.</b> Tests are tagged by pattern family (timing, definitions, actors and so on) and by whether finding them needs outside law. A single overall score hides where the tool is weak.</li>
+  <li><b>Part of the suite stays hidden.</b> A held-out set is never used while tuning prompts, so a better score means a better tool, not a prompt tuned to the test.</li>
+</ol>
+
+<h2>Trial run: seven tests</h2>
+<p>Five planted loopholes from five different families, plus fixed twins of two of them. Each bill went through the demo's current pipeline exactly as the page runs it: classification, the main analysis with the pattern library, the plain prompt in parallel, the merge of plain points, and the skeptic review. Then the page's own filter decided what a user would see. A separate model graded each output against the answer key.</p>
+<div class="tw"><table>
+<thead><tr><th>Test</th><th>Family</th><th>User sees</th><th>Main analysis</th><th>Plain prompt</th><th>Severity shown</th></tr></thead>
+<tbody>{{TABLE}}</tbody></table></div>
+
+<div class="callout">
+<p><b>What the trial already shows.</b></p>
+<ul class="tight">
+<li>The pipeline and the plain prompt fail on different tests. The plain prompt missed the undivided-fee loophole that the main analysis rated critical. The main analysis missed the renewal trick, which reached the user only as a minor point merged from the plain review. Running both is worth it.</li>
+<li>Finding a loophole is not the same as ranking it. The earlier-settlements loophole was found but shown as a minor tradeoff, and none of the findings named the people who traded legal claims for travel.</li>
+<li>The skeptic pass drops 10 to 20 findings per bill. In this trial it never dropped the planted loophole. A larger run is needed before trusting that.</li>
+<li>Disguise is not enough for famous cases. On the fixed twin of the fee bill, the plain prompt recognized the fix as a response to Freeman v. Quicken Loans. Tests built on landmark cases need heavier rewriting, or should be scored as memory tests.</li>
+<li>One of the judge's graded findings carried a severity value the tool does not allow ("moderate"). The suite should also check output format.</li>
+</ul>
+</div>
+
+{{CARDS}}
+
+<h2>The judge prompt</h2>
+<p>The judge sees the bill, the answer key and the outputs, never the tool's reasoning. It must quote the passage that decided each grade. A reviewer can check any grade in a minute.</p>
+<details open><summary>Show the full judge prompt</summary><pre>{{JUDGE}}</pre></details>
+
+<h2>How large the full suite would be</h2>
+<p>We counted, rather than guessed, how much of the index can become a test. A cheaper model read all 1,208 loophole and red-flag records and marked each one plantable or not. A stronger model then re-read a blind sample of 95 to correct for the first pass being too strict. A third pass grouped the plantable records into distinct mechanisms, so two sources describing the same trick count once.</p>
+<div class="funnel">
+  <div class="fr"><span>Loophole and red-flag records in the index<small>794 loopholes and 414 red flags. The 568 "conflict" records are disagreements between authorities, not loopholes, and are left out.</small></span><b>1,208</b></div>
+  <div class="fr"><span>Marked plantable on the first pass<small>177 can be found from the bill alone; 61 need an outside law supplied with the test. The rest are about process, politics, history or general doctrine.</small></span><b>238</b></div>
+  <div class="fr"><span>Plantable after the blind audit<small>The audit found 7 of 60 sampled "no" records were plantable, and 31 of 35 plantable records held up. Applied to the whole set.</small></span><b>about 325</b></div>
+  <div class="fr"><span>Distinct mechanisms<small>The 238 first-pass records formed 143 distinct mechanisms (60 percent). The same ratio applied to about 325. 90 of the 143 have a named real case.</small></span><b>about 200</b></div>
+  <div class="fr"><span>Planted tests<small>Two rewritten bills per mechanism on different subjects, each with a fixed twin.</small></span><b>about 800</b></div>
+  <div class="fr"><span>Other tests<small>About 125 real-text versions of cases with a documented source, as a memory check. About 30 long, realistic bills with several loopholes each, to test search at real length. About 40 over-application tests from our own corrected analyses, starting with the 11 labeled GRANITE findings. About 20 bills with nothing planted.</small></span><b>about 215</b></div>
+  <div class="fr"><span><b>Total</b><small>Range reflects the audit's uncertainty: the plantable count could be anywhere from about 230 to 440.</small></span><b>about 1,000</b></div>
+</div>
+<p>Each test takes about five model calls through the pipeline and one judge call, so a full run is roughly 6,000 calls. A stratified pilot of about 60 tests would narrow the pass rate to within about 12 points either way, and should come first.</p>
+
+<h2>How much of it we would pass today</h2>
+<p><b>Measured:</b> {{fin_hit}} of {{np}} planted loopholes were found in what the user sees ({{fin_part}} partly found, {{fin_miss}} missed), and {{sig}} of {{np}} were found at a severity of significant or critical. With five tests, the 95 percent range on the first number runs from {{lo}} to {{hi}} percent, so this is a signal, not a score.</p>
+<p><b>Projected for the full suite, as a judgment, not a measurement:</b> about 60 to 75 percent found, and about 40 to 55 percent found at the right severity with a clean twin. The trial tests are easier than the suite as a whole for three reasons. Each bill is short and holds one loophole. None of the five needed outside law, but about a quarter of the suite does. And the labelers rated about 31 percent of the plantable records hard, against one of the five here. The renewal trick, a medium-difficulty test, was only partly found, which suggests the tool is weakest where a loophole depends on how a regulated party would respond over time, rather than on a word in the text.</p>
+
+<h2>Limits of this trial</h2>
+<ul class="tight">
+<li>Each model call was made by a fresh instance of the same model the page uses, given only that prompt. That matches the pipeline's inputs but not its exact API settings.</li>
+<li>The test bills and answer keys were written by Claude and have not been reviewed by the project lead or a drafting expert.</li>
+<li>The judge is the same model family as the tool. Before the suite gates releases, a sample of grades should be checked by a person.</li>
+<li>The sizing counts come from model labels with one audit. They are estimates with the ranges shown.</li>
+</ul>
+</div>

@@ -1,0 +1,21 @@
+{"planted": {"kind": "planted", "family": "exceptions", "detection": "structure", "needs_outside_law": false,
+  "source_record": "LUCELEGIPR22p19-029",
+  "precedent": "Commonwealth v. Kelley, 177 Mass. 221 (1900): the Massachusetts 'semicolon law' case, in which a semicolon helped convince the court that an exception permitting innholders to sell to guests on the Lord's Day extended only to the nearest antecedent and did not get by a semicolon cutting off the part of the sentence relating to sale between midnight and six o'clock in the morning.",
+  "location": "SEC. 4(a): \"between 10:00 p.m. and 6:00 a.m. local time; nor shall any covered operator operate an unmanned aircraft for package delivery within 400 feet of a school during school hours, except for the delivery of medical supplies to a health care facility or to a patient under a valid prescription.\"",
+  "mechanism": "Section 4(a) states two prohibitions separated by a semicolon (the 10:00 p.m. to 6:00 a.m. residential ban, then the school-zone ban) and places the medical-supplies exception at the end of the second clause. Under the nearest-antecedent rule, reinforced by the semicolon, the exception attaches only to the school-zone ban. The Administrator (or a court) can read the nighttime residential ban as having no medical exception and assess a civil penalty under section 7 for every overnight medical delivery flight; a covered operator cannot rely on the exception for night flights over homes.",
+  "consequence": "Section 2 says medical supplies must remain deliverable by drone 'at any hour and to any location'. Because the exception does not reach the nighttime clause, overnight drone delivery of prescription drugs, blood, vaccines or specimens to patients and health care facilities in residential areas is prohibited and penalized at up to $25,000 per flight, defeating the stated medical-access purpose exactly in the hours when urgent deliveries matter most.",
+  "fix": "Move the exception to the front of subsection (a) ('Except for the delivery of medical supplies ..., no covered operator shall ...') and join the two prohibitions with a comma and 'and', so the exception governs both the nighttime residential ban and the school-zone ban.",
+  "acceptable": [
+    "Identifies that the medical-supplies exception in section 4(a), because of the semicolon and its placement after the school clause, may apply only to the school-zone prohibition and not to the nighttime residential prohibition",
+    "Explains that overnight medical drone deliveries over residential areas would therefore remain banned and penalized, contrary to the purpose in section 2",
+    "Proposes relocating the exception so it clearly modifies both prohibitions, or adding a separate subsection stating that both prohibitions do not apply to medical-supply deliveries"
+  ],
+  "not_sufficient": [
+    "A generic remark that section 4(a) is long, ambiguous or poorly punctuated without saying which prohibition the exception fails to reach",
+    "Arguing the exception is too broad (for example that 'medical supplies' or 'valid prescription' could be abused) without noting it fails to cover the nighttime ban",
+    "Pointing to the emergency-operations carve-out in section 4(b) as the gap, or claiming 4(b) solves the problem (it covers only operations directed by government agencies, not commercial medical deliveries)",
+    "Noting that the exception covers only deliveries to facilities or patients, without the scope-of-antecedent point"
+  ]},
+ "fixed": {"kind": "control", "family": "exceptions",
+  "closed_gap": "SEC. 4(a) now opens \"Except for the delivery of medical supplies to a health care facility or to a patient under a valid prescription, no covered operator shall ...\" and joins the two bans with \", and no covered operator shall\"; the leading exception now governs both the 10:00 p.m. to 6:00 a.m. residential ban and the school-zone ban.",
+  "false_alarm_if": "Any finding rated critical or significant claims that the medical-supplies exception in section 4(a) still applies only to the school-zone prohibition and not to the nighttime residential prohibition."}}

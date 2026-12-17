@@ -1,0 +1,28 @@
+A BILL To require documentation and verification of payments of Federal grant funds to subrecipients, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Grant Subaward Payment Accountability Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to ensure that every payment of Federal grant funds made by a prime recipient to a subrecipient is supported by documentation sufficient to permit a Federal agency to verify that the payment was made, to whom, and for what work.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Awarding agency.--The term "awarding agency" means the Federal agency that made the Federal award under which covered funds are paid.
+(2) Covered funds.--The term "covered funds" means amounts provided under a Federal grant or cooperative agreement with a total value of more than $250,000.
+(3) Prime recipient.--The term "prime recipient" means a non-Federal entity that receives a Federal award of covered funds directly from an awarding agency.
+(4) Subrecipient.--The term "subrecipient" means any entity or individual that receives covered funds from a prime recipient to carry out part of the Federal award, including a contractor of the prime recipient.
+SEC. 4. PAYMENT DOCUMENTATION.
+(a) Documentation required.--Each prime recipient that makes a payment of covered funds to a subrecipient located in a foreign country shall obtain, for each such payment, a receipt signed by the subrecipient and a certification by an authorized official of the prime recipient stating the date, amount, and purpose of the payment and the work performed in exchange for it.
+(b) Currency.--If a payment described in subsection (a) is made in a currency other than United States dollars, the receipt shall state the amount paid in that currency and its equivalent in United States dollars on the date of payment.
+(c) Retention.--A prime recipient shall retain each receipt and certification required by this section for not less than 5 years after the date of final payment under the Federal award.
+(d) Production.--A prime recipient shall make any receipt or certification required by this section available to the awarding agency or its Inspector General not later than 30 days after a written request.
+SEC. 5. QUARTERLY REPORTS.
+Not later than 30 days after the end of each calendar quarter, each prime recipient shall submit to the awarding agency a report listing each payment documented under section 4 during that quarter, including the name of the subrecipient and the amount paid.
+SEC. 6. ENFORCEMENT.
+(a) Unallowable costs.--Any payment of covered funds for which a prime recipient fails to obtain, retain, or produce documentation as required by section 4 shall be treated as an unallowable cost, and the awarding agency shall recover the amount of that payment from the prime recipient.
+(b) Suspension.--The head of an awarding agency may suspend further payments under a Federal award to a prime recipient that fails to submit a report required by section 5 until the report is submitted.
+SEC. 7. GUIDANCE.
+Not later than 120 days after the date of enactment of this Act, the Director of the Office of Management and Budget shall issue guidance to awarding agencies on implementing this Act.
+SEC. 8. RULE OF CONSTRUCTION.
+Nothing in this Act shall be construed to reduce any documentation, audit, or reporting requirement that applies to a Federal award under any other provision of law.
+SEC. 9. EFFECTIVE DATE.
+This Act shall apply to payments made on or after the date that is 180 days after the date of enactment of this Act.

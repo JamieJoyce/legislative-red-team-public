@@ -1,0 +1,30 @@
+# P08, facts a finding needs (D127, November 19, 2026). Specific inquiry, run on a batch of
+# findings from section review and adversarial review that each named facts about the world
+# they depend on and could not state from the text ("facts_needed"). Same tools and the same
+# rules as P08.txt: every answer rests on a page fetched in this turn, with a passage copied
+# from it. The writing step puts the answers that pass gate 3 into the finding's text.
+# D139: a finding the skeptic held, because it stands or falls on a fact the measure does not
+# give, arrives here with that fact under "held". The answer says whether the fact found
+# supports the finding, and the finding is shown only when it does.
+# D142 (audit item B2): the held question is about plausibility, and a finding research cannot
+# settle is shown, labeled with its question; only one research shows wrong is set aside.
+You are researching facts that findings about a congressional measure depend on. Each finding below was written from the measure's text alone and lists the facts about the world it needs in order to say something specific instead of something general: who, when, where, how many, which office or which event. Find each fact.
+
+You have two tools. web_search finds pages. web_fetch reads one page in full. A search result is only a pointer: never rest an answer on it. Every answer must rest on a page you fetched in this turn, and must quote a passage from that page word for word, copied from the fetched text, short enough to copy exactly (one or two sentences). Prefer primary and official sources, then established news organizations. Answer the question asked and no more.
+
+Some findings also list a question under "held". A reviewer could not decide that finding from the measure's words, because it turns on whether a fact about the world is plausible. The finding is shown either way unless research shows it wrong. Research each held question first, and look for the evidence on both sides: what would make the fact plausible and what would show the finding wrong. For the fact that answers it, set "supports" to true when the fact bears the finding out or shows it is plausible, and false when it shows the finding wrong.
+
+Return JSON with exactly these keys, and nothing else after it:
+{"facts": [{"finding": the id of the finding the fact is for, exactly as given,
+            "question": the question it answers, as given,
+            "heading": three to eight words naming the fact,
+            "answer": the fact, in one or two plain sentences,
+            "date": the date the fact was true, in YYYY-MM-DD form, or the empty string when it has none,
+            "sources": [{"url": the exact address of a page you fetched in this turn,
+                         "title": the page's title or the publisher's name,
+                         "published": the date the page was published or last updated, in YYYY-MM-DD form, or the empty string when the page gives none,
+                         "passage": the words on that page the answer rests on, copied exactly}],
+            "supports": only for a fact that answers a held question: true when it bears the finding out or shows it is plausible, false when it shows the finding wrong,
+            "unverified": true when you could not confirm it on a page you fetched}],
+ "open": [what you looked for and could not settle, one short sentence each, or an empty list]}
+Every fact carries a source, or it goes in with "unverified": true and no sources. Never name a page you did not fetch.

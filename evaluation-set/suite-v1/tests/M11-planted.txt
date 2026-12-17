@@ -1,0 +1,30 @@
+A BILL To prohibit rate discrimination in broadband internet access service, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Broadband Rate Fairness Act of 2026".
+SEC. 2. PURPOSE.
+The purpose of this Act is to ensure that no subscriber and no community pays more than any other subscriber or community for the same broadband internet access service, except where the difference reflects an actual difference in service quality or cost.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Broadband internet access service.--The term "broadband internet access service" means a mass-market retail service by wire or radio that provides the capability to transmit data to and receive data from all or substantially all Internet endpoints.
+(2) Census block.--The term "census block" means a census block as delineated by the Bureau of the Census.
+(3) Commission.--The term "Commission" means the Federal Communications Commission.
+(4) Covered provider.--The term "covered provider" means any person that sells broadband internet access service to subscribers in the United States.
+(5) Rate.--The term "rate" means the total recurring monthly amount charged to a subscriber for a service tier, including any equipment fee or other charge that the subscriber must pay to receive the service tier.
+(6) Service tier.--The term "service tier" means a broadband internet access service plan offered at a stated maximum download speed and a stated maximum upload speed.
+(7) Subscriber.--The term "subscriber" means a person who purchases or seeks to purchase broadband internet access service for residential use.
+SEC. 4. PROHIBITION ON RATE DISCRIMINATION.
+(a) In General.--No covered provider shall engage in rate discrimination among subscribers or among census blocks by charging a higher rate for a service tier in one census block than in another census block, except to the extent that the difference reflects a difference in the quality of service delivered or in the actual cost of providing service.
+(b) Promotional Rates.--Subsection (a) shall not apply to a promotional rate that is offered on the same terms to all subscribers in the service area of the covered provider for a period not exceeding 12 months.
+(c) Low-Income Programs.--Nothing in this section prohibits a reduced rate offered under a low-income program with uniform, published eligibility criteria.
+SEC. 5. RATE TRANSPARENCY.
+Each covered provider shall publish on its website, and file with the Commission, a schedule of the rates it charges for each service tier in each census block in which it offers service, and shall update the schedule not later than 30 days after any change in a rate.
+SEC. 6. ENFORCEMENT.
+(a) In General.--The Commission shall enforce this Act.
+(b) Complaints.--Any subscriber may file a complaint with the Commission alleging a violation of this Act, and the Commission shall decide the complaint not later than 180 days after it is filed.
+(c) Civil Penalty.--A covered provider that violates section 4 or 5 shall be liable for a civil penalty of not more than $10,000 for each violation. Each month in which a subscriber is charged a rate in violation of section 4 shall constitute a separate violation.
+(d) Restitution.--The Commission may order a covered provider that violates section 4 to refund to each affected subscriber any amount charged in violation of that section.
+SEC. 7. REGULATIONS.
+Not later than 1 year after the date of enactment of this Act, the Commission shall issue regulations to carry out this Act.
+SEC. 8. EFFECTIVE DATE.
+This Act shall take effect 18 months after the date of its enactment.

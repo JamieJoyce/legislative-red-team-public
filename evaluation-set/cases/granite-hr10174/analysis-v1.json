@@ -1,0 +1,1140 @@
+{
+ "id": "granite",
+ "short": "GRANITE Act",
+ "cite": "H.R. 10174, 119th Congress",
+ "sponsor": "Rep. Michael Rulli (R-OH). Cosponsor: Rep. Thomas Massie (R-KY), added October 15, 2026",
+ "status": "Introduced August 27, 2026. Referred to the House Committee on the Judiciary. A Senate bill with the same operative text, S. 5478, was introduced by Sen. Mike Lee on September 23, 2026",
+ "sourceUrl": "https://www.congress.gov/bill/119th-congress/house-bill/10174/text",
+ "cls": {
+  "vehicle": "Bill (H.R.)",
+  "function": "Amendatory bill: adds section 4106 to title 28 and a new exception to the Foreign Sovereign Immunities Act",
+  "stage": "Introduced in House",
+  "force": "binding-if-enacted",
+  "banner": "If enacted, this would bar federal and state courts from enforcing foreign court rulings, fines and orders that punish speech the First Amendment protects. It would also let an American served with one ask a federal court to declare it unenforceable, including in a suit against a foreign government.",
+  "checks": "All families run. For an amendatory bill in the courts title, fit with the SPEECH Act in the same chapter, the Foreign Sovereign Immunities Act, remedies and definitions come first."
+ },
+ "purpose": {
+  "stated": [
+   {
+    "t": "To amend title 28, United States Code, to limit the enforcement of foreign censorship judgments, and for other purposes.",
+    "w": "Long title"
+   }
+  ],
+  "marketed": [
+   {
+    "t": "Rep. Rulli told The Times that a foreign judgment over protected speech would be \"dead on arrival in our courts.\"",
+    "l": "Free Speech Union, citing The Times",
+    "u": "https://freespeechunion.org/news/republican-congressman-and-trump-ally-introduces-bill-to-exempt-us"
+   },
+   {
+    "t": "Rep. Rulli wrote that the bill would \"defend our digital sovereignty and protect Americans from foreign censorship attempts.\"",
+    "l": "Reason, September 1, 2026",
+    "u": "https://reason.com/2026/09/01/foreign-regulators-are-trying-to-censor-americans-online-a-bill-would-ensure-those-demands-are-unenforceable/"
+   },
+   {
+    "t": "Rep. Rulli said: \"The constitution protects our right to speak freely. It does not bend to Brussels or London.\"",
+    "l": "Reclaim The Net on H.R. 10174",
+    "u": "https://reclaimthenet.org/granite-act-targets-foreign-censorship-orders"
+   }
+  ],
+  "ladder": {
+   "mechanism": "Bar U.S. courts from enforcing foreign rulings that enforce speech-restricting laws, let a U.S. person seek a declaration that such a ruling is unenforceable, and remove foreign governments' immunity from that suit.",
+   "outcome": "Foreign governments and regulators cannot use U.S. courts to collect fines or enforce orders over speech the First Amendment protects.",
+   "aim": "Americans and U.S. companies can speak and publish online without having to follow foreign speech rules."
+  }
+ },
+ "findings": [
+  {
+   "id": "R1",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "enforcement",
+   "pat": "Private right without economics",
+   "det": "word",
+   "a": {
+    "q": "seeking declaratory relief"
+   },
+   "title": "The only remedy the GRANITE Act gives a U.S. person served with a foreign speech order is a federal court declaration that the order is unenforceable in the United States.",
+   "plain": "An American who gets a foreign fine or order over protected speech can ask a federal court to declare that U.S. courts will not enforce it. The bill gives no money damages, no court order stopping the foreign government, and no repayment of legal fees.",
+   "tech": "Section 4106(b) authorizes an action \"seeking declaratory relief\" and nothing else. It has no fee provision, unlike the SPEECH Act, which in 28 U.S.C. 4105 awards a reasonable attorney's fee, absent exceptional circumstances, to a party that defeats enforcement of a foreign defamation judgment. The Wyoming GRANITE bill (HB 70) set a damages floor. The drafter of the original GRANITE concept calls declaratory-only relief the main material difference between H.R. 10174 and that model. The HOMEFRONT Act, H.R. 10309, provides attorney's fees and $25,000 in statutory damages.",
+   "use": "A foreign regulator can keep issuing fines and notices to a U.S. service at no cost to itself in U.S. courts. The U.S. person pays its own lawyers to obtain a declaration that section 4106(a) already makes true by law.",
+   "s": [
+    {
+     "l": "Reclaim The Net on H.R. 10174",
+     "u": "https://reclaimthenet.org/granite-act-targets-foreign-censorship-orders"
+    },
+    {
+     "l": "Preston Byrne on H.R. 10174, August 28, 2026",
+     "u": "https://prestonbyrne.com/2026/08/28/rulligranite/"
+    },
+    {
+     "l": "Preston Byrne on the HOMEFRONT Act, H.R. 10309",
+     "u": "https://prestonbyrne.com/2026/09/08/homefront_granite/"
+    },
+    {
+     "l": "28 U.S.C. 4105 (attorney's fees)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4105"
+    },
+    {
+     "l": "28 U.S.C. 1609 (immunity of foreign state property from attachment)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/1609"
+    }
+   ],
+   "am": [
+    {
+     "id": "R1a",
+     "label": "Add attorney's fees",
+     "instr": "Section 4106(b) of title 28, United States Code, as added by section 2(a), is amended by adding at the end the following: \"In an action under this subsection in which the plaintiff prevails, the court shall, absent exceptional circumstances, award the plaintiff a reasonable attorney's fee.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "is unenforceable under subsection (a).",
+       "w": " In an action under this subsection in which the plaintiff prevails, the court shall, absent exceptional circumstances, award the plaintiff a reasonable attorney's fee."
+      }
+     ],
+     "cost": "The fee language follows 28 U.S.C. 4105. A fee award against a foreign state is a money judgment, and collecting it from that state's property in the United States depends on attachment and execution rules in sections 1609 to 1611 of title 28, which the bill does not amend."
+    },
+    {
+     "id": "R1b",
+     "label": "Add fees and statutory damages",
+     "instr": "Section 4106(b) of title 28, United States Code, as added by section 2(a), is amended by striking \"seeking declaratory relief that such judgment, fine, order, or demand is unenforceable under subsection (a)\" and inserting \"seeking declaratory relief that such judgment, fine, order, or demand is unenforceable under subsection (a), statutory damages in the amount of $25,000, and a reasonable attorney's fee\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "seeking declaratory relief that such judgment, fine, order, or demand is unenforceable under subsection (a)",
+       "w": "seeking declaratory relief that such judgment, fine, order, or demand is unenforceable under subsection (a), statutory damages in the amount of $25,000, and a reasonable attorney's fee"
+      }
+     ],
+     "cost": "The $25,000 figure is taken from the HOMEFRONT Act, H.R. 10309. R Street has warned that private suits with statutory damages can produce litigation driven by money rather than harm. Collection from a foreign state faces the same attachment and execution limits as a fee award."
+    }
+   ],
+   "two": {
+    "m": "remedy_limit",
+    "keep": [],
+    "close": [],
+    "dec": "Should a U.S. person who wins a GRANITE Act suit against a foreign government recover money, or only a declaration?",
+    "views": [
+     {
+      "r": "counsel",
+      "pos": "close",
+      "why": "Preston Byrne, who drafted the original GRANITE concept, calls the missing damages the main difference from the Wyoming bill he co-authored.",
+      "s": [
+       {
+        "l": "Preston Byrne on H.R. 10174, August 28, 2026",
+        "u": "https://prestonbyrne.com/2026/08/28/rulligranite/"
+       }
+      ]
+     },
+     {
+      "r": "policy",
+      "pos": "depends",
+      "why": "ITIF recommended damages of $1 million per violation or 10 percent of U.S.-related revenue, while R Street warned that statutory damages can bear no relation to actual harm.",
+      "s": [
+       {
+        "l": "ITIF, June 30, 2026",
+        "u": "https://itif.org/publications/2026/06/30/the-granite-act-can-reshape-the-fight-against-foreign-censorship/"
+       },
+       {
+        "l": "R Street: What Congress Can Learn From the GRANITE Act",
+        "u": "https://www.rstreet.org/commentary/what-congress-can-learn-from-the-granite-act/"
+       }
+      ]
+     }
+    ]
+   },
+   "inq": {
+    "q": "What have foreign regulators actually done to U.S. services, and what would a declaration change for them?",
+    "items": [
+     {
+      "h": "Ofcom notices to U.S. companies",
+      "d": "Reclaim The Net reports that the UK regulator Ofcom sent at least 197 notices to U.S. companies between February 2025 and April 2026, and that only four were publicly refused.",
+      "s": [
+       {
+        "l": "Reclaim The Net on H.R. 10174",
+        "u": "https://reclaimthenet.org/granite-act-targets-foreign-censorship-orders"
+       }
+      ]
+     },
+     {
+      "h": "Ofcom may not collect its fines",
+      "d": "Ofcom's chief executive told members of Parliament that \"there will be a point at which we have to accept that we won't be able to recover that money.\" She said 2 of 11 online safety fines issued since March 2025 had been paid.",
+      "s": [
+       {
+        "l": "Dexerto on Ofcom and collection of 4chan fines",
+        "u": "https://www.dexerto.com/entertainment/ofcom-admits-it-may-never-collect-4chans-fines-after-ai-hamster-trolling-3420509/"
+       }
+      ]
+     },
+     {
+      "h": "Other tools stay available abroad",
+      "d": "4chan's lawyer has said Ofcom could seek powers to impose business disruption measures, which could include blocking access through UK internet providers. A U.S. declaration does not reach those measures.",
+      "s": [
+       {
+        "l": "Dexerto on Ofcom and collection of 4chan fines",
+        "u": "https://www.dexerto.com/entertainment/ofcom-admits-it-may-never-collect-4chans-fines-after-ai-hamster-trolling-3420509/"
+       }
+      ]
+     }
+    ],
+    "open": "The amounts of the fines imposed on 4chan differ across reports and were not confirmed for this analysis."
+   }
+  },
+  {
+   "id": "R2",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Omitted case",
+   "det": "word",
+   "a": {
+    "q": "any law of a foreign state"
+   },
+   "title": "The GRANITE Act covers only laws \"of a foreign state\", a term that may not include European Union law or the European Commission that enforces it.",
+   "plain": "The bill protects against speech laws of foreign countries and their agencies. The European Union is a group of countries, not one country. A court may decide that European Union speech rules, and fines from the European Commission, fall outside the bill.",
+   "tech": "Section 4106(c)(1) defines a foreign censorship law as a law \"of a foreign state\", and 4106(c)(2) adopts the meaning in 28 U.S.C. 1603: a foreign state, its political subdivisions, and its agencies or instrumentalities. The new immunity exception in section 1605(a)(7) also runs only against a \"foreign state\". The European Union is none of these on the face of section 1603. Whether a court would treat an EU regulation, such as the Digital Services Act, as the law of each member state is unsettled. Tech Policy Press states that the European Commission is governed by the International Organizations Immunities Act rather than the FSIA, and ITIF recommends reforming that Act to cover bodies like the Commission. Under Jam v. International Finance Corp. (2019), organizations covered by that Act have the immunity foreign governments have today under the FSIA, so a new FSIA exception could carry over to a covered organization. Whether the Commission is a covered organization was not confirmed for this analysis.",
+   "use": "The European Commission can defend a GRANITE Act suit by arguing that the Digital Services Act is not the law \"of a foreign state\". Rep. Rulli's statement that the Constitution \"does not bend to Brussels or London\" would then be carried out for London only.",
+   "s": [
+    {
+     "l": "28 U.S.C. 1603 (definition of foreign state)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/1603"
+    },
+    {
+     "l": "ITIF, June 30, 2026",
+     "u": "https://itif.org/publications/2026/06/30/the-granite-act-can-reshape-the-fight-against-foreign-censorship/"
+    },
+    {
+     "l": "Tech Policy Press: Wyoming's GRANITE Act Hints at Global Speech Battle to Come",
+     "u": "https://www.techpolicy.press/wyomings-granite-act-hints-at-global-speech-battle-to-come/"
+    },
+    {
+     "l": "Jam v. International Finance Corp., 586 U.S. ___ (2019)",
+     "u": "https://supreme.justia.com/cases/federal/us/586/17-1011/"
+    },
+    {
+     "l": "Preston Byrne on H.R. 10174, August 28, 2026",
+     "u": "https://prestonbyrne.com/2026/08/28/rulligranite/"
+    }
+   ],
+   "am": [
+    {
+     "id": "R2a",
+     "label": "Name international organizations",
+     "instr": "Section 4106(c)(1) of title 28, United States Code, as added by section 2(a), is amended by striking \"any law of a foreign state\" and inserting \"any law of a foreign state or of a public international organization, including any regulation, decision, or other measure adopted by the European Union or any of its institutions\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "any law of a foreign state",
+       "w": "any law of a foreign state or of a public international organization, including any regulation, decision, or other measure adopted by the European Union or any of its institutions"
+      }
+     ],
+     "cost": "This brings EU law within the definition. It does not by itself remove any immunity the European Commission holds in U.S. courts. A matching change to the immunity rules that govern international organizations would be needed, and it would reach every organization those rules cover, not only the European Union."
+    }
+   ],
+   "two": {
+    "m": "narrow_scope",
+    "keep": [],
+    "close": [],
+    "dec": "Should the GRANITE Act reach speech rules adopted and enforced by the European Union, and not only by individual countries?",
+    "views": [
+     {
+      "r": "policy",
+      "pos": "close",
+      "why": "ITIF recommended amending the FSIA and then reforming the International Organizations Immunities Act to cover bodies like the European Commission.",
+      "s": [
+       {
+        "l": "ITIF, June 30, 2026",
+        "u": "https://itif.org/publications/2026/06/30/the-granite-act-can-reshape-the-fight-against-foreign-censorship/"
+       }
+      ]
+     },
+     {
+      "r": "eu",
+      "pos": "keep",
+      "why": "European Commission Vice President Teresa Ribera has called American pressure on the Digital Services Act \"blackmail\".",
+      "s": [
+       {
+        "l": "Tech Policy Press: Wyoming's GRANITE Act Hints at Global Speech Battle to Come",
+        "u": "https://www.techpolicy.press/wyomings-granite-act-hints-at-global-speech-battle-to-come/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "R3",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Open ended key terms",
+   "det": "word",
+   "a": {
+    "q": "would conflict with the protections of the First Amendment of the United States Constitution if recognized in the United States"
+   },
+   "title": "The GRANITE Act asks whether a foreign law would conflict with the First Amendment, and does not say whether courts judge the whole law or only how it was applied in the case.",
+   "plain": "The bill blocks rulings based on foreign laws that would break the First Amendment if used in the United States. It does not say whether a judge looks at the foreign law as a whole or at what happened in the one case. The two ways can give opposite answers.",
+   "tech": "Section 4106(c)(1)(A)(i) reaches any law with \"the primary purpose or substantial effect of restricting or penalizing expression\", which includes laws on defamation, harassment, fraud, privacy and child sexual abuse material. Clause (B), which every covered law must also meet, is the only limit on that breadth, and it is phrased as a property of the law: a law that \"would conflict with the protections of the First Amendment ... if recognized in the United States.\" The SPEECH Act asks both whether the foreign law gave as much protection as U.S. law and, in the alternative, whether the party would have been liable under U.S. standards (28 U.S.C. 4102(a)(1)(A) and (B)). Section 4106 has no case-specific test. Read facially, one unconstitutional provision could taint every judgment under a broad statute such as the UK Online Safety Act, including judgments about unprotected material. Read as applied, a court would review each order on its facts.",
+   "use": "A party facing enforcement of a foreign judgment over material the First Amendment does not protect can argue that the foreign statute as a whole fails clause (B). A foreign plaintiff can argue the opposite: that a largely valid statute is not a \"foreign censorship law\" even when one order punished protected speech.",
+   "s": [
+    {
+     "l": "28 U.S.C. 4102 (SPEECH Act recognition rules)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4102"
+    },
+    {
+     "l": "R Street: How the GRANITE Act Fights Foreign Censorship of Americans",
+     "u": "https://www.rstreet.org/commentary/how-the-granite-act-fights-foreign-censorship-of-americans/"
+    }
+   ],
+   "am": [
+    {
+     "id": "R3a",
+     "label": "Add a test for the order itself",
+     "instr": "Section 4106(c)(1)(B) of title 28, United States Code, as added by section 2(a), is amended by striking \"would conflict with the protections of the First Amendment of the United States Constitution if recognized in the United States\" and inserting \"would conflict with the protections of the First Amendment of the United States Constitution if recognized in the United States, either on its face or as applied in the judgment, fine, order, or demand at issue\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "would conflict with the protections of the First Amendment of the United States Constitution if recognized in the United States",
+       "w": "would conflict with the protections of the First Amendment of the United States Constitution if recognized in the United States, either on its face or as applied in the judgment, fine, order, or demand at issue"
+      }
+     ],
+     "cost": "This makes either kind of conflict enough to block enforcement, which widens the shield. A court would still decide whether a law that fails on its face blocks every judgment under it, including judgments about unprotected material."
+    }
+   ],
+   "two": {
+    "m": "open_term",
+    "keep": [],
+    "close": [],
+    "dec": "Should a U.S. court refuse every ruling under a foreign speech law that fails the First Amendment, or only rulings that punished protected speech in the case at hand?",
+    "views": [
+     {
+      "r": "policy",
+      "pos": "keep",
+      "why": "R Street describes the bill as defining foreign censorship laws \"with precision\".",
+      "s": [
+       {
+        "l": "R Street: How the GRANITE Act Fights Foreign Censorship of Americans",
+        "u": "https://www.rstreet.org/commentary/how-the-granite-act-fights-foreign-censorship-of-americans/"
+       }
+      ]
+     }
+    ]
+   },
+   "inq": {
+    "q": "Which kinds of foreign law have the \"substantial effect of restricting or penalizing expression\" and so depend entirely on the First Amendment test in the GRANITE Act?",
+    "items": [
+     {
+      "h": "Defamation",
+      "d": "Foreign defamation judgments are already governed by the SPEECH Act, which has its own tests. Finding R4 covers the overlap.",
+      "s": [
+       {
+        "l": "28 U.S.C. 4102 (SPEECH Act recognition rules)",
+        "u": "https://www.law.cornell.edu/uscode/text/28/4102"
+       }
+      ]
+     },
+     {
+      "h": "Online safety laws",
+      "d": "The drafter of the original GRANITE concept names the UK Online Safety Act, the EU Digital Services Act, Germany's NetzDG and Australia's eSafety regime as targets.",
+      "s": [
+       {
+        "l": "Preston Byrne on H.R. 10174, August 28, 2026",
+        "u": "https://prestonbyrne.com/2026/08/28/rulligranite/"
+       }
+      ]
+     },
+     {
+      "h": "Compelled disclosure",
+      "d": "Clause (A)(iii) adds laws that compel \"disclosure that would reasonably chill\" expression. The bill does not list examples. Laws requiring platforms to identify users or report on their moderation could be argued to fall within it.",
+      "s": []
+     }
+    ],
+    "open": "No court has applied this definition. The examples of covered laws come from advocates of the bill, and no opposing analysis of the definition was found."
+   }
+  },
+  {
+   "id": "R4",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "Notwithstanding clauses",
+   "det": "word",
+   "a": {
+    "q": "Notwithstanding any other provision of Federal or State law"
+   },
+   "title": "The GRANITE Act overrides \"any other provision of Federal or State law\" and does not say how it fits with the SPEECH Act rules for foreign defamation judgments in the same chapter.",
+   "plain": "A 2010 law, the SPEECH Act, already stops U.S. courts from enforcing many foreign libel rulings. It has detailed rules on who must prove what and who pays legal fees. The new section says it applies no matter what other law says, but never says how the two laws work together.",
+   "tech": "Chapter 181 of title 28 now contains the SPEECH Act, sections 4101 to 4105. Section 4102 places the burden on the party seeking enforcement, adds a jurisdiction test and a section 230 test, and 4102(e) states that the SPEECH Act does not affect non-defamation judgments. Section 4103 allows removal to federal court, 4104 authorizes declaratory actions, and 4105 awards fees. A defamation law has the \"substantial effect of restricting or penalizing expression\", so a foreign defamation judgment under a law that fails the First Amendment appears to fall within both regimes. Section 4106(a) opens with \"Notwithstanding any other provision of Federal or State law\", which could be read to displace the SPEECH Act's procedures for such judgments. The interaction is inferred from the text, and no source has addressed it.",
+   "use": "A U.S. author defending against a foreign libel judgment can choose between two overlapping statutes with different burdens and fee rules. A court must decide which one governs, which adds a contested question to each case.",
+   "s": [
+    {
+     "l": "28 U.S.C. 4101 (SPEECH Act definitions)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4101"
+    },
+    {
+     "l": "28 U.S.C. 4102 (SPEECH Act recognition rules)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4102"
+    },
+    {
+     "l": "28 U.S.C. 4103 (removal)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4103"
+    },
+    {
+     "l": "28 U.S.C. 4104 (declaratory judgments)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4104"
+    },
+    {
+     "l": "28 U.S.C. 4105 (attorney's fees)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4105"
+    }
+   ],
+   "am": [
+    {
+     "id": "R4a",
+     "label": "Add a rule on how the two laws fit",
+     "instr": "Section 4106 of title 28, United States Code, as added by section 2(a), is amended by adding at the end the following: \"(d) Relationship to Other Provisions.--Nothing in this section shall be construed to limit the application of sections 4102 through 4105 to a foreign judgment for defamation.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "(2) The term 'foreign state' has the meaning given such term in section 1603.",
+       "w": "(d) Relationship to Other Provisions.--Nothing in this section shall be construed to limit the application of sections 4102 through 4105 to a foreign judgment for defamation."
+      }
+     ],
+     "cost": "This keeps the SPEECH Act's procedures for defamation. It does not extend fees, removal or the burden rule to other foreign speech laws. Findings R1 and R5 address those."
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Burden placed on the enforcer",
+   "det": "absence",
+   "a": {
+    "q": "shall not recognize or enforce"
+   },
+   "title": "The GRANITE Act does not say which party must prove that a foreign law is a \"foreign censorship law\", unlike the SPEECH Act, which places that burden on the party seeking enforcement.",
+   "plain": "Before a court refuses a foreign ruling, someone has to show the foreign law punishes protected speech. The bill does not say who. The older libel law puts that job on the side trying to collect, and this bill does not.",
+   "tech": "Section 4102(a)(2) requires the party seeking recognition of a foreign defamation judgment to \"bear the burden of making the showings\" under the First Amendment test, and 4102(b)(2) and (c)(2) do the same for jurisdiction and section 230. Section 4104(a)(2) places the burden on the plaintiff in a declaratory action. Section 4106 is silent in both settings. In a declaratory action under 4106(b), the plaintiff would ordinarily carry the burden as the party seeking relief. In an enforcement action, the allocation would fall to state recognition law or federal default rules. That result is inferred, because no source addresses it.",
+   "use": "A U.S. person resisting a foreign order may need expert evidence on the foreign law's text, purpose and effect to prove it is a \"foreign censorship law\". That cost falls on the person the bill is meant to protect.",
+   "s": [
+    {
+     "l": "28 U.S.C. 4102 (SPEECH Act recognition rules)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4102"
+    },
+    {
+     "l": "28 U.S.C. 4104 (declaratory judgments)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4104"
+    }
+   ],
+   "am": [
+    {
+     "id": "R5a",
+     "label": "Put the burden on the party seeking enforcement",
+     "instr": "Section 4106(a) of title 28, United States Code, as added by section 2(a), is amended by adding at the end the following: \"The party seeking recognition or enforcement shall bear the burden of establishing that the judgment, fine, order, or demand does not enforce a foreign censorship law.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "issued by a foreign court or a foreign state, enforcing a foreign censorship law.",
+       "w": " The party seeking recognition or enforcement shall bear the burden of establishing that the judgment, fine, order, or demand does not enforce a foreign censorship law."
+      }
+     ],
+     "cost": "The wording follows 28 U.S.C. 4102(a)(2). It governs only suits to enforce. In a declaratory action under subsection (b), the U.S. plaintiff would still carry the burden unless that subsection is amended too."
+    }
+   ]
+  },
+  {
+   "id": "R6",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "actors",
+   "pat": "Omitted case",
+   "det": "external",
+   "a": {
+    "q": "a domestic court shall not recognize or enforce"
+   },
+   "title": "The GRANITE Act binds only courts in the United States, so foreign governments can still fine, block or act against U.S. companies' staff, assets and users abroad.",
+   "plain": "The bill tells U.S. courts not to help foreign governments punish speech. It cannot stop a foreign government from acting inside its own country. A U.S. company with offices, money or customers abroad can still be fined there or blocked.",
+   "tech": "Section 4106(a) is addressed to a \"domestic court\", which 28 U.S.C. 4101 defines as a federal or state court. The bill places no duty on U.S. agencies and does not address enforcement outside the United States, such as fines collected from a company's foreign subsidiary, orders to local internet providers to block a site, or app store removals. ITIF made the same point about the Wyoming bill: a shield \"will not stop a foreign regulator from fining or threatening U.S. platforms operating abroad.\" Companies that choose to comply with foreign orders are also unaffected.",
+   "use": "Large U.S. platforms with European offices remain subject to EU and UK enforcement where they operate. Services with no presence abroad gain the most, and Ofcom has said it may never collect some of its fines from such services.",
+   "s": [
+    {
+     "l": "28 U.S.C. 4101 (SPEECH Act definitions)",
+     "u": "https://www.law.cornell.edu/uscode/text/28/4101"
+    },
+    {
+     "l": "ITIF, June 30, 2026",
+     "u": "https://itif.org/publications/2026/06/30/the-granite-act-can-reshape-the-fight-against-foreign-censorship/"
+    },
+    {
+     "l": "Dexerto on Ofcom and collection of 4chan fines",
+     "u": "https://www.dexerto.com/entertainment/ofcom-admits-it-may-never-collect-4chans-fines-after-ai-hamster-trolling-3420509/"
+    }
+   ],
+   "am": [],
+   "two": {
+    "m": "narrow_scope",
+    "keep": [],
+    "close": [],
+    "dec": "Should a U.S. law against foreign censorship do more than close U.S. courts, for example by limiting help from U.S. officials or by setting trade or diplomatic responses?",
+    "views": [
+     {
+      "r": "policy",
+      "pos": "close",
+      "why": "R Street suggested a federal complaints process in which the government would bring actions against foreign sovereigns on behalf of affected Americans.",
+      "s": [
+       {
+        "l": "R Street: What Congress Can Learn From the GRANITE Act",
+        "u": "https://www.rstreet.org/commentary/what-congress-can-learn-from-the-granite-act/"
+       }
+      ]
+     },
+     {
+      "r": "counsel",
+      "pos": "close",
+      "why": "The HOMEFRONT Act, which Preston Byrne describes as fuller, bars U.S. officials from assisting foreign enforcement.",
+      "s": [
+       {
+        "l": "Preston Byrne on the HOMEFRONT Act, H.R. 10309",
+        "u": "https://prestonbyrne.com/2026/09/08/homefront_granite/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "R7",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "exceptions",
+   "pat": "Omitted case",
+   "det": "word",
+   "a": {
+    "q": "\"(7) under section 4106.\""
+   },
+   "title": "The GRANITE Act removes immunity for foreign states and their agencies but not for individual foreign officials, whose immunity the Supreme Court has held is governed by common law.",
+   "plain": "The bill lets Americans sue a foreign government or agency in a U.S. court. It does not cover suits against a named foreign judge or official. Those people can still claim a separate protection from being sued.",
+   "tech": "Section 2(b) adds 28 U.S.C. 1605(a)(7), which strips the immunity of a \"foreign state\" in any case under section 4106. In Samantar v. Yousuf (2010) the Supreme Court held that \"the FSIA does not govern the determination\" of an individual official's immunity, which is a matter of common law. In Trump Media & Technology Group v. De Moraes, the plaintiffs sued a Brazilian justice, and Brazil intervened and argued that the FSIA, foreign official immunity, the act of state doctrine and comity all bar the suit. The amendment would answer the FSIA argument for a claim under 4106 and leave the others.",
+   "use": "A U.S. company that names the foreign official who issued an order, rather than the government, still faces a foreign official immunity defense. A foreign government can also raise act of state and comity arguments, which the bill does not address.",
+   "s": [
+    {
+     "l": "Samantar v. Yousuf, 560 U.S. 305 (2010)",
+     "u": "https://supreme.justia.com/cases/federal/us/560/305/"
+    },
+    {
+     "l": "Civil Rights Litigation Clearinghouse: Trump Media v. De Moraes",
+     "u": "https://clearinghouse.net/case/46178/"
+    },
+    {
+     "l": "28 U.S.C. 1605 and notes",
+     "u": "https://www.law.cornell.edu/uscode/text/28/1605"
+    }
+   ],
+   "am": [
+    {
+     "id": "R7a",
+     "label": "Cover foreign officials too",
+     "instr": "Section 4106 of title 28, United States Code, as added by section 2(a), is amended by adding at the end the following: \"(e) Foreign Officials.--An official of a foreign state shall not be immune from an action under subsection (b) arising from a judgment, fine, order, or demand described in subsection (a) that the official issued or sought to enforce.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "(2) The term 'foreign state' has the meaning given such term in section 1603.",
+       "w": "(e) Foreign Officials.--An official of a foreign state shall not be immune from an action under subsection (b) arising from a judgment, fine, order, or demand described in subsection (a) that the official issued or sought to enforce."
+      }
+     ],
+     "cost": "This reaches foreign judges and regulators by name, which is the most sensitive form of suit in foreign relations. It does not address act of state or comity arguments."
+    }
+   ]
+  },
+  {
+   "id": "R8",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Silence on retroactivity",
+   "det": "absence",
+   "a": {
+    "q": "(b) No Sovereign Immunity.--Section 1605(a) of title 28, United States Code, is amended--"
+   },
+   "where": "Whole bill",
+   "title": "The GRANITE Act has no effective date or applicability rule, so it does not say whether it reaches foreign rulings and lawsuits that predate enactment.",
+   "plain": "The bill does not say when it starts or whether it covers foreign fines and court cases that already exist. Lawsuits against the UK and Brazil are already in U.S. courts. Judges would have to decide whether the new rules apply to them.",
+   "tech": "The bill contains no effective date and no applicability provision, so it would take effect on enactment. Section 4106(a) governs what a court does after that date, which suggests it reaches older foreign judgments presented for enforcement later. For the FSIA amendment, the Supreme Court held in Republic of Austria v. Altmann (2004) that \"the FSIA applies to conduct ... that occurred prior to the Act's 1976 enactment\", which supports applying the new exception to earlier conduct. The claims in existing suits, such as 4chan v. Ofcom (dismissed on FSIA grounds in September 2026) and Trump Media v. De Moraes (pending in the Middle District of Florida), rest on other causes of action and would not become claims \"under section 4106\" without new pleadings. These conclusions are inferred.",
+   "use": "Plaintiffs in suits against Ofcom and Brazil can refile or amend to plead a claim under section 4106. Foreign defendants can argue that the bill does not reach orders issued before it became law.",
+   "s": [
+    {
+     "l": "Republic of Austria v. Altmann, 541 U.S. 677 (2004)",
+     "u": "https://supreme.justia.com/cases/federal/us/541/677/"
+    },
+    {
+     "l": "Reuters via WHBL: U.S. court dismisses 4chan's case against Britain's media regulator",
+     "u": "https://whbl.com/2026/09/16/us-court-dismisses-4chans-case-against-britains-media-regulator/"
+    },
+    {
+     "l": "Civil Rights Litigation Clearinghouse: Trump Media v. De Moraes",
+     "u": "https://clearinghouse.net/case/46178/"
+    }
+   ],
+   "am": [
+    {
+     "id": "R8a",
+     "label": "State when the law applies",
+     "instr": "The bill is amended by adding at the end the following: \"SEC. 3. APPLICABILITY. The amendments made by this Act shall apply to any foreign judgment, fine, order, or demand, whether entered, issued, or served before, on, or after the date of enactment of this Act, and to any action pending on or commenced after that date.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "\"4106. Limitation on enforcement of foreign censorship judgments.\"",
+       "w": "SEC. 3. APPLICABILITY. The amendments made by this Act shall apply to any foreign judgment, fine, order, or demand, whether entered, issued, or served before, on, or after the date of enactment of this Act, and to any action pending on or commenced after that date."
+      }
+     ],
+     "cost": "An express rule removes the question from litigation. Applying it to pending actions would affect cases already before the courts, including a case brought by Trump Media, a company tied to the President, who would sign or veto the bill."
+    }
+   ]
+  },
+  {
+   "id": "R9",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Open ended key terms",
+   "det": "word",
+   "a": {
+    "q": "a fine, order, or demand issued by a foreign court or a foreign state"
+   },
+   "title": "The GRANITE Act does not define \"order\" or \"demand\", so it is unclear whether it covers foreign requests for evidence or extradition in speech cases.",
+   "plain": "Foreign governments sometimes ask U.S. courts to help collect evidence or hand over a person. The bill bars courts from enforcing a foreign \"order\" or \"demand\" but never says what those words include. Courts would have to decide whether these requests count.",
+   "tech": "Section 4106(a) reaches \"a fine, order, or demand issued by a foreign court or a foreign state\". The bill does not define \"order\" or \"demand\". Federal courts act on foreign requests for evidence and on extradition requests, and the bill does not say whether either is a \"demand ... enforcing a foreign censorship law\". The drafter of the original GRANITE concept says a bar on executive branch cooperation and extradition protections are not explicit in H.R. 10174, and argues they may not be required by it. The HOMEFRONT Act, H.R. 10309, states both expressly: no U.S. or state official may assist a foreign government's enforcement, and no U.S. person may be extradited for protected conduct.",
+   "use": "A foreign prosecutor in a speech case can request evidence about a U.S. user through treaty channels and argue that the bill does not reach the request. A U.S. person can argue the reverse, so courts would decide case by case.",
+   "s": [
+    {
+     "l": "Preston Byrne on H.R. 10174, August 28, 2026",
+     "u": "https://prestonbyrne.com/2026/08/28/rulligranite/"
+    },
+    {
+     "l": "Preston Byrne on the HOMEFRONT Act, H.R. 10309",
+     "u": "https://prestonbyrne.com/2026/09/08/homefront_granite/"
+    }
+   ],
+   "am": [
+    {
+     "id": "R9a",
+     "label": "Say that assistance and extradition requests count",
+     "instr": "Section 4106(c) of title 28, United States Code, as added by section 2(a), is amended by adding at the end the following: \"(3) The term 'demand' includes a request by a foreign state for evidence, testimony, or other assistance, and a request for extradition.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "(2) The term 'foreign state' has the meaning given such term in section 1603.",
+       "w": "(3) The term 'demand' includes a request by a foreign state for evidence, testimony, or other assistance, and a request for extradition."
+      }
+     ],
+     "cost": "This limits U.S. courts' part in criminal cooperation with foreign governments in cases involving speech. The amendment reaches only courts. The HOMEFRONT Act's approach also binds executive officials."
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "symbolic",
+   "pat": "Restates existing law",
+   "det": "external",
+   "a": {
+    "q": "a domestic court shall not recognize or enforce a foreign judgment"
+   },
+   "title": "Much of what the GRANITE Act bars U.S. courts from doing they already decline to do, so its main legal changes are a written rule and the new immunity exception.",
+   "plain": "U.S. courts already refuse to enforce many foreign speech rulings under the First Amendment. The bill turns that practice into a written law. The bigger change is that Americans could sue foreign governments over these orders.",
+   "tech": "Preston Byrne, as reported by Reclaim The Net, argues that First Amendment case law already gives strong grounds against enforcing foreign censorship orders, though those rules are judge-made. In February 2025, a federal court in Florida denied Rumble and Trump Media an emergency order against a Brazilian justice's directives, finding that the directives had not been served under the Hague Convention or the U.S.-Brazil mutual legal assistance treaty and so imposed no obligation to comply. The new elements are a statutory bar, a cause of action under 4106(b), and the FSIA exception in section 2(b).",
+   "use": "Supporters can describe the bill as stopping foreign censorship in U.S. courts, when U.S. courts were not enforcing such orders before. The practical change is access to U.S. courts against foreign governments.",
+   "s": [
+    {
+     "l": "Reclaim The Net on H.R. 10174",
+     "u": "https://reclaimthenet.org/granite-act-targets-foreign-censorship-orders"
+    },
+    {
+     "l": "Reclaim The Net on the February 2025 Florida ruling",
+     "u": "https://reclaimthenet.org/florida-judge-rules-brazil-trump-media-rumble-not-bound-by-brazil-censorship-orders"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "R11",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "mechanics",
+   "pat": "Broken, circular or chained cross-reference",
+   "det": "word",
+   "aud": "pro",
+   "a": {
+    "q": "in paragraph (5), by striking \"or\" at the end;"
+   },
+   "title": "Section 2(b) of the GRANITE Act reuses a repealed paragraph number in the FSIA, and two drafting instructions in sections 2(b) and 2(c) are less precise than the Senate version.",
+   "plain": "The bill adds a new paragraph (7) to the foreign immunity law. A different paragraph (7), about terrorism, used that number until 2008, and many court decisions cite it. Two editing instructions in the House bill are also looser than the Senate bill's.",
+   "tech": "Section 1605(a)(7) was the terrorism exception until Pub. L. 110-181 struck it in 2008 and moved it to section 1605A. A new paragraph (7) will share a citation with two decades of terrorism case law. Section 2(b)(1) strikes \"or\" at the end of paragraph (5), where the Senate version, S. 5478, specifies paragraph (5)(B), and section 2(c) amends \"Chapter 181\" where the Senate version amends \"the table of sections for chapter 181\". Neither instruction is likely to be misapplied, but each depends on the reader supplying the precise location.",
+   "use": "Researchers and courts searching for \"1605(a)(7)\" will retrieve terrorism decisions unrelated to speech. The codifier must correct the two looser instructions.",
+   "s": [
+    {
+     "l": "28 U.S.C. 1605 and notes",
+     "u": "https://www.law.cornell.edu/uscode/text/28/1605"
+    },
+    {
+     "l": "S. 5478 text (Sen. Lee), Congress.gov",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/5478/text"
+    }
+   ],
+   "am": [
+    {
+     "id": "R11a",
+     "label": "Use the Senate drafting",
+     "instr": "Section 2 is amended (1) in subsection (b)(1), by striking \"in paragraph (5),\" and inserting \"in paragraph (5)(B),\"; and (2) in subsection (c), by striking \"Chapter 181 of title 28, United States Code, is amended\" and inserting \"The table of sections for chapter 181 of title 28, United States Code, is amended\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "in paragraph (5), by striking \"or\" at the end;",
+       "w": "in paragraph (5)(B), by striking \"or\" at the end;"
+      },
+      {
+       "t": "replace",
+       "q": "(c) Clerical Amendment.--Chapter 181 of title 28, United States Code, is amended by inserting after the item relating to section 4105 the following:",
+       "w": "(c) Clerical Amendment.--The table of sections for chapter 181 of title 28, United States Code, is amended by inserting after the item relating to section 4105 the following:"
+      }
+     ],
+     "cost": "None in substance. Renumbering the new paragraph as (8) would avoid the citation overlap, but would leave a gap at (7), which the codifier would note."
+    }
+   ]
+  }
+ ],
+ "promises": [
+  {
+   "p": "A foreign judgment over protected speech will be \"dead on arrival in our courts\"",
+   "src": "Rep. Rulli, quoted by The Times",
+   "v": "partly",
+   "prov": "Sec. 2(a), new section 4106(a)",
+   "why": "Section 4106(a) bars recognition and enforcement. Whether a ruling falls within it depends on a First Amendment test with no stated method and no stated burden of proof.",
+   "f": [
+    "R3",
+    "R5"
+   ],
+   "s": [
+    {
+     "l": "Free Speech Union, citing The Times",
+     "u": "https://freespeechunion.org/news/republican-congressman-and-trump-ally-introduces-bill-to-exempt-us"
+    }
+   ]
+  },
+  {
+   "p": "Bar every U.S. court, federal or state, from enforcing foreign censorship rulings",
+   "src": "R Street statement",
+   "v": "delivered",
+   "prov": "Sec. 2(a), new section 4106(a)",
+   "why": "\"Domestic court\" is defined in 28 U.S.C. 4101 as a federal or state court, and the bar applies notwithstanding any other federal or state law.",
+   "f": [
+    "R4"
+   ],
+   "s": [
+    {
+     "l": "R Street statement on the GRANITE Act",
+     "u": "https://www.rstreet.org/commentary/statement-on-granite-act-congress-finally-takes-action-against-foreign-censorship/"
+    }
+   ]
+  },
+  {
+   "p": "Protect Americans from foreign censorship attempts",
+   "src": "Rep. Rulli on X, quoted by Reason",
+   "v": "partly",
+   "prov": "Sec. 2(a), new section 4106(a) and (b)",
+   "why": "The bill closes U.S. courts to enforcement. It does not reach fines, blocking or other enforcement outside the United States, and its only remedy is a declaration.",
+   "f": [
+    "R6",
+    "R1"
+   ],
+   "s": [
+    {
+     "l": "Reason, September 1, 2026",
+     "u": "https://reason.com/2026/09/01/foreign-regulators-are-trying-to-censor-americans-online-a-bill-would-ensure-those-demands-are-unenforceable/"
+    }
+   ]
+  },
+  {
+   "p": "The Constitution \"does not bend to Brussels or London\"",
+   "src": "Rep. Rulli, quoted by Reclaim The Net",
+   "v": "partly",
+   "prov": "Sec. 2(a), new section 4106(c)",
+   "why": "UK law and Ofcom fall within \"foreign state\". EU law and the European Commission may not.",
+   "f": [
+    "R2"
+   ],
+   "s": [
+    {
+     "l": "Reclaim The Net on H.R. 10174",
+     "u": "https://reclaimthenet.org/granite-act-targets-foreign-censorship-orders"
+    }
+   ]
+  },
+  {
+   "p": "Stop foreign regulators from defeating U.S. suits by claiming sovereign immunity",
+   "src": "Reclaim The Net description",
+   "v": "partly",
+   "prov": "Sec. 2(b), new section 1605(a)(7)",
+   "why": "The exception removes immunity of foreign states and agencies in actions under section 4106. It does not reach individual officials or other defenses, and it does not apply to claims brought under other laws.",
+   "f": [
+    "R7",
+    "R8"
+   ],
+   "s": [
+    {
+     "l": "Reclaim The Net on H.R. 10174",
+     "u": "https://reclaimthenet.org/granite-act-targets-foreign-censorship-orders"
+    }
+   ]
+  },
+  {
+   "p": "Let Americans obtain relief from U.S. courts against foreign censorship",
+   "src": "Byrne & Storm statement on 4chan v. Ofcom",
+   "v": "partly",
+   "prov": "Sec. 2(a), new section 4106(b)",
+   "why": "The relief is a declaration of unenforceability, with no damages, injunction or attorney's fees.",
+   "f": [
+    "R1"
+   ],
+   "s": [
+    {
+     "l": "Byrne & Storm statement on the 4chan v. Ofcom ruling, September 15, 2026",
+     "u": "https://prestonbyrne.com/2026/09/15/4chan_ofcom_mtd/"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "ty": "Purpose",
+   "q": "What can a foreign regulator do to a U.S. service today that it could not do after the GRANITE Act took effect?",
+   "a": "Very little changes abroad. The regulator could no longer collect a fine or enforce an order through a U.S. court, and it could be named as a defendant in a U.S. declaratory suit without claiming immunity. Fines, blocking and action against staff or assets abroad are unaffected.",
+   "f": [
+    "R6",
+    "R10"
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Section 4106(c)(1)(B) asks whether a foreign law \"would conflict with the protections of the First Amendment\". Is that a test of the law as written or of the ruling in the case?",
+   "a": "The bill does not say. The SPEECH Act, in the same chapter, includes a test of whether the party would have been liable under U.S. standards. Section 4106 has no equivalent.",
+   "f": [
+    "R3"
+   ]
+  },
+  {
+   "ty": "Actors",
+   "q": "Which foreign bodies are a \"foreign state\" under section 1603, and which are not?",
+   "a": "Countries, their political subdivisions, and their agencies such as the UK's Ofcom are included. The European Union and its Commission are not named in section 1603, and their status is unsettled.",
+   "f": [
+    "R2"
+   ]
+  },
+  {
+   "ty": "Enforcement",
+   "q": "What does a U.S. person who wins a GRANITE Act suit receive?",
+   "a": "A declaration that the foreign ruling is unenforceable under section 4106(a). There are no damages, no injunction and no attorney's fees.",
+   "f": [
+    "R1"
+   ]
+  },
+  {
+   "ty": "Legal setting",
+   "q": "How does section 4106 fit with the SPEECH Act, sections 4101 to 4105 of the same chapter?",
+   "a": "The bill does not say. Foreign defamation judgments appear to fall under both, with different burdens and fee rules.",
+   "f": [
+    "R4",
+    "R5"
+   ]
+  },
+  {
+   "ty": "Route-around",
+   "q": "Could a foreign government avoid the GRANITE Act by having a private party bring the case abroad, or by having one of its officials act in his own name?",
+   "a": "The bill covers judgments obtained by private parties under a foreign censorship law, so private suits are reached. A U.S. suit that names an individual official rather than the state does not get the benefit of the new immunity exception.",
+   "f": [
+    "R7"
+   ]
+  },
+  {
+   "ty": "History",
+   "q": "What happened in U.S. courts when American companies sued foreign regulators before this bill?",
+   "a": "4chan's suit against Ofcom was dismissed in September 2026 because Ofcom is immune under the FSIA. The judge noted that Congress could subject foreign governments to suit if it wished. Trump Media and Rumble's suit against a Brazilian justice is pending, with Brazil asserting immunity.",
+   "f": [
+    "R7",
+    "R8"
+   ],
+   "s": [
+    {
+     "l": "Reuters via WHBL: U.S. court dismisses 4chan's case against Britain's media regulator",
+     "u": "https://whbl.com/2026/09/16/us-court-dismisses-4chans-case-against-britains-media-regulator/"
+    },
+    {
+     "l": "Byrne & Storm statement on the 4chan v. Ofcom ruling, September 15, 2026",
+     "u": "https://prestonbyrne.com/2026/09/15/4chan_ofcom_mtd/"
+    },
+    {
+     "l": "Civil Rights Litigation Clearinghouse: Trump Media v. De Moraes",
+     "u": "https://clearinghouse.net/case/46178/"
+    }
+   ]
+  },
+  {
+   "ty": "Timing",
+   "q": "Does the bill apply to foreign fines and pending U.S. lawsuits that already exist?",
+   "a": "It does not say. Courts would apply general rules, and the Supreme Court has applied the FSIA to conduct before its enactment.",
+   "f": [
+    "R8"
+   ]
+  },
+  {
+   "ty": "Best design",
+   "q": "What do the competing federal versions add?",
+   "a": "S. 5478 has the same operative text with tighter drafting. The HOMEFRONT Act, H.R. 10309, adds attorney's fees, $25,000 in statutory damages, a bar on U.S. officials assisting foreign enforcement, a bar on extradition for protected conduct and a section 230 test.",
+   "f": [
+    "R1",
+    "R9",
+    "R11"
+   ],
+   "s": [
+    {
+     "l": "S. 5478 text (Sen. Lee), Congress.gov",
+     "u": "https://www.congress.gov/bill/119th-congress/senate-bill/5478/text"
+    },
+    {
+     "l": "Preston Byrne on the HOMEFRONT Act, H.R. 10309",
+     "u": "https://prestonbyrne.com/2026/09/08/homefront_granite/"
+    }
+   ]
+  }
+ ],
+ "bigger": {
+  "issue": "Foreign regulation of online speech that reaches Americans and U.S. companies",
+  "lead": "Even if the GRANITE Act worked as written, it would act only inside U.S. courtrooms. Most foreign enforcement against U.S. services happens abroad, through the companies' foreign operations and through foreign internet providers.",
+  "map": [
+   {
+    "part": "Enforcement of foreign speech rulings in U.S. courts",
+    "reach": "reached",
+    "note": "Section 4106(a) bars recognition and enforcement by federal and state courts."
+   },
+   {
+    "part": "Suits by Americans against foreign governments and agencies",
+    "reach": "partly",
+    "note": "Allowed for a declaration only, and only against a \"foreign state\"."
+   },
+   {
+    "part": "European Union rules and the European Commission",
+    "reach": "partly",
+    "note": "Not named. Coverage depends on how courts read \"foreign state\"."
+   },
+   {
+    "part": "Individual foreign officials and judges",
+    "reach": "untouched",
+    "note": "Common-law official immunity is not addressed."
+   },
+   {
+    "part": "Fines, blocking and penalties carried out abroad",
+    "reach": "untouched",
+    "note": "Outside the reach of U.S. courts."
+   },
+   {
+    "part": "Money damages and legal fees",
+    "reach": "untouched",
+    "note": "No provision."
+   },
+   {
+    "part": "Help from U.S. officials and extradition",
+    "reach": "partly",
+    "note": "Not addressed in terms. Depends on how courts read \"order\" and \"demand\"."
+   },
+   {
+    "part": "Companies that choose to comply with foreign orders",
+    "reach": "untouched",
+    "note": "The bill places no duty on companies."
+   },
+   {
+    "part": "Foreign defamation judgments",
+    "reach": "reached",
+    "note": "Already covered by the SPEECH Act, and also within section 4106, with no rule on how the two fit."
+   }
+  ],
+  "others": [
+   {
+    "l": "S. 5478, GRANITE Act (Sen. Lee)",
+    "u": "https://www.congress.gov/bill/119th-congress/senate-bill/5478/text",
+    "n": "The same operative text, with more precise drafting instructions."
+   },
+   {
+    "l": "H.R. 10309, HOMEFRONT Act (Rep. Davidson)",
+    "u": "https://prestonbyrne.com/2026/09/08/homefront_granite/",
+    "n": "Adds fees, statutory damages, a bar on official assistance and a bar on extradition."
+   },
+   {
+    "l": "SPEECH Act of 2010, 28 U.S.C. 4101 to 4105",
+    "u": "https://www.law.cornell.edu/uscode/text/28/4102",
+    "n": "Bars enforcement of foreign defamation judgments that fail U.S. standards, with burden, removal and fee rules."
+   },
+   {
+    "l": "Wyoming HB 70 (2026)",
+    "u": "https://reclaimthenet.org/granite-act-targets-foreign-censorship-orders",
+    "n": "A state version with a damages floor. It passed the Wyoming House and stalled in the Senate."
+   }
+  ]
+ },
+ "stake": [
+  {
+   "id": "plat",
+   "role": "Small U.S. online services that receive foreign notices",
+   "g": "Subject",
+   "want": "Freedom from foreign fines and a way to make foreign regulators answer in U.S. court. 4chan sued Ofcom in federal court and lost on immunity grounds.",
+   "s": [
+    {
+     "l": "Reuters via WHBL: U.S. court dismisses 4chan's case against Britain's media regulator",
+     "u": "https://whbl.com/2026/09/16/us-court-dismisses-4chans-case-against-britains-media-regulator/"
+    }
+   ]
+  },
+  {
+   "id": "tmtg",
+   "role": "Trump Media and Rumble",
+   "g": "Subject",
+   "want": "A declaration that a Brazilian justice's orders are unenforceable in the United States. Their suit is pending, with Brazil asserting immunity.",
+   "s": [
+    {
+     "l": "Civil Rights Litigation Clearinghouse: Trump Media v. De Moraes",
+     "u": "https://clearinghouse.net/case/46178/"
+    }
+   ]
+  },
+  {
+   "id": "counsel",
+   "role": "Preston Byrne, drafter of the GRANITE concept and counsel to 4chan",
+   "g": "Advocate",
+   "want": "Enactment of a federal GRANITE law with damages. He supports H.R. 10174 \"without reservation\" and represents clients in suits against Ofcom.",
+   "s": [
+    {
+     "l": "Preston Byrne on H.R. 10174, August 28, 2026",
+     "u": "https://prestonbyrne.com/2026/08/28/rulligranite/"
+    }
+   ]
+  },
+  {
+   "id": "policy",
+   "role": "Technology policy groups",
+   "g": "Advocate",
+   "want": "R Street and ITIF support federal action. ITIF recommends damages and reform of international organization immunity, and R Street prefers a government-led complaints process to private damages suits.",
+   "s": [
+    {
+     "l": "R Street statement on the GRANITE Act",
+     "u": "https://www.rstreet.org/commentary/statement-on-granite-act-congress-finally-takes-action-against-foreign-censorship/"
+    },
+    {
+     "l": "ITIF, June 30, 2026",
+     "u": "https://itif.org/publications/2026/06/30/the-granite-act-can-reshape-the-fight-against-foreign-censorship/"
+    },
+    {
+     "l": "R Street: What Congress Can Learn From the GRANITE Act",
+     "u": "https://www.rstreet.org/commentary/what-congress-can-learn-from-the-granite-act/"
+    }
+   ]
+  },
+  {
+   "id": "ofcom",
+   "role": "Ofcom, the UK communications regulator",
+   "g": "Regulator",
+   "want": "Ofcom says it is \"within our rights as a UK regulator to investigate breaches\" of online safety law, including by U.S. services.",
+   "s": [
+    {
+     "l": "Reuters via WHBL: U.S. court dismisses 4chan's case against Britain's media regulator",
+     "u": "https://whbl.com/2026/09/16/us-court-dismisses-4chans-case-against-britains-media-regulator/"
+    }
+   ]
+  },
+  {
+   "id": "brazil",
+   "role": "The government of Brazil",
+   "g": "Regulator",
+   "want": "Dismissal of U.S. suits against its judges. Brazil argues the FSIA, official immunity, the act of state doctrine and comity bar them.",
+   "s": [
+    {
+     "l": "Civil Rights Litigation Clearinghouse: Trump Media v. De Moraes",
+     "u": "https://clearinghouse.net/case/46178/"
+    }
+   ]
+  },
+  {
+   "id": "eu",
+   "role": "The European Commission",
+   "g": "Regulator",
+   "want": "Enforcement of the Digital Services Act against U.S. platforms. A Commission Vice President has called U.S. pressure on that law \"blackmail\".",
+   "s": [
+    {
+     "l": "Tech Policy Press: Wyoming's GRANITE Act Hints at Global Speech Battle to Come",
+     "u": "https://www.techpolicy.press/wyomings-granite-act-hints-at-global-speech-battle-to-come/"
+    }
+   ]
+  },
+  {
+   "id": "admin",
+   "role": "The White House and State Department",
+   "g": "Government",
+   "want": "Support for the bill, as reported by The Times and Reclaim The Net. No official statement was found for this analysis.",
+   "s": [
+    {
+     "l": "Free Speech Union, citing The Times",
+     "u": "https://freespeechunion.org/news/republican-congressman-and-trump-ally-introduces-bill-to-exempt-us"
+    },
+    {
+     "l": "Reclaim The Net on H.R. 10174",
+     "u": "https://reclaimthenet.org/granite-act-targets-foreign-censorship-orders"
+    }
+   ]
+  },
+  {
+   "id": "judges",
+   "role": "Federal and state judges",
+   "g": "Applies the law",
+   "want": "A workable test for when a foreign law conflicts with the First Amendment. The bill leaves the method open.",
+   "s": []
+  }
+ ],
+ "conflicts": [
+  {
+   "who": "President Donald Trump",
+   "level": "person",
+   "claim": "President Trump, who would sign or veto the GRANITE Act, is tied to Trump Media, a plaintiff in a pending suit in which Brazil claims the immunity that section 2(b) would remove for claims under the Act.",
+   "detail": "Trump Media & Technology Group and Rumble sued Brazilian Justice Alexandre de Moraes in the Middle District of Florida in February 2025, seeking a declaration that his orders are unenforceable in the United States. Brazil intervened in June 2026 and moved to dismiss under the FSIA and other doctrines. ABC News reported that Mr. Trump, while President-elect, transferred nearly 115 million Trump Media shares to the Donald J. Trump Revocable Trust, of which Donald Trump Jr. is sole trustee. The Free Speech Union, citing The Times, reports that the bill has the backing of the White House and the State Department. That report was not confirmed against an official statement. The bill does not assign any role to the President beyond the ordinary signature or veto.",
+   "s": [
+    {
+     "l": "Civil Rights Litigation Clearinghouse: Trump Media v. De Moraes",
+     "u": "https://clearinghouse.net/case/46178/"
+    },
+    {
+     "l": "ABC News on the transfer of Trump Media shares to a trust",
+     "u": "https://abcnews.go.com/Business/wireStory/president-elect-trump-transfers-close-4-billion-worth-116990431"
+    },
+    {
+     "l": "Free Speech Union, citing The Times",
+     "u": "https://freespeechunion.org/news/republican-congressman-and-trump-ally-introduces-bill-to-exempt-us"
+    }
+   ],
+   "f": [
+    "R7",
+    "R8"
+   ]
+  }
+ ],
+ "conf_note": "The GRANITE Act assigns its decisions to federal and state courts and gives no executive official a role. The interests noted here concern who benefits from the bill. The President's company is a plaintiff in one of two suits the bill bears on, which is still pending. The drafter of the GRANITE concept represents the plaintiffs in the other, which was dismissed in September 2026. Campaign finance records for the sponsor and cosponsor were not reviewed, because the data source could not be reached."
+}

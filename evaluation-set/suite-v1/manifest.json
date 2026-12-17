@@ -1,0 +1,218 @@
+[
+ {
+  "test": "M01-planted",
+  "mechanism": "M01",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M01-fixed",
+  "mechanism": "M01",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M02-planted",
+  "mechanism": "M02",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M02-fixed",
+  "mechanism": "M02",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M03-planted",
+  "mechanism": "M03",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M03-fixed",
+  "mechanism": "M03",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M04-planted",
+  "mechanism": "M04",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M04-fixed",
+  "mechanism": "M04",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M05-planted",
+  "mechanism": "M05",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M05-fixed",
+  "mechanism": "M05",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M06-planted",
+  "mechanism": "M06",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M06-fixed",
+  "mechanism": "M06",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M07-planted",
+  "mechanism": "M07",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M07-fixed",
+  "mechanism": "M07",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M08-planted",
+  "mechanism": "M08",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M08-fixed",
+  "mechanism": "M08",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M09-planted",
+  "mechanism": "M09",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M09-fixed",
+  "mechanism": "M09",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M10-planted",
+  "mechanism": "M10",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M10-fixed",
+  "mechanism": "M10",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M11-planted",
+  "mechanism": "M11",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M11-fixed",
+  "mechanism": "M11",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M12-planted",
+  "mechanism": "M12",
+  "kind": "planted",
+  "split": "dev"
+ },
+ {
+  "test": "M12-fixed",
+  "mechanism": "M12",
+  "kind": "fixed",
+  "split": "dev"
+ },
+ {
+  "test": "M13-planted",
+  "mechanism": "M13",
+  "kind": "planted",
+  "split": "heldout"
+ },
+ {
+  "test": "M13-fixed",
+  "mechanism": "M13",
+  "kind": "fixed",
+  "split": "heldout"
+ },
+ {
+  "test": "M14-planted",
+  "mechanism": "M14",
+  "kind": "planted",
+  "split": "heldout"
+ },
+ {
+  "test": "M14-fixed",
+  "mechanism": "M14",
+  "kind": "fixed",
+  "split": "heldout"
+ },
+ {
+  "test": "M15-planted",
+  "mechanism": "M15",
+  "kind": "planted",
+  "split": "heldout"
+ },
+ {
+  "test": "M15-fixed",
+  "mechanism": "M15",
+  "kind": "fixed",
+  "split": "heldout"
+ },
+ {
+  "test": "M16-planted",
+  "mechanism": "M16",
+  "kind": "planted",
+  "split": "heldout"
+ },
+ {
+  "test": "M16-fixed",
+  "mechanism": "M16",
+  "kind": "fixed",
+  "split": "heldout"
+ },
+ {
+  "test": "M17-planted",
+  "mechanism": "M17",
+  "kind": "planted",
+  "split": "heldout"
+ },
+ {
+  "test": "M17-fixed",
+  "mechanism": "M17",
+  "kind": "fixed",
+  "split": "heldout"
+ },
+ {
+  "test": "M18-planted",
+  "mechanism": "M18",
+  "kind": "planted",
+  "split": "heldout"
+ },
+ {
+  "test": "M18-fixed",
+  "mechanism": "M18",
+  "kind": "fixed",
+  "split": "heldout"
+ }
+]

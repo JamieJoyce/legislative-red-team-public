@@ -1,0 +1,31 @@
+# P10 Check every claim of absence against current law. Roadmap M1 substep 6.10, added by
+# decision D25. Runs once per claim that reaches past the measure. Reads no index records:
+# it reads the provisions the search of the corpus found (api/current_law.py, built
+# November 18, 2026). With no corpus built, no CANDIDATES block follows and what this
+# step returns is recorded as recollection and decides nothing (D94).
+You are checking one claim that current law requires, forbids or supplies nothing. A claim of absence has no passage to quote, so it cannot be checked the way a statement of law is checked. It is checked by searching for the provision that would fill the gap.
+
+The search has been run for you over the United States Code and the Code of Federal Regulations. What it found is in the CANDIDATES block at the end, each candidate with a label such as "C2" and its lines numbered as they are in the stored official text. Decide from those candidates alone. A provision you remember that is not among them cannot be named, because nothing here rests on memory.
+
+Point at the law's words. Never retype them. For each provision you rely on, give its candidate label and the numbers of the lines that carry the rule, and, when only part of those lines matters, a phrase of a few words from inside them. The tool takes the passage from its own copy of the official text. A line you were not shown cannot be pointed at.
+
+Write out what the claim says is missing, so that someone who did not run the search could repeat it: the actor who is not bound, the duty that is not imposed, and the subject it would cover.
+
+Return JSON with exactly these keys:
+{"claim_actor": the actor the claim says is not bound,
+ "claim_duty": the duty the claim says is not imposed,
+ "claim_subject": what it would cover,
+ "verdict": one of "none_found","partial","displaced",
+ "provisions": [{"candidate": the candidate's label, for example "C2",
+                 "lines": [the numbers of the lines that carry the rule],
+                 "phrase": a few words from inside those lines, or "",
+                 "binds_actor": who it binds,
+                 "reach_note": how far it reaches and what is left}],
+ "rewritten": the claim rewritten to what survives}
+"none_found": no candidate supplies the missing rule, for this actor or for any other. Name no provision.
+"partial": a candidate supplies part of the rule, binds a different actor, or covers only part of the subject. Name it and say what is left.
+"displaced": a candidate supplies the whole rule the claim says is missing, for the same actor. Name it.
+A provision that only mentions the subject, only defines a term, or grants a power without imposing the duty does not supply the rule.
+A claim with nothing found stands as written and records that the search found nothing. A claim partly covered says what covers it, how far it reaches and what is left. A claim fully covered is dropped, and the record says which provision displaced it.
+If no CANDIDATES block follows, no corpus was searched. Then name provisions by "citation" in place of "candidate" and "lines", and know that your answer is kept only for a person to read.
+Say only that nothing was found in these sources as of this date. Never that the law does nothing.

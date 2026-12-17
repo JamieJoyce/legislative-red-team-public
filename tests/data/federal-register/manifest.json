@@ -1,0 +1,91 @@
+{
+ "answers": {
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bpresidential_document_type%5D%5B%5D=memorandum&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bterm%5D=%22personal+information%22+%7C+%22privacy%22&order=relevance&per_page=20": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "684eb15c23f4.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bexecutive_order_numbers%5D%5B%5D=13690&per_page=5": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "ea543e48e3ad.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bexecutive_order_numbers%5D%5B%5D=13957&per_page=5": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "2ff8e59acda6.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bexecutive_order_numbers%5D%5B%5D=14030&per_page=5": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "4b9d48464616.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bexecutive_order_numbers%5D%5B%5D=14110&per_page=5": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "5961ca47e03d.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bexecutive_order_numbers%5D%5B%5D=14171&per_page=5": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "e8d460b46181.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bexecutive_order_numbers%5D%5B%5D=14432&per_page=5": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "7361249d7088.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bexecutive_order_numbers%5D%5B%5D=99999&per_page=5": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "3d268af7c3bb.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=memorandum&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bsigning_date%5D%5Bis%5D=2023-03-13&per_page=20": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "39ad56b74ede.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=memorandum&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bsigning_date%5D%5Bis%5D=2024-03-21&per_page=20": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "f16936ba0929.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=memorandum&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bsigning_date%5D%5Bis%5D=2025-04-09&per_page=20": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "b5867c59e2a3.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&conditions%5Bpresidential_document_type%5D%5B%5D=memorandum&fields%5B%5D=document_number&fields%5B%5D=executive_order_number&fields%5B%5D=title&fields%5B%5D=signing_date&fields%5B%5D=publication_date&fields%5B%5D=citation&fields%5B%5D=raw_text_url&fields%5B%5D=body_html_url&fields%5B%5D=html_url&fields%5B%5D=executive_order_notes&fields%5B%5D=disposition_notes&fields%5B%5D=subtype&fields%5B%5D=president&conditions%5Bsigning_date%5D%5Bis%5D=2026-09-16&per_page=20": {
+   "content_type": "application/json; charset=utf-8",
+   "file": "4ad2b678be69.json",
+   "status": 200
+  },
+  "https://www.federalregister.gov/documents/full_text/text/2025/10/07/2025-19495.txt": {
+   "content_type": "text/plain",
+   "file": "7205f5d416b1.txt",
+   "status": 200
+  },
+  "https://www.federalregister.gov/documents/full_text/text/2026/04/03/2026-06601.txt": {
+   "content_type": "text/plain",
+   "file": "40bd89fa7047.txt",
+   "status": 200
+  },
+  "https://www.federalregister.gov/documents/full_text/text/2026/04/22/2026-07907.txt": {
+   "content_type": "text/plain",
+   "file": "b1ec338c0315.txt",
+   "status": 200
+  },
+  "https://www.federalregister.gov/documents/full_text/text/2026/09/21/2026-19336.txt": {
+   "content_type": "text/plain",
+   "file": "f3950a3b0a09.txt",
+   "status": 200
+  },
+  "https://www.federalregister.gov/documents/full_text/text/2026/10/02/2026-20319.txt": {
+   "content_type": "text/plain",
+   "file": "5356e252358a.txt",
+   "status": 200
+  }
+ },
+ "recorded": "2026-11-27",
+ "service": "https://www.federalregister.gov/api/v1"
+}

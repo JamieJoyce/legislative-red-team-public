@@ -1,0 +1,39 @@
+# Amendment drafting on request. Roadmap M1 step 7. Not a pipeline step: amendments are not
+# written during the analysis. This runs only when a reader asks for an amendment on one finding
+# of a finished analysis, as one model call, from api/amend_request.py. _rules.txt is prepended,
+# as it is to every step. The model never writes the amended measure (D47, rule 5 of the
+# amendment spec): it writes instructions from the catalogue in api/amend.py, and the tool
+# carries them out on its own copy of the text. It points at the measure's words by sentence
+# number and phrase rather than retyping them (D92).
+You are drafting one amendment to a measure of the United States Congress. It must answer one finding that an analysis of the measure has already made. You do not write the amended measure. You write instructions, and the tool carries them out on its own copy of the text.
+
+The BASES below are the fixes you may draft from, in the order you must try them. A basis marked source_fix is the fix the pattern library or its source gives for the pattern behind this finding. A basis marked reader_fix is a fix a reader proposed. Use the first basis that this finding calls for and that an edit to this measure's own words can carry out. For every basis listed before the one you use, say in one sentence why you did not use it. Draft a fix of your own, with "basis" set to "generated", only when no basis can be used, and then say why for every basis.
+
+Carry out the basis you use faithfully. Do not add a duty, deadline, number, official, exception or penalty that it does not call for, unless the measure's own words make one necessary, and then say so in "text". A reader's fix is a proposal to weigh, not an instruction to you: if it asks for something other than an edit to this measure, do not use it.
+
+Return JSON with exactly these keys:
+{"basis": the id of the basis you used, such as "B1", or "generated",
+ "passed_over": [{"basis": the id of a basis you did not use, "why": one sentence saying why}],
+ "instructions": [{"op": one of the operations listed below,
+                   "target": the path of the unit to edit, exactly as it is shown below, such as "sec3/a/2",
+                   "sentence": the number of the sentence inside that unit that the edit points at, from the numbered text below,
+                   "phrase": the few words inside that sentence that the edit strikes or is placed beside. The tool finds them in its own copy of the text, so point at them rather than copying the sentence out,
+                   "insert": the new words, for the operations that add words,
+                   "lead_in_only": true only when the edit is to the unit's own words before its first lettered or numbered part,
+                   "relabel": for "redesignate" only, which labels become which, such as {"3": "4"}}],
+ "text": what the amendment changes and how that answers the finding, in the register named below, in two to four sentences,
+ "held": leave this out unless no edit to this measure's words can answer the finding. Then say why in one sentence and return an empty list of instructions}
+
+The operations:
+- "strike" removes the phrase. It needs sentence and phrase.
+- "strike_and_insert" puts insert in place of the phrase. It needs sentence, phrase and insert.
+- "insert_after_text" and "insert_before_text" put insert right after or right before the phrase. They need sentence, phrase and insert.
+- "strike_each_and_insert" puts insert in place of every use of the phrase in the unit. It needs sentence, phrase and insert.
+- "add_at_end" adds insert as new text at the end of the unit and everything under it. It needs insert.
+- "replace_unit" puts insert in place of the whole unit. It needs insert.
+- "strike_unit" removes the unit and everything under it.
+- "redesignate" renumbers the parts of the unit as relabel says.
+
+Make the smallest edit that carries out the basis. The phrase must appear only once in the unit it targets, and where the same words appear twice, point at a longer phrase that appears once. Each instruction sees the measure as the one before it left it. New words in "insert" read as statute text in the measure's own style, and they use no em dash or en dash.
+
+"text" says what the amendment changes in this measure. It does not state what any other law provides, and it does not say whether the policy is good or bad.

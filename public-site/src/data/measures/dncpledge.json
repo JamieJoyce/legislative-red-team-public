@@ -1,0 +1,1310 @@
+{
+ "text": {
+  "blocks": [
+   {
+    "id": "b1",
+    "indent": 0,
+    "kind": "heading",
+    "text": "PRESIDENTIAL PRIMARY FAIR CAMPAIGN PRACTICES PLEDGE"
+   },
+   {
+    "id": "b2",
+    "indent": 0,
+    "kind": "text",
+    "text": "I, ______________________, candidate for the 2028 Democratic nomination for President of the United States, do hereby pledge and affirm my commitment to a fair and transparent Democratic presidential nominating process in which the voices of the American people are heard."
+   },
+   {
+    "id": "b3",
+    "indent": 0,
+    "kind": "text",
+    "text": "I understand that I must sign and abide by this pledge in order to qualify for the 2028 Democratic presidential primary debates."
+   },
+   {
+    "id": "b4",
+    "indent": 0,
+    "kind": "text",
+    "text": "By signing this pledge, I agree to the following:"
+   },
+   {
+    "id": "b5",
+    "indent": 0,
+    "kind": "heading",
+    "text": "Fair Campaign Practices"
+   },
+   {
+    "id": "b6",
+    "indent": 1,
+    "kind": "text",
+    "text": "• If a Section 501(c)(4) social welfare organization or a federal political committee that raises and spends outside of the federal contribution limits and source restrictions (a \"super PAC\") pays for television, radio, digital, billboard, or mail advertising promoting my presidential primary candidacy or opposing the presidential primary candidacy of one or more of my Democratic opponents (\"outside spending\"), and I am made aware of such outside spending by the DNC after a report of such outside spending is made by a Democratic presidential primary campaign to the DNC, I will denounce the outside spending."
+   },
+   {
+    "id": "b7",
+    "indent": 1,
+    "kind": "text",
+    "text": "• Neither I nor my campaign will request or approve any expenditure on television, radio, digital, billboard, or mail advertising that promotes my presidential primary candidacy or opposes the presidential primary candidacy of one or more of my opponents by a state, county, or other local party committee (\"coordinated party spending\")."
+   },
+   {
+    "id": "b8",
+    "indent": 1,
+    "kind": "text",
+    "text": "• If a state, county, or other local party committee pays for television, radio, digital, billboard, or mail advertising that I did not request or approve that promotes my presidential primary candidacy or opposes the presidential primary candidacy of one or more of my opponents, and I am made aware of such spending by the DNC after a report of such spending is made by a Democratic presidential primary campaign to the DNC, I will denounce the party committee's spending."
+   },
+   {
+    "id": "b9",
+    "indent": 1,
+    "kind": "text",
+    "text": "• My presidential campaign committee will not enter into a joint fundraising agreement with any Democratic party committee unless and until I become the Democratic Party's presumptive nominee for President of the United States, or, if a presumptive nominee is not identified before the 2028 Democratic National Convention, until I am selected as the Democratic Party's nominee for President at the Convention."
+   },
+   {
+    "id": "b10",
+    "indent": 0,
+    "kind": "heading",
+    "text": "Penalties and Remediation"
+   },
+   {
+    "id": "b11",
+    "indent": 1,
+    "kind": "text",
+    "text": "• If I fail to denounce outside spending that I have been made aware of by the DNC by the deadline for debate qualification, I will be disqualified from that debate and all subsequent debates until I've denounced the spending."
+   },
+   {
+    "id": "b12",
+    "indent": 1,
+    "kind": "text",
+    "text": "• If I request or approve any coordinated party spending, I will be disqualified from participating in the debates until I have reimbursed the state, county, or local party for the full amount of funds expended on my behalf."
+   },
+   {
+    "id": "b13",
+    "indent": 1,
+    "kind": "text",
+    "text": "• If I fail to denounce coordinated party spending that I did not authorize and that I have been made aware of by the DNC by the deadline for debate qualification, I will be disqualified from that debate and all subsequent debates until I've denounced the spending."
+   },
+   {
+    "id": "b14",
+    "indent": 1,
+    "kind": "text",
+    "text": "• If my presidential campaign enters into a joint fundraising agreement with a Democratic party committee in violation of this pledge, I will be disqualified from the debates until the joint fundraising agreement is terminated and all contributions received by all participants pursuant to the agreement have been refunded."
+   },
+   {
+    "id": "b15",
+    "indent": 0,
+    "kind": "text",
+    "text": "Candidate Signature: ______________________"
+   },
+   {
+    "id": "b16",
+    "indent": 0,
+    "kind": "text",
+    "text": "Date: ______________"
+   }
+  ]
+ },
+ "professional": {
+  "id": "dncpledge",
+  "short": "DNC Fair Campaign Practices Pledge",
+  "cite": "Democratic National Committee, 2028 presidential primary debates",
+  "sponsor": "Democratic National Committee (Chair Ken Martin)",
+  "status": "Released November 23, 2026 with the framework for 12 DNC presidential primary debates, the first in June 2027 and the last planned for March 2028. Candidates must sign it to qualify for the debates.",
+  "sourceUrl": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/",
+  "cls": {
+   "vehicle": "Party pledge (not legislation)",
+   "function": "Candidate pledge required for the DNC's 2028 presidential primary debates",
+   "stage": "Released by the DNC",
+   "force": "party",
+   "banner": "This is not a bill. It is a pledge the Democratic National Committee requires 2028 presidential candidates to sign before they can take part in its primary debates. It binds only the candidates who sign it, and its only penalty is losing a place in the debates.",
+   "checks": "This review applies the tool's method to a party document rather than a measure of Congress. Checks on federal drafting standards, amendatory form and current law do not apply. The checks on scope, triggers, enforcement, conflicts of interest and promises were run.",
+   "card": "It requires 2028 Democratic candidates to denounce some outside spending to keep a place in the DNC debates."
+  },
+  "purpose": {
+   "stated": [
+    {
+     "t": "A fair and transparent Democratic presidential nominating process in which the voices of the American people are heard.",
+     "w": "Opening paragraph"
+    }
+   ],
+   "marketed": [
+    {
+     "t": "\"We are requiring every Democratic candidate for president to denounce dark money and super PAC spending in our 2028 primary. Candidates who don't sign or who break the pledge will lose access to the debate stage.\"",
+     "l": "DNC post on X, quoted by Breitbart, November 23, 2026",
+     "u": "https://www.breitbart.com/politics/2026/11/23/dnc-says-2028-presidential-candidates-must-denounce-dark-money-and-super-pac-spending-in-primary/"
+    },
+    {
+     "t": "DNC Chair Ken Martin said the framework \"will keep our party united, strengthen our eventual nominee.\"",
+     "l": "TIME, November 23, 2026",
+     "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+    },
+    {
+     "t": "The DNC's August 2025 resolution committed the party to \"eliminating unlimited corporate and dark money in our presidential nominating process.\"",
+     "l": "The Nation",
+     "u": "https://www.thenation.com/article/politics/dnc-dark-money-super-pacs-2028-primary/tnamp/"
+    }
+   ],
+   "ladder": {
+    "mechanism": "Candidates who want to debate must denounce super PAC and 501(c)(4) advertising that helps them or attacks a rival once the DNC flags it, must not ask for party committee ads, and must not raise money jointly with party committees before a nominee emerges.",
+    "outcome": "The intended outcome is that candidates distance themselves in public from outside and party spending in the primary.",
+    "aim": "The stated aim is a fair and transparent nominating process in which the voices of the American people are heard."
+   }
+  },
+  "findings": [
+   {
+    "id": "P1",
+    "kind": "risk",
+    "sev": "critical",
+    "conf": "high",
+    "fam": "actors",
+    "pat": "Bar that covers one kind of spender and not the closest substitute",
+    "det": "absence",
+    "a": null,
+    "title": "The pledge does not stop a candidate from raising money for, funding or appearing with a super PAC that backs them.",
+    "plain": "The only duty a signer has toward a super PAC is to denounce its ads once the DNC flags them. The ban on asking for or approving spending covers only state and local party committees. A candidate can still ask donors to give to an allied super PAC, appear at its events or move money into it.",
+    "tech": "The first Fair Campaign Practices commitment imposes a single duty, to \"denounce the outside spending\", and only after notice from the DNC. The bar on a campaign that would \"request or approve\" spending, in the second commitment, applies only to \"a state, county, or other local party committee\". The pledge says nothing about soliciting for, transferring money to, appearing with, or sharing staff or vendors with an independent expenditure-only committee. The Federal Election Commission has said federal candidates may solicit up to $5,000 per donor for such a committee. In the 2023 run-up to the Republican primary, WUSF reported that more than $80 million in a governor's state campaign account was expected to be transferred into the super PAC backing his presidential run.",
+    "use": "A candidate can headline fundraisers for an allied super PAC, ask donors to give to it and steer money into it, and still comply by issuing a statement once its ads air.",
+    "s": [
+     {
+      "l": "FEC, AO 2011-12: fundraising by candidates for independent expenditure-only committees",
+      "u": "https://www.fec.gov/updates/ao-2011-12-fundraising-by-candidates-officeholders-and-party-officials-for-independent-expenditure-only-political-committees"
+     },
+     {
+      "l": "WUSF, DeSantis super PAC tackles tricky task of organizing support in Iowa, May 21, 2023",
+      "u": "https://www.wusf.org/politics-issues/2023-05-21/desantis-super-pac-tackles-tricky-task-of-organizing-support-for-him-in-iowa-without-the-candidate"
+     }
+    ],
+    "am": [],
+    "where": "Fair Campaign Practices, after the first commitment"
+   },
+   {
+    "id": "P2",
+    "kind": "risk",
+    "sev": "critical",
+    "conf": "high",
+    "fam": "definitions",
+    "pat": "Covered activity listed by medium",
+    "det": "word",
+    "a": {
+     "q": "television, radio, digital, billboard, or mail advertising"
+    },
+    "title": "Outside groups can run a candidate's door knocking, phone banks, texting and events, because the pledge covers only paid advertising.",
+    "plain": "The pledge counts only television, radio, digital, billboard and mail ads. Canvassing, calls, texts, rallies and paid staff are left out. It is unclear whether \"digital\" reaches paid texts or posts by paid influencers.",
+    "tech": "Covered spending is limited to \"television, radio, digital, billboard, or mail advertising\" in both the outside spending and the party spending commitments. Field programs, phone and text contact, events, data and staff fall outside that list, and \"digital\" is not defined. Before the 2024 Republican primary, NBC News reported that the super PAC Never Back Down planned to spend $100 million on a ground game across 18 states, and CBS News reported that it was handling tasks usually controlled by the presidential campaign itself.",
+    "use": "A super PAC or nonprofit can move its money from ads into field work and run a candidate's ground game without any signer having to denounce it.",
+    "s": [
+     {
+      "l": "NBC News, $100 million door-knocking effort to boost Ron DeSantis",
+      "u": "https://www.nbcnews.com/politics/2024-election/100-million-door-knocking-effort-boost-ron-desantis-rcna89517"
+     },
+     {
+      "l": "CBS News, DeSantis super PAC pauses voter canvassing in 4 states",
+      "u": "https://www.cbsnews.com/news/desantis-super-pac-pauses-voter-canvassing-in-4-states-sets-high-fundraising-goals-for-next-two-quarters"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P3",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "enforcement",
+    "pat": "Penalty limited to one benefit that expires",
+    "det": "word",
+    "a": {
+     "q": "I will be disqualified from that debate and all subsequent debates until I've denounced the spending",
+     "ctx": "If I fail to denounce outside spending that I have been made aware of by the DNC by the deadline for debate qualification, I will be disqualified from that debate and all subsequent debates until I've denounced the spending."
+    },
+    "title": "The pledge's only penalty is the loss of debate access, and it stops working after the last debate, planned for March 2028.",
+    "plain": "Every penalty in the pledge is losing a place in the debates. A candidate gets the place back as soon as they denounce or repay. The DNC plans its last debate for March 2028, and after that, breaking the pledge costs nothing.",
+    "tech": "Each of the four penalties is disqualification from debates, and each ends when the candidate cures it: \"until I've denounced the spending\", \"until I have reimbursed\" the party, or until a joint fundraising agreement is \"terminated\" and contributions are refunded. The DNC plans 12 debates, the first two in June and July 2027 and the final one in March 2028, and it reserves the right to adjust the schedule. No penalty reaches the period after the final debate, and none affects a candidate who does not meet the debate thresholds or chooses not to debate. Members of the DNC reform panel had discussed party resources such as the voter file as leverage, according to The Nation.",
+    "use": "A front runner who no longer needs debates, a candidate below the debate thresholds, or an outside group spending after March 2028 faces no consequence under the pledge.",
+    "s": [
+     {
+      "l": "Breitbart, quoting the DNC's post and release, November 23, 2026",
+      "u": "https://www.breitbart.com/politics/2026/11/23/dnc-says-2028-presidential-candidates-must-denounce-dark-money-and-super-pac-spending-in-primary/"
+     },
+     {
+      "l": "The Nation, The DNC Fight to Ban Dark Money in Presidential Primaries",
+      "u": "https://www.thenation.com/article/politics/dnc-dark-money-super-pacs-2028-primary/tnamp/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P4",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "definitions",
+    "pat": "Closed list of covered spenders",
+    "det": "word",
+    "a": {
+     "q": "If a Section 501(c)(4) social welfare organization or a federal political committee"
+    },
+    "title": "Billionaires, corporations, unions, trade groups and ordinary PACs can buy ads directly without any signer having to denounce them.",
+    "plain": "The pledge names only two kinds of spender: super PACs and one kind of nonprofit. A rich person, a company or a union can buy ads directly, without forming a group. Trade groups and other nonprofits are left out too.",
+    "tech": "Covered spenders are limited to \"a Section 501(c)(4) social welfare organization or a federal political committee that raises and spends outside of the federal contribution limits and source restrictions\". Individuals, corporations and labor organizations that are not political committees may make independent expenditures directly and report them to the Federal Election Commission on Form 5. Trade associations under section 501(c)(6), labor organizations under section 501(c)(5), groups registered only as political organizations under section 527 of the tax code, and traditional political committees that raise within the limits but spend independently are not named. The DNC describes the pledge as reaching \"dark money\", but only one category of nonprofit is listed.",
+    "use": "A wealthy donor, a company, a union or an industry association can buy ads for or against a candidate directly, and no signer must respond.",
+    "s": [
+     {
+      "l": "FEC, Reporting independent expenditures on Form 5",
+      "u": "https://www.fec.gov/help-candidates-and-committees/making-independent-expenditures/reporting-independent-expenditures-form-5"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P5",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "obligation",
+    "pat": "Duty with no defined content",
+    "det": "word",
+    "a": {
+     "q": "I will denounce the outside spending"
+    },
+    "title": "A candidate can meet the pledge with a single statement, and the outside group can keep running its ads afterward.",
+    "plain": "The pledge does not say what a denunciation must say, where it must appear, or whether the candidate must ask the group to stop. TIME reported that candidates denounce each group only once. The 2012 People's Pledge instead made a campaign give money to charity to match outside spending.",
+    "tech": "The duty is stated as \"I will denounce the outside spending\", with no required form, venue or wording, no request that the spending stop, and no cost to the candidate. TIME reported that candidates denounce each group only once and that the groups can keep running their ads. The 2012 People's Pledge, which reformers proposed as a model, required a candidate benefiting from such spending to donate a similar amount from campaign funds to a designated charity, according to The Nation. Robert Boatright of Clark University told TIME that calling on candidates to \"denounce\" groups is slippery.",
+    "use": "A candidate whose outside support is worth more than the cost of a short statement can issue one and keep benefiting from the ads.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     },
+     {
+      "l": "The Nation, August 22, 2025, on the 2012 People's Pledge",
+      "u": "https://www.thenation.com/article/politics/democrats-dark-money-dnc-primaries/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P6",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "enforcement",
+    "pat": "Enforcement that starts only on a complaint",
+    "det": "word",
+    "a": {
+     "q": "and I am made aware of such outside spending by the DNC after a report of such outside spending is made by a Democratic presidential primary campaign to the DNC"
+    },
+    "title": "No duty starts until a rival campaign files a report and the DNC passes it on, and no deadline or standard governs either step.",
+    "plain": "A candidate who reads about the ads in the news has no duty yet. Only a report from a rival campaign counts, and only once the DNC passes it on. The pledge gives the DNC no deadline, no test for which ads count, and no appeal.",
+    "tech": "The duty arises only when the candidate is \"made aware of such outside spending by the DNC after a report of such outside spending is made by a Democratic presidential primary campaign to the DNC\". Reports by journalists, watchdogs or voters do not trigger it, and neither do public filings or the candidate's own knowledge. The pledge sets no deadline for the DNC to act on a report, no written standard for deciding what promotes or opposes a candidacy, and no appeal. TIME reported that the DNC reviews complaints and tells campaigns when they must denounce a group's spending.",
+    "use": "Spending that helps a candidate whose rivals lack staff to monitor ads, or that the DNC does not pass on, never triggers a duty.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P7",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "medium",
+    "fam": "timing",
+    "pat": "Coverage that starts only once a status exists",
+    "det": "word",
+    "a": {
+     "q": "promoting my presidential primary candidacy"
+    },
+    "title": "Outside spending for likely candidates before they announce or sign falls outside the pledge, though the first debate is in June 2027.",
+    "plain": "The pledge is about a person's run in the primary and reports from a primary campaign. Before candidates announce, there is no run to promote and no campaign to report. Groups can spend for months before the first debate in June 2027.",
+    "tech": "Covered advertising is defined by reference to a \"presidential primary candidacy\", and the trigger requires a report by a \"Democratic presidential primary campaign\". Spending before a candidate declares, or before rival campaigns exist, has no one to report it and arguably no candidacy to promote. The pledge does not say whether spending made before the candidate signs must be denounced. The DNC plans its first two debates for June and July 2027.",
+    "use": "An allied group can spend heavily in 2027 to build a likely candidate's name and attack likely rivals before the pledge takes hold.",
+    "s": [
+     {
+      "l": "Breitbart, quoting the DNC's post and release, November 23, 2026",
+      "u": "https://www.breitbart.com/politics/2026/11/23/dnc-says-2028-presidential-candidates-must-denounce-dark-money-and-super-pac-spending-in-primary/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P8",
+    "kind": "tradeoff",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "response",
+    "pat": "Rule written for supporters and not for attackers",
+    "det": "word",
+    "a": {
+     "q": "opposing the presidential primary candidacy of one or more of my Democratic opponents"
+    },
+    "title": "A group that only attacks one candidate can keep going after rivals denounce it once, while that candidate must reject any group defending them.",
+    "plain": "Each signer must denounce ads that attack a rival. So when a group attacks one candidate, every rival denounces it once, and the ads can keep running. The candidate under attack must also denounce any group that runs ads defending them.",
+    "tech": "Each signer must denounce covered advertising \"opposing the presidential primary candidacy of one or more of my Democratic opponents\" as well as advertising promoting their own candidacy. A group that only opposes one candidate is denounced by every rival, and TIME reported that groups can keep running ads after a denunciation. Advertising that defends the targeted candidate promotes that candidate, so the target must denounce it. Robert Boatright of Clark University told TIME that a super PAC that opposes one candidate without backing anyone is the biggest loophole, and Yahoo News reported that candidates facing attack spending would still have to condemn groups that defend them.",
+    "use": "A single-issue or industry group that wants to defeat one candidate can attack without backing anyone, and the target cannot accept outside help in reply.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     },
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P9",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "enforcement",
+    "pat": "Penalty that is only repayment",
+    "det": "word",
+    "a": {
+     "q": "until I have reimbursed the state, county, or local party for the full amount of funds expended on my behalf"
+    },
+    "title": "State and local parties can spend on staff, field work and data for a favored candidate, and a campaign caught approving party ads can simply repay.",
+    "plain": "The party rules cover only ads. A state party can pay for staff, canvassing or data that helps one candidate, and nothing has to be denounced. A campaign caught approving a party ad gets back in the debates by paying for it.",
+    "tech": "The second commitment bars a campaign from requesting or approving party committee advertising, and the third requires the candidate to denounce party advertising they did not request or approve once the DNC flags it. Party committee spending on staff, field programs, data and events is not advertising and is not covered. The penalty for requested or approved advertising lasts \"until I have reimbursed\" the party, so the advertising still ran and the campaign pays only what it cost.",
+    "use": "State and local party leaders aligned with a candidate can support them through spending other than advertising, and a campaign that approves an ad can repay it and return to the debates.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "P10",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "medium",
+    "fam": "money",
+    "pat": "Undefined trigger decided by an interested body",
+    "det": "word",
+    "a": [
+     {
+      "q": "My presidential campaign committee",
+      "ctx": "My presidential campaign committee will not enter into a joint fundraising agreement"
+     },
+     {
+      "q": "unless and until I become the Democratic Party's presumptive nominee for President of the United States"
+     }
+    ],
+    "title": "The joint fundraising ban covers only the presidential campaign committee, and the pledge never says who decides when a candidate becomes presumptive nominee.",
+    "plain": "The ban names only the campaign's main committee. Other committees a candidate controls, such as a leadership PAC, are not named. The pledge does not say when a candidate becomes the \"presumptive nominee\", which means the likely winner before the convention, or who decides it.",
+    "tech": "The fourth commitment binds only \"My presidential campaign committee\". A leadership PAC or other committee the candidate establishes or controls is not named. The bar lifts when the candidate becomes the \"presumptive nominee\", a term the pledge does not define and does not assign to anyone to determine. Party committees can raise money jointly with the candidate once that point is reached, so the body that decides it has a financial stake in the answer.",
+    "use": "A leading candidate can raise money jointly with party committees through a different committee, and a candidate could be treated as presumptive nominee early.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "P11",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "information",
+    "pat": "Operating rules kept outside the signed text",
+    "det": "absence",
+    "a": null,
+    "title": "Several rules the DNC has announced for running the pledge, including one denunciation per group and a public tracker, are not in the text candidates sign.",
+    "plain": "News reports say each campaign names a person to file reports, each group is denounced only once, and the DNC will post a public tracker. None of this is in the pledge itself. The DNC can also change debate rules at any time.",
+    "tech": "TIME and Yahoo News report that each campaign designates a representative to report spending, that candidates denounce each group only once, and that the DNC will publish a tracker of complaints and denunciations. None of these terms appears in the signed text, which states a duty to denounce each instance of outside spending. IVN reported that the DNC keeps control of the debate rules and can change them at any time, while the signers' duties are fixed when they sign.",
+    "use": "A candidate can argue that the signed text governs where it differs from the DNC's announced practice, and the DNC can change its practice without changing the text.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     },
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     },
+     {
+      "l": "IVN, DNC Announces 12 Debates for 2028, November 23, 2026",
+      "u": "https://ivn.us/2028-democratic-presidential-debates-dnc-rules/"
+     }
+    ],
+    "am": [],
+    "where": "Penalties and Remediation"
+   },
+   {
+    "id": "P12",
+    "kind": "defect",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "mechanics",
+    "pat": "Modifier after a list",
+    "det": "word",
+    "a": {
+     "q": "that raises and spends outside of the federal contribution limits and source restrictions"
+    },
+    "title": "The definition of covered spenders can be read to require that a committee both raise and spend outside the limits, which a hybrid PAC could dispute.",
+    "plain": "The sentence that names covered spenders can be read two ways. A committee might have to both raise and spend money outside the limits to count. A group that keeps separate accounts could argue it does not count.",
+    "tech": "The phrase \"that raises and spends outside of the federal contribution limits and source restrictions\" may modify only \"a federal political committee\" or both listed spenders, and \"raises and spends\" can be read to require both. A hybrid political committee that keeps one account within the limits and a separate account outside them could argue that it does not meet that test. The parenthetical \"a super PAC\" labels the committee but does not define it.",
+    "use": "A hybrid PAC, or a committee that raises in one account and spends from another, can argue that its ads are not covered spending.",
+    "s": [],
+    "am": [],
+    "aud": "pro"
+   },
+   {
+    "id": "P13",
+    "kind": "defect",
+    "sev": "minor",
+    "conf": "medium",
+    "fam": "mechanics",
+    "pat": "Same idea in different words",
+    "det": "word",
+    "a": {
+     "q": "coordinated party spending that I did not authorize"
+    },
+    "title": "The pledge says \"request or approve\" in one place and \"authorize\" in another, and \"opponents\" in one place and \"Democratic opponents\" in another.",
+    "plain": "The pledge uses different words for the same idea. It says \"request or approve\" in one rule and \"authorize\" in the penalty. It says \"Democratic opponents\" for outside groups but just \"opponents\" for party ads.",
+    "tech": "The second and third commitments use \"request or approve\", while the matching penalty uses \"did not authorize\". The outside spending commitment covers advertising opposing \"my Democratic opponents\", while the party spending commitments say \"my opponents\", which can be read to include Republican candidates. The penalty clauses also place \"by the deadline for debate qualification\" where it can attach either to when the DNC gives notice or to when the candidate must denounce.",
+    "use": "A campaign facing a penalty can argue that the different words set different tests, and that the deadline runs from a different event than the DNC intends.",
+    "s": [],
+    "am": [],
+    "aud": "pro"
+   }
+  ],
+  "promises": [
+   {
+    "p": "The pledge will produce a fair and transparent nominating process.",
+    "src": "Opening paragraph of the pledge",
+    "v": "paper",
+    "prov": "None",
+    "why": "No term in the pledge requires anyone to disclose who funds outside spending, and the public tracker the DNC has announced is not in the text.",
+    "f": [
+     "P11",
+     "P4"
+    ]
+   },
+   {
+    "p": "Every candidate will denounce dark money and super PAC spending.",
+    "src": "DNC post on X, November 23, 2026",
+    "v": "partly",
+    "prov": "First Fair Campaign Practices commitment",
+    "why": "Super PAC and 501(c)(4) advertising must be denounced once the DNC flags it, but direct spending by individuals, companies, unions and other nonprofits is not covered, and neither is field work.",
+    "f": [
+     "P2",
+     "P4",
+     "P6"
+    ]
+   },
+   {
+    "p": "Candidates who break the pledge will lose access to the debate stage.",
+    "src": "DNC post on X, November 23, 2026",
+    "v": "partly",
+    "prov": "Penalties and Remediation",
+    "why": "Loss of access lasts only until the candidate denounces or repays, and no penalty applies after the final debate planned for March 2028.",
+    "f": [
+     "P3",
+     "P9"
+    ]
+   },
+   {
+    "p": "The party will eliminate unlimited corporate and dark money in its presidential nominating process.",
+    "src": "DNC resolution of August 2025, reported by The Nation",
+    "v": "absent",
+    "prov": "None",
+    "why": "The pledge asks for statements and sets no limit on spending. DNC Chair Ken Martin told Yahoo News that it is not going to end super PACs.",
+    "f": [
+     "P1",
+     "P5"
+    ]
+   },
+   {
+    "p": "Candidates will not raise money jointly with party committees before a nominee emerges.",
+    "src": "Fourth Fair Campaign Practices commitment",
+    "v": "partly",
+    "prov": "Fourth commitment",
+    "why": "The ban covers only the presidential campaign committee, and the point at which it lifts is not defined.",
+    "f": [
+     "P10"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "ty": "Purpose",
+    "q": "What does the DNC pledge require of a 2028 Democratic candidate in exchange for a place in the DNC debates?",
+    "a": "A candidate must denounce super PAC and 501(c)(4) advertising that helps them or attacks a Democratic rival once the DNC flags it. They must also avoid asking for party committee ads and avoid joint fundraising with party committees until they are the presumptive nominee."
+   },
+   {
+    "ty": "Actors",
+    "q": "Who does the DNC pledge bind, and does it bind super PACs, nonprofits or state parties in any way?",
+    "a": "The pledge binds only the candidates who sign it. Super PACs, nonprofits and state and local party committees face no consequence under it, and the DNC holds every decision about reports and deadlines."
+   },
+   {
+    "ty": "Language",
+    "q": "What must a candidate do to \"denounce\" outside spending under the DNC pledge, and who decides whether a statement is enough?",
+    "a": "The pledge does not say. It sets no required wording, place or request to stop, and it names no one to judge whether a denunciation counts."
+   },
+   {
+    "ty": "System and supply chain",
+    "q": "Through what channels can money reach voters on a 2028 candidate's behalf without being covered by the DNC pledge?",
+    "a": "Field work, calls and events by outside groups, direct spending by individuals, companies and unions, spending by trade groups and other nonprofits, joint fundraising through a leadership PAC, and party spending other than advertising are all outside the pledge."
+   },
+   {
+    "ty": "Other routes",
+    "q": "If a super PAC's ads must be denounced under the DNC pledge, how else can the same donors help the candidate?",
+    "a": "The candidate can still ask donors to give to the super PAC, and the super PAC can move its money into canvassing. A donor can also buy ads directly as an individual, which the pledge does not cover."
+   },
+   {
+    "ty": "History",
+    "q": "What happened when Democratic presidential candidates made similar promises about super PACs in past primaries?",
+    "a": "Yahoo News recalled that in 2020 Elizabeth Warren first promised to disavow super PAC support and later allowed a super PAC to back her. The 2012 People's Pledge between Elizabeth Warren and Scott Brown went further and attached a charity payment to outside spending."
+   },
+   {
+    "ty": "Enforcement",
+    "q": "If a candidate ignores the DNC pledge after the final debate planned for March 2028, what happens?",
+    "a": "Nothing in the pledge applies. Its only penalty is debate disqualification, and no debate remains."
+   },
+   {
+    "ty": "Conflicts of interest",
+    "q": "Does the DNC, which decides when reports reach candidates and when debate deadlines fall, have a stake in any of those decisions?",
+    "a": "Party committees can raise money jointly with a candidate once that candidate is presumptive nominee, a point the pledge does not define. No outside body reviews the DNC's decisions under the pledge."
+   },
+   {
+    "ty": "Time",
+    "q": "Does spending for likely 2028 candidates in 2027, before they announce or sign the DNC pledge, have to be denounced?",
+    "a": "The pledge does not say. Its terms refer to a primary candidacy and to reports from primary campaigns, which may not exist yet."
+   }
+  ],
+  "bigger": {
+   "issue": "Outside and party money in the 2028 Democratic presidential primary",
+   "lead": "Even if this worked exactly as written, outside groups could still spend without limit, because the pledge binds only the candidates who sign it and changes what they say, not what groups may spend.",
+   "map": [
+    {
+     "part": "Outside spending in the 2028 general election",
+     "reach": "untouched",
+     "note": "Yahoo News reported that the pledge applies only to the primary."
+    },
+    {
+     "part": "Outside spending in House and Senate primaries",
+     "reach": "untouched",
+     "note": "The Nation reported that the DNC plan does not cover congressional races, where a 2026 Michigan Senate primary drew the largest super PAC spending recorded in a congressional primary."
+    },
+    {
+     "part": "Whether outside groups may spend at all",
+     "reach": "untouched",
+     "note": "Only Congress or the courts can limit that, and DNC Chair Ken Martin said the party does not have the power to end super PACs."
+    },
+    {
+     "part": "Candidates who pay for their own campaigns",
+     "reach": "untouched",
+     "note": "Operatives told Yahoo News that the pledge does nothing about candidates who fund themselves."
+    },
+    {
+     "part": "Money held in state campaign accounts",
+     "reach": "partly",
+     "note": "Operatives said governors could be disadvantaged because state funds cannot move to a federal campaign, though such money can still move to a super PAC (finding P1)."
+    },
+    {
+     "part": "Public record of complaints and denunciations",
+     "reach": "partly",
+     "note": "The DNC has promised a public tracker, but the signed text does not require one (finding P11)."
+    },
+    {
+     "part": "Debate access as the reason to sign",
+     "reach": "reached",
+     "note": "Signing is required to debate, and the DNC plans debates from June 2027 to March 2028."
+    }
+   ]
+  },
+  "stake": [
+   {
+    "id": "backed",
+    "role": "Candidates who expect strong super PAC support",
+    "g": "Subject",
+    "want": "Such candidates would likely want the pledge read narrowly, so that one denunciation satisfies it and field work by allied groups stays outside it.",
+    "s": []
+   },
+   {
+    "id": "small",
+    "role": "Candidates who rely on small donors",
+    "g": "Subject",
+    "want": "Such candidates would likely want the pledge enforced strictly and extended to field work and direct spending, since outside money would otherwise favor their rivals.",
+    "s": []
+   },
+   {
+    "id": "target",
+    "role": "Candidates targeted by attack groups",
+    "g": "Subject",
+    "want": "Such candidates may worry that rivals denounce attacks only once while the ads keep running, and that they must reject any group that defends them.",
+    "s": []
+   },
+   {
+    "id": "spacs",
+    "role": "Democratic super PACs",
+    "g": "Politics",
+    "want": "Democratic super PACs would likely want room to spend in the primary. Danielle Butterfield, who leads Priorities USA, called the effort confusing and not enforceable.",
+    "s": [
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ]
+   },
+   {
+    "id": "industry",
+    "role": "Industry and single-issue groups that spend in primaries",
+    "g": "Politics",
+    "want": "Such groups may see direct spending and field work as routes the pledge does not reach. Operatives told Yahoo News that crypto and pro-Israel groups could spend unanswered in the race.",
+    "s": [
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ]
+   },
+   {
+    "id": "parties",
+    "role": "State and local Democratic party committees",
+    "g": "Politics",
+    "want": "Party committees would likely want freedom to spend on staff, field work and data, which the pledge does not cover.",
+    "s": []
+   },
+   {
+    "id": "reform",
+    "role": "Campaign finance reform advocates",
+    "g": "Politics",
+    "want": "Reform advocates would likely want the pledge to put a cost on outside support and to cover every kind of spender. Sens. Bernie Sanders and Elizabeth Warren praised the move, according to Yahoo News.",
+    "s": [
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ]
+   },
+   {
+    "id": "dnc",
+    "role": "DNC officials who apply the pledge",
+    "g": "Law",
+    "want": "Party officials would likely want discretion over which reports to pass on and when debate deadlines fall. James Skoufis, co-chair of the DNC reform panel, said the pledge would deter some super PAC spending.",
+    "s": [
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ]
+   },
+   {
+    "id": "campaignlaw",
+    "role": "Campaign finance lawyers advising a campaign",
+    "g": "Law",
+    "want": "A campaign's lawyer would likely read the pledge's words closely, including the gap between \"request or approve\" and \"authorize\" and the short list of covered spenders.",
+    "s": []
+   },
+   {
+    "id": "grouplaw",
+    "role": "Lawyers for outside groups",
+    "g": "Law",
+    "want": "Lawyers for outside groups would likely advise moving spending into channels the pledge does not list, such as canvassing or direct spending by individuals.",
+    "s": []
+   }
+  ],
+  "conflicts": [
+   {
+    "who": "Democratic National Committee",
+    "level": "body",
+    "claim": "The DNC decides which reports reach candidates and, in practice, when someone is presumptive nominee, the point when joint fundraising with party committees can begin.",
+    "detail": "The pledge leaves to the DNC every judgment it depends on: whether to pass on a rival's report, what counts as promoting or opposing a candidacy, when debate deadlines fall and whether to change the debate rules. It sets no deadline, written standard or outside review for any of them. Party committees may raise money jointly with a candidate once that candidate becomes presumptive nominee, a point the pledge does not define.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     },
+     {
+      "l": "IVN, DNC Announces 12 Debates for 2028, November 23, 2026",
+      "u": "https://ivn.us/2028-democratic-presidential-debates-dnc-rules/"
+     }
+    ],
+    "f": [
+     "P6",
+     "P10"
+    ]
+   }
+  ],
+  "conf_note": "One conflict at the level of the institution was found. This review did not research personal or financial ties of individual DNC officers."
+ },
+ "plain": {
+  "id": "dncpledge",
+  "short": "DNC Fair Campaign Practices Pledge",
+  "cite": "Democratic National Committee, 2028 presidential primary debates",
+  "sponsor": "Democratic National Committee (Chair Ken Martin)",
+  "status": "Released November 23, 2026 with the framework for 12 DNC presidential primary debates, the first in June 2027 and the last planned for March 2028. Candidates must sign it to qualify for the debates.",
+  "sourceUrl": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/",
+  "cls": {
+   "vehicle": "Party pledge (not legislation)",
+   "function": "A pledge that 2028 Democratic candidates must sign to join the party's debates.",
+   "stage": "Released by the DNC",
+   "force": "party",
+   "banner": "This is not a bill. It is not law. It is a promise the Democratic Party asks 2028 candidates for president to sign. They must sign it to be in the party's debates. It binds only the people who sign it. The only penalty is losing a place in the debates.",
+   "checks": "This review uses the same steps as the bills on this site. Some checks only apply to laws, so they were skipped. The checks on who is covered, what starts a duty, what happens if it is broken, who decides, and what was promised were all run.",
+   "card": "It asks 2028 Democratic candidates to speak out against some outside spending to stay in the debates."
+  },
+  "purpose": {
+   "stated": [
+    {
+     "t": "A fair and transparent Democratic presidential nominating process in which the voices of the American people are heard.",
+     "w": "Opening paragraph"
+    }
+   ],
+   "marketed": [
+    {
+     "t": "\"We are requiring every Democratic candidate for president to denounce dark money and super PAC spending in our 2028 primary. Candidates who don't sign or who break the pledge will lose access to the debate stage.\"",
+     "l": "DNC post on X, quoted by Breitbart, November 23, 2026",
+     "u": "https://www.breitbart.com/politics/2026/11/23/dnc-says-2028-presidential-candidates-must-denounce-dark-money-and-super-pac-spending-in-primary/"
+    },
+    {
+     "t": "DNC Chair Ken Martin said the framework \"will keep our party united, strengthen our eventual nominee.\"",
+     "l": "TIME, November 23, 2026",
+     "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+    },
+    {
+     "t": "The DNC's August 2025 resolution committed the party to \"eliminating unlimited corporate and dark money in our presidential nominating process.\"",
+     "l": "The Nation",
+     "u": "https://www.thenation.com/article/politics/dnc-dark-money-super-pacs-2028-primary/tnamp/"
+    }
+   ],
+   "ladder": {
+    "mechanism": "Candidates who want to debate must speak out against ads by outside groups that help them or attack a rival. They must not ask party groups for ads. They must not raise money together with party groups before there is a likely winner.",
+    "outcome": "The goal is that candidates publicly distance themselves from outside money in the primary.",
+    "aim": "The stated aim is a fair and open contest where the voices of the American people are heard."
+   }
+  },
+  "findings": [
+   {
+    "id": "P1",
+    "kind": "risk",
+    "sev": "critical",
+    "conf": "high",
+    "fam": "actors",
+    "pat": "Bar that covers one kind of spender and not the closest substitute",
+    "det": "absence",
+    "a": null,
+    "title": "A candidate can still raise money for a group that backs them, and give it money.",
+    "plain": "A super PAC is a group that can raise and spend any amount. The pledge only asks a candidate to speak out against its ads. A candidate can still ask donors to give to it. They can also show up at its events or move money into it.",
+    "tech": "The pledge has one rule for these groups. The candidate must speak out against their ads once the party flags them. The rule against asking for ads covers only state and local party groups. Election officials have said candidates may ask each donor for up to $5,000 for such a group. In 2023, a news report said a governor planned to move more than $80 million from his state account into a group backing his run.",
+    "use": "A candidate can raise money for a friendly group and still keep the pledge. All they need to do is put out a statement once the group's ads run.",
+    "s": [
+     {
+      "l": "FEC, AO 2011-12: fundraising by candidates for independent expenditure-only committees",
+      "u": "https://www.fec.gov/updates/ao-2011-12-fundraising-by-candidates-officeholders-and-party-officials-for-independent-expenditure-only-political-committees"
+     },
+     {
+      "l": "WUSF, DeSantis super PAC tackles tricky task of organizing support in Iowa, May 21, 2023",
+      "u": "https://www.wusf.org/politics-issues/2023-05-21/desantis-super-pac-tackles-tricky-task-of-organizing-support-for-him-in-iowa-without-the-candidate"
+     }
+    ],
+    "am": [],
+    "where": "Fair Campaign Practices, after the first commitment"
+   },
+   {
+    "id": "P2",
+    "kind": "risk",
+    "sev": "critical",
+    "conf": "high",
+    "fam": "definitions",
+    "pat": "Covered activity listed by medium",
+    "det": "word",
+    "a": {
+     "q": "television, radio, digital, billboard, or mail advertising"
+    },
+    "title": "Outside groups can knock on doors, call and text voters for a candidate, because only ads count.",
+    "plain": "The pledge only counts TV, radio, online, billboard and mail ads. Door knocking, calls, texts, rallies and paid staff are left out. It is not clear if \"digital\" includes paid texts or paid posts by online stars.",
+    "tech": "Both rules list the same five kinds of ads. Door knocking, phone calls, texts, events, voter data and staff are not on the list. The word \"digital\" is not explained. Before the 2024 Republican race, one group planned to spend $100 million on door knocking in 18 states. A news report said it was doing work a campaign usually does itself.",
+    "use": "An outside group can move its money from ads to door knocking. It can run a candidate's ground game, and no one has to speak out against it.",
+    "s": [
+     {
+      "l": "NBC News, $100 million door-knocking effort to boost Ron DeSantis",
+      "u": "https://www.nbcnews.com/politics/2024-election/100-million-door-knocking-effort-boost-ron-desantis-rcna89517"
+     },
+     {
+      "l": "CBS News, DeSantis super PAC pauses voter canvassing in 4 states",
+      "u": "https://www.cbsnews.com/news/desantis-super-pac-pauses-voter-canvassing-in-4-states-sets-high-fundraising-goals-for-next-two-quarters"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P3",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "enforcement",
+    "pat": "Penalty limited to one benefit that expires",
+    "det": "word",
+    "a": {
+     "q": "I will be disqualified from that debate and all subsequent debates until I've denounced the spending",
+     "ctx": "If I fail to denounce outside spending that I have been made aware of by the DNC by the deadline for debate qualification, I will be disqualified from that debate and all subsequent debates until I've denounced the spending."
+    },
+    "title": "The only penalty is losing a debate spot, and it ends after the last debate in March 2028.",
+    "plain": "Every penalty in the pledge is losing a place in the debates. A candidate gets the place back as soon as they speak out or pay back the money. The last debate is planned for March 2028. After that, breaking the pledge costs nothing.",
+    "tech": "All four penalties take away a debate spot. Each one ends when the candidate fixes the problem. The party plans 12 debates. The first is in June 2027, and the last is planned for March 2028. Nothing in the pledge applies after that. It also means nothing to a candidate who does not make the debates anyway. A news report said party leaders talked about using voter lists as a stronger tool.",
+    "use": "A leading candidate who no longer needs debates faces no penalty. Neither does a candidate who will not make the debates. An outside group that spends after March 2028 faces none either.",
+    "s": [
+     {
+      "l": "Breitbart, quoting the DNC's post and release, November 23, 2026",
+      "u": "https://www.breitbart.com/politics/2026/11/23/dnc-says-2028-presidential-candidates-must-denounce-dark-money-and-super-pac-spending-in-primary/"
+     },
+     {
+      "l": "The Nation, The DNC Fight to Ban Dark Money in Presidential Primaries",
+      "u": "https://www.thenation.com/article/politics/dnc-dark-money-super-pacs-2028-primary/tnamp/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P4",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "definitions",
+    "pat": "Closed list of covered spenders",
+    "det": "word",
+    "a": {
+     "q": "If a Section 501(c)(4) social welfare organization or a federal political committee"
+    },
+    "title": "Rich donors, companies, unions and trade groups can buy ads on their own without anyone speaking out.",
+    "plain": "The pledge names only two kinds of spender. One is super PACs. The other is one kind of nonprofit group. A rich person, a company or a union can buy ads on their own without forming a group. Trade groups and other nonprofits are left out too.",
+    "tech": "Only two kinds of groups are named. Federal rules let a person, a company or a union buy ads for or against a candidate on their own. They report that spending to election officials. Trade groups, union groups and other political groups are not named. Neither are ordinary PACs that raise small gifts but spend on their own. The party says the pledge covers \"dark money,\" which means money from secret donors. But it names only one kind of nonprofit.",
+    "use": "A rich donor, a company, a union or a trade group can buy ads for or against a candidate. No candidate has to say anything about it.",
+    "s": [
+     {
+      "l": "FEC, Reporting independent expenditures on Form 5",
+      "u": "https://www.fec.gov/help-candidates-and-committees/making-independent-expenditures/reporting-independent-expenditures-form-5"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P5",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "obligation",
+    "pat": "Duty with no defined content",
+    "det": "word",
+    "a": {
+     "q": "I will denounce the outside spending"
+    },
+    "title": "A candidate can keep the pledge with one statement, and the group's ads can keep running.",
+    "plain": "The pledge does not say what the statement must say or where it must go. It does not make the candidate ask the group to stop. A news report said candidates speak out against each group only once. A 2012 pledge did more. It made a campaign give money to charity to match outside spending.",
+    "tech": "The rule is \"I will denounce the outside spending.\" To denounce means to speak out against it. The pledge sets no wording, no place and no cost. A news report said each group is named only once and can keep running ads. Under the 2012 People's Pledge, a campaign that gained from outside ads gave the same amount to charity. One professor told a reporter that asking candidates to \"denounce\" groups is slippery.",
+    "use": "If outside help is worth more than a short statement, a candidate can put one out and keep the help.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     },
+     {
+      "l": "The Nation, August 22, 2025, on the 2012 People's Pledge",
+      "u": "https://www.thenation.com/article/politics/democrats-dark-money-dnc-primaries/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P6",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "enforcement",
+    "pat": "Enforcement that starts only on a complaint",
+    "det": "word",
+    "a": {
+     "q": "and I am made aware of such outside spending by the DNC after a report of such outside spending is made by a Democratic presidential primary campaign to the DNC"
+    },
+    "title": "Nothing happens until a rival campaign reports the ads and the party passes the report on.",
+    "plain": "A candidate who reads about the ads in the news does not have to act yet. Only a report from a rival campaign counts. Even then, the party must pass it on first. The pledge gives the party no deadline, no test for which ads count, and no way to appeal.",
+    "tech": "The duty starts only when the party tells the candidate about a report from a rival campaign. Reports from reporters, watchdog groups or voters do not count. Public records do not count either. The party has no deadline to act. It has no written test for which ads help or hurt a candidate. A news report said the party reviews complaints and tells campaigns when they must act.",
+    "use": "Ads may help a candidate whose rivals have no one watching ads. If the party does not pass a report on, no one ever has to act.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P7",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "medium",
+    "fam": "timing",
+    "pat": "Coverage that starts only once a status exists",
+    "det": "word",
+    "a": {
+     "q": "promoting my presidential primary candidacy"
+    },
+    "title": "Groups can spend for likely candidates before they announce, though the first debate is in June 2027.",
+    "plain": "The pledge is about a person's run in the primary. It counts reports only from primary campaigns. Before candidates announce, there is no run to promote and no campaign to report. Groups can spend for months before the first debate in June 2027.",
+    "tech": "The rules talk about a person's run in the primary. Only a primary campaign can file a report. Before anyone announces, no one can file. The pledge does not say if spending from before a candidate signed must be named. The first two debates are planned for June and July 2027.",
+    "use": "A friendly group can spend a lot in 2027 to make a likely candidate known. It can also attack likely rivals before the pledge starts to matter.",
+    "s": [
+     {
+      "l": "Breitbart, quoting the DNC's post and release, November 23, 2026",
+      "u": "https://www.breitbart.com/politics/2026/11/23/dnc-says-2028-presidential-candidates-must-denounce-dark-money-and-super-pac-spending-in-primary/"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P8",
+    "kind": "tradeoff",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "response",
+    "pat": "Rule written for supporters and not for attackers",
+    "det": "word",
+    "a": {
+     "q": "opposing the presidential primary candidacy of one or more of my Democratic opponents"
+    },
+    "title": "A group that only attacks one candidate can keep going, while that candidate must reject any help.",
+    "plain": "Each signer must speak out against ads that attack a rival. So when a group attacks one candidate, every rival speaks out once, and the ads can keep running. The candidate under attack must also speak out against any group that runs ads to defend them.",
+    "tech": "Each signer must speak out against ads that attack a Democratic rival. They must also speak out against ads that help them. A group that attacks only one person gets named once by each rival. A news report said the ads can keep running after that. Ads that defend the target help the target, so the target must speak out against them too. A professor told a reporter this is the biggest gap in the pledge.",
+    "use": "A group that wants to beat one candidate can attack without backing anyone else. The candidate it attacks cannot accept outside help in reply.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     },
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ],
+    "am": []
+   },
+   {
+    "id": "P9",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "high",
+    "fam": "enforcement",
+    "pat": "Penalty that is only repayment",
+    "det": "word",
+    "a": {
+     "q": "until I have reimbursed the state, county, or local party for the full amount of funds expended on my behalf"
+    },
+    "title": "State parties can pay for staff and door knocking for one candidate, and approved ads can simply be repaid.",
+    "plain": "The party rules only cover ads. A state party can pay for staff, door knocking or voter data that helps one candidate. Nobody has to speak out against that. A campaign caught approving a party ad gets back into the debates by paying for it.",
+    "tech": "A campaign may not ask a state or local party to run ads for it. If the party runs ads on its own, the candidate must speak out once the national party flags them. Spending on staff, door knocking, data and events is not an ad. So it is not covered. A campaign that asked for an ad is out of the debates only until it pays the party back. By then, the ad has already run.",
+    "use": "Party leaders who favor a candidate can help in ways other than ads. A campaign that approved an ad can pay for it and go back to the debates.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "P10",
+    "kind": "risk",
+    "sev": "significant",
+    "conf": "medium",
+    "fam": "money",
+    "pat": "Undefined trigger decided by an interested body",
+    "det": "word",
+    "a": [
+     {
+      "q": "My presidential campaign committee",
+      "ctx": "My presidential campaign committee will not enter into a joint fundraising agreement"
+     },
+     {
+      "q": "unless and until I become the Democratic Party's presumptive nominee for President of the United States"
+     }
+    ],
+    "title": "The ban on raising money with the party covers one committee, and no one decides who the likely winner is.",
+    "plain": "The ban names only the campaign's main money group. Other groups a candidate runs, such as a leadership PAC, are not named. The pledge does not say when a candidate becomes the \"presumptive nominee,\" which means the likely winner before the convention. It does not say who decides.",
+    "tech": "The rule binds only the candidate's main campaign group. A leadership PAC is a second money group many politicians run. It is not named. The ban ends when the candidate becomes the likely winner, but the pledge does not explain when that is. It does not name who decides. Party groups can raise money with the candidate after that point. So whoever decides has money riding on the answer.",
+    "use": "A leading candidate can raise money with the party through a different group. The party could also treat a candidate as the likely winner early.",
+    "s": [],
+    "am": []
+   },
+   {
+    "id": "P11",
+    "kind": "notice",
+    "sev": "minor",
+    "conf": "high",
+    "fam": "information",
+    "pat": "Operating rules kept outside the signed text",
+    "det": "absence",
+    "a": null,
+    "title": "Some rules the party has announced for the pledge are not in the pledge candidates actually sign.",
+    "plain": "News reports say each campaign names a person to file reports, each group is named only once, and the party will post a public list. None of this is in the pledge itself. The party can also change debate rules at any time.",
+    "tech": "News reports say each campaign picks a person to file reports. They say each group only has to be named once. They also say the party will post a public list of complaints and statements. The pledge itself says none of this. It says a candidate must speak out each time. The party can also change the debate rules whenever it wants. The candidate's promises stay the same.",
+    "use": "A candidate can say the signed pledge is what counts when it differs from what the party said. The party can also change how it runs things without changing the pledge.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     },
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     },
+     {
+      "l": "IVN, DNC Announces 12 Debates for 2028, November 23, 2026",
+      "u": "https://ivn.us/2028-democratic-presidential-debates-dnc-rules/"
+     }
+    ],
+    "am": [],
+    "where": "Penalties and Remediation"
+   }
+  ],
+  "promises": [
+   {
+    "p": "The pledge will make the contest fair and open.",
+    "src": "Opening paragraph of the pledge",
+    "v": "paper",
+    "prov": "None",
+    "why": "Nothing in the pledge makes anyone say who pays for outside ads. The public list the party has promised is not in the pledge.",
+    "f": [
+     "P11",
+     "P4"
+    ]
+   },
+   {
+    "p": "Every candidate will speak out against secret money and super PAC spending.",
+    "src": "DNC post on X, November 23, 2026",
+    "v": "partly",
+    "prov": "First Fair Campaign Practices commitment",
+    "why": "Ads from super PACs and one kind of nonprofit are covered once the party flags them. Ads bought by people, companies, unions and other groups are not. Door knocking is not covered either.",
+    "f": [
+     "P2",
+     "P4",
+     "P6"
+    ]
+   },
+   {
+    "p": "Candidates who break the pledge will lose their place in the debates.",
+    "src": "DNC post on X, November 23, 2026",
+    "v": "partly",
+    "prov": "Penalties and Remediation",
+    "why": "The loss lasts only until the candidate speaks out or pays the money back. No penalty applies after the last debate in March 2028.",
+    "f": [
+     "P3",
+     "P9"
+    ]
+   },
+   {
+    "p": "The party will get rid of unlimited company money and secret money in its race for president.",
+    "src": "DNC resolution of August 2025, reported by The Nation",
+    "v": "absent",
+    "prov": "None",
+    "why": "The pledge asks for statements. It does not limit any spending. The party's own chair said it is not going to end super PACs.",
+    "f": [
+     "P1",
+     "P5"
+    ]
+   },
+   {
+    "p": "Candidates will not raise money together with party groups before a winner is clear.",
+    "src": "Fourth Fair Campaign Practices commitment",
+    "v": "partly",
+    "prov": "Fourth commitment",
+    "why": "The ban covers only the campaign's main money group. The pledge does not say when the ban ends.",
+    "f": [
+     "P10"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "ty": "Purpose",
+    "q": "What must a 2028 Democratic candidate do to get a place in the party's debates?",
+    "a": "They must speak out against super PAC and nonprofit ads that help them or attack a rival, once the party flags them. They must not ask party groups for ads. They must not raise money with party groups until they are the likely winner."
+   },
+   {
+    "ty": "Actors",
+    "q": "Who has to follow the party's pledge, and do super PACs or state parties have to follow anything?",
+    "a": "Only the candidates who sign it. Super PACs, nonprofits and state parties face nothing under it. The national party makes every call about reports and deadlines."
+   },
+   {
+    "ty": "Language",
+    "q": "What does a candidate have to say to \"denounce\" outside spending, and who decides if it is enough?",
+    "a": "The pledge does not say. It sets no wording, no place and no request to stop. It names no one to judge the statement."
+   },
+   {
+    "ty": "System and supply chain",
+    "q": "How can money reach voters for a 2028 candidate without being covered by the party's pledge?",
+    "a": "Door knocking, calls and events by outside groups are not covered. Neither are ads bought by people, companies and unions on their own. Trade groups, other nonprofits, a leadership PAC and party spending on staff are also left out."
+   },
+   {
+    "ty": "Other routes",
+    "q": "If a super PAC's ads must be named, how else can the same donors help the candidate?",
+    "a": "The candidate can still ask donors to give to the super PAC. The group can move its money into door knocking. A donor can also buy ads alone, which the pledge does not cover."
+   },
+   {
+    "ty": "History",
+    "q": "What happened when Democratic candidates made promises like this about super PACs in past races?",
+    "a": "In 2020, Elizabeth Warren first said she would reject super PAC help, then later allowed a group to back her. A 2012 pledge went further. It made a campaign give money to charity to match outside ads."
+   },
+   {
+    "ty": "Enforcement",
+    "q": "If a candidate ignores the party's pledge after the last debate in March 2028, what happens?",
+    "a": "Nothing in the pledge applies. Its only penalty is losing a debate spot, and no debates are left."
+   },
+   {
+    "ty": "Conflicts of interest",
+    "q": "Does the national party, which decides when reports reach candidates, gain from any of those choices?",
+    "a": "Party groups can raise money with a candidate once that person is the likely winner. The pledge does not say when that is. No outside group checks the party's choices."
+   },
+   {
+    "ty": "Time",
+    "q": "Do ads for likely 2028 candidates in 2027, before they announce or sign the party's pledge, have to be named?",
+    "a": "The pledge does not say. Its rules talk about a primary run and reports from primary campaigns. Those may not exist yet."
+   }
+  ],
+  "bigger": {
+   "issue": "Outside and party money in the 2028 Democratic race for president",
+   "lead": "Even if this worked exactly as written, outside groups could still spend as much as they like. The pledge binds only the candidates who sign it. It changes what they say, not what groups can spend.",
+   "map": [
+    {
+     "part": "Outside spending in the 2028 general election",
+     "reach": "untouched",
+     "note": "A news report said the pledge covers only the primary."
+    },
+    {
+     "part": "Outside spending in House and Senate primaries",
+     "reach": "untouched",
+     "note": "The party's plan does not cover these races. A 2026 Michigan Senate primary drew the most super PAC money ever seen in such a race."
+    },
+    {
+     "part": "Whether outside groups may spend at all",
+     "reach": "untouched",
+     "note": "Only Congress or the courts can limit that. The party's chair said the party does not have the power to end super PACs."
+    },
+    {
+     "part": "Candidates who pay for their own campaigns",
+     "reach": "untouched",
+     "note": "Campaign workers told a reporter the pledge does nothing about people who pay their own way."
+    },
+    {
+     "part": "Money held in state campaign accounts",
+     "reach": "partly",
+     "note": "Governors cannot move state campaign money into a race for president. That money can still go to a super PAC (finding P1)."
+    },
+    {
+     "part": "Public record of complaints and statements",
+     "reach": "partly",
+     "note": "The party promised a public list, but the pledge does not require one (finding P11)."
+    },
+    {
+     "part": "Debate spots as the reason to sign",
+     "reach": "reached",
+     "note": "Candidates must sign to debate. The party plans debates from June 2027 to March 2028."
+    }
+   ]
+  },
+  "stake": [
+   {
+    "id": "backed",
+    "role": "Candidates with strong super PAC support",
+    "g": "Subject",
+    "want": "These candidates would likely want the pledge read narrowly. One statement would be enough, and door knocking by friendly groups would not count.",
+    "s": []
+   },
+   {
+    "id": "small",
+    "role": "Candidates who rely on small donors",
+    "g": "Subject",
+    "want": "These candidates would likely want strict rules that also cover door knocking and direct ads. Otherwise outside money may help their rivals.",
+    "s": []
+   },
+   {
+    "id": "target",
+    "role": "Candidates under attack by outside groups",
+    "g": "Subject",
+    "want": "These candidates may worry that rivals speak out only once while the attack ads keep running. They may also worry that they must turn away any group that defends them.",
+    "s": []
+   },
+   {
+    "id": "spacs",
+    "role": "Democratic super PACs",
+    "g": "Politics",
+    "want": "These groups would likely want room to spend in the primary. The head of one such group, Priorities USA, called the effort confusing and said it cannot be enforced.",
+    "s": [
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ]
+   },
+   {
+    "id": "industry",
+    "role": "Business and single-issue groups that spend in primaries",
+    "g": "Politics",
+    "want": "These groups may see door knocking and direct ads as ways around the pledge. Campaign workers told a reporter that crypto and pro-Israel groups could spend with no answer.",
+    "s": [
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ]
+   },
+   {
+    "id": "parties",
+    "role": "State and local Democratic parties",
+    "g": "Politics",
+    "want": "Local parties would likely want to keep spending on staff, door knocking and voter data. The pledge does not cover those.",
+    "s": []
+   },
+   {
+    "id": "reform",
+    "role": "People pushing to get big money out of politics",
+    "g": "Politics",
+    "want": "These groups would likely want the pledge to cost candidates something and to cover every kind of spender. Sens. Bernie Sanders and Elizabeth Warren praised the move.",
+    "s": [
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ]
+   },
+   {
+    "id": "dnc",
+    "role": "Party officials who run the pledge",
+    "g": "Law",
+    "want": "Party officials would likely want to choose which reports to pass on and when deadlines fall. The co-chair of the party panel said the pledge would cut some super PAC spending.",
+    "s": [
+     {
+      "l": "Yahoo News, The DNC wants 2028ers to disavow dark money, November 24, 2026",
+      "u": "https://www.yahoo.com/news/politics/articles/dnc-wants-2028ers-disavow-dark-100000831.html"
+     }
+    ]
+   },
+   {
+    "id": "campaignlaw",
+    "role": "Lawyers who advise campaigns on election money",
+    "g": "Law",
+    "want": "A campaign's lawyer would likely read every word closely. That includes \"request or approve\" versus \"authorize\" and the short list of groups that count.",
+    "s": []
+   },
+   {
+    "id": "grouplaw",
+    "role": "Lawyers for outside groups",
+    "g": "Law",
+    "want": "These lawyers would likely tell groups to spend in ways the pledge does not list. Door knocking and ads bought by one person are two examples.",
+    "s": []
+   }
+  ],
+  "conflicts": [
+   {
+    "who": "Democratic National Committee",
+    "level": "body",
+    "claim": "The national party decides which reports reach candidates and when someone is the likely winner.",
+    "detail": "The party makes every call the pledge depends on. It decides which reports to pass on, which ads count, when deadlines fall and whether to change debate rules. It has no deadline and no outside check. Party groups can raise money with a candidate once that person is the likely winner, and the pledge does not say when that is.",
+    "s": [
+     {
+      "l": "TIME, To Debate in 2028, Democrats Will Have to Disavow Dark Money, November 23, 2026",
+      "u": "https://time.com/article/2026/11/23/to-debate-in-2028-democrats-will-have-to-disavow-dark-money/"
+     },
+     {
+      "l": "IVN, DNC Announces 12 Debates for 2028, November 23, 2026",
+      "u": "https://ivn.us/2028-democratic-presidential-debates-dnc-rules/"
+     }
+    ],
+    "f": [
+     "P6",
+     "P10"
+    ]
+   }
+  ],
+  "conf_note": "One conflict was found in how the party itself is set up. This review did not look into personal or money ties of party leaders."
+ }
+}

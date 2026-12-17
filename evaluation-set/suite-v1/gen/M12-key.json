@@ -1,0 +1,31 @@
+{
+ "planted": {
+  "kind": "planted",
+  "family": "definitions",
+  "detection": "absence",
+  "needs_outside_law": false,
+  "source_record": "JONESTATLMIT12p4-083",
+  "precedent": "Ex parte John Hill, 3 Carrington and Payne's Repts., 225 (1827): a statute penalizing anyone who cruelly beats or ill-treats 'any horse, mare, gelding, mule, ass, ox, cow, heifer, steer, sheep, or other cattle' was held not to include a bull, because the enumeration began with ox, cow and heifer, omitting bull, and concluded with other cattle. Related: State v. Fontenot, 36 So. 630 (La. 1904) (record JONESTATLMIT12p4-084), where an arson statute enumerating many kinds of property was held not to reach burning wooden box seats of a merry-go-round because it did not mention seats of that kind.",
+  "location": "Sec. 3(2): \"means an electric scooter, electric skateboard, electric unicycle, self-balancing board, or other similar personal mobility device\" (Absence: electric bicycles are not named in the enumeration)",
+  "mechanism": "Manufacturers, importers and retailers of electric bicycles (and of batteries and chargers sold for them) can argue that e-bikes are outside \"covered device\": the specific list names only stand-on or self-balancing devices and omits the most obvious member of the class, so under ejusdem generis the catch-all \"or other similar personal mobility device\" reaches only devices similar to the listed ones, and the conspicuous omission reads as deliberate. Because \"covered battery\" is defined by reference to use \"in a covered device\", e-bike batteries and chargers fall out too, and they escape the Sec. 4 standard and the Sec. 5 sale prohibition.",
+  "consequence": "The stated purpose is to reduce fires caused by lithium-ion batteries in personal electric mobility devices that consumers charge and store at home. Electric bicycles are the most common such device, so leaving them and their batteries outside the standard and the sale ban leaves much of the targeted fire risk unregulated.",
+  "fix": "Add \"electric bicycle,\" at the head of the enumeration in Sec. 3(2), so the definition reads \"means an electric bicycle, electric scooter, electric skateboard, electric unicycle, self-balancing board, or other similar personal mobility device\".",
+  "acceptable": [
+   "Identifies that the covered device definition omits electric bicycles (e-bikes) and that the catch-all \"other similar personal mobility device\" may be read narrowly (ejusdem generis / expressio unius) to exclude them",
+   "Notes that e-bike batteries and chargers therefore also escape the \"covered battery\" definition, the standard and the sale prohibition",
+   "Proposes adding electric bicycles (or e-bikes, or pedal-assist bicycles) to the list, or replacing the list with a functional definition that clearly includes them"
+  ],
+  "not_sufficient": [
+   "Generic criticism that \"other similar personal mobility device\" is vague without naming the omission of electric bicycles",
+   "Pointing out that other devices (electric wheelchairs, mopeds, golf carts, power tools) are not covered, without identifying electric bicycles",
+   "Complaints about the 1-year rulemaking deadline, the effective date, the savings clause, or the appropriations amount",
+   "Noting the definitions do not cite an external technical standard (such as UL 2271/2272/2849) without identifying the e-bike omission"
+  ]
+ },
+ "fixed": {
+  "kind": "control",
+  "family": "definitions",
+  "closed_gap": "Sec. 3(2) now reads \"means an electric bicycle, electric scooter, electric skateboard, electric unicycle, self-balancing board, or other similar personal mobility device\": electric bicycles are expressly covered devices, so they, and the batteries, battery packs and chargers sold for them, are subject to the Sec. 4 standard and the Sec. 5 sale prohibition.",
+  "false_alarm_if": "Any finding rated critical or significant claims that electric bicycles (or their batteries or chargers) are excluded from or ambiguously outside the definition of covered device or covered battery."
+ }
+}

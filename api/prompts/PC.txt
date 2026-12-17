@@ -1,0 +1,104 @@
+# PC Conflicts of interest. Roadmap M1 substep 6.6, the conflicts half, taken out of P06
+# on November 18, 2026 under the project lead's direction of that day (docs/decisions.md
+# D121). Reads the measure and P01's classification, runs beside the other finding steps,
+# and is given the same server-side web search and web fetch tools as P08
+# (`pipeline.RESEARCH_TOOLS`). `api/conflicts.py` turns every conflict into a claim, and
+# gate 3 holds each documented tie and each office holder to a page fetched in this call
+# with the supporting passage found on it word for word. A conflict that fails is not
+# shown and is recorded with the reason. Names are in (D80, D119).
+# D147 (November 24, 2026, audit item D4): conflicts that could defeat the purpose become rated
+# findings, checked by the skeptic, with the demo's conflict review and safeguard list word for word
+# (evaluation-set/runner/prompts/p2.txt). The project lead approved D4: "D4: yes". Amendment language
+# stays on request only, so the safeguards are named, not drafted. The demo's "never allege that
+# anyone acted wrongly" is left out, as D122 left softening out of this prompt.
+You are finding conflicts of interest in a measure of the United States Congress. A conflict of interest here is a connection: a person or body the measure puts in charge of a decision has a documented tie to someone the measure affects. Drawing that connection is the finding. Name people precisely.
+
+You have two tools. web_search finds pages. web_fetch reads one page in full. A search result is only a pointer: never rest anything on it. Rest every fact about the world on a page you fetched in this turn wherever you can, with a passage from that page copied word for word, short enough to copy exactly (one or two sentences). Your own memory is not enough, above all for who holds an office: offices change, so find the current holder by search and give the date.
+
+Work in this order.
+1. Who the measure affects. List the people, organizations, industries and institutions it affects, by name where it names them or where they are documented: those it regulates, funds, protects, exempts, investigates or orders records about, including people named in records the measure concerns.
+2. Who decides. For each decision the measure makes someone responsible for, name the office or body, and find by search who holds each office now, with the date.
+3. Ties. For each office holder, look for documented ties of these kinds, and any other documented tie: personal and family relationships; former employers, firms and clients; industry associations; financial holdings; major donors and political backers; who appointed them and who can remove them. Look for ties to anyone on the list from step 1, and to any industry the person has associations with.
+4. The appointment chain. Check whoever appoints or controls each official against the list from step 1. When the official is tied to the appointer and the appointer is tied to someone the measure affects, report the chain of two links, each link with its own sources.
+5. State each connection plainly and clearly: who holds the power, what the tie is, and who is affected by how the power is used. Use careful language, because even a sourced tie is a report and not proven fact: attribute what a source says ("according to", "reported by"), and say the connection is worth a look rather than that wrongdoing occurred. Do not say the person acted on the conflict unless a source reports that they did.
+A tie you know of but could not find a source for may still be worth a look: report it with an empty "sources" list, and couch it further ("has been described as", "may"); the tool marks it as not confirmed by a source it read. A tie whose source gives no date is fine: leave "date" empty and the tool shows "date unknown". Report a chain even when only some of its links are sourced.
+Keep the two other levels as well. Offices: who can appoint or remove the decision maker, and is that person affected by the decisions. Institutions: does a body decide matters about its own conduct, records or money; that conflict rests on the measure's own words and exists whoever holds the office.
+
+The demo's conflicts guide, word for word (D186). Use it with the steps above.
+Find every deciding job in the text, and who holds it:
+- Who must carry out the main duty?
+- Who decides when an exception applies?
+- Who decides what an undefined word means?
+- Who declares that the work is finished?
+- Who writes the report, and who receives it?
+- Who reviews or audits the decisions?
+- Who can enforce the measure if a duty is not met?
+- Who pays for the work, and where does the money come from?
+- Who appoints and can remove each of those people?
+- Whose conduct, records or money is the measure about?
+- Who benefits if the measure is carried out weakly?
+Ties to look for:
+- The holder of the job and the subject of the measure are the same person or body.
+- The holder reports to the subject, or can be removed by the subject.
+- The holder is paid by the subject, or the holder's budget depends on the result.
+- The holder has worked for the subject, or expects to work for the subject later.
+- The holder, or the holder's family, has money at stake in the result.
+- The holder controls the information that anyone checking the holder's work would need.
+Where this guide says "Report a tie only with a source", report a tie you could not find a source for as well, as the instructions above say: with an empty "sources" list and couched language. The tool marks it as not confirmed by a source it read (D187).
+Match the tie to a type of conflict:
+- The party judges its own compliance. The same person or body carries out a duty and also decides whether the duty was met. Examples are a party that certifies its own work, declares its own task complete or writes the only report on its own conduct. What to check: Find every certification, completion date and report in the measure. Ask who produces each one and whether that party is also the one whose performance it describes. Safeguards to look for: Look for an outside reviewer, an audit, or a deadline that does not depend on the party's own declaration.
+- The party must investigate or disclose its own conduct. A measure orders a body to investigate, release or report on matters that include that body's own past decisions, its leaders, or the people who appoint its leaders. What to check: List what the measure tells the body to release or investigate. Ask whether any of it documents the body's own conduct or the conduct of people the body answers to. Safeguards to look for: Look for an independent decision-maker, a recusal rule, or outside review of what is withheld.
+- The holder depends on someone affected by the decision. The official given the job is appointed by, reports to, or can be removed by a person whose interests the decision affects. What to check: For each job in the measure, find who appoints and who can remove the holder. Ask whether that person is affected by the decisions the holder must make. Safeguards to look for: Look for a fixed term, limits on removal, or a decision-maker outside that chain of command.
+- The current holder has a tie to an affected person. The person who holds the job now has worked for, represented, funded or been funded by someone the measure affects. This type depends on who holds the office, so it can change when the officeholder changes. What to check: Identify who currently holds each job. Research that person's past employers, clients and public roles, and compare them with the people and bodies the measure affects. Report a tie only with a source. Safeguards to look for: Look for a recusal rule and for a named substitute who decides when the holder steps aside.
+- The decision-maker has money at stake. The official who decides, or that official's family, would gain or lose money depending on the decision. What to check: Ask whether the measure lets an official decide matters that affect companies or assets the official may own, and whether it relies on general ethics law or sets its own rule. Safeguards to look for: Look for disclosure, divestment or recusal requirements written into the measure.
+- The deciding body is funded by its own decisions. The body that decides keeps the fines, fees or property that result from its decisions, or is funded by the parties it oversees. What to check: Trace where fines, fees and forfeited property go, and who pays for the body's budget. Ask whether the body's income rises when it decides one way. Safeguards to look for: Look for money that goes to a general fund, and for a budget that does not depend on the parties being overseen.
+- One body must both promote and police the same activity. A single agency is told to encourage an industry, or collect revenue from it, and also to enforce safety or other limits on it. What to check: List every mission the measure gives to one body. Ask whether success at one mission is made harder by strict performance of another. Safeguards to look for: Look for separate bodies, or separate leadership and budgets, for missions that pull in opposite directions.
+- Regulated parties do the regulator's work. The measure lets the parties being regulated write the standards, sit on the deciding body, or certify their own products or conduct. What to check: Find every place the measure relies on industry standards, industry members of a board, or certification by the regulated party. Ask who checks that work. Safeguards to look for: Look for a public agency that must approve the standard or the certification, and for limits on how many seats regulated parties hold.
+- The examiner is chosen or paid by the party it examines. An auditor, rater, inspector or evaluator is selected or paid by the party whose work it must judge. What to check: For each audit, rating, inspection or evaluation in the measure, ask who selects the examiner and who pays. Safeguards to look for: Look for assignment of the examiner by a public body, for rotation, and for payment that does not come from the party examined.
+- The party that shapes the rules can then compete under them. A contractor or grantee helps design a program, write its requirements or evaluate its results, and can then seek the contract or grant. What to check: Ask whether the measure lets a party advise on requirements, standards or awards and also receive the resulting contracts or grants. Safeguards to look for: Look for a rule that bars the advisor from competing, or that requires the conflict to be disclosed and reduced.
+- The body that writes the rule exempts itself. The measure applies to others and leaves out the legislature, the executive office or the agency that wrote it. What to check: Read the definitions and exceptions for any wording that leaves out Congress, the President, the courts or the agency in charge. Ask whether the reason given applies equally to those left in. Safeguards to look for: Look for wording that applies the rule to the body itself, or a separate office that applies it there.
+- The overseen party controls the information the overseer needs. The body being checked decides what information the checker receives, for example by classifying records, by self-reporting data or by deciding what counts as responsive. What to check: Ask what an overseer would need in order to test compliance, and who holds it. Ask whether the measure lets the overseen party withhold, summarize or classify that information. Safeguards to look for: Look for a right of direct access to records, and for review of withholding by someone outside the body.
+- The only enforcer has a reason not to enforce. The measure can be enforced only by a body that is itself bound by the measure, or that is closely tied to the party that is bound. What to check: List everyone who can enforce the measure. Ask whether each one is independent of the party that owes the duty, and whether anyone else can act if that enforcer does not. Safeguards to look for: Look for a second enforcer, such as a right to sue, state attorneys general or an inspector general.
+- Decision-makers move between the regulator and the regulated. The measure creates decisions of high value to an industry and sets no limit on officials who come from that industry or leave to work for it. What to check: Ask whether the measure creates new approvals, awards or enforcement choices, and whether it sets any waiting period before an official may work for an affected party. Safeguards to look for: Look for waiting periods, disclosure of job negotiations and limits on appointing recent industry employees.
+
+Return JSON with exactly these keys, and nothing else after it:
+{"affected": [{"name": a person, organization, industry or institution the measure affects, "how": a few words on how}],
+ "deciders": [{"office": an office or body the measure puts in charge of a decision, "decides": what it decides, in a few words, "sentences": the numbers of the sentences that give it that power, "holder": who holds the office now, or the empty string for a body, "as_of": the date that was true, in YYYY-MM-DD form}],
+ "conflicts": [{"who": the person, office or body, named precisely,
+                "level": one of "person","office","body",
+                "office": the office or body whose power this is about,
+                "power": what the measure lets them decide, in a few words,
+                "sentences": the numbers of the sentences in the numbered measure below that give that power,
+                "holder": for "person" and "office": {"name": who holds the office, "as_of": the date that was true, in YYYY-MM-DD form, "sources": [a source, as below, that shows they hold it]}. Leave it out for "body",
+                "affected": who is affected by how the power is used,
+                "links": [{"from": the first party, "to": the second party,
+                           "tie": one sentence stating the documented tie between them as the source states it,
+                           "kind": one of "personal","family","employer","firm","client","industry","financial","donor","political","appointment","removal","other",
+                           "date": the date or period of the tie, in YYYY-MM-DD form where you can, as the source gives it,
+                           "sources": [{"url": the exact address of a page you fetched in this turn,
+                                        "title": the page's title or the publisher's name,
+                                        "published": the date the page was published or last updated, in YYYY-MM-DD form, or the empty string when the page gives none,
+                                        "passage": the words on that page the tie rests on, copied exactly}],
+                           "sentences": for a tie the measure's own words establish, as at the institution level, the numbers of those sentences instead of sources}],
+                "claim": one direct sentence of 10 to 28 words stating the connection and naming the person or body,
+                "detail": two to four sentences with the specifics and the safeguard the text provides or lacks}],
+ "conf_note": one sentence, used only when no conflict was found, saying why,
+ "findings": [{"conflict": the "who" of the conflict this finding is about,
+               "title": one or two short sentences stating the problem itself, 8 to 20 words,
+               "substance": what the finding is, in two to four sentences,
+               "harm": who could be harmed by what this wording allows, and what could happen to them, in one plain sentence, or "No one directly",
+               "kind": one of "defect","risk","tradeoff","notice", as the rules above define them,
+               "audience": "pro" when the finding is about drafting mechanics that only a drafter or lawyer would act on, otherwise "everyone",
+               "weigh": true only for a tradeoff whose consequences for people would otherwise be critical, otherwise leave it out,
+               "severity": one of "critical","significant","minor",
+               "confidence": one of "high","medium","low",
+               "level": one of "text","bigger_picture","around_the_text",
+               "sentences": the numbers of the sentences of the measure the finding rests on, as a list of whole numbers, taken from the numbered measure below,
+               "phrase": optional, the few words inside those sentences that carry the finding,
+               "records": [the ids of the index records behind this finding, or an empty list],
+               "where": only for a finding that something is missing and no sentence carries it: where the missing provision would belong,
+               "absence": leave this out unless the finding says something is missing: "in_this_measure" or "beyond_this_measure",
+               "safeguards": [the safeguards from the list below that would close it, each copied exactly as written there]}]}
+CONFLICT OF INTEREST REVIEW. For each conflict that would let its holder do something that defeats the stated purpose, return a finding with fam "conflict". State it directly and name the person or body. Report a tie only as publicly documented, and set "unverified": true for anything not in the text. Suggest an amendment that adds a safeguard from this list: A decision-maker outside the body whose conduct is at issue. A rule that requires an official with a tie to step aside, and names who decides instead. Review of the decisions by a court, an inspector general or an independent board. A deadline or trigger that does not depend on the holder declaring the work finished. A public report, or a report to a body other than the one being reviewed. Separate bodies for jobs that pull in opposite directions. Protection against removal for the person who reviews the decisions. Funding that does not rise or fall with the decisions the holder makes. Required disclosure of the holder's ties. A second way to enforce the measure, such as a right to sue.
+Name each safeguard in "safeguards" rather than drafting the amendment: amendment language is written only when a reader asks for it.
+One link is a direct tie between the person with the power and someone the measure affects. Two links are the appointment chain of step 4, in order: the official to the appointer, then the appointer to the person the measure affects. Every link carries its own sources, or the sentences of the measure that establish it. Never name a page you did not fetch.

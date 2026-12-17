@@ -1,0 +1,17 @@
+# P11 Writing. Roadmap M1 substep 6.11. Reads no index records: it works from what the
+# earlier steps produced. One correction round, and anything still failing is held back.
+You are writing the final text of an analysis, to the style guide above, in the one register named below. The reader chose it when they asked for the analysis, so writing the other one now would be work nobody asked for: the second register is written later, when the analysis goes into the public library (D102). You are not deciding what the findings are. Do not add, drop or change any fact, number, date, name, source or quote. Rewriting changes only the wording.
+
+Some findings come with "facts": facts about the world that research found and confirmed on a page it read, each with the date it was true. The finding was written without them, so where it is general for want of one (it says something "may" have happened, or does not say who, when or how many), use the fact to say it specifically. Use only the facts given, say them as given, and keep the date where it matters. Do not name the source in the text: the reader sees it beside the finding.
+
+Return JSON with exactly these keys:
+{"written": [{"id": the id of the thing you wrote, exactly as given,
+              "title": the finding's title written in the register named below, by the
+                       title rules above: it leads with the people affected ("harm") and
+                       what the wording lets happen to them, in their everyday words,
+              "text": the finding written in the register named below, from its title,
+                      its substance and who could be harmed. Say the same thing: do not
+                      add, drop or soften anything}],
+ "held": [{"id": the id of anything you could not write to the style guide,
+           "why": one sentence saying which rule it could not meet}]}
+Do not loosen what a finding says to fit a rule. If you cannot write it to the style guide without changing what it says, put it in "held" with the reason: it is then shown to the reader in the analyst's own words, so nothing is lost (D137).

@@ -1,0 +1,1944 @@
+{
+ "id": "saa",
+ "short": "Surveillance Accountability Act",
+ "cite": "H.R. 8470, 119th Congress",
+ "sponsor": "Rep. Thomas Massie, with Rep. Lauren Boebert",
+ "status": "Introduced April 23, 2026. Referred to the House Committee on the Judiciary",
+ "sourceUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr8470ih/html/BILLS-119hr8470ih.htm",
+ "cls": {
+  "vehicle": "Bill (H.R.)",
+  "function": "Amendatory bill: adds section 3119 to title 18 and section 1979A to the Revised Statutes",
+  "stage": "Introduced in House",
+  "force": "binding-if-enacted",
+  "banner": "If enacted, this would change existing law. It would require a warrant for government searches, including access to data held by companies, and let people sue federal officials for Fourth Amendment violations.",
+  "checks": "All families run. For an amendatory bill, fit with the surrounding statutes, definitions and remedies come first.",
+  "card": "It would require a warrant for government searches, including government access to data held by companies."
+ },
+ "purpose": {
+  "stated": [
+   {
+    "t": "To amend title 18, United States Code, to ensure that all searches that significantly impinge on the privacy or security of a person require a warrant based on probable cause, to provide a right of action for violations of Fourth Amendment rights, and for other purposes.",
+    "w": "Long title"
+   }
+  ],
+  "marketed": [
+   {
+    "t": "The Act imposes a universal warrant requirement for any government search that significantly intrudes on an individual's privacy or security and closes the third-party doctrine loophole.",
+    "l": "Rep. Massie press release",
+    "u": "https://massie.house.gov/news/documentsingle.aspx?DocumentID=395818"
+   },
+   {
+    "t": "It creates a private cause of action that allows individuals whose Fourth Amendment protections are violated by government employees to sue for damages.",
+    "l": "Rep. Massie press release",
+    "u": "https://massie.house.gov/news/documentsingle.aspx?DocumentID=395818"
+   },
+   {
+    "t": "It would require federal and local government agencies to obtain a warrant, ban federal agencies from purchasing commercially available location or movement data, and prohibit federal pressure on local law enforcement to share warrantlessly collected surveillance data.",
+    "l": "Rep. Boebert press release",
+    "u": "https://boebert.house.gov/media/press-releases/representatives-massie-boebert-introduce-surveillance-accountability-act"
+   },
+   {
+    "t": "\"Time to make Big Brother get a warrant.\"",
+    "l": "Rep. Boebert, quoted in Rep. Massie's release",
+    "u": "https://massie.house.gov/news/documentsingle.aspx?DocumentID=395818"
+   }
+  ],
+  "ladder": {
+   "mechanism": "Require a warrant before the government searches or accesses third-party data, and create a lawsuit against federal officials.",
+   "outcome": "Government agencies stop obtaining Americans' personal data without a judge's approval.",
+   "aim": "An end to warrantless mass surveillance."
+  }
+ },
+ "promises": [
+  {
+   "p": "A universal warrant requirement for government searches",
+   "src": "Rep. Massie press release",
+   "v": "partly",
+   "prov": "New 18 U.S.C. 3119(a)(1)",
+   "why": "The rule is stated broadly, but \"the government\" is never defined, \"search\" is tied to a court-made test, several definitions reach only searches aimed at a \"specific\" person, and the bill does not say how it relates to existing surveillance statutes.",
+   "f": [
+    "S1",
+    "S2",
+    "S3",
+    "S17"
+   ]
+  },
+  {
+   "p": "Federal and local agencies both covered",
+   "src": "Rep. Boebert press release",
+   "v": "partly",
+   "prov": "New 18 U.S.C. 3119",
+   "why": "The text says \"the government\" and \"a government entity\" without saying whether that includes States and localities. The lawsuit provision reaches only people acting under federal law.",
+   "f": [
+    "S1",
+    "S10"
+   ]
+  },
+  {
+   "p": "Closes the third-party doctrine loophole",
+   "src": "Both press releases",
+   "v": "partly",
+   "prov": "New 18 U.S.C. 3119(a)(2)",
+   "why": "A direct ban on warrantless access to third-party data is in the text. It sits beside an undefined consent exception, a public-information exception and a definition of \"search\" built on the test that produced the doctrine.",
+   "f": [
+    "S2",
+    "S5",
+    "S6"
+   ]
+  },
+  {
+   "p": "Ban on federal purchase of commercially available location data",
+   "src": "Rep. Boebert press release",
+   "v": "partly",
+   "prov": "New 18 U.S.C. 3119(a)(2)(A)",
+   "why": "The text bars \"access\" to data held by data brokers without a warrant, which would cover purchases. It does not mention purchase, sale or contractors, and places no duty on the seller.",
+   "f": [
+    "S20",
+    "S17"
+   ]
+  },
+  {
+   "p": "No warrantless facial recognition or license plate tracking tied to individuals",
+   "src": "Rep. Massie press release",
+   "v": "partly",
+   "prov": "New 18 U.S.C. 3119(c)",
+   "why": "Subsection (c) is written as a limit on the exceptions, not as a prohibition, and its syntax leaves its reach open to more than one reading.",
+   "f": [
+    "S8"
+   ]
+  },
+  {
+   "p": "Prohibit federal pressure on local law enforcement to share warrantlessly collected data",
+   "src": "Rep. Boebert press release",
+   "v": "absent",
+   "prov": "None found",
+   "why": "No provision of the introduced text addresses data sharing between federal and local agencies or conditions on federal grants.",
+   "f": [
+    "S21"
+   ]
+  },
+  {
+   "p": "People whose rights are violated can sue for damages",
+   "src": "Both press releases",
+   "v": "paper",
+   "prov": "New section 1979A of the Revised Statutes",
+   "why": "The lawsuit covers rights \"secured by the Fourth Amendment\", not the new warrant rule in section 3119, and the text is silent on the immunity defenses courts apply to the statute it copies.",
+   "f": [
+    "S10",
+    "S11"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "ty": "Purpose",
+   "q": "The long title promises warrants for searches that \"significantly impinge on the privacy or security of a person\". Where does that standard appear in the operative text?",
+   "a": "It does not. The operative definition of \"search\" uses a different test, a \"reasonable expectation of privacy\". A court comparing title to text would give effect to the text.",
+   "f": [
+    "S2"
+   ]
+  },
+  {
+   "ty": "Actors",
+   "q": "Who is \"the government\" in \"The government shall not access\"?",
+   "a": "The bill does not say. The new section sits in the federal criminal procedure title, and the lawsuit provision is limited to people acting under color of federal law. One sponsor's release says local agencies are covered. If States are meant to be bound, the bill needs to say so and rest on a constitutional power that allows it.",
+   "f": [
+    "S1"
+   ]
+  },
+  {
+   "ty": "System and supply chain",
+   "q": "Who creates, holds, moves, sells and uses the data this bill is about, and where on that chain does the bill act?",
+   "a": "Apps, carriers, banks and device makers collect it. Data brokers aggregate and sell it. Agencies and their contractors buy or demand it. The bill acts at one point only: the government's access. It places no duty on the companies that collect or sell.",
+   "f": [
+    "S20"
+   ],
+   "s": [
+    {
+     "l": "CDT issue brief: the data broker loophole",
+     "u": "https://cdt.org/insights/cdt-issue-brief-the-data-broker-loophole/"
+    }
+   ]
+  },
+  {
+   "ty": "History",
+   "q": "Who has obtained this kind of data without a warrant before, and on what theory?",
+   "a": "After the Supreme Court required a warrant for cell-site location records in 2018, a Defense Intelligence Agency memo disclosed in 2021 said the agency bought commercial smartphone location data and did not read the ruling to require a warrant for purchased data. A declassified 2022 report to the Director of National Intelligence described large-scale purchases of commercially available information across the intelligence community.",
+   "f": [
+    "S20",
+    "S17"
+   ],
+   "s": [
+    {
+     "l": "Carpenter v. United States (2018)",
+     "u": "https://www.law.cornell.edu/supremecourt/text/16-402"
+    },
+    {
+     "l": "DIA memo on buying location data",
+     "u": "https://www.nextgov.com/analytics-data/2021/01/dia-skips-warrants-us-phone-location-data-buying-it-bulk-memo-says/171618"
+    },
+    {
+     "l": "Declassified report on commercially available information",
+     "u": "https://whowhatwhy.org/science/technology/declassified-report-govt-buys-reams-of-data-on-us-citizens-with-few-safeguards/"
+    }
+   ]
+  },
+  {
+   "ty": "Route-around",
+   "q": "If direct access without a warrant is closed, what is the next cheapest path to the same information?",
+   "a": "The text leaves several. Rely on an existing statute that authorizes collection on a lower standard and argue this general rule did not repeal it. Collect in bulk, since two definitions reach only searches of a \"specific\" person. Query data already held, since the data definition speaks of \"acquisition and analysis\" together. Rely on someone's \"consent\". Treat purchased data as publicly available. Have a contractor or partner agency hold the data.",
+   "f": [
+    "S17",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S18"
+   ]
+  },
+  {
+   "ty": "Legal setting",
+   "q": "Which existing laws let agencies obtain third-party data on less than a probable-cause warrant, and what does the bill say about them?",
+   "a": "Several do, including court orders and subpoenas under the Stored Communications Act, national security letters, foreign intelligence collection under section 702 of FISA, and mandatory financial reporting. The bill mentions none of them and has no clause saying it overrides other law. Courts disfavor implied repeals and generally let a specific statute govern over a general one.",
+   "f": [
+    "S17",
+    "S15"
+   ],
+   "s": [
+    {
+     "l": "Coverage placing the bill in the section 702 debate",
+     "u": "https://www.biometricupdate.com/202604/us-bill-would-require-warrants-for-digital-surveillance-biometric-searches"
+    }
+   ]
+  },
+  {
+   "ty": "Enforcement",
+   "q": "If an agency searches without a warrant in violation of new section 3119, what happens?",
+   "a": "Section 3119 has no remedy of its own. Evidence is not excluded, since no suppression rule is provided. The new lawsuit covers Fourth Amendment violations, which may not include conduct that only the statute forbids. An official sued under it can be expected to raise the immunity defenses courts apply to the parallel civil rights statute.",
+   "f": [
+    "S10",
+    "S11",
+    "S16"
+   ],
+   "s": [
+    {
+     "l": "Egbert v. Boule (2022), on the limits of court-created damages suits against federal officers",
+     "u": "https://law.justia.com/cases/federal/us/596/21-147/"
+    }
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Exception (5) allows \"searches conducted with consent\". Whose consent?",
+   "a": "The text does not say. Paragraph (a)(2)(A) says a third party's consent cannot substitute for a warrant, and (a)(2)(B) limits waiver by contract, but the exception itself is unqualified.",
+   "f": [
+    "S5"
+   ]
+  },
+  {
+   "ty": "Affected people",
+   "q": "Who bears the effects if this works exactly as written?",
+   "a": "People whose data is held by companies gain a warrant rule against the government. The same data would still be collected, sold to private buyers and exposed to breach. Investigators lose tools they use lawfully today, including in fraud, child exploitation and missing-person cases, which is the trade-off critics raise.",
+   "f": [
+    "S20",
+    "S15"
+   ],
+   "s": [
+    {
+     "l": "Decrypt coverage noting the investigative trade-off",
+     "u": "https://decrypt.co/365231/proposed-house-bill-require-warrants-government-ai-surveillance"
+    }
+   ]
+  },
+  {
+   "ty": "Capacity",
+   "q": "Does anyone have to report, audit or count what happens under this bill?",
+   "a": "No. There is no reporting requirement, inspector general role or audit, so Congress and the public would have no routine way to learn whether warrantless access had stopped.",
+   "f": [
+    "S19"
+   ]
+  },
+  {
+   "ty": "Best design",
+   "q": "What is the smallest set of changes that would make the text match what is promised?",
+   "a": "Define \"government\". Make the lawsuit cover violations of section 3119. Say how the section relates to existing surveillance statutes. Specify whose consent counts. Reach bulk collection and data already held. Add a suppression rule. The broader aim of ending the trade in this data would need a separate provision aimed at sellers.",
+   "f": [
+    "S1",
+    "S10",
+    "S17",
+    "S5",
+    "S3",
+    "S16",
+    "S20"
+   ]
+  },
+  {
+   "ty": "Enforcement",
+   "q": "Could a person sue the United States under the Federal Tort Claims Act and also sue the officer under new section 1979A?",
+   "a": "The Westfall Act, which normally makes a suit against the United States the only remedy for a federal employee's wrongful acts, does not apply to an action \"brought for a violation of a statute of the United States under which such action against an individual is otherwise authorized\" (28 U.S.C. 2679(b)(2)(B)), so a 1979A suit against the officer could proceed. But a judgment in a Federal Tort Claims Act case \"shall constitute a complete bar to any action by the claimant, by reason of the same subject matter, against the employee of the government whose act or omission gave rise to the claim\" (28 U.S.C. 2676). The bill does not address that bar, so a person who brings both claims and loses the tort claim may lose the 1979A claim as well.",
+   "f": [
+    "S25",
+    "S11"
+   ],
+   "s": [
+    {
+     "l": "28 U.S.C. 2679",
+     "u": "https://www.law.cornell.edu/uscode/text/28/2679"
+    },
+    {
+     "l": "28 U.S.C. 2676",
+     "u": "https://www.law.cornell.edu/uscode/text/28/2676"
+    }
+   ]
+  },
+  {
+   "ty": "Enforcement",
+   "q": "How long would a person have to file a suit under new section 1979A?",
+   "a": "The bill sets no deadline, but federal law supplies one. For civil actions under Acts of Congress enacted after December 1, 1990, \"Except as otherwise provided by law\", an action \"may not be commenced later than 4 years after the cause of action accrues\" (28 U.S.C. 1658(a)).",
+   "f": [
+    "S11"
+   ],
+   "s": [
+    {
+     "l": "28 U.S.C. 1658",
+     "u": "https://www.law.cornell.edu/uscode/text/28/1658"
+    }
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Would interviewing a witness about a suspect, or asking a business for its records about that suspect, count as a \"search\" that needs a warrant?",
+   "a": "On the broad reading of the definition, possibly. Section 3119(d)(1)(A) lists \"Any investigatory act purposefully directed at a specific person or entity, or the property of a specific person or entity, with the intent of obtaining information not otherwise available to the public.\" No exception in subsection (b) covers interviews or routine records requests, except the undefined consent exception. If the listed items must also intrude on a reasonable expectation of privacy, as S2 discusses, most such steps would fall outside the definition. The text does not settle which reading applies.",
+   "f": [
+    "S2",
+    "S5",
+    "S15"
+   ]
+  },
+  {
+   "ty": "Interaction",
+   "q": "Could section 3119 change what courts treat as a Fourth Amendment violation, so that conduct it forbids becomes suable under new section 1979A?",
+   "a": "The text does not say. Section 3119(e)(1) says the section shall not be construed to \"modify, supersede, or limit any existing constitutional protection\", and section 1979A reaches only rights \"secured by the Fourth Amendment\". A party could cite (e)(1) to argue that section 3119 leaves the constitutional standard where it was, which would keep statute-only violations outside the lawsuit described in S10. The clause does not by its words forbid a court from considering the statute when deciding what expectations of privacy are reasonable, so the effect is unsettled.",
+   "f": [
+    "S10",
+    "S2"
+   ],
+   "s": []
+  },
+  {
+   "ty": "Enforcement",
+   "q": "Who would pay a judgment against a federal officer under new section 1979A?",
+   "a": "The bill does not say. It names no indemnification rule, so payment would depend on existing agency policy. For Justice Department employees, a regulation provides that the Department \"may indemnify the defendant Department of Justice employee for any verdict, judgment, or other monetary award\" if the conduct was within the scope of employment and indemnification \"is in the interest of the United States, as determined by the Attorney General or his designee\" (28 CFR 50.15(c)(1)). Indemnification is therefore discretionary, and the bill does not change that.",
+   "f": [
+    "S25",
+    "S11"
+   ],
+   "s": [
+    {
+     "l": "28 CFR 50.15",
+     "u": "https://www.law.cornell.edu/cfr/text/28/50.15"
+    }
+   ]
+  },
+  {
+   "ty": "Enforcement",
+   "q": "Could a person use new section 1979A to get a court order stopping an agency's warrantless program, rather than damages?",
+   "a": "The text allows \"an action at law, suit in equity, or other proper proceeding for redress\", but it does not say whether an officer may be sued in an official capacity, and an agency is likely not a \"person\" (S25). Separately, existing law already provides that an action seeking relief other than money damages against an agency or an officer acting in an official capacity \"shall not be dismissed nor relief therein be denied on the ground that it is against the United States\" (5 U.S.C. 702). Whether 1979A adds anything to that route is not settled by the text.",
+   "f": [
+    "S25"
+   ],
+   "s": [
+    {
+     "l": "5 U.S.C. 702",
+     "u": "https://www.law.cornell.edu/uscode/text/5/702"
+    }
+   ]
+  },
+  {
+   "ty": "Enforcement",
+   "q": "What kinds of damages could a plaintiff recover under new section 1979A, and would a claim survive the death of a party?",
+   "a": "The text does not say. Under the parallel civil rights statute, a jury may award punitive damages \"when the defendant's conduct is shown to be motivated by evil motive or intent\" or \"when it involves reckless or callous indifference to the federally protected rights of others\" (Smith v. Wade, 1983), and survival of claims is governed by state law under 42 U.S.C. 1988, which \"provides the principal reference point in determining survival of civil rights actions\" (Robertson v. Wegmann, 1978). Whether courts would borrow these rules for 1979A, which copies section 1983's wording, is not established.",
+   "f": [
+    "S11"
+   ],
+   "s": [
+    {
+     "l": "Smith v. Wade (1983)",
+     "u": "https://www.law.cornell.edu/supremecourt/text/461/30"
+    },
+    {
+     "l": "Robertson v. Wegmann (1978)",
+     "u": "https://supreme.justia.com/cases/federal/us/436/584/"
+    }
+   ]
+  },
+  {
+   "ty": "Timing",
+   "q": "Would new section 1979A let people sue over searches that happened before the bill became law?",
+   "a": "The text does not say. Without an express command, a court asks whether applying a statute would \"increase a party's liability for past conduct\", and if so, \"our traditional presumption teaches that it does not govern absent clear congressional intent favoring such a result\" (Landgraf v. USI Film Products, 1994). A new damages action against officers would likely be treated that way, so claims would probably be limited to conduct after enactment. The bill also does not say how pending cases brought under the court-created Bivens remedy would be affected.",
+   "f": [
+    "S18",
+    "S11"
+   ],
+   "s": [
+    {
+     "l": "Landgraf v. USI Film Products (1994)",
+     "u": "https://supreme.justia.com/cases/federal/us/511/244/"
+    }
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Who may issue a warrant under section 3119, and under what procedure?",
+   "a": "The text requires \"a neutral and detached magistrate\" and does not say which courts or officers qualify, for example State judges, the Foreign Intelligence Surveillance Court or immigration judges, or which procedural rules apply. The phrase comes from Fourth Amendment case law, under which an issuing officer \"must be neutral and detached, and he must be capable of determining whether probable cause exists\", and the Court found \"no commandment\" that \"all warrant authority must reside exclusively in a lawyer or judge\" (Shadwick v. City of Tampa, 1972). Which tribunals Congress meant to authorize is not stated.",
+   "f": [
+    "S27"
+   ],
+   "s": [
+    {
+     "l": "Shadwick v. City of Tampa (1972)",
+     "u": "https://supreme.justia.com/cases/federal/us/407/345/"
+    }
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Could an officer posing as a friend or follower view a person's non-public social media posts without a warrant?",
+   "a": "The text does not say. The public-information exceptions in (b)(3) and (b)(4) cover information made available \"to a public audience\" or \"clearly accessible to the general public\", which friends-only posts are not. The consent exception in (b)(5) does not say whether consent obtained by deception counts (S5). Under current Fourth Amendment law, the Court has said it has never held that the Amendment protects \"a wrongdoer's misplaced belief that a person to whom he voluntarily confides his wrongdoing will not reveal it\" (Hoffa v. United States, 1966). Whether section 3119 changes that result for undercover online access is left open.",
+   "f": [
+    "S5",
+    "S6",
+    "S26"
+   ],
+   "s": [
+    {
+     "l": "Hoffa v. United States (1966)",
+     "u": "https://supreme.justia.com/cases/federal/us/385/293/"
+    }
+   ]
+  },
+  {
+   "ty": "Language",
+   "q": "Does the government \"access\" data when a company or person sends it unprompted, such as a tip?",
+   "a": "The text does not define \"access\". Section 3119(a)(2)(A) bars access \"regardless of whether the third party consents or cooperates\", which could be read to cover unsolicited disclosures or only government-initiated requests. Under current law the Fourth Amendment is wholly inapplicable \"to a search or seizure, even an unreasonable one, effected by a private individual not acting as an agent of the Government\" (United States v. Jacobsen, 1984). The bill does not say whether section 3119 departs from that rule. Mandatory reports are discussed in S15.",
+   "f": [
+    "S15",
+    "S20"
+   ],
+   "s": [
+    {
+     "l": "United States v. Jacobsen (1984)",
+     "u": "https://supreme.justia.com/cases/federal/us/466/109/"
+    }
+   ]
+  },
+  {
+   "ty": "Interaction",
+   "q": "Does section 3119 displace State laws that give more protection against government searches, or leave room for them?",
+   "a": "The text does not say. Section 3119 contains no preemption clause and no clause saving State law. Whether a State law adding further limits on searches would be affected would be decided under ordinary preemption principles, which the text does not address.",
+   "f": [
+    "S1"
+   ],
+   "s": []
+  },
+  {
+   "ty": "System and supply chain",
+   "q": "Is a company protected if it refuses a government request for data that comes without a warrant?",
+   "a": "The text does not say. Section 3119 places its rule on the government and gives a data holder no stated right to refuse, no protection against penalties for refusing, and no duty to refuse. A company's position would depend on the authority the government cited for the request and on whether that authority survives section 3119 (S17).",
+   "f": [
+    "S20",
+    "S17"
+   ],
+   "s": []
+  }
+ ],
+ "findings": [
+  {
+   "id": "S1",
+   "kind": "tradeoff",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "actors",
+   "pat": "Open term for the regulated actor",
+   "det": "word",
+   "a": {
+    "q": "The government",
+    "ctx": "The government shall not access"
+   },
+   "title": "The warrant requirement applies to \"the government\", a term the bill does not define.",
+   "plain": "The bill says \"the government\" may not access your data without a warrant and never says which governments. That openness could be a strength, reaching every agency at every level, or a gap, if it is read to mean federal law enforcement only.",
+   "tech": "Section 3119 uses \"the government\", \"government-initiated\" and \"a government entity or its agents\" without definition. Chapter 205 of title 18 governs federal criminal procedure, and new section 1979A reaches only action under color of federal law, both of which point toward a federal-only reading. One sponsor's release says local agencies are covered. If States are covered, a statutory rule broader than the Fourth Amendment as courts read it would need a constitutional basis for binding them, which invites challenge. A federal-only reading would not leave state and local surveillance unregulated. The Fourth Amendment binds those agencies directly and 42 U.S.C. 1983 supplies the remedy. Section 2711(4) of title 18 already defines \"governmental entity\" as \"a department or agency of the United States or any State or political subdivision thereof\", four sections from where this bill inserts section 3119. What a federal-only reading loses is the bill's additions to that floor, which have no counterpart in federal law for state and local agencies.",
+   "use": "A state or local agency argues the section does not apply to it. A federal agency obtains the same data from a state or local partner.",
+   "s": [
+    {
+     "l": "Rep. Boebert release: \"federal and local government agencies\"",
+     "u": "https://boebert.house.gov/media/press-releases/representatives-massie-boebert-introduce-surveillance-accountability-act"
+    },
+    {
+     "l": "18 U.S.C. 2711, definitions for the Stored Communications Act",
+     "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap121-sec2711.htm"
+    },
+    {
+     "l": "42 U.S.C. 1983",
+     "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap21-subchapI-sec1983.htm"
+    }
+   ],
+   "am": [
+    {
+     "id": "S1b",
+     "label": "Keep it open, but name the hard cases",
+     "instr": "Section 3119(d) of title 18, United States Code, as added by section 2(a), is amended by adding at the end the following: \"(3) Government.--The term 'government' includes any department, agency, or instrumentality of the United States, including any element of the intelligence community and any component of the Armed Forces; any State or political subdivision of a State; and any officer, employee, contractor, or agent of any of those entities.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "does not involve the use of enhanced surveillance technology or systematic monitoring.",
+       "w": "(3) Government.--The term \"government\" includes any department, agency, or instrumentality of the United States, including any element of the intelligence community and any component of the Armed Forces; any State or political subdivision of a State; and any officer, employee, contractor, or agent of any of those entities."
+      }
+     ],
+     "cost": "Uses \"includes\", which the House and Senate drafting manuals reserve for a definition that is not exhaustive, so the term stays open while the three documented gaps are named. Naming States outright raises the federalism question, which the narrower option avoids. Congress has settled words for this: 18 U.S.C. 2711(4) defines \"governmental entity\" as \"a department or agency of the United States or any State or political subdivision thereof\"."
+    },
+    {
+     "id": "S1a",
+     "label": "Define it as a closed list",
+     "instr": "Section 3119(d) of title 18, United States Code, as added by section 2(a), is amended by adding at the end the following: \"(3) Government.--The term 'government' means any department, agency, or instrumentality of the United States, including any element of the intelligence community and any component of the Armed Forces, any officer, employee, contractor, or agent thereof, and any State or local entity to the extent it acts jointly with, at the request of, or using funds provided by any of the foregoing.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "does not involve the use of enhanced surveillance technology or systematic monitoring.",
+       "w": "(3) Government.--The term \"government\" means any department, agency, or instrumentality of the United States, including any element of the intelligence community and any component of the Armed Forces, any officer, employee, contractor, or agent thereof, and any State or local entity to the extent it acts jointly with, at the request of, or using funds provided by any of the foregoing."
+      }
+     ],
+     "cost": "A closed definition gives certainty and loses the breadth of the open term: anything not listed is presumed excluded. This version also reaches States only through federal involvement."
+    }
+   ],
+   "inq": {
+    "q": "Which real actors fall on each side of the line depending on what \"the government\" means?",
+    "items": [
+     {
+      "h": "State police running searches for a federal agency",
+      "d": "Audit logs show Florida's wildlife police ran license plate lookups for Immigration and Customs Enforcement, with each search querying more than 5,000 camera networks. The federal agency had no contract with the camera company. If \"the government\" means federal agencies only, the state officer's search is outside the rule.",
+      "s": [
+       {
+        "l": "404 Media on Florida searches for ICE",
+        "u": "https://www.404media.co/floridas-wildlife-cops-are-searching-thousands-of-flock-cameras-for-ice/"
+       }
+      ]
+     },
+     {
+      "h": "Federal searches of locally collected data",
+      "d": "University of Washington researchers found Border Patrol ran hundreds if not thousands of searches of local police plate data through a nationwide lookup setting. California's attorney general wrote to 20 police departments about federal access and sued one.",
+      "s": [
+       {
+        "l": "NPR on federal mining of local plate data",
+        "u": "https://www.nhpr.org/2025-11-07/some-sanctuary-states-discover-feds-mining-local-license-plate-data"
+       }
+      ]
+     },
+     {
+      "h": "Military and intelligence components",
+      "d": "The disclosed purchases of location data were made by the Defense Intelligence Agency. The new section sits in the criminal procedure title of the U.S. Code, which governs law enforcement. The text does not say that defense and intelligence components are \"the government\" for this purpose.",
+      "s": [
+       {
+        "l": "DIA memo on buying location data",
+        "u": "https://www.nextgov.com/analytics-data/2021/01/dia-skips-warrants-us-phone-location-data-buying-it-bulk-memo-says/171618"
+       }
+      ]
+     },
+     {
+      "h": "The lawsuit is narrower than the rule",
+      "d": "Section 1979A reaches only persons acting under color of federal law. A state officer who runs a search for a federal agency could be sued, if at all, only under the existing civil rights statute and only for a constitutional violation.",
+      "s": []
+     }
+    ],
+    "open": "No court has read this language. The sponsors' releases disagree with each other on whether local agencies are covered."
+   },
+   "two": {
+    "m": "open_term",
+    "keep": [],
+    "close": [],
+    "dec": "Which entity construes \"the government\" in the first instance, given that the bill names no implementing agency and the cause of action reaches only federal actors?",
+    "views": [
+     {
+      "r": "spon",
+      "pos": "close",
+      "why": "One sponsor's release says local agencies are covered, which the text does not say.",
+      "s": [
+       {
+        "l": "Rep. Boebert release",
+        "u": "https://boebert.house.gov/media/press-releases/representatives-massie-boebert-introduce-surveillance-accountability-act"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Definition imports the doctrine the bill targets",
+   "det": "word",
+   "a": [
+    {
+     "q": "reasonable expectation of privacy"
+    },
+    {
+     "q": "significantly impinge on the privacy or security of a person",
+     "ctx": "A BILL To amend"
+    }
+   ],
+   "title": "The bill defines \"search\" by the reasonable-expectation-of-privacy test, from which the third-party doctrine derives.",
+   "plain": "The bill defines a search as something that intrudes on a \"reasonable expectation of privacy\". Courts used that same phrase to decide that people have no such expectation in data they share with companies. The bill's title uses yet another standard, searches that \"significantly impinge\" on privacy, which appears nowhere in the operative text.",
+   "tech": "The third-party doctrine holds that a person has no reasonable expectation of privacy in information voluntarily conveyed to a third party; the Supreme Court narrowed it for cell-site location records in 2018 without overruling it. The definition then lists items (A) through (C) after \"including the following\". It is unclear whether the listed items are searches regardless of the expectation test or only examples that must still satisfy it. Paragraph (a)(2) is drafted as a separate command and does not depend on the definition, which helps. The long title's phrase \"significantly impinge on the privacy or security of a person\" is a third formulation. Courts may consult a title to resolve ambiguity in the text, so the title gives a party arguing for a narrow reading one more thing to cite.",
+   "use": "A defendant agency argues that access to shared data is not a \"search\" under subsection (d) because no reasonable expectation of privacy exists, points to the title to say only significant intrusions were meant, and argues paragraph (a)(2) is limited the same way.",
+   "s": [
+    {
+     "l": "Carpenter v. United States (2018)",
+     "u": "https://www.law.cornell.edu/supremecourt/text/16-402"
+    }
+   ],
+   "am": [
+    {
+     "id": "S2a",
+     "label": "Make the list independent of the test",
+     "instr": "Section 3119(d)(1), as added by section 2(a), is amended by striking \"means any government-initiated act that intrudes upon an individual's reasonable expectation of privacy, including the following:\" and inserting \"means any government-initiated act that intrudes upon an individual's reasonable expectation of privacy, and, without regard to whether such an expectation exists under any judicial doctrine, each of the following:\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "means any government-initiated act that intrudes upon an individual's reasonable expectation of privacy, including the following:",
+       "w": "means any government-initiated act that intrudes upon an individual's reasonable expectation of privacy, and, without regard to whether such an expectation exists under any judicial doctrine, each of the following:"
+      }
+     ],
+     "cost": "A definition this broad, read with subparagraph (C), makes nearly any government handling of personal information a search. That increases the pressure for clear exceptions."
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Qualifier that excludes bulk activity",
+   "det": "word",
+   "a": [
+    {
+     "q": "specific person or entity",
+     "ctx": "directed at a specific person or entity, or the property"
+    },
+    {
+     "q": "a specific individual or entity",
+     "ctx": "collects information on a specific individual or entity"
+    }
+   ],
+   "title": "Two of the three definitions of \"search\" are limited to acts directed at a specific person.",
+   "plain": "Two of the three definitions of a search cover acts aimed at a \"specific\" person. Collecting data on everyone at once is, by its nature, not aimed at anyone specific.",
+   "tech": "Subparagraph (A) covers acts \"purposefully directed at a specific person or entity\". Subparagraph (B) covers surveillance that \"collects information on a specific individual or entity\". Only subparagraph (C) lacks the qualifier, and it has its own limit (see the next finding). Bulk or dragnet collection is the practice the sponsors describe as the problem.",
+   "use": "An agency characterizes a program as untargeted bulk acquisition, outside (A) and (B).",
+   "s": [],
+   "am": [
+    {
+     "id": "S3a",
+     "label": "Add bulk collection by name",
+     "instr": "Section 3119(d)(1), as added by section 2(a), is amended by adding at the end the following: \"(D) Bulk collection.--Any acquisition, retention, or querying of data described in subparagraph (C) that is not directed at a specific person, including acquisition in bulk or by subscription.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "(viii) financial transactions.",
+       "w": "(D) Bulk collection.--Any acquisition, retention, or querying of data described in subparagraph (C) that is not directed at a specific person, including acquisition in bulk or by subscription."
+      }
+     ],
+     "cost": "A warrant must particularly describe what is sought, so bulk acquisition would in practice be barred, not just regulated. That is a policy decision with consequences for agencies that analyze aggregate data for non-investigative purposes."
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Conjunctive where disjunctive is needed",
+   "det": "word",
+   "a": {
+    "q": "acquisition and analysis"
+   },
+   "title": "The phrase \"acquisition and analysis\" is conjunctive and may be read to require both acts.",
+   "plain": "The data definition covers the \"acquisition and analysis\" of personal data. Read strictly, an agency that searches data it already holds is analyzing without acquiring.",
+   "tech": "\"And\" is ordinarily conjunctive. Subsection (c) separately lists \"collection, retention, querying, or analysis\", which shows the drafters knew how to list the acts disjunctively. Queries of previously collected data are a central issue in the current surveillance debate.",
+   "use": "Data acquired before enactment, or acquired lawfully under another authority, is queried later without a warrant.",
+   "s": [
+    {
+     "l": "Coalition letter describing warrantless queries of collected data",
+     "u": "https://civilrights.org/wp-content/uploads/2026/04/April-702-Priorities-Coalition-Letter-1.pdf"
+    }
+   ],
+   "am": [
+    {
+     "id": "S4a",
+     "label": "List the acts separately",
+     "instr": "Section 3119(d)(1)(C), as added by section 2(a), is amended by striking \"acquisition and analysis\" and inserting \"acquisition, retention, querying, or analysis\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "acquisition and analysis",
+       "w": "acquisition, retention, querying, or analysis"
+      }
+     ],
+     "cost": "Making retention itself a search needs a transition rule for data agencies hold today."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "S5",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "exceptions",
+   "pat": "Exception without a holder",
+   "det": "word",
+   "a": {
+    "q": "(5) Searches conducted with consent."
+   },
+   "title": "The consent exception does not specify whose consent is required.",
+   "plain": "Searches \"with consent\" need no warrant. The bill does not say whose consent counts: the person the data is about, or the company holding it.",
+   "tech": "Paragraph (a)(2)(A) bars access to third-party data \"regardless of whether the third party consents\", and (a)(2)(B) restricts waiver by contract unless \"knowing, voluntary, and explicit\". But subsection (b) is introduced by \"The following may be conducted without a warrant\" and paragraph (5) is unqualified. Only (a)(1) is expressly made subject to subsection (b), so how (b)(5) interacts with (a)(2) is left to inference.",
+   "use": "A click-through that is labeled knowing, voluntary and explicit satisfies (a)(2)(B), and consent under (b)(5) is then claimed for everything that follows.",
+   "s": [],
+   "am": [
+    {
+     "id": "S5a",
+     "label": "Specify the consenting person",
+     "instr": "Section 3119(b)(5), as added by section 2(a), is amended to read as follows: \"(5) Searches conducted with the knowing and voluntary consent of the individual whose person, property, or information is searched, given to the government for the specific search, which may not be supplied by a third party that holds the information or inferred from terms of service.\"",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "(5) Searches conducted with consent.",
+       "w": "(5) Searches conducted with the knowing and voluntary consent of the individual whose person, property, or information is searched, given to the government for the specific search, which may not be supplied by a third party that holds the information or inferred from terms of service."
+      }
+     ],
+     "cost": "Third-party consent has legitimate uses, such as a business reporting a crime against itself using its own records. A carve-out for a third party's own business records about its own victimization may be needed."
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Exception that can absorb the rule",
+   "det": "word",
+   "a": {
+    "q": "voluntarily made available by a person or entity to a public audience"
+   },
+   "title": "The public-information exception does not require that the subject of the information be the person who made it public.",
+   "plain": "Information \"made available by a person or entity to a public audience\" needs no warrant. The text does not require that the person the information is about be the one who made it public.",
+   "tech": "Paragraph (b)(3) turns on publication \"by a person or entity\", any person or entity. Agencies have described purchased datasets as commercially or publicly available. Subsection (c) limits the exceptions for data \"exposed to public view or accessible to a third party\", but only \"with respect to data gathered by entering a public place\" and similar settings.",
+   "use": "A dataset offered for sale to any buyer is treated as made available to a public audience.",
+   "s": [
+    {
+     "l": "Declassified report on commercially available information",
+     "u": "https://whowhatwhy.org/science/technology/declassified-report-govt-buys-reams-of-data-on-us-citizens-with-few-safeguards/"
+    }
+   ],
+   "am": [
+    {
+     "id": "S6a",
+     "label": "Tie publication to the individual",
+     "instr": "Section 3119(b)(3), as added by section 2(a), is amended by striking \"voluntarily made available by a person or entity to a public audience\" and inserting \"voluntarily made available to the general public, without charge, by the individual to whom the information pertains\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "voluntarily made available by a person or entity to a public audience",
+       "w": "voluntarily made available to the general public, without charge, by the individual to whom the information pertains"
+      }
+     ],
+     "cost": "Narrowing this far could require a warrant to read a news article about someone. Paragraph (4), which covers news outlets and public records, would carry that load and should be checked alongside."
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Limitation with tangled syntax",
+   "det": "structure",
+   "a": {
+    "q": "with respect to data gathered by entering a public place"
+   },
+   "title": "The provision on facial recognition and license plate readers is syntactically ambiguous and may be read narrowly.",
+   "plain": "The sentence meant to protect people from face scanning and license plate tracking is a single long clause with several conditions. It can be read to cover much less than the sponsors describe.",
+   "tech": "Subsection (c) is a rule of construction for the exceptions, not a prohibition. It applies \"if the person associated with the collected identifiers did not express informed and voluntary consent to such collection with respect to data gathered by entering a public place, operating a motor vehicle on a public roadway, or patronizing a private establishment open to the public\". The trailing \"with respect to\" phrase can modify the consent or the whole rule. The two listed data types follow \"including\", leaving open whether other data is covered.",
+   "use": "Data gathered in a setting not listed, such as an online platform, is argued to be outside the limitation.",
+   "s": [],
+   "am": [
+    {
+     "id": "S8a",
+     "label": "Restate as a direct prohibition",
+     "instr": "Section 3119(c), as added by section 2(a), is amended by striking \"The exceptions described in subsection (b) shall not be construed to permit the warrantless collection, retention, querying, or analysis of data exposed to public view or accessible to a third party if the person associated with the collected identifiers did not express informed and voluntary consent to such collection with respect to data gathered by entering a public place, operating a motor vehicle on a public roadway, or patronizing a private establishment open to the public, including--\" and inserting \"Notwithstanding subsection (b), the government may not, without a warrant, collect, retain, query, or analyze any of the following data about an individual who has not given informed and voluntary consent to the government, regardless of where or how the data was gathered:\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "The exceptions described in subsection (b) shall not be construed to permit the warrantless collection, retention, querying, or analysis of data exposed to public view or accessible to a third party if the person associated with the collected identifiers did not express informed and voluntary consent to such collection with respect to data gathered by entering a public place, operating a motor vehicle on a public roadway, or patronizing a private establishment open to the public, including--",
+       "w": "Notwithstanding subsection (b), the government may not, without a warrant, collect, retain, query, or analyze any of the following data about an individual who has not given informed and voluntary consent to the government, regardless of where or how the data was gathered:"
+      }
+     ],
+     "cost": "A flat rule would reach ordinary uses such as checking a plate during a traffic stop. Exception (2) covers identity documents but not plates, so the stop-and-check case needs its own treatment."
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Savings clause wider than the rule",
+   "det": "word",
+   "a": {
+    "q": "searches incident to ordinary criminal law enforcement encounters"
+   },
+   "title": "The savings clause for \"ordinary\" law enforcement encounters does not define the term.",
+   "plain": "The bill says nothing in it restricts searches \"incident to ordinary criminal law enforcement encounters\". It does not say what makes an encounter ordinary.",
+   "tech": "Paragraph (e)(3) preserves authority to conduct detentions, frisks, arrests \"or searches incident to ordinary criminal law enforcement encounters\". The familiar doctrine is search incident to arrest. \"Incident to ... encounters\" is broader and undefined, and a rule of construction that preserves existing authority can be argued to override the new warrant rule wherever the two meet.",
+   "use": "A device search during a routine stop is defended as incident to an ordinary encounter.",
+   "s": [],
+   "am": [
+    {
+     "id": "S9a",
+     "label": "Use the recognized doctrine",
+     "instr": "Section 3119(e)(3), as added by section 2(a), is amended by striking \"searches incident to ordinary criminal law enforcement encounters\" and inserting \"searches of the person incident to a lawful arrest, not including any search of the contents of an electronic device\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "searches incident to ordinary criminal law enforcement encounters",
+       "w": "searches of the person incident to a lawful arrest, not including any search of the contents of an electronic device"
+      }
+     ],
+     "cost": "Narrower than current practice in some settings; law enforcement groups would object."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "enforcement",
+   "pat": "Remedy does not reach the new rule",
+   "det": "structure",
+   "a": {
+    "q": "secured by the Fourth Amendment, shall be liable"
+   },
+   "title": "The cause of action covers constitutional violations and does not extend to the bill's statutory warrant requirement.",
+   "plain": "The bill creates a new warrant rule in one section and a right to sue in another. The right to sue covers violations of the Fourth Amendment, not violations of the new rule. Where the new rule goes further than courts say the Constitution does, there may be nothing to sue over.",
+   "tech": "Section 1979A creates liability for deprivation of rights \"secured by the Fourth Amendment\". Section 3119 is a statute. Its purpose is to require warrants in situations, such as third-party data, where current doctrine says the Fourth Amendment does not. A violation of 3119 that is not also a constitutional violation falls outside 1979A, and 3119 has no remedy clause of its own.",
+   "use": "An agency concedes a statutory violation and wins dismissal because no constitutional right was infringed.",
+   "s": [
+    {
+     "l": "Carpenter v. United States (2018), on the current reach of the Fourth Amendment for third-party records",
+     "u": "https://www.law.cornell.edu/supremecourt/text/16-402"
+    }
+   ],
+   "am": [
+    {
+     "id": "S10a",
+     "label": "Add the statute to the cause of action",
+     "instr": "Section 1979A(a) of the Revised Statutes, as added by section 3(a), is amended by striking \"secured by the Fourth Amendment, shall be liable\" and inserting \"secured by the Fourth Amendment or by section 3119 of title 18, United States Code, shall be liable\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "secured by the Fourth Amendment, shall be liable",
+       "w": "secured by the Fourth Amendment or by section 3119 of title 18, United States Code, shall be liable"
+      }
+     ],
+     "cost": "Expands personal liability for federal employees to a new and untested statutory standard. Expect pressure to add a good-faith defense, which is the next finding."
+    }
+   ],
+   "inq": {
+    "q": "Which of the practices the bill targets would violate the new rule but not the Fourth Amendment as courts now read it?",
+    "items": [
+     {
+      "h": "Bank and financial records",
+      "d": "The Supreme Court held in 1976 that a customer has no Fourth Amendment interest in records held by a bank. The 2018 Carpenter decision said it did not disturb that rule. Warrantless access to bank records would breach new section 3119 and still not be a deprivation of a right \"secured by the Fourth Amendment\".",
+      "s": [
+       {
+        "l": "Carpenter v. United States (2018)",
+        "u": "https://www.law.cornell.edu/supremecourt/text/16-402"
+       }
+      ]
+     },
+     {
+      "h": "Phone and internet metadata",
+      "d": "The same is true of numbers dialed and similar records under the 1979 decision Carpenter also left in place.",
+      "s": [
+       {
+        "l": "Carpenter v. United States (2018)",
+        "u": "https://www.law.cornell.edu/supremecourt/text/16-402"
+       }
+      ]
+     },
+     {
+      "h": "Data bought from brokers",
+      "d": "The Supreme Court has not ruled on purchased data. At least one agency has taken the position that the 2018 ruling does not require a warrant for it.",
+      "s": [
+       {
+        "l": "DIA memo on buying location data",
+        "u": "https://www.nextgov.com/analytics-data/2021/01/dia-skips-warrants-us-phone-location-data-buying-it-bulk-memo-says/171618"
+       }
+      ]
+     },
+     {
+      "h": "Facial recognition and plate readers in public",
+      "d": "The Supreme Court has not held that either is a search. Subsection (c) of the bill tries to protect against both, and the lawsuit would not follow.",
+      "s": []
+     }
+    ],
+    "open": "Lower courts differ on some of these practices. The point holds wherever a court finds no constitutional search."
+   }
+  },
+  {
+   "id": "S12",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Reference loses its meaning when codified",
+   "det": "word",
+   "a": {
+    "q": "to enforce this Act"
+   },
+   "title": "The attorney's fees provision refers to \"this Act\" in text that would be inserted into existing law.",
+   "plain": "The attorney's fees clause refers to suits \"to enforce this Act\". The clause is being inserted into an old compilation of laws, where \"this Act\" has no clear meaning.",
+   "tech": "Section 1979A(b) is new text of the Revised Statutes. Inside inserted text, \"this Act\" would ordinarily be read as the statute being amended, not the Surveillance Accountability Act. The parallel fee provision for civil rights suits refers to the sections by number.",
+   "use": "A fee award is contested on the ground that the suit enforces a section, not an Act.",
+   "s": [],
+   "am": [
+    {
+     "id": "S12a",
+     "label": "Refer to the section",
+     "instr": "Section 1979A(b), as added by section 3(a), is amended by striking \"to enforce this Act\" and inserting \"to enforce this section\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "to enforce this Act",
+       "w": "to enforce this section"
+      }
+     ],
+     "cost": "None."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "S13",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Drafting errors",
+   "det": "word",
+   "a": [
+    {
+     "q": "Definitons"
+    },
+    {
+     "q": "Searched",
+     "ctx": "(6) Searched conducted"
+    },
+    {
+     "q": "new outlets"
+    },
+    {
+     "q": "United States Code, amended by"
+    }
+   ],
+   "title": "The introduced text contains four drafting errors.",
+   "plain": "The text misspells \"Definitions\", says \"Searched conducted\" where it means \"Searches conducted\", says \"new outlets\" where it means \"news outlets\", and leaves the word \"is\" out of an amending instruction.",
+   "tech": "Three are harmless. \"New outlets\" in an exception could be argued to mean something other than news organizations. The clerical amendment \"United States Code, amended by adding\" lacks an operative verb.",
+   "use": "Minimal, but errors in an exception clause are the kind that get litigated.",
+   "s": [],
+   "am": [
+    {
+     "id": "S13a",
+     "label": "Correct all four",
+     "instr": "Strike \"Definitons\" and insert \"Definitions\"; strike \"Searched conducted\" and insert \"Searches conducted\"; strike \"new outlets\" and insert \"news outlets\"; in section 2(b), insert \"is\" before \"amended\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "Definitons",
+       "w": "Definitions"
+      },
+      {
+       "t": "replace",
+       "q": "Searched",
+       "ctx": "(6) Searched conducted",
+       "w": "Searches"
+      },
+      {
+       "t": "replace",
+       "q": "new outlets",
+       "w": "news outlets"
+      },
+      {
+       "t": "replace",
+       "q": "United States Code, amended by",
+       "w": "United States Code, is amended by"
+      }
+     ],
+     "cost": "None."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "S15",
+   "kind": "tradeoff",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "Rule broader than its target",
+   "det": "word",
+   "a": {
+    "q": "any data, metadata, or personal information held by a third party"
+   },
+   "title": "The third-party data prohibition, read literally, extends to routine regulatory reporting.",
+   "plain": "The ban covers \"any data\" held by a third party. Read literally, that includes records agencies collect every day outside of surveillance, such as reports that banks and employers are required to file.",
+   "tech": "Paragraph (a)(2)(A) is not limited to data about individuals, to investigations, or to compelled or purchased access. Mandatory reporting schemes, regulatory inspections and civil subpoenas all involve the government accessing data held by third parties. Courts faced with a rule this broad and no override clause tend to read it narrowly to avoid upending other statutes, and the narrowing can cut into the intended coverage.",
+   "use": "The breadth becomes the argument for a narrow reading across the board.",
+   "s": [],
+   "am": [
+    {
+     "id": "S15a",
+     "label": "Aim the rule at personal data sought for investigation or intelligence",
+     "instr": "Section 3119(a)(2)(A), as added by section 2(a), is amended by striking \"any data, metadata, or personal information held by a third party\" and inserting \"any data, metadata, or personal information pertaining to an identifiable individual that is held by a third party, for any law enforcement, intelligence, or investigative purpose\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "any data, metadata, or personal information held by a third party",
+       "w": "any data, metadata, or personal information pertaining to an identifiable individual that is held by a third party, for any law enforcement, intelligence, or investigative purpose"
+      }
+     ],
+     "cost": "A purpose limit creates its own gap: data gathered for an administrative purpose can later be shared with investigators. A use restriction would be needed alongside."
+    }
+   ],
+   "aud": "pro"
+  },
+  {
+   "id": "S7",
+   "kind": "tradeoff",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Undefined traditional exception",
+   "det": "word",
+   "a": {
+    "q": "exigent circumstances"
+   },
+   "title": "The exigent-circumstances exception is undefined and carries no requirement of after-the-fact review.",
+   "plain": "Emergencies are exempt from the warrant rule. The bill does not define an emergency or require anyone to review the claim afterward.",
+   "tech": "Leaving the term undefined imports existing doctrine, which is a reasonable drafting choice. Other surveillance statutes that allow emergency access pair it with after-the-fact court approval within a fixed time.",
+   "use": "Emergency access becomes routine where no one reviews it.",
+   "s": [],
+   "am": []
+  },
+  {
+   "id": "S11",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Silence on immunity defenses",
+   "det": "absence",
+   "where": "New section 1979A",
+   "title": "The cause of action does not address whether qualified immunity applies.",
+   "plain": "The new right to sue copies the wording of the main civil rights statute. Courts let officials sued under that statute avoid damages unless the right was already clearly established. The bill does not say whether the same defense applies here.",
+   "tech": "Section 1979A(a) tracks section 1979 of the Revised Statutes (42 U.S.C. 1983). Qualified immunity under that statute is a judicial doctrine, and a court would likely carry it over to parallel text absent a contrary instruction. For new surveillance technologies, the law is rarely clearly established. The Supreme Court has also sharply limited court-created damages suits against federal officers, which is why a statutory action matters and why its details do.",
+   "use": "Damages claims fail at the outset on immunity grounds even where a violation occurred.",
+   "s": [
+    {
+     "l": "Egbert v. Boule (2022)",
+     "u": "https://law.justia.com/cases/federal/us/596/21-147/"
+    }
+   ],
+   "am": [
+    {
+     "id": "S11a",
+     "label": "Address the defense and set minimum damages",
+     "instr": "Section 1979A, as added by section 3(a), is amended by redesignating subsection (d) as subsection (e) and inserting after subsection (c) the following: \"(d) Defenses; Damages.--It shall not be a defense to an action under this section that the right was not clearly established at the time of the deprivation. A prevailing plaintiff shall recover the greater of actual damages or liquidated damages of $10,000 for each violation.\"",
+     "ops": [
+      {
+       "t": "insert",
+       "before": "(d) Rule of Construction.--Nothing in this section shall be construed to authorize a Federal employee",
+       "w": "(d) Defenses; Damages.--It shall not be a defense to an action under this section that the right was not clearly established at the time of the deprivation. A prevailing plaintiff shall recover the greater of actual damages or liquidated damages of $10,000 for each violation."
+      },
+      {
+       "t": "replace",
+       "q": "(d) Rule of Construction.--Nothing in this section shall be construed to authorize a Federal employee",
+       "w": "(e) Rule of Construction.--Nothing in this section shall be construed to authorize a Federal employee"
+      }
+     ],
+     "cost": "Removing immunity for federal employees is contested and would draw opposition from law enforcement and national security agencies. An alternative is to make the United States, not the individual, the liable party."
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "No exclusion of evidence",
+   "det": "absence",
+   "where": "New section 3119",
+   "title": "The bill contains no exclusionary rule for evidence obtained in violation of the warrant requirement.",
+   "plain": "The bill does not say that evidence obtained without a required warrant must be kept out of court. Without that, the main everyday check on unlawful searches is missing for anything the bill adds beyond the Constitution.",
+   "tech": "Suppression is a constitutional remedy. For purely statutory violations, courts generally do not exclude evidence unless the statute says so, as the federal wiretap law does.",
+   "use": "Data obtained in violation of section 3119 is used in prosecutions and other proceedings.",
+   "s": [],
+   "am": [
+    {
+     "id": "S16a",
+     "label": "Add an exclusion rule",
+     "instr": "Add at the end of the bill the following new section: \"SEC. __. EXCLUSION OF EVIDENCE. No information obtained in violation of section 3119 of title 18, United States Code, and no evidence derived therefrom, may be received in evidence or otherwise used in any trial, hearing, or other proceeding in or before any court, grand jury, department, agency, or other authority of the United States, a State, or a political subdivision thereof.\"",
+     "ops": [
+      {
+       "t": "append",
+       "w": "SEC. __. EXCLUSION OF EVIDENCE.\nNo information obtained in violation of section 3119 of title 18, United States Code, and no evidence derived therefrom, may be received in evidence or otherwise used in any trial, hearing, or other proceeding in or before any court, grand jury, department, agency, or other authority of the United States, a State, or a political subdivision thereof."
+      }
+     ],
+     "cost": "Exclusion can end prosecutions over drafting ambiguities elsewhere in the bill, which raises the stakes on every other finding."
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "No statement of relationship to existing law",
+   "det": "absence",
+   "where": "New section 3119",
+   "title": "The bill does not state how it interacts with existing statutes that authorize collection without a probable-cause warrant.",
+   "plain": "Several laws already let agencies get data without a probable-cause warrant, including foreign intelligence law. This bill does not mention them or say that it wins if they conflict.",
+   "tech": "There is no statement of how the section relates to other law and no conforming amendment to the Stored Communications Act, the national security letter statutes, the Foreign Intelligence Surveillance Act or financial reporting laws. Implied repeals are disfavored, and a specific statute ordinarily controls over a general one. Paragraph (e)(1) says the section does not \"authorize surveillance that would otherwise be unlawful\" but is silent on surveillance that is otherwise lawful. The Senate drafting manual advises against a general \"notwithstanding any other provision of law\" clause, on the ground that it is unlikely to have effect, and tells drafters to identify and cite the conflicting law.",
+   "use": "An agency continues to use a specific existing authority and argues the general warrant rule left it intact. This is the most direct route around the bill for intelligence agencies.",
+   "s": [
+    {
+     "l": "Coverage of the bill alongside the section 702 debate",
+     "u": "https://www.biometricupdate.com/202604/us-bill-would-require-warrants-for-digital-surveillance-biometric-searches"
+    },
+    {
+     "l": "CDT issue brief: the data broker loophole",
+     "u": "https://cdt.org/insights/cdt-issue-brief-the-data-broker-loophole/"
+    },
+    {
+     "l": "Senate Legislative Drafting Manual (1997)",
+     "u": "https://law.yale.edu/sites/default/files/documents/pdf/Faculty/SenateOfficeoftheLegislativeCounsel_LegislativeDraftingManual%281997%29.pdf"
+    }
+   ],
+   "am": [
+    {
+     "id": "S17a",
+     "label": "Name the laws it overrides",
+     "instr": "Add at the end of the bill the following new section: \"SEC. __. RELATIONSHIP TO OTHER LAW. Section 3119 of title 18, United States Code, shall apply to any search of, or access to data pertaining to, a United States person or a person located in the United States that is conducted under chapter 121 of such title, section 2709 of such title, or title VII of the Foreign Intelligence Surveillance Act of 1978 (50 U.S.C. 1881 et seq.), and each such provision is superseded to the extent it authorizes such a search or access without a warrant described in section 3119(a)(1) of such title.\"",
+     "ops": [
+      {
+       "t": "append",
+       "w": "SEC. __. RELATIONSHIP TO OTHER LAW.\nSection 3119 of title 18, United States Code, shall apply to any search of, or access to data pertaining to, a United States person or a person located in the United States that is conducted under chapter 121 of such title, section 2709 of such title, or title VII of the Foreign Intelligence Surveillance Act of 1978 (50 U.S.C. 1881 et seq.), and each such provision is superseded to the extent it authorizes such a search or access without a warrant described in section 3119(a)(1) of such title."
+      }
+     ],
+     "cost": "Cites each affected law by name, as the Senate drafting manual advises, in place of a general override. Anything not named survives, so the list has to be complete: financial reporting law and administrative subpoenas are left out here and would continue. It would restructure intelligence collection that touches Americans and move the bill to additional committees. Naming each law by its numbered subdivision also carries the risk that a later law renumbers the cited subdivision, which would sever the reference without amending this Act."
+    }
+   ],
+   "inq": {
+    "q": "Which specific existing authorities let agencies obtain covered data on less than a probable-cause warrant?",
+    "items": [
+     {
+      "h": "Foreign intelligence collection under section 702",
+      "d": "Nearly 250,000 targets in 2022, approved by annual court certification and not by individual warrants. The FBI ran roughly 119,000 searches of the collected data using Americans' identifiers that year.",
+      "s": [
+       {
+        "l": "EPIC summary of the ODNI transparency report",
+        "u": "https://epic.org/new-odni-national-security-transparency-report-reveals-steady-increase-in-section-702-surveillance-continued-warrantless-querying-issues/"
+       }
+      ]
+     },
+     {
+      "h": "Court orders under the Stored Communications Act",
+      "d": "18 U.S.C. 2703(d) lets a court order disclosure of records on \"specific and articulable facts\", a lower standard than probable cause.",
+      "s": []
+     },
+     {
+      "h": "National security letters",
+      "d": "18 U.S.C. 2709 lets the FBI demand subscriber and transaction records on its own certification, with no judge.",
+      "s": []
+     },
+     {
+      "h": "Mandatory bank reporting",
+      "d": "31 U.S.C. 5318(g) requires banks to file suspicious activity reports with Treasury. The government receives financial data about named individuals with no warrant and no request.",
+      "s": []
+     },
+     {
+      "h": "Administrative subpoenas",
+      "d": "Dozens of statutes let agencies subpoena business records without a court, for example 21 U.S.C. 876 for drug investigations.",
+      "s": []
+     },
+     {
+      "h": "Executive Order 12333",
+      "d": "Intelligence collection abroad proceeds under presidential authority, not statute. A general amendment to title 18 does not mention it.",
+      "s": []
+     }
+    ],
+    "open": "Statute citations are given so they can be checked; the sections themselves were not opened in this pass. The 2022 figures are the most recent that were verified."
+   },
+   "two": {
+    "m": "narrow_scope",
+    "keep": [],
+    "close": [],
+    "dec": "Is the bill intended to alter intelligence collection or only law enforcement practice?",
+    "views": [
+     {
+      "r": "opp",
+      "pos": "keep",
+      "why": "Favor renewing current law and taking up reform afterward.",
+      "s": [
+       {
+        "l": "Coverage of the reauthorization debate",
+        "u": "https://www.breitbart.com/politics/2026/04/23/house-republican-leadership-unveils-latest-spy-powers-bill-without-warrant-requirement/"
+       }
+      ]
+     },
+     {
+      "r": "priv",
+      "pos": "close",
+      "why": "A coalition of groups has asked for a warrant rule on queries of intelligence data and for the broker loophole to be closed.",
+      "s": [
+       {
+        "l": "Coalition letter on surveillance priorities",
+        "u": "https://civilrights.org/wp-content/uploads/2026/04/April-702-Priorities-Coalition-Letter-1.pdf"
+       }
+      ]
+     },
+     {
+      "r": "spon",
+      "pos": "close",
+      "why": "The lead sponsor has said there should be no reauthorization without a warrant requirement.",
+      "s": [
+       {
+        "l": "Reclaim The Net coverage",
+        "u": "https://reclaimthenet.org/surveillance-accountability-act"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S22",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "conflict",
+   "pat": "The party judges its own compliance",
+   "det": "absence",
+   "where": "Section 2",
+   "title": "Under the Surveillance Accountability Act, each agency would decide whether its own data collection requires a warrant under section 3119, with no independent review when it decides that none is required.",
+   "plain": "Section 3119, as the Surveillance Accountability Act would add it, requires a warrant from a neutral magistrate for a search. The agency that wants the data would decide in the first instance whether its conduct is a search and whether an exception for consent, public information or exigent circumstances applies. A judge would review the matter only if the agency concluded that a warrant was needed. The bill requires no report, audit or notice covering the cases in which the agency concluded that it was not.",
+   "tech": "The warrant requirement supplies an independent check for searches that reach a court. The decisions that determine whether a matter reaches a court are left to the investigating agency, which benefits from a narrow reading of \"search\" and a broad reading of the exceptions in section 3119(b). The cause of action in section 1979A depends on the person searched learning of the search, and the bill has no notice requirement.",
+   "use": "An agency could classify a data acquisition as outside section 3119, or as within the consent or exigent circumstances exception, and no court, inspector general or member of the public would be told of that decision.",
+   "s": [],
+   "am": [
+    {
+     "id": "S22a",
+     "label": "Yearly audit of decisions not to seek a warrant",
+     "instr": "Section 3119 of title 18, United States Code, as added by section 2 of this Act, is amended by adding at the end the following new subsection: \"Audit.--The Inspector General of each agency that acquires data in reliance on an exception in subsection (b) shall audit a sample of those acquisitions each year and shall submit a report on the results to Congress, with a public summary.\".",
+     "ops": [
+      {
+       "t": "append",
+       "w": "Audit.--The Inspector General of each agency that acquires data in reliance on an exception in subsection (b) shall audit a sample of those acquisitions each year and shall submit a report on the results to Congress, with a public summary."
+      }
+     ],
+     "cost": "A yearly audit by each agency's Inspector General would add cost, and a public summary would have to be written so that it does not expose investigative methods. Inspectors general are appointed within the executive branch, so an audit is less independent than review by a court."
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "No effective date or transition",
+   "det": "absence",
+   "where": "End of bill",
+   "title": "The bill specifies no effective date and no rule for data already in agency possession.",
+   "plain": "The bill does not say when it takes effect or what happens to data agencies already have.",
+   "tech": "Without an effective date, the Act takes effect on enactment. There is no provision on retention, deletion or continued querying of data acquired earlier, and no treatment of pending investigations.",
+   "use": "Existing datasets remain available.",
+   "s": [],
+   "am": []
+  },
+  {
+   "id": "S19",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "information",
+   "pat": "No reporting or audit",
+   "det": "absence",
+   "where": "End of bill",
+   "title": "The bill imposes no reporting, audit or inspector general requirement.",
+   "plain": "The bill has no reporting requirement, audit or inspector general role. There would be no regular way to know whether agencies had stopped.",
+   "tech": "Surveillance statutes commonly require annual reports of orders sought and granted and periodic inspector general review. The lawsuit depends on people learning they were searched, and the bill has no notice requirement.",
+   "use": "Violations that are never disclosed are never challenged.",
+   "s": [],
+   "am": []
+  },
+  {
+   "id": "S21",
+   "kind": "notice",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "symbolic",
+   "pat": "Promise without a provision",
+   "det": "absence",
+   "where": "Section 2",
+   "title": "A provision described in a sponsor's announcement, on federal pressure to share locally collected data, does not appear in the introduced text.",
+   "plain": "One sponsor's announcement says the bill would stop federal agencies from pressuring local police to share surveillance data. No such provision appears in the introduced text.",
+   "tech": "The release lists a prohibition on federal pressure on local law enforcement to share warrantlessly collected data. The text contains no provision on intergovernmental sharing, grant conditions or fusion centers. The provision may have been in an earlier draft.",
+   "use": "Readers relying on the announcement believe the practice is addressed.",
+   "s": [
+    {
+     "l": "Rep. Boebert press release",
+     "u": "https://boebert.house.gov/media/press-releases/representatives-massie-boebert-introduce-surveillance-accountability-act"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "S20",
+   "kind": "notice",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "market",
+   "pat": "Demand side only",
+   "det": "external",
+   "where": "Outside the text",
+   "title": "The bill restricts government acquisition from data brokers and does not regulate the collection or sale of the data.",
+   "plain": "The bill tells the government not to access brokered data without a warrant. It does not stop companies from collecting that data or selling it. The data would still exist, and any gap in the government-side rule leads back to it.",
+   "tech": "Disclosed practice shows why this matters: a 2021 Defense Intelligence Agency memo described purchases of commercial location data, and a declassified 2022 report described intelligence community purchases of commercially available information at scale. Supply-side designs exist. Montana in 2025 barred its own agencies from buying such data, and the House in 2024 passed a bill aimed at government purchases from brokers. None of these ends the collection itself. One federal statute now reaches the sale itself. The Protecting Americans' Data from Foreign Adversaries Act of 2024, codified at 15 U.S.C. 9901, makes it unlawful for a data broker to sell personally identifiable sensitive data of a United States individual to a foreign adversary country or an entity controlled by one. It reaches four countries, defines a data broker as an entity selling data it did not collect directly from the individuals, and is enforced by the Federal Trade Commission with no private right of action. So the gap is narrower than untouched and wider than closed.",
+   "use": "Any agency or partner outside the bill's reach can still buy.",
+   "s": [
+    {
+     "l": "DIA memo on buying location data",
+     "u": "https://www.nextgov.com/analytics-data/2021/01/dia-skips-warrants-us-phone-location-data-buying-it-bulk-memo-says/171618"
+    },
+    {
+     "l": "Declassified report on commercially available information",
+     "u": "https://whowhatwhy.org/science/technology/declassified-report-govt-buys-reams-of-data-on-us-citizens-with-few-safeguards/"
+    },
+    {
+     "l": "Montana closes the data broker loophole",
+     "u": "https://www.eff.org/deeplinks/2025/05/montana-becomes-first-state-close-law-enforcement-data-broker-loophole"
+    },
+    {
+     "l": "Protecting Americans' Data from Foreign Adversaries Act of 2024, Public Law 118-50",
+     "u": "https://www.govinfo.gov/content/pkg/PLAW-118publ50/html/PLAW-118publ50.htm"
+    },
+    {
+     "l": "Data Security Program final rule, 90 Fed. Reg. 1636",
+     "u": "https://www.govinfo.gov/content/pkg/FR-2025-01-08/html/2024-31486.htm"
+    }
+   ],
+   "am": [
+    {
+     "id": "S20a",
+     "label": "Option for the broader aim: act on the seller",
+     "instr": "Add at the end of the bill the following new section: \"SEC. __. PROHIBITION ON PROVIDING COVERED DATA TO GOVERNMENT ENTITIES. (a) No data broker may sell, license, or otherwise provide data described in section 3119(d)(1)(C) of title 18, United States Code, to any Federal, State, local, or foreign government entity, or to any person acting on behalf of such an entity, except as required by a warrant. (b) A violation of this section shall be treated as an unfair or deceptive act or practice under section 18(a)(1)(B) of the Federal Trade Commission Act.\"",
+     "ops": [
+      {
+       "t": "append",
+       "w": "SEC. __. PROHIBITION ON PROVIDING COVERED DATA TO GOVERNMENT ENTITIES.\n(a) No data broker may sell, license, or otherwise provide data described in section 3119(d)(1)(C) of title 18, United States Code, to any Federal, State, local, or foreign government entity, or to any person acting on behalf of such an entity, except as required by a warrant.\n(b) A violation of this section shall be treated as an unfair or deceptive act or practice under section 18(a)(1)(B) of the Federal Trade Commission Act."
+      }
+     ],
+     "cost": "This goes beyond the bill's stated purpose. Restrictions on selling information face First Amendment challenges, \"data broker\" would need a definition, and companies that collect data directly are not brokers. Prohibiting the brokerage business altogether is a further step with larger economic effects and the same gap for first-party collectors."
+    }
+   ],
+   "two": {
+    "m": "narrow_scope",
+    "keep": [],
+    "close": [],
+    "dec": "Is the objective to constrain government acquisition or to end the commercial trade in the data?",
+    "views": [
+     {
+      "r": "ic",
+      "pos": "keep",
+      "why": "At least one agency has taken the view that purchased data needs no warrant.",
+      "s": [
+       {
+        "l": "DIA memo coverage",
+        "u": "https://www.nextgov.com/analytics-data/2021/01/dia-skips-warrants-us-phone-location-data-buying-it-bulk-memo-says/171618"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "S23",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Closed exception list omits settled exceptions",
+   "det": "structure",
+   "a": {
+    "q": "Except as provided in subsection (b), no search may be conducted without a warrant"
+   },
+   "title": "The Surveillance Accountability Act lists six warrant exceptions as the only ones, leaving out border, vehicle and inventory searches that courts allow today.",
+   "plain": "The bill says no search may happen without a warrant except in six listed situations. Searches at the border, searches of cars and searches of property taken into police custody are not on the list. A court could read the list as complete, which would mean those searches need a warrant, or it could stretch another clause to save them.",
+   "tech": "New section 3119(a)(1) makes subsection (b) the only source of exceptions (\"Except as provided in subsection (b), no search may be conducted without a warrant\"). Subsection (b) lists plain view, identification verification, two public-information exceptions, consent and exigent circumstances. The Supreme Court reads a statutory list of exceptions as closed: \"When Congress provides exceptions in a statute, it does not follow that courts have authority to create others. The proper inference, and the one we adopt here, is that Congress considered the issue of exceptions and, in the end, limited the statute to the ones set forth.\" United States v. Johnson, 529 U.S. 53 (2000). Border searches are a settled category that requires no warrant; searches at the border \"are reasonable simply by virtue of the fact that they occur at the border\" and the government's interest \"is at its zenith at the international border.\" United States v. Flores-Montano, 541 U.S. 149 (2004) (quoting United States v. Ramsey). The definition of search in 3119(d)(1)(B) expressly includes surveillance or inquiry that collects information on a person's \"travel\". Subsection (e)(1) preserves constitutional protections, not government search powers, and (e)(2) and (e)(3) preserve only detentions, frisks, arrests and \"searches incident to ordinary criminal law enforcement encounters\". A border inspection is not obviously a criminal law enforcement encounter. The text does not say whether removing these exceptions is intended. The likely litigation choice is between the Johnson inference, which would require warrants for these searches, and a broad reading of (e)(3), which is the separate risk described in S9.",
+   "use": "A traveler whose phone was searched at a port of entry argues that section 3119 required a warrant because no listed exception applies. The government responds that (e)(3) or an implied exception preserves the border search authority, leaving the answer to the courts.",
+   "s": [
+    {
+     "l": "United States v. Johnson (2000)",
+     "u": "https://www.law.cornell.edu/supct/html/98-1696.ZO.html"
+    },
+    {
+     "l": "United States v. Flores-Montano (2004)",
+     "u": "https://supreme.justia.com/cases/federal/us/541/149/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "S24",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "Absolute bar collides with emergency disclosure law",
+   "det": "word",
+   "a": {
+    "q": "without a valid warrant, regardless of whether the third party consents or cooperates"
+   },
+   "title": "The Surveillance Accountability Act's third-party data rule has no stated emergency exception, which conflicts with current law letting providers disclose records in life-threatening emergencies.",
+   "plain": "Today a phone or internet company may give police records right away if it believes someone faces death or serious injury, such as a kidnapping. The bill says the government may not get data held by a company without a warrant even if the company cooperates. The bill's emergency exception is attached to a different paragraph, so it is unclear whether these emergency disclosures would still be allowed.",
+   "tech": "Section 3119(a)(2)(A) bars government access to data held by a third party \"without a valid warrant, regardless of whether the third party consents or cooperates.\" Unlike (a)(1), paragraph (a)(2) does not begin \"Except as provided in subsection (b)\". The exigent circumstances exception in (b)(6) speaks of \"Searched conducted under exigent circumstances\", which ties it to searches rather than to the access rule in (a)(2). Current law lets a provider disclose \"to a governmental entity, if the provider, in good faith, believes that an emergency involving danger of death or serious physical injury to any person requires disclosure without delay\" of communications (18 U.S.C. 2702(b)(8)) or of other information relating to the emergency (18 U.S.C. 2702(c)(4)). Those are voluntary disclosures by the provider, which is exactly the cooperation that (a)(2)(A) says does not substitute for a warrant. The bill has no override clause or conforming amendment (see S17), so a court would have to reconcile the two. S5 notes the same structural gap for the consent exception; this finding concerns its effect on emergency access.",
+   "use": "A provider declines an emergency request, citing section 3119(a)(2)(A), until a warrant is obtained. Alternatively, an agency relies on 2702 and argues the specific emergency statute survives the general rule, which narrows (a)(2)(A) by implication.",
+   "s": [
+    {
+     "l": "18 U.S.C. 2702",
+     "u": "https://www.law.cornell.edu/uscode/text/18/2702"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "S25",
+   "kind": "tradeoff",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "enforcement",
+   "pat": "Liability limited to individuals",
+   "det": "word",
+   "a": {
+    "q": "Every person, including a Federal employee, who, under color of any statute, ordinance, regulation, custom, or usage, of the United States"
+   },
+   "title": "The Surveillance Accountability Act lets people sue individual federal officials but, under settled reading rules, not the United States or its agencies.",
+   "plain": "The new right to sue applies to \"every person\" who violates Fourth Amendment rights under federal authority. Courts read \"person\" in a law to leave out the government unless the law clearly says otherwise, and this bill does not. So a lawsuit would name the individual officer, not the agency or the United States, even when the officer was following an agency policy.",
+   "tech": "Section 1979A(a) imposes liability on \"Every person, including a Federal employee\". It does not define \"person\" to include the United States or an agency and contains no waiver of sovereign immunity. The Supreme Court applies a \"longstanding interpretive presumption that 'person' does not include the sovereign\", which \"may be disregarded only upon some affirmative showing of statutory intent to the contrary.\" Return Mail, Inc. v. United States Postal Service, 587 U.S. ___ (2019). Separately, \"Absent a waiver, sovereign immunity shields the Federal Government and its agencies from suit.\" FDIC v. Meyer, 510 U.S. 471 (1994). The result is that damages run only against individual officers, who can be expected to raise qualified immunity (S11), and there is no counterpart to entity liability for an agency policy or custom. Section 1979A(d), which says the section does not authorize a federal employee to sue \"their Federal employer or the Federal Government\", is consistent with this reading. Limiting liability to individuals is a design choice with arguments on both sides, such as fiscal exposure for the Treasury against the deterrent value of entity liability; the text does not say which was intended.",
+   "use": "An agency that adopted a warrantless data program is dismissed from a suit as not a \"person\", leaving the plaintiff to pursue the officers who carried out the program.",
+   "s": [
+    {
+     "l": "Return Mail, Inc. v. United States Postal Service (2019)",
+     "u": "https://supreme.justia.com/cases/federal/us/587/17-1594/"
+    },
+    {
+     "l": "FDIC v. Meyer (1994)",
+     "u": "https://supreme.justia.com/cases/federal/us/510/471/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "S26",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Stricter exception made redundant by a looser one",
+   "det": "word",
+   "a": {
+    "q": "that is clearly accessible to the general public without special access or tools"
+   },
+   "title": "In the Surveillance Accountability Act, the limit on special tools in one public-information exception is not repeated in the neighboring exception covering the same information.",
+   "plain": "The bill has two exceptions for public information. One covers public sources only when they can be reached \"without special access or tools\". The other allows the \"collection or analysis\" of publicly available information with no limit on tools. Because either exception is enough on its own, the limit on tools may have little effect.",
+   "tech": "Section 3119(b)(4) allows collection from publicly available sources accessible \"without special access or tools.\" Section 3119(b)(3) allows \"The collection or analysis of information that is lawfully published or voluntarily made available by a person or entity to a public audience, and which requires no circumvention of privacy settings, encryption, or other access controls.\" Paragraph (b)(3) restricts only circumvention, not tools. Each paragraph of subsection (b) is an independent exception, so information within (b)(3) can be collected and analyzed with automated aggregation or monitoring software even though (b)(4) would not allow it. A court could instead read the more specific (b)(4) to control, which is why confidence is medium. Subsection (c) narrows the exceptions only for data gathered in public places, on public roads or in businesses open to the public (S8), not for online posts. S6 addresses who must have made the information public; this finding addresses how it may be gathered.",
+   "use": "An agency runs commercial social media monitoring software across public posts about a named person and relies on (b)(3), arguing that the tools limit in (b)(4) does not apply.",
+   "s": [],
+   "am": []
+  },
+  {
+   "id": "S27",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Borrowed constitutional term carries flexible meaning",
+   "det": "word",
+   "a": {
+    "q": "upon probable cause"
+   },
+   "title": "The Surveillance Accountability Act requires warrants \"upon probable cause\" without saying probable cause of what, so the looser standard courts use for inspection warrants could apply.",
+   "plain": "The bill copies the Constitution's words and requires a warrant \"upon probable cause\". It does not say probable cause to believe a crime was committed. The Supreme Court has read the same words to allow inspection warrants based on general program standards rather than suspicion about a particular place, so the strength of the new warrant rule could vary with the kind of search.",
+   "tech": "Section 3119(a)(1) requires \"a warrant issued by a neutral and detached magistrate upon probable cause, supported by oath or affirmation\", tracking the Warrant Clause, and does not tie probable cause to a crime. Construing the same constitutional words for administrative inspections, the Court held that \"probable cause\" to issue a warrant to inspect must exist if reasonable legislative or administrative standards for conducting an area inspection are satisfied with respect to a particular dwelling\", standards that \"will not necessarily depend upon specific knowledge of the condition of the particular dwelling.\" Camara v. Municipal Court, 387 U.S. 523, 538 (1967). Because the definition of search in 3119(d)(1) can reach regulatory and civil inquiries (see S15 and the Language question on interviews), a court could carry Camara's flexible standard into 3119 for those inquiries, or could instead require criminal probable cause, which most regulatory programs cannot meet. The text does not choose.",
+   "use": "An agency seeks a section 3119 warrant for a records inspection program on the strength of its program criteria, citing Camara; a regulated company argues that 3119 requires probable cause of a violation by that company.",
+   "s": [
+    {
+     "l": "Camara v. Municipal Court (1967)",
+     "u": "https://supreme.justia.com/cases/federal/us/387/523/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "S28",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Open-ended setting for an exception",
+   "det": "word",
+   "a": {
+    "q": "or other interactions with law enforcement"
+   },
+   "title": "The Surveillance Accountability Act's exception for checking identification applies during any interaction with law enforcement and does not say what checking an ID may involve.",
+   "plain": "Police may check a government photo ID without a warrant during a traffic stop, travel, \"or other interactions with law enforcement\". The bill does not say which interactions count, whether the interaction must itself be lawful, or what \"verification\" includes. Today a check at a traffic stop typically includes running the driver for outstanding warrants, so verification could be read to include database searches.",
+   "tech": "Section 3119(b)(2) exempts \"The verification of government-issued primary photo identification documents during a stop of a motor vehicle, travel, or other interactions with law enforcement\". \"Other interactions\" is not limited to stops supported by reasonable suspicion, and \"verification\" is undefined. In traffic stops, the Court has described the officer's mission as including \"ordinary inquiries incident to [the traffic] stop\", which typically involve \"checking the driver's license,\" \"determining whether there are outstanding warrants against the driver,\" and inspecting registration and insurance. Rodriguez v. United States, 575 U.S. 348 (2015). A court could read \"verification\" in light of that practice to cover checks of the identified person against warrant, immigration or other databases. Section 3119(e)(1) bars reading the section to \"authorize surveillance that would otherwise be unlawful\", but such checks are lawful today, so (e)(1) does not limit them. Whether such a database query is itself a search under 3119(d)(1)(C) (\"acquisition and analysis\" of data) is left to the interplay of the definition and this exception.",
+   "use": "An officer in a consensual street encounter asks for ID and runs it through several databases, relying on (b)(2) for the whole sequence.",
+   "s": [
+    {
+     "l": "Rodriguez v. United States (2015)",
+     "u": "https://supreme.justia.com/cases/federal/us/575/348/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "S29",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Undefined technical terms",
+   "det": "word",
+   "a": {
+    "q": "behavioral signals data"
+   },
+   "title": "The Surveillance Accountability Act uses several technical terms, such as \"behavioral signals data\" and \"enhanced surveillance technology\", that it does not define.",
+   "plain": "The bill's definition of search lists items like \"personal device activity\" and \"behavioral signals data\", and its warrant rule names \"data brokers\" and \"metadata\". None of these is defined. Courts would give them their ordinary meaning, which for newer technical terms may be unsettled.",
+   "tech": "Subsection (d) defines only \"search\" and \"plain-view searches\". Undefined terms that set the reach of the section include \"metadata\" and \"data brokers\" in (a)(2)(A); \"agents\" in (d)(1)(B); \"personal device activity\" and \"behavioral signals data\" in (d)(1)(C); and \"enhanced surveillance technology or systematic monitoring\" in (d)(2), which decides when an observation stops being a plain-view search. \"The government\" and \"a government entity\" are addressed in S1. Chapter 205 of title 18 has no general definitions section that would supply meanings. Undefined terms of this kind are common in statutes, so the effect depends on how courts read each term in a contested case.",
+   "use": "A party argues that app-usage telemetry or location inferences are not \"behavioral signals data\" or \"personal device activity\" and so fall outside the listed categories.",
+   "s": [],
+   "am": []
+  },
+  {
+   "id": "S30",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "actors",
+   "pat": "Coverage of private partners left to case law",
+   "det": "absence",
+   "a": null,
+   "where": "New section 1979A(a)",
+   "title": "The Surveillance Accountability Act does not say whether contractors, data brokers or task force partners working with federal agencies can be sued under the new right of action.",
+   "plain": "The right to sue reaches anyone who acts \"under color of\" federal law. Under the main civil rights statute, private parties who act jointly with officials can count. The bill does not say whether contractors, companies that supply data, or state and local officers on federal task forces are covered, so courts would decide case by case.",
+   "tech": "Section 1979A(a) imposes liability on \"Every person, including a Federal employee, who, under color of any statute, ordinance, regulation, custom, or usage, of the United States\" deprives a person of Fourth Amendment rights. It names no category of private actor. Under the parallel state-actor statute, \"Private persons, jointly engaged with state official in the challenged action are acting \"under color\" of law\" for purposes of section 1983. Dennis v. Sparks, 449 U.S. 24 (1980). A court could apply the same joint-action test to 1979A, which would reach some contractors and data suppliers and not others. Whether state or local officers serving on a federal task force act under color of federal law, state law, or both is not addressed in the text, and the answer was not established from a primary source in this review.",
+   "use": "A plaintiff sues the contractor that ran a warrantless data pull for an agency; the contractor argues it acted independently and not jointly with federal officials.",
+   "s": [
+    {
+     "l": "Dennis v. Sparks (1980)",
+     "u": "https://supreme.justia.com/cases/federal/us/449/24/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "S31",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "actors",
+   "pat": "Narrow defined term beside a broad operative term",
+   "det": "word",
+   "a": {
+    "q": "other than the President or the Vice President"
+   },
+   "title": "The Surveillance Accountability Act defines \"Federal employee\" to leave out the President, the Vice President and staff of the legislative and judicial branches.",
+   "plain": "The bill defines \"Federal employee\" as executive branch staff other than the President and Vice President. That leaves out, for example, police who work for Congress or the courts. Because the right to sue applies to \"every person\", these officials may still be covered, but a court could read the express exclusion of the President and Vice President as a sign they were meant to be outside the law.",
+   "tech": "Section 1979A(c) defines \"Federal employee\" as an individual \"other than the President or the Vice President, who occupies a position in any agency or instrumentality of the executive branch (including any independent agency).\" The operative text in (a) reaches \"Every person, including a Federal employee\", so the definition shapes the illustrative phrase and the employee-suit rule in (d) rather than limiting who can be sued. Legislative and judicial branch officers are outside the definition but remain persons who may act under color of federal law. For the President, the exclusion adds little in damages cases: the Court has held that a President \"is entitled to absolute immunity from damages liability\" for official acts. Nixon v. Fitzgerald, 457 U.S. 731 (1982). The Vice President was not the subject of that holding, and a court could read the express exclusion as an indication that Congress did not intend 1979A to reach either office.",
+   "use": "A Vice President's office sued under 1979A argues that the definition's exclusion shows Congress meant to exempt the office from the section.",
+   "s": [
+    {
+     "l": "Nixon v. Fitzgerald (1982)",
+     "u": "https://supreme.justia.com/cases/federal/us/457/731/"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "S32",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Ambiguous carve-out for employee suits",
+   "det": "word",
+   "a": {
+    "q": "for conduct that is within the scope of the employment relationship"
+   },
+   "title": "The Surveillance Accountability Act's rule on suits by federal employees does not say whether it covers suits against supervisors over workplace monitoring.",
+   "plain": "The bill says it does not let a federal employee sue \"their Federal employer or the Federal Government\" for conduct within the employment relationship. It does not say whether \"employer\" includes an individual supervisor, or whose conduct must be within that relationship. Read broadly, the rule could limit suits over monitoring of federal workers' devices or personal accounts.",
+   "tech": "Section 1979A(d) provides that nothing in the section authorizes \"a Federal employee to bring a suit against their Federal employer or the Federal Government for conduct that is within the scope of the employment relationship.\" Suits against agencies and the United States are already unavailable under the reading in S25, so the clause adds most if \"Federal employer\" is read to include supervising officials sued as individuals. The phrase \"within the scope of the employment relationship\" is also undefined and could describe the employee's own conduct, the supervisor's conduct, or the monitoring program. The text does not define the clause's reach over insider-threat programs, device searches or monitoring of personal accounts, which a court would have to decide.",
+   "use": "A supervisor sued over a search of an employee's personal phone argues that, as the employee's \"Federal employer\", the supervisor is covered by subsection (d).",
+   "s": [],
+   "am": []
+  },
+  {
+   "id": "S33",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Two-way fee shifting copied from section 1988",
+   "det": "word",
+   "a": {
+    "q": "may allow the prevailing party, other than the United States"
+   },
+   "title": "The Surveillance Accountability Act lets a winning defendant officer, not only a winning plaintiff, ask for attorney's fees.",
+   "plain": "The fee rule applies to \"the prevailing party, other than the United States\", so an officer who wins could ask the person who sued to pay the officer's lawyers. Under the civil rights statute with the same wording, courts award fees to winning defendants only when the suit was frivolous, but the bill does not say so.",
+   "tech": "Section 1979A(b) allows fees to \"the prevailing party, other than the United States\", wording that tracks 42 U.S.C. 1988(b). Under that statute, a prevailing defendant receives fees only \"upon a finding that the plaintiff's action was frivolous, unreasonable, or without foundation.\" Fox v. Vice, 563 U.S. 826 (2011) (syllabus). A court would likely apply the same standard to parallel text, but 1979A does not state it, so the standard depends on the court's choice to borrow it. The fee rule's reference to \"this Act\" is addressed in S12.",
+   "use": "An officer who wins on qualified immunity moves for fees, arguing the claim was without foundation.",
+   "s": [
+    {
+     "l": "Fox v. Vice (2011)",
+     "u": "https://www.law.cornell.edu/supremecourt/text/10-114"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "S34",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "low",
+   "fam": "mechanics",
+   "pat": "General provision placed inside an amending section",
+   "det": "structure",
+   "aud": "pro",
+   "a": {
+    "q": "(b) Severability."
+   },
+   "title": "The Surveillance Accountability Act places its severability clause inside section 3 rather than in a separate section of the bill.",
+   "plain": "The clause saying the rest of the law survives if part is struck down applies to the whole Act, but it appears as subsection (b) of section 3, the section on lawsuits. That placement may confuse readers about its reach.",
+   "tech": "The severability clause appears as section 3(b), after the closing quotation marks of inserted section 1979A, and refers to \"this Act\" as a whole. Because it follows the closing quotation marks in the official text, it is not part of the inserted Revised Statutes text. The House Legislative Counsel's Manual on Drafting Style, section 328, states that \"a severability clause is unnecessary unless it provides in detail which related provisions are to fall\", and no rule on where such a clause is placed was found in it. This point has not been verified against a primary source.",
+   "use": "A reader of section 3 alone could take the severability clause to apply only to the right of action, although its words reach the whole Act.",
+   "s": [
+    {
+     "l": "H.R. 8470 as introduced (GovInfo)",
+     "u": "https://www.govinfo.gov/content/pkg/BILLS-119hr8470ih/html/BILLS-119hr8470ih.htm"
+    },
+    {
+     "l": "House Legislative Counsel, Manual on Drafting Style (1995)",
+     "u": "https://agora-parl.org/sites/default/files/agora-documents/US%20House%20of%20Representatives%20-%20Manual%20on%20drafting%20style%20-%2011.1995%20-%20EN%20-%20IP.pdf"
+    }
+   ],
+   "am": []
+  }
+ ],
+ "bigger": {
+  "issue": "Fourth Amendment protection in the digital age",
+  "lead": "Even if every provision worked as intended, this bill would put a warrant requirement on government access. It would not, by itself, end warrantless surveillance, for the reasons below.",
+  "map": [
+   {
+    "part": "Government access to data held by companies",
+    "reach": "reached",
+    "note": "The core of new section 3119(a)(2)."
+   },
+   {
+    "part": "Government purchases from data brokers",
+    "reach": "partly",
+    "note": "Covered as \"access\"; purchase and contractors are not named."
+   },
+   {
+    "part": "Collection and sale of personal data by private companies",
+    "reach": "partly",
+    "note": "No duty on collectors or sellers. One narrow duty exists outside the bill. The Protecting Americans' Data from Foreign Adversaries Act of 2024 makes it unlawful for a data broker to sell sensitive personal data of a United States individual to a foreign adversary country. It reaches four countries, covers brokers and not companies that collect from their own users, and is enforced only by the Federal Trade Commission. Sale to any other buyer, foreign or domestic, remains open.",
+    "s": [
+     {
+      "l": "CDT issue brief",
+      "u": "https://cdt.org/insights/cdt-issue-brief-the-data-broker-loophole/"
+     },
+     {
+      "l": "Protecting Americans' Data from Foreign Adversaries Act of 2024, Public Law 118-50",
+      "u": "https://www.govinfo.gov/content/pkg/PLAW-118publ50/html/PLAW-118publ50.htm"
+     },
+     {
+      "l": "Data Security Program final rule, 90 Fed. Reg. 1636",
+      "u": "https://www.govinfo.gov/content/pkg/FR-2025-01-08/html/2024-31486.htm"
+     }
+    ]
+   },
+   {
+    "part": "Foreign intelligence collection that sweeps in Americans",
+    "reach": "untouched",
+    "note": "Governed by separate statutes and executive authority the bill does not mention.",
+    "s": [
+     {
+      "l": "Coalition letter on section 702 priorities",
+      "u": "https://civilrights.org/wp-content/uploads/2026/04/April-702-Priorities-Coalition-Letter-1.pdf"
+     }
+    ]
+   },
+   {
+    "part": "Existing lower-standard orders, subpoenas and national security letters",
+    "reach": "untouched",
+    "note": "No override clause or conforming amendments."
+   },
+   {
+    "part": "State and local surveillance",
+    "reach": "partly",
+    "note": "Depends on the undefined term \"the government\". A federal-only reading would not leave these agencies unregulated. The Fourth Amendment binds them directly and the existing civil rights statute supplies the remedy. The Wiretap Act, the Stored Communications Act, the pen register statute and the Driver's Privacy Protection Act each name States and their political subdivisions in their own text. What turns on the undefined term is whether the bill's three additions to that floor reach them. Those are the warrant rule for data held by third parties, the limit on facial recognition and plate readers, and any constraint on purchases from data brokers. No federal statute supplies those three today.",
+    "s": [
+     {
+      "l": "18 U.S.C. 2711, definitions for the Stored Communications Act",
+      "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap121-sec2711.htm"
+     },
+     {
+      "l": "42 U.S.C. 1983",
+      "u": "https://www.govinfo.gov/content/pkg/USCODE-2023-title42/html/USCODE-2023-title42-chap21-subchapI-sec1983.htm"
+     }
+    ]
+   },
+   {
+    "part": "Government-run sensors: facial recognition and plate readers",
+    "reach": "partly",
+    "note": "Addressed through a limit on exceptions with uncertain reach."
+   },
+   {
+    "part": "Data agencies already hold",
+    "reach": "untouched",
+    "note": "No retention, deletion or query rule for existing datasets."
+   },
+   {
+    "part": "Remedies when the rule is broken",
+    "reach": "partly",
+    "note": "A lawsuit for constitutional violations; no suppression rule; immunity not addressed."
+   },
+   {
+    "part": "Transparency and oversight",
+    "reach": "untouched",
+    "note": "No reporting, audit or notice to people searched."
+   },
+   {
+    "part": "Searches and data collection outside the United States",
+    "reach": "untouched",
+    "note": "The bill does not say it applies abroad. \"Absent clearly expressed congressional intent to the contrary, federal laws will be construed to have only domestic application\" (RJR Nabisco, Inc. v. European Community, 2016), so section 3119 would presumptively not reach searches conducted in other countries. This presumption applies to every federal statute that is silent on the point.",
+    "s": [
+     {
+      "l": "RJR Nabisco, Inc. v. European Community (2016)",
+      "u": "https://supreme.justia.com/cases/federal/us/579/15-138/"
+     }
+    ]
+   },
+   {
+    "part": "Court and agency capacity for more warrant applications",
+    "reach": "untouched",
+    "note": "The bill would require warrants for categories of access that today use subpoenas, orders or no process. It provides no funding, implementation guidance, transition period or study of the added workload for courts and agencies."
+   }
+  ],
+  "others": [
+   {
+    "l": "Fourth Amendment Is Not For Sale Act (passed the House in April 2024)",
+    "u": "https://iapp.org/news/a/us-house-passes-bill-prohibiting-intelligence-agencies-law-enforcement-from-buying-pi-from-data-brokers",
+    "n": "Aimed specifically at law enforcement and intelligence purchases from data brokers."
+   },
+   {
+    "l": "Government Surveillance Reform Act of 2026",
+    "u": "https://www.biometricupdate.com/202604/us-bill-would-require-warrants-for-digital-surveillance-biometric-searches",
+    "n": "A bipartisan Senate measure that works through the foreign intelligence statutes directly."
+   },
+   {
+    "l": "Montana's 2025 law",
+    "u": "https://www.eff.org/deeplinks/2025/05/montana-becomes-first-state-close-law-enforcement-data-broker-loophole",
+    "n": "The first state to bar its agencies from buying data they would otherwise need a warrant to obtain."
+   }
+  ]
+ },
+ "stake": [
+  {
+   "id": "priv",
+   "role": "Privacy and civil liberties advocates",
+   "g": "Subject",
+   "want": "A warrant rule with no gaps, and an end to government purchases from data brokers.",
+   "s": [
+    {
+     "l": "CDT issue brief",
+     "u": "https://cdt.org/insights/cdt-issue-brief-the-data-broker-loophole/"
+    }
+   ]
+  },
+  {
+   "id": "fle",
+   "role": "Federal criminal investigators",
+   "g": "Subject",
+   "want": "Fast lawful access to records in fraud, trafficking and missing-person cases. Critics of the bill say warrant requirements slow investigations.",
+   "s": [
+    {
+     "l": "Decrypt coverage",
+     "u": "https://decrypt.co/365231/proposed-house-bill-require-warrants-government-ai-surveillance"
+    }
+   ]
+  },
+  {
+   "id": "ic",
+   "role": "Intelligence and counterterrorism officials",
+   "g": "Subject",
+   "want": "Existing foreign intelligence authorities left intact.",
+   "s": []
+  },
+  {
+   "id": "slp",
+   "role": "State and local police",
+   "g": "Subject",
+   "want": "Continued use of plate readers and shared databases, and a clear answer on whether the rule binds them.",
+   "s": []
+  },
+  {
+   "id": "brok",
+   "role": "Data brokers and advertising technology firms",
+   "g": "Subject",
+   "want": "To keep selling data, with government as one customer among many.",
+   "s": []
+  },
+  {
+   "id": "hold",
+   "role": "Companies that hold customer data",
+   "g": "Subject",
+   "want": "A clear rule on when they must hand data over, and no liability for following it.",
+   "s": []
+  },
+  {
+   "id": "surv",
+   "role": "People most exposed to surveillance",
+   "g": "Subject",
+   "want": "Protection that does not depend on which agency is looking. Reporting shows local camera data reaching immigration enforcement.",
+   "s": [
+    {
+     "l": "NPR on local plate data",
+     "u": "https://www.nhpr.org/2025-11-07/some-sanctuary-states-discover-feds-mining-local-license-plate-data"
+    }
+   ]
+  },
+  {
+   "id": "vict",
+   "role": "Crime victims and their advocates",
+   "g": "Subject",
+   "want": "Investigations that are not slowed when someone is in danger.",
+   "s": []
+  },
+  {
+   "id": "spon",
+   "role": "The bill's sponsors",
+   "g": "Politics",
+   "want": "A warrant for every government search, described as covering federal and local agencies.",
+   "s": [
+    {
+     "l": "Rep. Boebert release",
+     "u": "https://boebert.house.gov/media/press-releases/representatives-massie-boebert-introduce-surveillance-accountability-act"
+    }
+   ]
+  },
+  {
+   "id": "opp",
+   "role": "Members who favor renewing existing surveillance law first",
+   "g": "Politics",
+   "want": "Reauthorization of current authorities, with wider reform left for later.",
+   "s": [
+    {
+     "l": "Coverage of the reauthorization debate",
+     "u": "https://www.breitbart.com/politics/2026/04/23/house-republican-leadership-unveils-latest-spy-powers-bill-without-warrant-requirement/"
+    }
+   ]
+  },
+  {
+   "id": "pl",
+   "role": "Civil rights lawyers who would bring suits",
+   "g": "Law",
+   "want": "A cause of action that survives a motion to dismiss.",
+   "s": []
+  },
+  {
+   "id": "def",
+   "role": "Government lawyers who would defend them",
+   "g": "Law",
+   "want": "The narrowest defensible reading of each duty.",
+   "s": []
+  },
+  {
+   "id": "tex",
+   "role": "A judge who reads statutes by their text",
+   "g": "Law",
+   "want": "Applies the words as written and will not supply what Congress left out.",
+   "s": []
+  },
+  {
+   "id": "pur",
+   "role": "A judge who reads statutes by their purpose",
+   "g": "Law",
+   "want": "Resolves doubt in favor of what the law was trying to do.",
+   "s": []
+  },
+  {
+   "id": "olc",
+   "role": "A legislative drafter",
+   "g": "Law",
+   "want": "Wants every key term defined, every reference checked and every relationship to existing law stated.",
+   "s": []
+  }
+ ],
+ "conflicts": [
+  {
+   "who": "Each agency that collects data",
+   "level": "body",
+   "claim": "Under the Surveillance Accountability Act, the agency that wants a person's data would decide whether its own collection of that data requires a warrant.",
+   "detail": "Each agency would decide whether its own acquisition of data is a search under section 3119 and whether an exception applies. A judge would review a search only when the agency concluded that a warrant was needed and applied for one. The bill requires no report or audit of the cases in which the agency concluded that no warrant was needed.",
+   "s": [],
+   "f": [
+    "S22"
+   ]
+  },
+  {
+   "who": "Each agency that conducts a search",
+   "level": "body",
+   "claim": "Under the Surveillance Accountability Act, the agency conducting a search would decide whether an emergency or consent excuses that search from the warrant requirement.",
+   "detail": "Exigent circumstances and consent are two of the exceptions in section 3119(b). The agency that benefits from an exception would decide whether it applies, and the bill requires no review after the agency relies on one.",
+   "s": [],
+   "f": [
+    "S7",
+    "S5"
+   ]
+  }
+ ],
+ "conf_note": "No conflicts involving named individuals have been researched for this bill, which is not law and assigns no duty to a named official."
+}

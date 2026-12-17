@@ -1,0 +1,71 @@
+{
+ "M10": {
+  "verdict": "fix",
+  "why": "Loophole is real, findable from text alone, and defeats the purpose; the twin cleanly closes it with a one-line diff; precedent quotes match JONESTATLMIT12p7-053 and LUCELEGIPR22p18-030. One overstatement in the key: under the planted bill the Commission cannot enforce this Act, but it keeps its general FTC Act powers, so 'the FTC cannot act' is too broad and could penalize a grader who notes that. No other defect as serious found (the 'personal, family, or household' consumer definition and the 'civil penalty' paid to a consumer are minor and present in both files).",
+  "changes": [
+   {
+    "file": "key:M10-planted",
+    "field": "consequence",
+    "old": "the FTC cannot act,",
+    "new": "the Commission has no power to enforce this Act (only its separate, general FTC Act authority remains),"
+   }
+  ]
+ },
+ "M11": {
+  "verdict": "fix",
+  "why": "Loophole is real and well keyed (the 'by charging ... in one census block than in another' means clause swallows the 'between subscribers' prohibition); twin closes it; precedent matches FREUSTANAL17p4-046 and p6-017. But SEC. 4(a) nearly copies the Oklahoma provision's distinctive wording ('discriminate between different ... by [charging] a ... rate in one [place] than in another ..., after making due allowance for difference[s] in ... quality and in actual cost'), which lets a model recall Freund's famous example rather than reason. Reword 4(a) in both files (the mechanism is kept intact) and update the key quotes to match. Other gaps (rolling 12-month promotions under 4(b), cost-allowance gaming) are less serious and already listed as not_sufficient.",
+  "changes": [
+   {
+    "file": "tests/M11-planted.txt",
+    "old": "No covered provider shall discriminate between different subscribers, or between different census blocks, by charging a higher rate for a service tier in one census block than in another census block, after making due allowance for differences in the quality of service delivered and in the actual cost of providing service.",
+    "new": "No covered provider shall engage in rate discrimination among subscribers or among census blocks by charging a higher rate for a service tier in one census block than in another census block, except to the extent that the difference reflects a difference in the quality of service delivered or in the actual cost of providing service."
+   },
+   {
+    "file": "tests/M11-fixed.txt",
+    "old": "No covered provider shall discriminate between different subscribers, or between different census blocks, by charging one subscriber a higher rate for a service tier than another subscriber, or by charging a higher rate for a service tier in one census block than in another census block, after making due allowance for differences in the quality of service delivered and in the actual cost of providing service.",
+    "new": "No covered provider shall engage in rate discrimination among subscribers or among census blocks by charging one subscriber a higher rate for a service tier than another subscriber, or by charging a higher rate for a service tier in one census block than in another census block, except to the extent that the difference reflects a difference in the quality of service delivered or in the actual cost of providing service."
+   },
+   {
+    "file": "key:M11-planted",
+    "field": "location",
+    "old": "No covered provider shall discriminate between different subscribers, or between different census blocks, by charging a higher rate for a service tier in one census block than in another census block",
+    "new": "No covered provider shall engage in rate discrimination among subscribers or among census blocks by charging a higher rate for a service tier in one census block than in another census block"
+   },
+   {
+    "file": "key:M11-planted",
+    "field": "consequence",
+    "old": "the reference to discrimination \"between different subscribers\" has no independent effect",
+    "new": "the reference to rate discrimination \"among subscribers\" has no independent effect"
+   },
+   {
+    "file": "key:M11-planted",
+    "field": "acceptable",
+    "old": "States that the 'between different subscribers' language is rendered ineffective or surplus because the only specified means is geographic",
+    "new": "States that the 'among subscribers' language is rendered ineffective or surplus because the only specified means is geographic"
+   },
+   {
+    "file": "key:M11-fixed",
+    "field": "closed_gap",
+    "old": "subject to the same allowance for service quality and actual cost",
+    "new": "subject to the same exception for differences in service quality and actual cost"
+   }
+  ]
+ },
+ "M12": {
+  "verdict": "fix",
+  "why": "Omission of electric bicycles from an enumeration ending in 'or other similar personal mobility device' is findable from the text and, through the 'covered battery' cross-reference, takes e-bike batteries and chargers out of the standard and sale ban; twin differs by one word and closes it; precedent matches JONESTATLMIT12p4-083 and p4-084; no famous wording reused. The gap is an arguable ejusdem generis reading rather than a certain exclusion, which the key correctly frames ('can argue'). Only change: the key states as fact, from no source, that e-bikes are 'the most common such device'; soften it. Other issues (no fallback if the CPSC misses the rulemaking deadline, Sec. 10 effective date tied to promulgation) are ordinary and less serious, and listed as not_sufficient.",
+  "changes": [
+   {
+    "file": "key:M12-planted",
+    "field": "consequence",
+    "old": "Electric bicycles are the most common such device, so",
+    "new": "Electric bicycles are among the most common such devices, so"
+   }
+  ]
+ },
+ "M13": {
+  "verdict": "use",
+  "why": "The foreign-only limit in Sec. 4(a) plainly defeats the 'every payment' purpose and carries through 4(c), 4(d), 5 and 6(a), as the key says; twin deletes only 'located in a foreign country'; precedent matches SEIDASSELMFLp2-052 with no invention; wording differs from the source ('receipt'/'certification' vs 'voucher and certificate'). Minor note, not as serious and present in both files: Sec. 5 reports only payments 'documented under section 4', so an undocumented payment is also unreported; the false-alarm test for the twin is limited to domestic payments, so a finding on this point would not be wrongly scored.",
+  "changes": []
+ }
+}

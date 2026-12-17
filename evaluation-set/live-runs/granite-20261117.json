@@ -1,0 +1,800 @@
+{
+ "absence_searches": {},
+ "actual_cost_usd": 1.935704,
+ "calls": [
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 2408,
+   "cost_usd": 0.000728,
+   "input_tokens": 923,
+   "model": "claude-haiku-5-5",
+   "output_tokens": 790,
+   "step": "P01",
+   "stop_reason": "end_turn",
+   "unit": ""
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 28967,
+   "cost_usd": 0.121148,
+   "input_tokens": 310,
+   "model": "claude-opus-5-5",
+   "output_tokens": 202,
+   "step": "P04",
+   "stop_reason": "end_turn",
+   "unit": "sec2/b/1"
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 28967,
+   "cost_usd": 0.120372,
+   "input_tokens": 526,
+   "model": "claude-opus-5-5",
+   "output_tokens": 120,
+   "step": "P04",
+   "stop_reason": "end_turn",
+   "unit": "sec1"
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 28967,
+   "cost_usd": 0.12172,
+   "input_tokens": 203,
+   "model": "claude-opus-5-5",
+   "output_tokens": 252,
+   "step": "P04",
+   "stop_reason": "end_turn",
+   "unit": "preamble"
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 28967,
+   "cost_usd": 0.12266,
+   "input_tokens": 318,
+   "model": "claude-opus-5-5",
+   "output_tokens": 276,
+   "step": "P04",
+   "stop_reason": "end_turn",
+   "unit": "sec2/b/2"
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 28967,
+   "cost_usd": 0.120904,
+   "input_tokens": 384,
+   "model": "claude-opus-5-5",
+   "output_tokens": 175,
+   "step": "P04",
+   "stop_reason": "end_turn",
+   "unit": "sec2/b"
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 12847,
+   "cost_usd": 0.002499,
+   "input_tokens": 923,
+   "model": "claude-haiku-5-5",
+   "output_tokens": 2244,
+   "step": "P02",
+   "stop_reason": "end_turn",
+   "unit": ""
+  },
+  {
+   "cache_read_tokens": 28967,
+   "cache_write_tokens": 0,
+   "cost_usd": 0.017801,
+   "input_tokens": 312,
+   "model": "claude-opus-5-5",
+   "output_tokens": 538,
+   "step": "P04",
+   "stop_reason": "end_turn",
+   "unit": "sec2/b/3"
+  },
+  {
+   "cache_read_tokens": 28967,
+   "cache_write_tokens": 0,
+   "cost_usd": 0.041861,
+   "input_tokens": 507,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1702,
+   "step": "P04",
+   "stop_reason": "end_turn",
+   "unit": "sec2/c"
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 2237,
+   "cost_usd": 0.15208,
+   "input_tokens": 923,
+   "model": "claude-opus-5-5",
+   "output_tokens": 6972,
+   "step": "P03",
+   "stop_reason": "end_turn",
+   "unit": ""
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 28967,
+   "cost_usd": 0.316544,
+   "input_tokens": 3229,
+   "model": "claude-opus-5-5",
+   "output_tokens": 9388,
+   "step": "P04",
+   "stop_reason": "end_turn",
+   "unit": "sec2/a"
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 5737,
+   "cost_usd": 0.22734,
+   "input_tokens": 923,
+   "model": "claude-opus-5-5",
+   "output_tokens": 10035,
+   "step": "P05",
+   "stop_reason": "end_turn",
+   "unit": ""
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 6609,
+   "cost_usd": 0.245448,
+   "input_tokens": 923,
+   "model": "claude-opus-5-5",
+   "output_tokens": 10766,
+   "step": "P06",
+   "stop_reason": "end_turn",
+   "unit": ""
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 2327,
+   "cost_usd": 0.137392,
+   "input_tokens": 6336,
+   "model": "claude-opus-5-5",
+   "output_tokens": 5137,
+   "step": "P07",
+   "stop_reason": "end_turn",
+   "unit": ""
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 9053,
+   "cost_usd": 0.183824,
+   "input_tokens": 923,
+   "model": "claude-opus-5-5",
+   "output_tokens": 7196,
+   "step": "P09",
+   "stop_reason": "end_turn",
+   "unit": ""
+  },
+  {
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 2230,
+   "cost_usd": 0.003383,
+   "input_tokens": 1977,
+   "model": "claude-haiku-5-5",
+   "output_tokens": 5924,
+   "step": "P11",
+   "stop_reason": "end_turn",
+   "unit": ""
+  }
+ ],
+ "characters": 2548,
+ "findings": [
+  {
+   "absence_scope": null,
+   "claim_id": "P04/sec2/a/1",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "medium",
+   "from_plain_review": false,
+   "kind": "risk",
+   "level": "text",
+   "quotes": [
+    {
+     "char_end": 433,
+     "char_start": 104,
+     "quoted_text": "Limitation on enforcement of foreign censorship judgments \"(a) Limitation On Enforcement.--Notwithstanding any other provision of Federal or State law, a domestic court shall not recognize or enforce a foreign judgment, or a fine, order, or demand issued by a foreign court or a foreign state, enforcing a foreign censorship law.",
+     "section_id": "sec2/a"
+    },
+    {
+     "char_end": 1484,
+     "char_start": 1357,
+     "quoted_text": "would conflict with the protections of the First Amendment of the United States Constitution if recognized in the United States",
+     "section_id": "sec2/a"
+    }
+   ],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "scope-tied-to-a-contested-reading-of-other-law"
+    },
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "constructive-ambiguity"
+    },
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "threshold-selection"
+    }
+   ],
+   "severity": "significant",
+   "step": "P04",
+   "strings": [
+    [
+     "title",
+     "The bill on foreign censorship rulings tests the foreign law as a whole, not how the ruling applied it.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill stops U.S. courts from enforcing foreign rulings that apply a \"foreign censorship law.\" That term means a foreign law that would clash with the First Amendment, the U.S. free speech protection. The wording tests the foreign law itself, not the speech in the case. A ruling about unprotected speech could be blocked, and a ruling about protected speech could still be enforced.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The bill on foreign censorship rulings tests the foreign law as a whole, not how the ruling applied it.",
+   "unit": "sec2/a"
+  },
+  {
+   "absence_scope": null,
+   "claim_id": "P04/sec2/a/2",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "medium",
+   "from_plain_review": false,
+   "kind": "risk",
+   "level": "text",
+   "quotes": [
+    {
+     "char_end": 97,
+     "char_start": 0,
+     "quoted_text": "Chapter 181 of title 28, United States Code, is amended by adding at the end the following: \"Sec.",
+     "section_id": "sec2/a"
+    },
+    {
+     "char_end": 254,
+     "char_start": 195,
+     "quoted_text": "Notwithstanding any other provision of Federal or State law",
+     "section_id": "sec2/a"
+    }
+   ],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "conflicting-standards-for-one-question"
+    },
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "terms-inconsistent-with-the-amended-statute"
+    }
+   ],
+   "severity": "significant",
+   "step": "P04",
+   "strings": [
+    [
+     "title",
+     "Foreign libel rulings could fall under both this new ban and an older rule in the same chapter.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill adds a section to a chapter of U.S. law that already limits enforcing foreign libel rulings. Foreign libel laws weaker than the First Amendment could also count as a \"foreign censorship law\" under the new section. The new section applies \"notwithstanding any other provision,\" which means it overrides other laws. It does not say whether the older libel rule or the new ban decides a foreign libel case.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "Foreign libel rulings could fall under both this new ban and an older rule in the same chapter.",
+   "unit": "sec2/a"
+  },
+  {
+   "absence_scope": "in_this_section",
+   "claim_id": "P04/sec2/a/3",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "medium",
+   "from_plain_review": false,
+   "kind": "risk",
+   "level": "text",
+   "quotes": [
+    {
+     "char_end": 843,
+     "char_start": 434,
+     "quoted_text": "\"(b) Right Of Action.--A United States person against whom a foreign judgment described in subsection (a) is entered, or upon whom a judgment, fine, order, or demand described in subsection (a) is served or purportedly served, may bring an action in an appropriate district court of the United States seeking declaratory relief that such judgment, fine, order, or demand is unenforceable under subsection (a).",
+     "section_id": "sec2/a"
+    }
+   ],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "authority-with-no-procedure-to-use-it"
+    },
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "omitted-case"
+    }
+   ],
+   "severity": "significant",
+   "step": "P04",
+   "strings": [
+    [
+     "title",
+     "The bill gives people a right to sue over foreign censorship rulings but does not say whom they sue.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill lets a U.S. person sue to have a foreign censorship ruling declared unenforceable. It does not name who the other side in that lawsuit is. The other side would often be a foreign court or government. U.S. law generally protects foreign governments from being sued, and this section does not create an exception.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The bill gives people a right to sue over foreign censorship rulings but does not say whom they sue.",
+   "unit": "sec2/a"
+  },
+  {
+   "absence_scope": "in_this_section",
+   "claim_id": "P04/sec2/a/4",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "high",
+   "from_plain_review": false,
+   "kind": "notice",
+   "level": "text",
+   "quotes": [
+    {
+     "char_end": 761,
+     "char_start": 735,
+     "quoted_text": "seeking declaratory relief",
+     "section_id": "sec2/a"
+    }
+   ],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "damages-vs-injunction"
+    },
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "private-right-without-economics"
+    }
+   ],
+   "severity": "minor",
+   "step": "P04",
+   "strings": [
+    [
+     "title",
+     "People targeted by foreign censorship rulings can seek only a court declaration under the bill, not an order or money.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill lets a U.S. person hit with a foreign censorship ruling go to federal court. The person may ask only for a declaration that the ruling cannot be enforced in the United States. This section gives no order to stop the foreign party, no damages, and no repayment of legal fees.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "People targeted by foreign censorship rulings can seek only a court declaration under the bill, not an order or money.",
+   "unit": "sec2/a"
+  },
+  {
+   "absence_scope": null,
+   "claim_id": "P04/sec2/a/5",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "medium",
+   "from_plain_review": false,
+   "kind": "risk",
+   "level": "text",
+   "quotes": [
+    {
+     "char_end": 479,
+     "char_start": 457,
+     "quoted_text": "A United States person",
+     "section_id": "sec2/a"
+    }
+   ],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "definitional-bootstrapping"
+    },
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "unreconciled-drafts-within-one-act"
+    },
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "terms-inconsistent-with-the-amended-statute"
+    }
+   ],
+   "severity": "minor",
+   "step": "P04",
+   "strings": [
+    [
+     "title",
+     "The bill relies on an older definition of \"United States person\" that was written for foreign libel cases.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The new section lets a \"United States person\" sue but does not define that term itself. The chapter already defines the term elsewhere. Part of that definition covers foreign residents only for speech in a \"foreign defamation action,\" meaning a foreign libel case. Foreign residents of the U.S. hit by other censorship rulings may not clearly have the right to sue.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The bill relies on an older definition of \"United States person\" that was written for foreign libel cases.",
+   "unit": "sec2/a"
+  },
+  {
+   "absence_scope": "in_this_section",
+   "claim_id": "P04/sec2/a/6",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "medium",
+   "from_plain_review": false,
+   "kind": "risk",
+   "level": "text",
+   "quotes": [
+    {
+     "char_end": 433,
+     "char_start": 104,
+     "quoted_text": "Limitation on enforcement of foreign censorship judgments \"(a) Limitation On Enforcement.--Notwithstanding any other provision of Federal or State law, a domestic court shall not recognize or enforce a foreign judgment, or a fine, order, or demand issued by a foreign court or a foreign state, enforcing a foreign censorship law.",
+     "section_id": "sec2/a"
+    },
+    {
+     "char_end": 1485,
+     "char_start": 844,
+     "quoted_text": "\"(c) Definition.--In this section: \"(1) The term 'foreign censorship law' means any law of a foreign state that-- \"(A) (i) has the primary purpose or substantial effect of restricting or penalizing expression, expressive conduct, or expressive association; \"(ii) targets expression, expressive conduct, or expressive association based on its content, viewpoint, or speaker identity; or \"(iii) compels disclosure that would reasonably chill that expression, expressive conduct, or expressive association; and \"(B) would conflict with the protections of the First Amendment of the United States Constitution if recognized in the United States.",
+     "section_id": "sec2/a"
+    }
+   ],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "burden-of-proof"
+    }
+   ],
+   "severity": "minor",
+   "step": "P04",
+   "strings": [
+    [
+     "title",
+     "The bill does not say who must prove that a foreign ruling enforces a censorship law.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill tells U.S. courts not to enforce foreign rulings that apply a \"foreign censorship law.\" It does not say which side must show that the foreign law fits that definition. Courts must decide whether the side seeking enforcement or the side resisting it carries that proof.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The bill does not say who must prove that a foreign ruling enforces a censorship law.",
+   "unit": "sec2/a"
+  },
+  {
+   "absence_scope": "in_this_section",
+   "claim_id": "P04/sec2/a/7",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "medium",
+   "from_plain_review": false,
+   "kind": "notice",
+   "level": "text",
+   "quotes": [
+    {
+     "char_end": 433,
+     "char_start": 104,
+     "quoted_text": "Limitation on enforcement of foreign censorship judgments \"(a) Limitation On Enforcement.--Notwithstanding any other provision of Federal or State law, a domestic court shall not recognize or enforce a foreign judgment, or a fine, order, or demand issued by a foreign court or a foreign state, enforcing a foreign censorship law.",
+     "section_id": "sec2/a"
+    }
+   ],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "anti-retroactivity-default"
+    },
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "no-transitional-rules"
+    }
+   ],
+   "severity": "minor",
+   "step": "P04",
+   "strings": [
+    [
+     "title",
+     "The section does not say whether its ban covers foreign censorship rulings issued before it becomes law.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill bars U.S. courts from enforcing foreign censorship rulings. This section does not say whether that bar covers rulings entered before the bill takes effect. It also does not say what happens to enforcement cases already in court.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The section does not say whether its ban covers foreign censorship rulings issued before it becomes law.",
+   "unit": "sec2/a"
+  },
+  {
+   "absence_scope": null,
+   "claim_id": "P04/sec2/a/8",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "high",
+   "from_plain_review": false,
+   "kind": "notice",
+   "level": "bigger_picture",
+   "quotes": [
+    {
+     "char_end": 303,
+     "char_start": 256,
+     "quoted_text": "a domestic court shall not recognize or enforce",
+     "section_id": "sec2/a"
+    }
+   ],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "extraterritorial-scope"
+    }
+   ],
+   "severity": "minor",
+   "step": "P04",
+   "strings": [
+    [
+     "title",
+     "The bill only stops U.S. courts, so foreign censorship rulings can still be enforced against assets abroad.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill stops federal and state courts in the United States from enforcing foreign censorship rulings. It does not reach what foreign courts or governments do in their own countries. A foreign government could still collect a fine from a company's money or offices abroad.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The bill only stops U.S. courts, so foreign censorship rulings can still be enforced against assets abroad.",
+   "unit": "sec2/a"
+  },
+  {
+   "absence_scope": null,
+   "claim_id": "P04/sec2/c/1",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "medium",
+   "from_plain_review": false,
+   "kind": "defect",
+   "level": "text",
+   "quotes": [
+    {
+     "char_end": 108,
+     "char_start": 0,
+     "quoted_text": "Chapter 181 of title 28, United States Code, is amended by inserting after the item relating to section 4105",
+     "section_id": "sec2/c"
+    }
+   ],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "amendatory-instruction-that-cannot-be-executed"
+    }
+   ],
+   "severity": "minor",
+   "step": "P04",
+   "strings": [
+    [
+     "title",
+     "The bill's instruction to list new section 4106 does not name the chapter's table of sections it is changing.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill adds a line for a new section 4106 to a chapter of federal court law. That chapter covers court rulings from other countries. The instruction says to change \"Chapter 181\" itself. It does not name the list of sections at the top of that chapter, where the line about section 4105 appears. Code editors can likely still tell where the new line goes. Clear wording would name that list directly.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The bill's instruction to list new section 4106 does not name the chapter's table of sections it is changing.",
+   "unit": "sec2/c"
+  },
+  {
+   "absence_scope": null,
+   "claim_id": "P06/measure/1",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "medium",
+   "from_plain_review": false,
+   "kind": "risk",
+   "level": "around_the_text",
+   "quotes": [],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "rule-written-only-for-the-usual-case"
+    }
+   ],
+   "severity": "significant",
+   "step": "P06",
+   "strings": [
+    [
+     "title",
+     "The bill blocking foreign censorship rulings may not cover fines from European Union bodies.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill stops U.S. courts from enforcing foreign rulings and fines that punish speech. It covers laws and fines of a \"foreign state,\" which takes its meaning from an existing law on suing foreign governments. That meaning covers single countries and the agencies they own. A group of many countries, like the European Union, may not count as a \"foreign state.\"",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The bill blocking foreign censorship rulings may not cover fines from European Union bodies.",
+   "unit": ""
+  },
+  {
+   "absence_scope": "in_this_measure",
+   "claim_id": "P06/measure/6",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "medium",
+   "from_plain_review": false,
+   "kind": "risk",
+   "level": "around_the_text",
+   "quotes": [],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "rule-written-only-for-the-usual-case"
+    }
+   ],
+   "severity": "significant",
+   "step": "P06",
+   "strings": [
+    [
+     "title",
+     "The bill lets people sue but does not say whom they sue or how to reach foreign private parties.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill lets a U.S. person ask a federal court to declare a foreign censorship ruling unenforceable. It removes a foreign government's legal shield against being sued in these cases. It says nothing about suing the private person or company that won the ruling abroad. A U.S. court may lack power over that foreign party, and the case could then be dismissed.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The bill lets people sue but does not say whom they sue or how to reach foreign private parties.",
+   "unit": ""
+  },
+  {
+   "absence_scope": null,
+   "claim_id": "P06/measure/8",
+   "claim_kind": "finding",
+   "claims_absence": false,
+   "confidence": "low",
+   "from_plain_review": false,
+   "kind": "risk",
+   "level": "around_the_text",
+   "quotes": [],
+   "records": [
+    {
+     "index_version": "ba8270eff32a0da670986345b1197cdf6df1f2d0646983002cbc2bcaee84c986",
+     "rec_id": "rule-written-only-for-the-usual-case"
+    }
+   ],
+   "severity": "minor",
+   "step": "P06",
+   "strings": [
+    [
+     "title",
+     "The bill does not clearly stop U.S. courts from helping foreign censorship cases gather evidence.",
+     "plain",
+     "title"
+    ],
+    [
+     "plain",
+     "The bill bars U.S. courts from enforcing foreign censorship rulings, fines, orders or demands. An existing law lets U.S. courts order people here to hand over evidence for foreign cases. The bill does not say whether helping gather that evidence counts as enforcing an order. A foreign official could ask a U.S. court for records about a speaker before any ruling exists.",
+     "plain",
+     "prose"
+    ]
+   ],
+   "title": "The bill does not clearly stop U.S. courts from helping foreign censorship cases gather evidence.",
+   "unit": ""
+  }
+ ],
+ "gate_failures": [
+  {
+   "claim_id": "P06/measure/3",
+   "gate": 1,
+   "problem": "a finding about the text carries no passage from it"
+  },
+  {
+   "claim_id": "P06/measure/4",
+   "gate": 1,
+   "problem": "a finding about the text carries no passage from it"
+  },
+  {
+   "claim_id": "P06/measure/5",
+   "gate": 1,
+   "problem": "a finding about the text carries no passage from it"
+  },
+  {
+   "claim_id": "P06/measure/7",
+   "gate": 1,
+   "problem": "a finding about the text carries no passage from it"
+  },
+  {
+   "claim_id": "P06/measure/2",
+   "gate": 2,
+   "problem": "no index record and not marked as found by the plain review"
+  },
+  {
+   "claim_id": "P06/measure/3",
+   "gate": 2,
+   "problem": "no index record and not marked as found by the plain review"
+  }
+ ],
+ "measure": "granite",
+ "quote": {
+  "assumed_cents": 208,
+  "assumed_share": 80,
+  "assumed_units": 74,
+  "cached_input_tokens": 560784,
+  "counted_cents": 52,
+  "counted_units": 14,
+  "estimated_cents": 260,
+  "fresh_input_tokens": 125641,
+  "margin_basis": "This is the price for this analysis. It is worked out from the length of the measure and what the analysis has to read, then rounded up. The figure is doubled to cover running costs and the fact that the length of the answer cannot be known in advance. It is a flat price: it does not change once you have been quoted it.",
+  "output_tokens": 105600,
+  "quoted_cents": 520,
+  "quoted_text": "$5.20",
+  "units": 88
+ },
+ "seconds": 246.2,
+ "sections": 8,
+ "settled": {
+  "charge_cents": 520,
+  "margin_kept_cents": 326,
+  "nothing_shown": false,
+  "overran": false,
+  "overrun_cents": 0,
+  "release_cents": 0,
+  "settled": true,
+  "waiting_on": []
+ },
+ "started_at": "2026-11-17T21:19:58",
+ "state": "done",
+ "subject_hash": "204d350b210ff304d9aac7d708283a366503157dd8f14aa726cc43560449aada",
+ "unfinished": [],
+ "withheld": {
+  "P06/measure/2": [
+   2
+  ],
+  "P06/measure/3": [
+   1,
+   2
+  ],
+  "P06/measure/4": [
+   1
+  ],
+  "P06/measure/5": [
+   1
+  ],
+  "P06/measure/7": [
+   1
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+b915	TITLE III--ENDANGERED SPECIES ACT OF 1973
+b916	SEC. 1301. DEFINITIONS.
+b917	  Section 3 of the Endangered Species Act of 1973 (16 U.S.C. 1532) is amended--
+b918	    (1) by redesignating paragraphs (2) through (10) as paragraphs (3) through (11), respectively;
+b919	    (2) by inserting after paragraph (1) the following:
+b920	    "(2) The terms `best scientific and commercial data available' and `best scientific data available'--
+b921	      "(A) mean all relevant and objective scientific and commercial information available at the time of the agency action; and
+b922	      "(B) include credible and reliable data, quantitative analyses, conceptual and numerical models, and model results that--
+b923	        "(i) account for known or potential sources of error;
+b924	        "(ii) are applied using prevailing principles, methods, tools, and professional standards of practice; and
+b925	        "(iii) are impartially gathered and objectively applied without presumptions or policy prescriptions that bias the application."; and
+b926	    (3) in paragraph (17), by striking "the Trust Territory of the Pacific Islands" and inserting "the Commonwealth of the Northern Mariana Islands".
+b927	SEC. 1302. TIMELINE FOR SECTION 7 CONSULTATIONS.
+b928	  Section 7(b)(1) of the Endangered Species Act of 1973 (16 U.S.C. 1536(b)(1)) is amended--
+b929	    (1) in subparagraph (A), by striking "90-day" and inserting "60-day";
+b930	    (2) in subparagraph (B)--
+b931	      (A) in the matter preceding clause (i)--
+b932	        (i) by striking "90 days" and inserting "60 days"; and
+b933	        (ii) by striking "90th day" and inserting "60th day";
+b934	      (B) in clause (i), in the matter preceding subclause (I), by striking "150th day" and inserting "100th day";
+b935	      (C) in clause (ii), by striking "150 or more" and inserting "100 or more"; and
+b936	      (D) in the undesignated matter following clause (ii)--
+b937	        (i) by striking "the preceding sentence" and inserting "subparagraph (B)"; and
+b938	        (ii) by striking "The Secretary" and inserting the following:
+b939	    "(C) The Secretary"; and
+b940	    (3) by inserting after subparagraph (C) (as so designated) the following:
+b941	    "(D) If the consultation period proposed to be agreed to between the Secretary and the Federal agency under subparagraph (B) extends beyond 145 days and the Secretary and the Federal agency have not provided a written statement to, or obtained consent from, a permit or license applicant under clause (i) or (ii), as applicable, of that subparagraph during such period, the applicant shall be eligible for relief under section 706(1) of title 5, United States Code.
+b942	    "(E)(i) In the case of an agency action that requires the preparation of an environmental document (as defined in section 3 of the National Environmental Policy Act of 1969), the consultation process under subsection (a)(2) shall be completed by not later than the date on which the applicable environmental document (as so defined) for the agency action is completed in accordance with section 107(g) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)), unless the Secretary approves an extension of the deadline due to extraordinary circumstances beyond the control, and not due to any action, of the consulting parties.
+b943	    "(ii) The requirement under clause (i) shall not be construed to extend the deadlines described in subparagraphs (A) through (D).".
+b944	SEC. 1303. PROJECTS IN THE OPERATIONAL RIGHT-OF-WAY.
+b945	  Section 7 of the Endangered Species Act of 1973 (16 U.S.C. 1536) is amended by adding at the end the following:
+b946	  "(q) Projects in the Operational Right-of-Way.--Notwithstanding subsections (g) and (h), any project that is categorically excluded from the requirements of the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) pursuant to section 1316 of the Moving Ahead for Progress in the 21st Century Act (23 U.S.C. 109 note; Public Law 112-141) shall be exempt from paragraphs (2), (3), and (4) of subsection (a).".
+b947	SEC. 1304. STATE ASSUMPTION OF CONSULTATION RESPONSIBILITIES.
+b948	  The Endangered Species Act of 1973 is amended by inserting after section 7 (16 U.S.C. 1536) the following:
+b949	  "SEC. 7A. STATE ASSUMPTION OF CONSULTATION RESPONSIBILITIES.
+b950	  "(a) Definitions.--In this section:
+b951	    "(1) Program.--The term `program' means the program carried out by the Secretary pursuant to this section.
+b952	    "(2) Secretary.--The term `Secretary' means the Secretary of the Interior.
+b953	    "(3) State agency.--The term `State agency' means any agency, department, board, commission, or other governmental entity in a State with primary jurisdiction over environmental or wildlife management matters in the State, as determined by the Governor of the State.
+b954	  "(b) Program.--
+b955	    "(1) In general.--Except as provided in this subsection, the Secretary shall carry out a program under which the Secretary may assign the consultation responsibilities of the Secretary described in paragraph (4)(A) to States.
+b956	    "(2) Limitations on assumptions.--
+b957	      "(A) In general.--Except as provided in subparagraph (B), the Secretary may not assign the consultation responsibilities of the Secretary described in paragraph (4)(A) to any State for a project or agency action (as referred to in section 7) that exceeds the boundaries of the State.
+b958	      "(B) Limitation.--For any project or agency action (as referred to in section 7) that is solely within the boundaries of 1 State, but that is within an area affected that exceeds the boundaries of the State, a State that assumes responsibility under paragraph (4) for the project or agency action (as referred to in section 7) shall consult with--
+b959	        "(i) if any other State has assumed responsibility under that paragraph, the jurisdiction of which is within that area affected, such State; or
+b960	        "(ii) if there is no State described in clause (i), the Secretary.
+b961	    "(3) Implementing regulation.--
+b962	      "(A) In general.--Not later than 270 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Secretary shall issue a proposed rule to establish a program that would comply with the requirements of this section and ensure that approved State assumption programs adequately carry out the consultation requirements under section 7 (referred to in this section as the `implementing regulation').
+b963	      "(B) Public comment.--The proposed rule issued under subparagraph (A) shall be made available for public comment for a period of not less than 60 days, during which the Secretary shall solicit comment from States on the proposed rule.
+b964	      "(C) Limitation.--The rule issued under subparagraph (A) shall not include any requirement that is not necessary to carry out this section.
+b965	    "(4) Assumption of responsibility.--
+b966	      "(A) In general.--Subject to the requirements of this section and the implementing regulation, with the written agreement of the Secretary and a State, which may be in the form of a memorandum of understanding, the Secretary may assign, and the State may assume, the consultation responsibilities of the Secretary within the boundary of the State under subsections (a), (b), and (c) of section 7.
+b967	      "(B) Certain projects and agency actions.--A State may not assume responsibility under the program until the date on which--
+b968	        "(i) the implementing regulation takes effect; and
+b969	        "(ii) the State certifies to the Secretary that the State has secured the financial, legal, personnel, and other resources described in subsection (c)(2)(B).
+b970	      "(C) Federal responsibility.--Any responsibility of the Secretary not explicitly assumed by the State by written agreement under the program shall remain the responsibility of the Secretary.
+b971	  "(c) State Participation.--
+b972	    "(1) Requirements for participating states.--Each State is eligible to participate in the program if the State meets each requirement described in this section and the implementing regulation.
+b973	    "(2) Application.--
+b974	      "(A) In general.--A State seeking to participate in the program shall submit to the Secretary an application at such time, in such manner, and containing such information as the Secretary may require, in accordance with subparagraph (B).
+b975	      "(B) Requirements.--As part of the implementing regulation, the Secretary shall establish requirements relating to applications submitted by States under subparagraph (A), including, at a minimum, requirements that a State provide--
+b976	        "(i) verification of the financial and legal resources necessary to carry out the authority that may be granted to the State under the program;
+b977	        "(ii) verification of the personnel resources or a plan to hire the personnel, not later than 1 year after the date on which the application is approved, necessary to carry out the authority that may be granted to the State under the program;
+b978	        "(iii) verification that the State will waive sovereign immunity for the responsibilities assumed by the State under the program; and
+b979	        "(iv) evidence of the notice and solicitation of public comment by the State relating to participation of the State in the program, including--
+b980	          "(I) copies of comments received from that solicitation;
+b981	          "(II) a brief summary of those comments; and
+b982	          "(III) a description of ways in which those comments will be incorporated by the State during the participation of the State in the program.
+b983	      "(C) Denial.--On denial of an application submitted by a State under subparagraph (A)--
+b984	        "(i) the Secretary shall--
+b985	          "(I) respond to the State, in writing, identifying the reasons for the denial, subject to the condition that such reasons shall only include a determination by the Secretary that the State did not demonstrate the legal, financial, or personnel capability to assume responsibility under the program; and
+b986	          "(II) at the request of the State, provide technical assistance to the State to address the reasons identified under subclause (I); and
+b987	        "(ii) the State may reapply in accordance with the requirements of subparagraphs (A) and (B).
+b988	    "(3) Public notice.--
+b989	      "(A) In general.--Not less than 60 days before the date of submission of an application of a State under paragraph (2)(A), the State shall, in accordance with the applicable public notice law of the State--
+b990	        "(i) publish the complete application of the State; and
+b991	        "(ii) provide an opportunity for public comment on the application for a period of not less than 30 days.
+b992	      "(B) Response to comments.--Notwithstanding any other provision of law, a State shall be required to respond to public comments received under subparagraph (A)(ii).
+b993	    "(4) Selection criteria.--The Secretary shall approve the application of a State submitted under paragraph (2)(A) if--
+b994	      "(A) the Secretary determines that the State has demonstrated the legal, financial, and current or future personnel capability to assume the responsibility;
+b995	      "(B) the Secretary has made an affirmative determination that the State has met the requirements to implement the program, as described in this section and the implementing regulation; and
+b996	      "(C) the head of the State agency enters into a written agreement with the Secretary described in subsection (d)(1).
+b997	    "(5) Failure to approve or deny application.--If the Secretary fails to make a determination with respect to any application submitted under paragraph (2)(A) within 180 days after the date on which the Secretary receives that application, the inaction shall be considered a failure to act under section 107(g)(3) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)(3)).
+b998	  "(d) Written Agreement.--
+b999	    "(1) In general.--A written agreement referred to in subsection (c)(4)(C) shall--
+b1000	      "(A) be executed by the Governor or the head of the State agency that would assume responsibility under the program;
+b1001	      "(B) be in such form as the Secretary may prescribe;
+b1002	      "(C) provide that the State--
+b1003	        "(i) agrees to assume all responsibilities of the Secretary described in subsection (b)(4);
+b1004	        "(ii) expressly consents, on behalf of the State, to accept the jurisdiction of the Federal courts for the compliance, discharge, and enforcement of any responsibility of the Secretary assumed by the State;
+b1005	        "(iii) certifies that State laws (including regulations) are in effect that--
+b1006	          "(I) authorize the State to take the actions necessary to carry out the responsibilities being assumed; and
+b1007	          "(II) are comparable to section 552 of title 5, United States Code, including providing that any decision regarding the public availability of a document under those State laws is reviewable by a court of competent jurisdiction;
+b1008	        "(iv) agrees to maintain the legal resources, financial resources, and personnel capacity and expertise necessary to carry out the responsibilities being assumed; and
+b1009	        "(v) agrees to meet the same deadlines for consultations that the Secretary would be required to meet under--
+b1010	          "(I) section 7; and
+b1011	          "(II) section 107 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a);
+b1012	      "(D) require the State to provide to the Secretary any information the Secretary reasonably considers necessary to ensure that the State is adequately carrying out the responsibilities assigned to the State;
+b1013	      "(E) be renewable;
+b1014	      "(F) have a term of not more than 10 years; and
+b1015	      "(G) be published in the Federal Register not later than 15 days after execution.
+b1016	    "(2) Role of secretary.--The Secretary shall not delegate the responsibilities of the Secretary with respect to entering into a written agreement with a State under paragraph (1).
+b1017	  "(e) Jurisdiction.--
+b1018	    "(1) In general.--The district courts of the United States shall have exclusive jurisdiction over any civil action against a State for failure to carry out any responsibility of the State under the program.
+b1019	    "(2) Legal standards and requirements.--A civil action under paragraph (1) shall be governed by the legal standards and requirements that would apply in such a civil action against the Secretary had the Secretary taken the actions in question.
+b1020	    "(3) Intervention.--The Secretary shall have the right to intervene in any action described in paragraph (1).
+b1021	  "(f) Effect of Assumption of Responsibility.--
+b1022	    "(1) In general.--A State that assumes responsibility under subsection (b)(4) shall be solely responsible for carrying out, in lieu of and without further approval of the Secretary, the responsibilities assumed under that subsection, until the Secretary or the State, as applicable, terminates the participation of the State in the program in accordance with paragraph (1) or (2) of subsection (k), as applicable.
+b1023	    "(2) Permit or license applicant election.-- Notwithstanding a State assumption of responsibility under subsection (b)(4), a permit or license applicant may elect to consult with the Secretary within the boundary of the State under subsections (a), (b), and (c) of section 7.
+b1024	  "(g) Limitations on Agreements.--Nothing in this section permits a State to assume any rulemaking authority of the Secretary under any Federal law.
+b1025	  "(h) Audits.--
+b1026	    "(1) In general.--To ensure compliance by a State with any agreement of the State under subsection (c)(4)(C) (including compliance by the State with all Federal laws for which responsibility is assumed under subsection (b)(4)), for each State participating in the program, the Secretary shall--
+b1027	      "(A) not later than 180 days after the date of execution of the agreement, meet with the State to review implementation of the agreement and discuss plans for the first annual audit;
+b1028	      "(B) conduct annual audits during each of the first 4 years of State participation;
+b1029	      "(C) ensure that the time period for completing an audit, from initiation to completion (including public comment and responses to those comments), does not exceed 180 days.
+b1030	    "(2) Public availability and comment.--
+b1031	      "(A) In general.--An audit conducted under paragraph (1) shall be provided to the public for comment.
+b1032	      "(B) Response.--Not later than 60 days after the date on which the period for public comment ends--
+b1033	        "(i) the Secretary shall respond to public comments received under subparagraph (A); and
+b1034	        "(ii) to the extent necessary, the applicable State agency may respond to those comments.
+b1035	    "(3) Audit team.--
+b1036	      "(A) In general.--Subject to subparagraph (C), an audit conducted under paragraph (1) shall be carried out by an audit team determined by the Secretary, in consultation with the State, in accordance with subparagraph (B).
+b1037	      "(B) Consultation.--Consultation with the State under subparagraph (A) shall include a reasonable opportunity for the State to review and provide comments on the proposed members of the audit team.
+b1038	      "(C) Limitation.--An audit team shall only include--
+b1039	        "(i) qualified staff of regional and headquarters offices of the United States Fish and Wildlife Service;
+b1040	        "(ii) staff of the Department of the Interior Office of Inspector General; and
+b1041	        "(iii) staff of the applicable State agency.
+b1042	  "(i) Monitoring.--
+b1043	    "(1) In general.--After the fourth year of the participation of a State in the program, the Secretary shall monitor compliance by the State with the written agreement entered into under subsection (c)(4)(C), including the provision by the State of financial resources to carry out the written agreement.
+b1044	    "(2) Resumption of annual audits.--If the Secretary determines that there is reasonable cause to believe that a State is not complying with a written agreement entered into under subsection (c)(4)(C) pursuant to monitoring under paragraph (1), the Secretary may require the resumption of annual audits under subsection (h).
+b1045	  "(j) Report to Congress.--The Secretary shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Natural Resources of the House of Representatives an annual report that describes the administration of the program, which shall include an identification of--
+b1046	    "(1) a list of active written agreements entered into under subsection (c)(4)(C) being carried out;
+b1047	    "(2) a list of pending written agreements entered into under that subsection;
+b1048	    "(3) a list of applications denied under subsection (c)(2)(C) and the reasons for those denials, if any; and
+b1049	    "(4) the results of any audits completed pursuant to subsection (h) in the year covered by the report.
+b1050	  "(k) Termination.--
+b1051	    "(1) Termination by the secretary.--The Secretary may terminate the participation of a State in the program if--
+b1052	      "(A) the Secretary determines that the State is not adequately carrying out the responsibilities assigned to the State;
+b1053	      "(B) the Secretary provides to the State--
+b1054	        "(i) a notification of the determination of noncompliance;
+b1055	        "(ii) a period of not less than 120 days to take corrective action as the Secretary determines to be necessary to comply with the applicable written agreement; and
+b1056	        "(iii) on request of the Governor of the State, a detailed description of each responsibility in need of corrective action relating to an inadequacy identified under subparagraph (A); and
+b1057	      "(C) the State, after the notification and period provided under subparagraph (B)(i), fails to take satisfactory corrective action, as determined by the Secretary.
+b1058	    "(2) Termination by the state.--The State may terminate the participation of the State in the program at any time by providing to the Secretary a notice not later than the date that is 90 days before the date of termination, subject to such terms and conditions as the Secretary may provide.
+b1059	  "(l) Outreach and Capacity Building.--
+b1060	    "(1) Outreach.--The Secretary shall require the Director of the United States Fish and Wildlife Service (referred to in this subsection as the `Director') to conduct outreach and education activities to States with respect to the program.
+b1061	    "(2) Capacity building.--The Director, in cooperation with relevant State officials, shall provide education, training, peer-exchange, and other initiatives as appropriate--
+b1062	      "(A) to assist States in developing the capacity to participate in the program; and
+b1063	      "(B) to promote information sharing and collaboration among States with respect to the program.
+b1064	    "(3) Delegation.--The Director may delegate the outreach and education activities and capacity building requirements under this subsection to a relevant field or regional office of the United States Fish and Wildlife Service.
+b1065	  "(m) Agency Deemed To Be Federal Agency.--A State agency that is assigned a responsibility under a written agreement under the program shall be deemed to be an agency for the purposes of section 2412 of title 28, United States Code.".
+b1066	SEC. 1305. JUDICIAL REVIEW.
+b1067	  Section 7(n) of the Endangered Species Act of 1973 (16 U.S.C. 1536(n)) is amended--
+b1068	    (1) in the first sentence, by striking "Any person, as defined by section 3(13) of this Act," and inserting the following:
+b1069	    "(1) In general.--Any person";
+b1070	    (2) in paragraph (1) (as so designated), by redesignating paragraphs (1) and (2) as subparagraphs (A) and (B), respectively; and
+b1071	    (3) by adding at the end the following:
+b1072	    "(2) Petition for review.--Any person may obtain judicial review under chapter 7 of title 5, United States Code, of any opinion issued by the Secretary under subsection (b) in the United States Court of Appeals for the District of Columbia Circuit by filing in such court not later than 150 days after the date on which the opinion is made public a written petition for review.
+b1073	    "(3) Definition of made public.--In this subsection, the term `made public', with respect to an opinion issued by the Secretary under subsection (b), means that the opinion is published in a single location on the primary website of the applicable Federal agency with--
+b1074	      "(A) hyperlinks to the document prominently displayed on the website; and
+b1075	      "(B) the date of initial publication of the document displayed and maintained on the website.".
+b1076	SEC. 1306. LISTING DETERMINATIONS.
+b1077	  Section 4 of the Endangered Species Act of 1973 (16 U.S.C. 1533) is amended by adding at the end the following:
+b1078	  "(j) State Data.--In making a determination to list, or delist, a species as a threatened species or an endangered species under this section, the Secretary shall accept and integrate State-collected data, subject to the condition that the State-collected data meets the definition of `best scientific and commercial data available'.".
+b1079	SEC. 1307. AUTHORIZATION OF APPROPRIATIONS.
+b1080	  There is authorized to be appropriated $150,000,000 for each of fiscal years 2027 through 2031--
+b1081	    (1) to carry out section 7 of the Endangered Species Act of 1973 (16 U.S.C. 1536); and
+b1082	    (2) to support State participation in the program under section 7A of that Act.
+b1083	SEC. 1308. NATIONAL FISH AND WILDLIFE FOUNDATION COASTAL STATE FUND.
+b1084	  (a) Definitions.--In this section:
+b1085	    (1) Coastal county.--The term "coastal county" has the meaning given the term by the National Oceanic and Atmospheric Administration in the document entitled "NOAA's List of Coastal Counties for the Bureau of the Census" (or a similar successor document).
+b1086	    (2) Coastal state.--The term "coastal State" has the meaning given the term "coastal state" in section 304 of the Coastal Zone Management Act of 1972 (16 U.S.C. 1453).
+b1087	    (3) Foundation.--The term "Foundation" means the National Fish and Wildlife Foundation established by section 2(a) of the National Fish and Wildlife Foundation Establishment Act (16 U.S.C. 3701(a)).
+b1088	    (4) Program.--The term "program" means the National Fish and Wildlife Foundation Coastal State Fund established under subsection (b).
+b1089	    (5) Tidal shoreline.--The term "tidal shoreline" means the length of tidal shoreline or Great Lake shoreline based on the most recently available data from or accepted by the Office of Coast Survey of the National Oceanic and Atmospheric Administration.
+b1090	  (b) Establishment of Program.--Not later than 1 year after the date of enactment of this Act, subject to the availability of appropriations, the Foundation shall establish and carry out a program, to be known as the "National Fish and Wildlife Foundation Coastal State Fund", to award grants to coastal States to support State programs and activities intended to better understand and use coastal resources, coastal and natural infrastructure, and ecosystem services provided by natural systems.
+b1091	  (c) Allocation of Amounts.--Of the amounts made available to carry out the program each fiscal year, subject to subsection (d), such amounts shall be allocated to grants for coastal States under the program in accordance with the following:
+b1092	    (1) 70 percent shall be allocated equally among coastal States.
+b1093	    (2) 15 percent shall be allocated on the basis of the ratio of tidal shoreline in a coastal State to the tidal shoreline of all coastal States.
+b1094	    (3) 15 percent shall be allocated on the basis of the ratio of population density of the coastal counties of a coastal State to the average population density of all coastal counties based on the most recent data available from the Bureau of the Census.
+b1095	  (d) Limitation for Single Coastal State.--Notwithstanding subsection (c), not more than 5 percent of the total amounts allocated under that subsection may be allocated to any single coastal State, and any amount exceeding that limitation shall be reallocated equally among the remaining coastal States.
+b1096	  (e) Funding.--
+b1097	    (1) Authorization of appropriations.--There is authorized to be appropriated to carry out the program $50,000,000 for each of fiscal years 2028 through 2032.
+b1098	    (2) Additional funding.--In addition to the amounts made available pursuant to paragraph (1), the Foundation may use such additional amounts as may be made available to carry out the program.

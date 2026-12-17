@@ -1,0 +1,31 @@
+"""Checks every stored line of every measure against the writing style guide.
+
+Usage: python3 check_style.py
+Exit status is 0 when every line passes.
+"""
+import json,re,sys,os,glob
+HERE=os.path.dirname(os.path.abspath(__file__))
+G=json.load(open(os.path.join(HERE,'data','style-guide.json'),encoding='utf8'));L=G['lint']
+
+# Which fields of an analysis hold reader-facing prose.
+{{FLATTEN}}
+# The checks.
+{{CHECKS}}
+# Shown without the style check, at the project lead's direction for this one measure (D148).
+EXEMPT={'dncpledge'}
+def main():
+    failed=False
+    for path in sorted(glob.glob(os.path.join(HERE,'data','measures','*.json'))):
+        name=os.path.basename(path)[:-5];M=json.load(open(path,encoding='utf8'))
+        if name in EXEMPT: print('%s: shown as written, style check skipped'%name);continue
+        pro=flatten(M['professional']);plain=flatten(M['plain']);del GR[:]
+        issues=check('pro',pro,pro)+check('plain',plain,pro)
+        if GR:
+            avg=sum(GR)/len(GR)
+            if round(avg,1)>L['plain'].get('grade_avg',99): issues.append('plain: average reading grade %.1f, wants %.1f or lower'%(avg,L['plain']['grade_avg']))
+            print('%s: %d lines, plain-language reading grade %.1f, %d issues'%(name,len(pro)+len(plain),avg,len(issues)))
+        for i in issues[:100]: print('  -',i)
+        failed=failed or bool(issues)
+    return 1 if failed else 0
+if __name__=='__main__':
+    sys.exit(main())

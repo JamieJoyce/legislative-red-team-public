@@ -1,0 +1,481 @@
+{
+ "unit": "B",
+ "findings": [
+  {
+   "id": "B1",
+   "kind": "risk",
+   "sev": "critical",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Notwithstanding clauses",
+   "det": "word",
+   "a": {
+    "q": "constitute full compliance with and satisfaction of any requirement for interagency consultation, coordination, concurrence, authorization, or other procedural obligation under Federal law",
+    "ctx": "shall, for purposes of judicial review of the ultimate agency action and all other Federal law, constitute full compliance with and satisfaction of any requirement for interagency consultation, coordination, concurrence, authorization, or other procedural obligation under Federal law that is the subject of the dispute or delay."
+   },
+   "title": "Section 1106 makes an unreviewable order of the Council on Environmental Quality Chairman count as full compliance with consultation and concurrence duties under other federal laws.",
+   "plain": "When federal agencies disagree, or a permit is running late, the project builder can ask the chair of the federal Council on Environmental Quality to settle it. No court can review that order. The order also counts as meeting any required consultation or sign-off under other federal laws. That could include the checks that protect endangered species. Only the builder can start this process.",
+   "tech": "Section 1106(4)(A) rewrites NEPA section 107(g)(1) (42 U.S.C. 4336a(g)(1)) and adds subparagraph (C). An \"eligible dispute or delay\" exists only where \"a project sponsor sends a notification to the Chairman\" (clause (i)), and it includes \"an anticipated delay\" (clauses (ii) and (iii)). Clause (iv) provides, \"Notwithstanding any other provision of law,\" that the Chairman's order is final, \"shall not be subject to judicial review\", and \"shall, for purposes of judicial review of the ultimate agency action and all other Federal law, constitute full compliance with and satisfaction of any requirement for interagency consultation, coordination, concurrence, authorization, or other procedural obligation under Federal law that is the subject of the dispute or delay.\" New NEPA section 3(2), added by section 1102, defines \"authorization\" to include \"any interagency consultation that is required or authorized under Federal law\". Section 7(a)(2) of the Endangered Species Act requires each agency, \"in consultation with and with the assistance of the Secretary,\" to insure that its action is not likely to jeopardize listed species, and directs that \"each agency shall use the best scientific and commercial data available\" (16 U.S.C. 1536(a)(2)). Read literally, a sponsor could notify the Chairman of an anticipated delay in a section 7 consultation, and the Chairman's resolution would then be treated as satisfying that consultation in any later suit. That reading is an inference. A court could limit clause (iv) to scheduling and process disputes and hold that it does not reach the Endangered Species Act's substantive no-jeopardy duty, but the words \"consultation\" and \"concurrence\" reach the consultation step itself. The clause also does not say whether the Chairman may order independent commissions such as the Federal Energy Regulatory Commission or the Nuclear Regulatory Commission.",
+   "use": "A project sponsor whose project is waiting on a consultation or concurrence under another law can notify the Chairman of an anticipated delay and obtain an order that the bill treats as completing that step, with no court review of the order.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1536 (Endangered Species Act section 7, interagency cooperation)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1536"
+    },
+    {
+     "l": "42 U.S.C. 4336a (NEPA section 107, current text)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336a"
+    }
+   ],
+   "am": [
+    {
+     "id": "B1a",
+     "label": "Limit the order to scheduling",
+     "instr": "In section 1106(4)(A), in new section 107(g)(1)(C)(iv)(III) of the National Environmental Policy Act of 1969, strike \"constitute full compliance with and satisfaction of any requirement for interagency consultation, coordination, concurrence, authorization, or other procedural obligation under Federal law\" and insert \"not be construed to satisfy, waive, or modify any requirement for interagency consultation, concurrence, or authorization under any other Federal law, including section 7 of the Endangered Species Act of 1973 (16 U.S.C. 1536), but shall bind the relevant agencies as to the schedule for meeting each such requirement\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "constitute full compliance with and satisfaction of any requirement for interagency consultation, coordination, concurrence, authorization, or other procedural obligation under Federal law",
+       "w": "not be construed to satisfy, waive, or modify any requirement for interagency consultation, concurrence, or authorization under any other Federal law, including section 7 of the Endangered Species Act of 1973 (16 U.S.C. 1536), but shall bind the relevant agencies as to the schedule for meeting each such requirement"
+      }
+     ],
+     "cost": "The Chairman's orders would then settle timing only. A project could still wait until a consultation under another law, such as an endangered species review, is actually finished."
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "kind": "tradeoff",
+   "sev": "critical",
+   "conf": "high",
+   "fam": "enforcement",
+   "pat": "Judicial review limits",
+   "det": "word",
+   "a": [
+    {
+     "q": "the only remedy the court may order to redress that violation is to remand, without vacatur or issuance of an injunction",
+     "ctx": "if a court determines that an authorization does not comply with the requirements of this Act, the only remedy the court may order to redress that violation is to remand, without vacatur or issuance of an injunction"
+    },
+    {
+     "q": "may, notwithstanding that remand, be carried out",
+     "ctx": "The activity that is the subject of an authorization remanded under paragraph (5)(A) may, notwithstanding that remand, be carried out"
+    }
+   ],
+   "title": "New NEPA section 111 lets a court that finds a flawed environmental review only send the permit back, while the project keeps going.",
+   "plain": "Today a court that finds a bad environmental review can cancel the permit or pause the project. Under the bill, the court can only send the review back to the agency to fix within 180 days. The permit stays valid, and building can go on meanwhile. A short pause is allowed only for likely violations of other laws, not the environmental review law or the historic preservation law.",
+   "tech": "Section 1110 adds NEPA section 111. Subsection (c)(5)(A) provides, \"notwithstanding any other provision of law,\" that for a violation of NEPA \"the only remedy the court may order to redress that violation is to remand, without vacatur or issuance of an injunction,\" with a remand schedule that \"shall not exceed 180 days\". Subsection (c)(6) keeps the authorization \"in effect\" and lets the activity \"be carried out\" during remand. Subsection (c)(5)(B) allows a preliminary injunction only on \"a substantial likelihood the authorization violates a Federal law other than\" NEPA or \"division A of subtitle III of title 54\", which is the historic preservation division of the Code. Under current law the Administrative Procedure Act directs the reviewing court to \"hold unlawful and set aside agency action, findings, and conclusions found to be\" among other things \"without observance of procedure required by law\" (5 U.S.C. 706(2)(D)). In Seven County Infrastructure Coalition v. Eagle County (2025) the Supreme Court's syllabus states that \"Even a deficient EIS does not necessarily require vacating an agency's project approval, absent reason to believe that the agency might disapprove the project if it added more to the EIS.\" Current law thus leaves vacatur to the court's judgment. The bill removes it for NEPA violations in every case. Because a \"claim\" under subsection (a) is by definition a claim that the environmental review was not properly conducted, it is unclear which claims the preliminary injunction clause in (c)(5)(B) reaches. The most likely reading is claims under other laws heard with the NEPA claim under the supplemental jurisdiction in (c)(2). That reading is an inference.",
+   "use": "A project sponsor can keep building while an agency redoes a defective review. A project opponent who wins a NEPA case gets a corrected document but no pause, and can seek a pause only by proving a likely violation of another law.",
+   "s": [
+    {
+     "l": "5 U.S.C. 706 (scope of judicial review under the Administrative Procedure Act)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/706"
+    },
+    {
+     "l": "Seven County Infrastructure Coalition v. Eagle County, No. 23-975 (2025), Cornell LII",
+     "u": "https://www.law.cornell.edu/supremecourt/text/23-975"
+    },
+    {
+     "l": "54 U.S.C. Subtitle III, Division A (Historic Preservation), Cornell LII",
+     "u": "https://www.law.cornell.edu/uscode/text/54/subtitle-III/division-A"
+    },
+    {
+     "l": "Earthjustice, Yes, the Permitting Bill Really Could Lock in Illegal Permits, October 29, 2026",
+     "u": "https://earthjustice.org/?p=57771"
+    },
+    {
+     "l": "Institute for Progress, Breaking the NEPA Litigation Doom Loop, February 19, 2026",
+     "u": "https://ifp.org/breaking-the-nepa-litigation-doom-loop/"
+    }
+   ],
+   "am": [
+    {
+     "id": "B2a",
+     "label": "Allow vacatur where the decision could change",
+     "instr": "In section 1110, in new section 111(c)(5)(A) of the National Environmental Policy Act of 1969, strike \"the only remedy the court may order to redress that violation is to remand, without vacatur or issuance of an injunction,\" and insert \"the court shall remand, without vacatur or issuance of an injunction unless the court finds that correcting the violation could lead the agency to deny or materially change the authorization,\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "the only remedy the court may order to redress that violation is to remand, without vacatur or issuance of an injunction,",
+       "w": "the court shall remand, without vacatur or issuance of an injunction unless the court finds that correcting the violation could lead the agency to deny or materially change the authorization,"
+      }
+     ],
+     "cost": "This follows the test in the Seven County syllabus. Courts would again decide vacatur case by case, which brings back some of the uncertainty for project sponsors and lenders that the remand-only rule removes."
+    }
+   ],
+   "two": {
+    "m": "remedy_limit",
+    "keep": [],
+    "close": [],
+    "dec": "Should a court that finds a flawed environmental review for a pipeline, power line or mine be able to pause the project or cancel its permit, or only send the review back while work continues?",
+    "views": [
+     {
+      "r": "enviro",
+      "pos": "close",
+      "why": "Earthjustice says that under section 1110 a court that finds a deficient NEPA analysis cannot stop the project or invalidate the permit, and can only send the analysis back to the agency.",
+      "s": [
+       {
+        "l": "Earthjustice, Yes, the Permitting Bill Really Could Lock in Illegal Permits, October 29, 2026",
+        "u": "https://earthjustice.org/?p=57771"
+       }
+      ]
+     },
+     {
+      "r": "policy",
+      "pos": "depends",
+      "why": "Writing about the similar remand-only rule in the House-passed SPEED Act, not this bill, the Institute for Progress argues that a procedural statute should not halt beneficial projects for years over non-prejudicial errors, while also saying a categorical bar on vacatur may be more than most cases need.",
+      "s": [
+       {
+        "l": "Institute for Progress, Breaking the NEPA Litigation Doom Loop, February 19, 2026",
+        "u": "https://ifp.org/breaking-the-nepa-litigation-doom-loop/"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "B3",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Updates do not retrigger review",
+   "det": "word",
+   "a": {
+    "q": "No Federal agency shall be required to consider any scientific or technical research",
+    "ctx": "No Federal agency shall be required to consider any scientific or technical research that becomes publicly available after the date of publication of a notice of intent"
+   },
+   "title": "Section 1106 excuses every federal agency from considering research published after a NEPA review starts, without limiting the excuse to duties under NEPA itself.",
+   "plain": "Once an environmental review of a project starts, agencies do not have to look at new scientific studies. The bill does not say this applies only to the environmental review law. A permit agency could argue it also excuses new science in endangered species checks. Those checks must use the best science available. A review can run two years, so many studies could be left out.",
+   "tech": "Section 1106(1) adds NEPA section 107(b)(3)(A): \"No Federal agency shall be required to consider any scientific or technical research that becomes publicly available after the date of publication of a notice of intent or decision to prepare an environmental document for a proposed agency action.\" Unlike other provisions of the section, it does not say \"under this Act\". The only carve-out, in (b)(3)(C), preserves review of public comments under the Administrative Procedure Act. Section 7(a)(2) of the Endangered Species Act states, \"In fulfilling the requirements of this paragraph each agency shall use the best scientific and commercial data available\" (16 U.S.C. 1536(a)(2)). The most likely reading limits (b)(3)(A) to NEPA, because of where it sits. An agency could argue for the broader reading in a consultation run concurrently with the NEPA review under new section 107(b)(2)(B). That conflict is an inference. The cutoff also runs from a \"decision to prepare\" a document, and for an environmental assessment new sections 107(a)(2)(A)(ii) and 110(a)(2)(A)(ii) call only for informing or notifying the project sponsor, so the cutoff date may not be public. By contrast, for FAST Act covered projects current law provides that the agency \"shall consider new information received after the close of a comment period if the information satisfies the requirements under regulations implementing NEPA\" (42 U.S.C. 4370m-6(a)(2)(A)), and the bill does not amend that provision.",
+   "use": "An agency, or a project sponsor defending a permit, can argue that studies published after the review began, including new data on listed species, need not be considered in the permit decision.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1536 (Endangered Species Act section 7, interagency cooperation)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1536"
+    },
+    {
+     "l": "42 U.S.C. 4370m-6 (FAST Act Title 41 litigation and judicial review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-6"
+    }
+   ],
+   "am": [
+    {
+     "id": "B3a",
+     "label": "Limit the cutoff to NEPA",
+     "instr": "In section 1106(1), in new section 107(b)(3)(A) of the National Environmental Policy Act of 1969, insert \"under this Act\" after \"No Federal agency shall be required\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "No Federal agency shall be required",
+       "w": " under this Act"
+      }
+     ],
+     "cost": "The cutoff would still limit the NEPA document itself. Agencies would keep applying newer science under the Endangered Species Act and other laws, which can lengthen those reviews."
+    }
+   ]
+  },
+  {
+   "id": "B4",
+   "kind": "defect",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "enforcement",
+   "pat": "Ambiguity that invites litigation",
+   "det": "word",
+   "a": {
+    "q": "the circuit in which a project subject to an authorization will be constructed, expanded, or operated",
+    "ctx": "The court of appeals of the United States for the circuit in which a project subject to an authorization will be constructed, expanded, or operated shall have original and exclusive jurisdiction over a claim."
+   },
+   "title": "Section 1110 sends NEPA suits to the appeals court where a project sits, without saying which court hears projects in several circuits or with no site.",
+   "plain": "Lawsuits over environmental reviews go straight to a federal appeals court for the area where the project will be built. Long pipelines and power lines can cross several of those areas. Some federal decisions, like regional plans, have no single building site. The bill does not say which court hears those cases. So the first fight may be over where to sue, and a case filed in the wrong court can run out of time.",
+   "tech": "New NEPA section 111(c)(1), added by section 1110, gives \"original and exclusive jurisdiction over a claim\" to the court of appeals \"for the circuit in which a project subject to an authorization will be constructed, expanded, or operated.\" The text has no rule for a project located in more than 1 circuit, for an authorization that is not tied to a built project, or for a fallback court. Other statutes supply one. The Natural Gas Act lets a party seek review \"in the court of appeals of the United States for any circuit wherein the natural-gas company to which the order relates is located or has its principal place of business, or in the United States Court of Appeals for the District of Columbia\" (15 U.S.C. 717r(b)). Because a claim must be filed within 150 days under new section 111(b)(1), a petition filed in a circuit later held to lack jurisdiction may leave the claimant out of time. That consequence is an inference. The deadline suits in new section 107(g)(4)(A) use a different rule, the district court where \"a substantial part\" of the action is situated, so the bill uses two location tests for related litigation.",
+   "use": "A defending agency or sponsor can move to dismiss a petition filed in one of several possible circuits, and a challenger can choose among circuits for a multi-state pipeline or power line.",
+   "s": [
+    {
+     "l": "15 U.S.C. 717r (Natural Gas Act rehearing and court review)",
+     "u": "https://www.law.cornell.edu/uscode/text/15/717r"
+    }
+   ],
+   "am": [
+    {
+     "id": "B4a",
+     "label": "Add a rule for multi-circuit and siteless cases",
+     "instr": "In section 1110, in new section 111(c)(1) of the National Environmental Policy Act of 1969, insert before the period at the end \"; except that, if a project will be located in more than 1 circuit, or the authorization is not for a project at a specific location, the claim may be filed in the court of appeals for any circuit in which any part of the project or action is located or in the United States Court of Appeals for the District of Columbia Circuit\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "shall have original and exclusive jurisdiction over a claim",
+       "w": "; except that, if a project will be located in more than 1 circuit, or the authorization is not for a project at a specific location, the claim may be filed in the court of appeals for any circuit in which any part of the project or action is located or in the United States Court of Appeals for the District of Columbia Circuit"
+      }
+     ],
+     "cost": "A choice of circuits lets the first party to file pick the court, and petitions filed in several circuits may need to be combined."
+    }
+   ]
+  },
+  {
+   "id": "B5",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "enforcement",
+   "pat": "Unclear standing to sue",
+   "det": "word",
+   "a": {
+    "q": "amounting to a direct harm",
+    "ctx": "an actual or imminent injury in fact amounting to a direct harm"
+   },
+   "title": "Section 1110 requires an injury \"amounting to a direct harm\" before anyone may sue over a NEPA review, but the bill never defines direct harm.",
+   "plain": "To sue over a flawed environmental review, a person must show a \"direct harm,\" which the bill does not explain. Courts already require a real, personal injury before anyone can sue. The new words may add a stricter test, or may add nothing. Neighbors, hunters or hikers hurt by a project's side effects could face new fights over whether their harm counts.",
+   "tech": "New NEPA section 111(b)(3) bars a claim unless it \"is filed by a party alleging (or has an individual member alleging) an actual or imminent injury in fact amounting to a direct harm.\" Under Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992), \"the plaintiff must have suffered an 'injury in fact'\", which the Court described as \"an invasion of a legally-protected interest which is (a) concrete and particularized\" and \"actual or imminent, not 'conjectural' or 'hypothetical'\". That passage does not use the word \"direct\". Lujan also states that \"The person who has been accorded a procedural right to protect his concrete interests can assert that right without meeting all the normal standards for redressability and immediacy.\" The bill does not define \"direct harm\". A court could read it as restating Article III standing, or as excluding harms that reach a plaintiff through intermediate steps, such as downstream water effects or harm to places a plaintiff visits. Which reading prevails is unsettled, and this point is inference.",
+   "use": "An agency or sponsor defending a permit can argue that a downstream user, a recreational visitor or a member of a group suffers only an indirect harm and so cannot sue.",
+   "s": [
+    {
+     "l": "Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992), Cornell LII",
+     "u": "https://www.law.cornell.edu/supremecourt/text/504/555"
+    }
+   ],
+   "am": [
+    {
+     "id": "B5a",
+     "label": "Use the courts' existing test",
+     "instr": "In section 1110, in new section 111(b)(3) of the National Environmental Policy Act of 1969, strike \"an actual or imminent injury in fact amounting to a direct harm\" and insert \"an injury in fact that is concrete and particularized and actual or imminent\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "an actual or imminent injury in fact amounting to a direct harm",
+       "w": "an injury in fact that is concrete and particularized and actual or imminent"
+      }
+     ],
+     "cost": "This keeps the Supreme Court's existing test, so the bill would add no new limit on who may sue beyond the comment and filing-time requirements."
+    }
+   ]
+  },
+  {
+   "id": "B6",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Chained prerequisites",
+   "det": "word",
+   "a": {
+    "q": "request, in writing, any additional information that the Federal agency needs to determine that the application is complete",
+    "ctx": "notify the project sponsor that the application is incomplete and request, in writing, any additional information that the Federal agency needs to determine that the application is complete."
+   },
+   "title": "Section 1109 lets a federal agency keep finding a permit application incomplete, with no limit on requests, which delays when the review deadlines start.",
+   "plain": "The bill sets deadlines for agencies to finish environmental reviews of projects like pipelines and solar farms. For many projects, the clock starts only when the agency says the application is complete. The agency can ask for more information, and the bill sets no limit on how many times. The bill also drops today's rule that the clock can start when the agency announces the review.",
+   "tech": "New NEPA section 110(a)(1), added by section 1109, gives an agency 60 days after submission to say an application is complete or to \"request, in writing, any additional information\". New section 110(a)(2)(B) then runs the next deadline from \"the date on which the Federal agency receives the additional information\". Nothing limits the number of requests or sets a time to act after a resubmission. The deadlines in new section 107(g)(1)(A)(i) and (B)(i) run from the earlier of the agency's own determination that a document is required and \"the date on which the lead agency notifies the project sponsor that the application for the proposed agency action is complete.\" Current law includes a third, public trigger, \"the date on which such agency issues a notice of intent to prepare the environmental impact statement for such action\" (42 U.S.C. 4336a(g)(1)(A)(iii)), with a matching trigger for environmental assessments. The bill drops it. A sponsor's deadline suit under new section 107(g)(4)(B) reviews compliance with \"the relevant deadline established under paragraph (1) or (2)\", so a sponsor whose application is never declared complete would likely have to sue under the Administrative Procedure Act, which directs courts to \"compel agency action unlawfully withheld or unreasonably delayed\" (5 U.S.C. 706(1)). That route is an inference.",
+   "use": "A permitting agency short of staff, or one reluctant to approve a project, can delay the start of the one-year and two-year review deadlines by issuing successive requests for more information.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336a (NEPA section 107, current text)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336a"
+    },
+    {
+     "l": "5 U.S.C. 706 (scope of judicial review under the Administrative Procedure Act)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/706"
+    }
+   ],
+   "am": [
+    {
+     "id": "B6a",
+     "label": "Limit repeat information requests",
+     "instr": "In section 1109, in new section 110(a)(1)(B)(ii) of the National Environmental Policy Act of 1969, insert before the period at the end \", and the Federal agency may make not more than 1 additional request under this clause for the application unless the response of the project sponsor raises a new issue\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "any additional information that the Federal agency needs to determine that the application is complete",
+       "w": ", and the Federal agency may make not more than 1 additional request under this clause for the application unless the response of the project sponsor raises a new issue"
+      }
+     ],
+     "cost": "Agencies would have to name all missing information early. An application that is still thin could then start the deadline clock before the agency has what it needs."
+    }
+   ]
+  },
+  {
+   "id": "B7",
+   "kind": "tradeoff",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "timing",
+   "pat": "Waiver and exemption authority",
+   "det": "word",
+   "a": {
+    "q": "with the approval of the project sponsor",
+    "ctx": "by striking \"in consultation with the applicant\" and inserting \"with the approval of the project sponsor\""
+   },
+   "title": "Section 1106 lets a federal agency extend a NEPA review deadline only with the project sponsor's approval, replacing today's duty merely to consult the sponsor.",
+   "plain": "Today an agency that cannot finish an environmental review on time can extend its deadline after talking with the builder. The bill lets the agency extend only if the builder agrees. A builder could refuse and then sue to force a decision. The agency might then rush the review or say no to the project.",
+   "tech": "Current NEPA section 107(g)(2) provides that a lead agency unable to meet the deadline \"may extend such deadline, in consultation with the applicant, to establish a new deadline that provides only so much additional time as is necessary to complete such environmental impact statement or environmental assessment\" (42 U.S.C. 4336a(g)(2)). Section 1106(4)(B)(ii) strikes \"in consultation with the applicant\" and inserts \"with the approval of the project sponsor\". The excuses for a missed deadline in new section 107(g)(4)(C) are a closed list that does not include the complexity of a project, and a court that grants a sponsor's petition must order \"a decision\" within 60 days under new section 107(g)(4)(E)(iii). After the Chairman finds that a key permitting agency did not follow a dispute resolution and missed a deadline, new section 107(g)(3)(A) also requires certain senior agency staff to spend not less than 50 percent of the workweek on the failure. The deadlines require a decision, not an approval, so an agency refused an extension could meet them by denying the authorization. That outcome is an inference. Where a Federal agency is itself the project sponsor, the approval rests with the agency.",
+   "use": "A project sponsor can refuse an extension and use the deadline suit to press the agency for a decision. An agency refused an extension can meet the deadline by denying the authorization.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336a (NEPA section 107, current text)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336a"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "B8",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Cross-references and incorporation",
+   "det": "word",
+   "a": {
+    "q": "issue an order requiring a decision on the covered application",
+    "ctx": "if the petition for relief is granted, issue an order requiring a decision on the covered application not later than 60 days after the date on which the order is issued."
+   },
+   "title": "Section 1106 orders a decision on a \"covered application\", a term NEPA never defines, and says nothing for a late environmental document.",
+   "plain": "When a court finds an agency missed a review deadline, it must order a decision within 60 days. The order is about a \"covered application,\" but the environmental review law never says what that means. Some missed deadlines are for the review document itself, not a permit decision. The bill does not say what the court orders then.",
+   "tech": "New NEPA section 107(g)(4)(E)(iii), added by section 1106(4)(C), directs the court, if a petition is granted, to \"issue an order requiring a decision on the covered application not later than 60 days after the date on which the order is issued.\" Neither NEPA nor new NEPA section 3 defines \"covered application\". The bill defines it only in sections 1402(b)(1) and 1403(a)(1), each limited \"In this section\", as \"a complete application for 1 or more Federal authorizations or permits.\" The deadlines in new section 107(g)(1) include completing an environmental assessment, issuing a finding of no significant impact, publishing an environmental impact statement and issuing a record of decision, none of which is a decision on an application. The general remedy in new section 107(g)(4)(D), \"injunctive relief, as appropriate\", may fill the gap, but clause (iii) fixes no 60-day period for those steps. Agency-proposed actions with no application at all are not addressed.",
+   "use": "An agency that misses a deadline for a review document can argue that the 60-day order applies only to permit decisions on an application.",
+   "s": [],
+   "am": [
+    {
+     "id": "B8a",
+     "label": "Name what the order requires",
+     "instr": "In section 1106(4)(C), in new section 107(g)(4)(E)(iii) of the National Environmental Policy Act of 1969, strike \"issue an order requiring a decision on the covered application\" and insert \"issue an order requiring the Federal agency to publish or make public the applicable environmental document, or to issue a decision on each outstanding authorization, as applicable,\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "issue an order requiring a decision on the covered application",
+       "w": "issue an order requiring the Federal agency to publish or make public the applicable environmental document, or to issue a decision on each outstanding authorization, as applicable,"
+      }
+     ],
+     "cost": "A 60-day order to finish a long environmental document may be hard to meet, and the agency may ask the court for more time."
+    }
+   ]
+  },
+  {
+   "id": "B9",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "enforcement",
+   "pat": "Judicial review limits",
+   "det": "word",
+   "a": {
+    "q": "a court shall afford substantial deference to the agency relating to the scope and contents of an environmental document"
+   },
+   "title": "Section 1110 writes into NEPA the substantial deference to agencies that the Supreme Court required in the 2025 Seven County decision.",
+   "plain": "In 2025 the Supreme Court told judges to give agencies wide room in deciding how much an environmental review covers. The bill puts that rule into the law itself. A later court could not move away from it without Congress acting.",
+   "tech": "New NEPA section 111(d), added by section 1110, provides that \"a court shall afford substantial deference to the agency relating to the scope and contents of an environmental document.\" In Seven County Infrastructure Coalition v. Eagle County (2025), the Court held that \"when determining whether an agency's EIS complied with NEPA, a court should afford substantial deference to the agency\" and that \"Courts should afford substantial deference and should not micromanage those agency choices so long as they fall within a broad zone of reasonableness.\" The bill's words track the opinion. The bill does not include the opinion's phrase \"broad zone of reasonableness\", so courts would likely look to the opinion to give the statutory standard content. That is an inference.",
+   "use": "An agency defending the depth of an environmental impact statement can rely on a statute, not only on case law, for deferential review.",
+   "s": [
+    {
+     "l": "Seven County Infrastructure Coalition v. Eagle County, No. 23-975 (2025), Cornell LII",
+     "u": "https://www.law.cornell.edu/supremecourt/text/23-975"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "B10",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "timing",
+   "pat": "Updates do not retrigger review",
+   "det": "word",
+   "a": {
+    "q": "by striking \"5 years\" and inserting \"10 years\""
+   },
+   "title": "Section 1107 doubles, from 5 to 10 years, how long agencies may rely on a programmatic environmental review without rechecking its analysis.",
+   "plain": "Agencies sometimes do one big environmental review for a whole program, like a forest plan, and reuse it for later projects. Today they can reuse it for 5 years without rechecking. The bill makes that 10 years. The existing duty to recheck if major new information appears stays in place.",
+   "tech": "Current NEPA section 108 lets an agency rely on a programmatic document \"Within 5 years and without additional review of the analysis in the programmatic environmental document, unless there are substantial new circumstances or information about the significance of adverse effects that bear on the analysis\", and \"After 5 years, so long as the agency reevaluates the analysis in the programmatic environmental document and any underlying assumption to ensure reliance on the analysis remains valid\" (42 U.S.C. 4336b). Section 1107 changes both periods to 10 years and leaves the new-information exception unchanged.",
+   "use": "An agency can tier later project approvals to a programmatic document for up to 10 years without a formal reevaluation.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336b (NEPA section 108, programmatic environmental document)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336b"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "B11",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "process",
+   "pat": "Stakeholder process design",
+   "det": "word",
+   "a": {
+    "q": "publicly document adoption of the categorical exclusion"
+   },
+   "title": "Section 1108 lets agencies borrow other agencies' categorical exclusions, including ones Congress created, and drops the rule to announce planned use first.",
+   "plain": "A categorical exclusion is a type of project that skips detailed environmental review. Agencies can already borrow these from each other. The bill also lets them borrow ones Congress wrote into law for another agency. It drops today's step of telling the public in advance which exclusion an agency plans to use. Agencies must still record the borrowing publicly.",
+   "tech": "Current NEPA section 109 requires an adopting agency to \"identify to the public the categorical exclusion that the agency plans to use for its proposed actions\" and to \"document adoption of the categorical exclusion\" (42 U.S.C. 4336c). Section 1108 rewrites section 109 and keeps the identification, consultation and documentation steps, now \"publicly document adoption of the categorical exclusion\", but omits the advance public identification step. It also extends adoption to an exclusion \"established by Congress\", with consultation with the agency that \"carries out\" it. Whether an exclusion Congress wrote for one agency's program fits another agency's actions is left to the consultation in new section 109(c)(2)(B). New section 109(a) sends the initial notice to \"the Council\" but later notices to \"the Chairman\".",
+   "use": "An agency can begin using another agency's exclusion, including a statutory one, after documenting the adoption, without first announcing its plan to the public.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336c (NEPA section 109, adoption of categorical exclusions)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336c"
+    }
+   ],
+   "am": []
+  }
+ ],
+ "notes": [
+  {
+   "with": "Administrative Procedure Act, 5 U.S.C. 706",
+   "effect": "displaces",
+   "note": "Section 706(2) directs a reviewing court to \"hold unlawful and set aside agency action, findings, and conclusions\" that fail the statute's tests. New NEPA section 111(c)(5)(A) applies \"notwithstanding any other provision of law\" and makes remand without vacatur or injunction the only remedy for a NEPA violation. For NEPA claims, section 111 therefore displaces the set-aside remedy that NEPA plaintiffs now obtain through the Administrative Procedure Act.",
+   "s": [
+    {
+     "l": "5 U.S.C. 706 (scope of judicial review under the Administrative Procedure Act)",
+     "u": "https://www.law.cornell.edu/uscode/text/5/706"
+    }
+   ]
+  },
+  {
+   "with": "FAST Act Title 41 judicial review, 42 U.S.C. 4370m-6",
+   "effect": "conflicts",
+   "note": "For FAST Act covered projects, current law bars a NEPA claim unless filed within 2 years and by \"a party that submitted a comment during the environmental review\", and it is satisfied if \"any commenter\" raised the issue or the agency gave no reasonable opportunity to comment. New NEPA section 111(b) sets 150 days and requires that the suing party itself have commented in sufficient detail, with no reasonable-opportunity exception. Both say \"Notwithstanding any other provision of law\", and the bill does not amend 4370m-6, so which rule governs a covered project is unresolved.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4370m-6 (FAST Act Title 41 litigation and judicial review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4370m-6"
+    }
+   ]
+  },
+  {
+   "with": "Endangered Species Act section 7, 16 U.S.C. 1536",
+   "effect": "overlaps",
+   "note": "Section 7(a)(2) requires consultation and use of \"the best scientific and commercial data available\". The research cutoff in new NEPA section 107(b)(3) and the Chairman's dispute orders in new section 107(g)(1)(C)(iv) are each worded broadly enough to be argued against that requirement. Division A, title III of the bill separately amends section 7 to tie consultation deadlines to NEPA deadlines, and readers should take those sections together.",
+   "s": [
+    {
+     "l": "16 U.S.C. 1536 (Endangered Species Act section 7, interagency cooperation)",
+     "u": "https://www.law.cornell.edu/uscode/text/16/1536"
+    }
+   ]
+  },
+  {
+   "with": "NEPA section 110, permitting portal study, 42 U.S.C. 4336d",
+   "effect": "displaces",
+   "note": "Current NEPA section 110 directs the Council on Environmental Quality to study online and digital tools, including a unified permitting portal. Section 1109 amends section 110 \"to read as follows\" with new application completeness rules, which removes the study text from NEPA. Other parts of the bill address digital tools, and whether they replace the study is outside this unit.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336d (NEPA section 110, current text)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336d"
+    }
+   ]
+  },
+  {
+   "with": "Seven County Infrastructure Coalition v. Eagle County (2025)",
+   "effect": "depends_on",
+   "note": "New NEPA section 111(d) codifies the substantial deference the Supreme Court required in Seven County. The syllabus says vacatur is not always required for a deficient EIS. The bill goes further and forbids vacatur for NEPA violations, so its remedy rule replaces the case-by-case approach the Court described.",
+   "s": [
+    {
+     "l": "Seven County Infrastructure Coalition v. Eagle County, No. 23-975 (2025), Cornell LII",
+     "u": "https://www.law.cornell.edu/supremecourt/text/23-975"
+    }
+   ]
+  }
+ ],
+ "summary": "Unit B rewrites the NEPA machinery for multi-agency reviews (lead and cooperating agencies, a single document, sponsor-driven alternatives, a research cutoff, capped scoping comment periods), resets the one-year and two-year deadlines with personnel penalties and a sponsor-only deadline suit, doubles programmatic reliance to 10 years, rewrites categorical exclusion adoption and application completeness, and adds a new NEPA judicial review section. The strongest findings are the unreviewable Chairman dispute orders that count as compliance with other laws' consultation duties, the remand-only remedy that lets projects proceed during remand, and a research cutoff not limited to NEPA. On the other side, agencies keep room to delay through repeated incompleteness requests, the sponsor holds a veto over deadline extensions, and the 60-day court order is tied to an undefined \"covered application\". The judicial review section also leaves venue for multi-circuit projects and the meaning of \"direct harm\" open. Tribal trust provisions (no-action presumption, review bar in new section 111(c)(8)) and the record-of-stakeholder-engagement review bar in 111(e) were read and not made findings."
+}

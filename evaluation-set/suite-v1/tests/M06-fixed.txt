@@ -1,0 +1,33 @@
+A BILL To provide portable benefits contributions for individuals who perform services through digital labor platforms, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Portable Benefits for Platform Workers Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to ensure that individuals who depend on a digital labor platform for ongoing work receive platform-funded contributions toward health coverage, retirement savings, and paid leave.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Secretary.--The term "Secretary" means the Secretary of Labor.
+(2) Digital labor platform.--The term "digital labor platform" means a person that uses an online application or website to connect individuals with customers for the performance of services.
+(3) Platform worker.--The term "platform worker" means an individual who performs services for customers through a digital labor platform and who is not treated by the platform as its employee.
+(4) Covered platform worker.--The term "covered platform worker" means a platform worker whose relationship with a digital labor platform has at least 3 of the following characteristics, as determined by the actual working relationship, regardless of any contrary term of an agreement between the platform worker and the platform:
+(A) The platform sets the price charged to customers or the rate paid to the worker.
+(B) The relationship is of indefinite duration.
+(C) The worker is not permitted to perform similar services through a competing platform.
+(D) The platform may end the relationship without cause.
+(5) Net earnings.--The term "net earnings" means all amounts paid or payable to a platform worker for services performed through the platform, including tips, without deduction for any platform fee.
+SEC. 4. PORTABLE BENEFITS CONTRIBUTIONS.
+(a) Requirement.--Not later than the 15th day of each calendar month, each digital labor platform shall contribute an amount equal to 5 percent of the net earnings of each covered platform worker for the preceding month to a portable benefits account established for the worker under subsection (b).
+(b) Accounts.--The Secretary shall, by regulation, establish standards for portable benefits accounts administered by qualified nonprofit entities.
+(c) No waiver.--Any agreement that purports to waive or reduce a contribution required under this section is void.
+SEC. 5. RECORDS.
+Each digital labor platform shall keep records of the net earnings of, and contributions made for, each platform worker for not less than 4 years and shall make those records available to the Secretary on request.
+SEC. 6. ENFORCEMENT.
+(a) Administration.--The Secretary shall administer and enforce this Act and may issue regulations to carry it out.
+(b) Liability.--A platform that fails to make a contribution required by section 4 shall be liable for the unpaid contribution, interest, and a civil penalty of not more than $1,000 per worker for each month of violation.
+(c) Private action.--A covered platform worker may bring a civil action in an appropriate district court of the United States to recover unpaid contributions and interest, together with reasonable attorney's fees.
+SEC. 7. ANNUAL REPORT.
+Each year, the Secretary shall submit to Congress a report on the number of covered platform workers, the total contributions made, and enforcement actions taken under this Act.
+SEC. 8. RELATIONSHIP TO OTHER LAW.
+Nothing in this Act shall be construed to determine whether an individual is an employee for purposes of any other law, or to preempt any State or local law that provides greater benefits to platform workers.
+SEC. 9. EFFECTIVE DATE.
+This Act shall take effect 1 year after the date of enactment of this Act.

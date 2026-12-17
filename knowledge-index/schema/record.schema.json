@@ -1,0 +1,208 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Legislative red-team check record",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "record_id",
+  "source_id",
+  "locator",
+  "type",
+  "title",
+  "family",
+  "source",
+  "reader",
+  "federal_applicability",
+  "currency_flag",
+  "verification",
+  "stages"
+ ],
+ "properties": {
+  "schema_version": {
+   "type": "string"
+  },
+  "record_id": {
+   "type": "string",
+   "description": "Stable identifier: source key, part, sequence."
+  },
+  "source_id": {
+   "type": "string",
+   "description": "Key into sources.json."
+  },
+  "locator": {
+   "type": "string",
+   "description": "Section, heading or page in the source."
+  },
+  "type": {
+   "enum": [
+    "drafting_principle",
+    "loophole",
+    "red_flag",
+    "best_practice",
+    "method_or_lens",
+    "interpretive_rule",
+    "procedural_constraint",
+    "empirical_finding",
+    "conflict"
+   ]
+  },
+  "title": {
+   "type": "string"
+  },
+  "family": {
+   "type": "object",
+   "properties": {
+    "existing": {
+     "type": "string",
+     "description": "One of the 19 existing families, or empty."
+    },
+    "proposed_new": {
+     "type": "string",
+     "description": "Proposed new family name, or empty."
+    }
+   },
+   "required": [
+    "existing",
+    "proposed_new"
+   ]
+  },
+  "source": {
+   "type": "object",
+   "description": "Only what the source document says. Quotes, examples and cues are literal and string-checked.",
+   "required": [
+    "statement",
+    "rationale",
+    "examples",
+    "exceptions",
+    "cues",
+    "fix",
+    "authorities",
+    "failure_mode",
+    "quotes"
+   ],
+   "properties": {
+    "statement": {
+     "type": "string"
+    },
+    "rationale": {
+     "type": "string"
+    },
+    "examples": {
+     "type": "array"
+    },
+    "exceptions": {
+     "type": "array"
+    },
+    "cues": {
+     "type": "array"
+    },
+    "fix": {
+     "type": "string"
+    },
+    "authorities": {
+     "type": "array"
+    },
+    "failure_mode": {
+     "type": "string"
+    },
+    "quotes": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "pdf_transcriptions": {
+     "type": "array",
+     "description": "Forms, tables and examples transcribed from the original PDF page where text extraction was damaged."
+    }
+   }
+  },
+  "reader": {
+   "type": "object",
+   "description": "Additions by the extracting reader. Not attributable to the source.",
+   "required": [
+    "cues",
+    "questions",
+    "trigger",
+    "fix",
+    "paraphrased_examples",
+    "note"
+   ],
+   "properties": {
+    "cues": {
+     "type": "array"
+    },
+    "questions": {
+     "type": "array",
+     "description": "Questions an analyst or model asks of a bill to apply this record."
+    },
+    "trigger": {
+     "type": "string",
+     "description": "Bill features that make this check relevant."
+    },
+    "fix": {
+     "type": "string"
+    },
+    "paraphrased_examples": {
+     "type": "array"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "federal_applicability": {
+   "type": "object",
+   "properties": {
+    "level": {
+     "enum": [
+      "direct",
+      "transferable",
+      "unclassified"
+     ]
+    },
+    "reason": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "level",
+    "reason"
+   ]
+  },
+  "currency_flag": {
+   "type": "string",
+   "description": "Why the record may be out of date. Empty if none."
+  },
+  "verification": {
+   "type": "object",
+   "properties": {
+    "status": {
+     "enum": [
+      "supported_as_extracted",
+      "corrected",
+      "added_from_omission_check",
+      "needs_review_no_quote",
+      "unverified"
+     ]
+    },
+    "checker_verdict_on_original": {
+     "type": "string"
+    },
+    "quotes_string_matched": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "status"
+   ]
+  },
+  "stages": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Analysis stages (workflow.json) at which this record is applied."
+  }
+ }
+}

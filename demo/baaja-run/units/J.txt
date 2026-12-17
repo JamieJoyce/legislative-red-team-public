@@ -1,0 +1,527 @@
+b1894	TITLE II--ENERGY PERMITTING
+b1895	Subtitle A--Accelerating Claims
+b1896	SEC. 2201. ACCELERATING CLAIMS.
+b1897	  (a) Definitions.--In this section:
+b1898	    (1) Authorization.--
+b1899	      (A) In general.--The term "authorization" means any lease, right-of-way, easement, permit, approval, order, finding, determination, or other administrative decision that is required or authorized under Federal law (including regulations) to design, plan, site, construct, reconstruct, or commence operations of a project, including any determination by a Federal department or agency that additional authorizations are not necessary.
+b1900	      (B) Inclusions.--The term "authorization" includes--
+b1901	        (i) agency approvals of lease sales, permits, rights-of-way, or plans required to explore for, develop, or produce energy or minerals under--
+b1902	          (I) the Mineral Leasing Act (30 U.S.C. 181 et seq.);
+b1903	          (II) the Act of August 7, 1947 (commonly known as the "Mineral Leasing Act for Acquired Lands") (30 U.S.C. 351 et seq.);
+b1904	          (III) the Act of July 31, 1947 (commonly known as the "Materials Act of 1947") (61 Stat. 681, chapter 406; 30 U.S.C. 601 et seq.);
+b1905	          (IV) sections 2319 through 2344 of the Revised Statutes (commonly known as the "Mining Law of 1872") (30 U.S.C. 22 et seq.);
+b1906	          (V) the Outer Continental Shelf Lands Act (43 U.S.C. 1331 et seq.);
+b1907	          (VI) the Geothermal Steam Act of 1970 (30 U.S.C. 1001 et seq.);
+b1908	          (VII) title V of the Federal Land Policy and Management Act of 1976 (43 U.S.C. 1761 et seq.); or
+b1909	          (VIII) title I of the Naval Petroleum Reserves Production Act (42 U.S.C. 6501 et seq.);
+b1910	        (ii) statements or permits for a project under sections 7 and 10 of the Endangered Species Act of 1973 (16 U.S.C. 1536, 1539); and
+b1911	        (iii) agency approvals under the Healthy Forests Restoration Act of 2003 (16 U.S.C. 6501 et seq.) of hazardous fuel reduction and forest restoration projects.
+b1912	    (2) Environmental document.--The term "environmental document" includes any of the following, as prepared under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.):
+b1913	      (A) An environmental assessment.
+b1914	      (B) A finding of no significant impact.
+b1915	      (C) An environmental impact statement.
+b1916	      (D) A record of decision.
+b1917	    (3) Project.--The term "project" means a project--
+b1918	      (A) proposed for--
+b1919	        (i) the construction or operation of infrastructure--
+b1920	          (I) to develop, produce, generate, store, transport, or distribute energy;
+b1921	          (II) to capture, remove, transport, or store carbon dioxide; or
+b1922	          (III) to mine, extract, beneficiate, or process minerals; or
+b1923	        (ii) hazardous fuel reduction and forest restoration for the protection of infrastructure or communities from wildfire; and
+b1924	      (B) subject to the requirements that--
+b1925	        (i) an environmental document be prepared; and
+b1926	        (ii) the applicable agency issue an authorization of the activity.
+b1927	    (4) Project sponsor.--The term "project sponsor" means an entity, including any private, public, or public-private entity, seeking an authorization for a project.
+b1928	  (b) Statute of Limitations.--Notwithstanding any other provision of law, a civil action arising under Federal law seeking judicial review of a final agency action granting or denying an authorization shall be barred unless the civil action is filed by the date that is 150 days after the date on which the grant or denial of the authorization is required to be made public under subsection (c), unless a shorter time is specified in the Federal law pursuant to which judicial review is allowed.
+b1929	  (c) Date.--For the purpose of subsection (b), a final agency action granting or denying an authorization shall be made public not later than 3 days after that final agency action is taken.
+b1930	  (d) Expedited Review.--A reviewing court shall set for expedited consideration any civil action arising under Federal law seeking judicial review of a final agency action granting or denying an authorization.
+b1931	  (e) Remanded Actions.--
+b1932	    (1) In general.--If the reviewing court remands a final Federal agency action granting or denying an authorization to the Federal agency for further proceedings, whether on a motion by the court, the agency, or another party, the court shall set a reasonable schedule and deadline for the agency to act on remand, which shall not exceed 180 days from the date on which the order of the court was issued, unless a longer time period is necessary to comply with applicable law.
+b1933	    (2) Expedited treatment of remanded actions.--The head of the Federal agency to which a court remands a final Federal agency action under paragraph (1) shall take such actions as may be necessary to provide for the expeditious disposition of the action on remand in accordance with the schedule and deadline set by the court under that paragraph.
+b1934	  (f) Treatment of Supplemental or Revised Environmental Documents.-- For the purpose of subsection (b), granting or denying an authorization following the preparation of a supplemental or revised environmental document, when required, shall be considered to be a separate final agency action.
+b1935	  (g) Notice.--Not later than 30 days after the date on which an agency is served a copy of a petition for review or a complaint in a civil action described in subsection (b), the head of the agency shall notify the project sponsor of the filing of the petition or complaint.
+b1936	  (h) Permitting Council.--Nothing in this title precludes a project from being designated as a covered project (as defined in section 41001 of the FAST Act (42 U.S.C. 4370m)) for the purposes of title XLI of that Act (42 U.S.C. 4370m et seq.).
+b1937	Subtitle B--Federal Onshore Energy Leasing and Permitting
+b1938	SEC. 2211. PERMITTING COMPLIANCE ON NON-FEDERAL LAND.
+b1939	  (a) In General.--Notwithstanding the Mineral Leasing Act (30 U.S.C. 181 et seq.), the Federal Oil and Gas Royalty Management Act of 1982 (30 U.S.C. 1701 et seq.), or subpart 3162 of part 3160 of title 43, Code of Federal Regulations (or successor regulations), but subject to any applicable State or Tribal requirements and subsection (c), the Secretary of the Interior shall not require a permit to drill for an oil and gas lease under the Mineral Leasing Act (30 U.S.C. 181 et seq.) for an action occurring within an oil and gas drilling or spacing unit if--
+b1940	    (1) the well is located on non-Federal land and the Federal Government owns less than 50 percent of the oil and gas minerals within the oil and gas drilling or spacing unit;
+b1941	    (2) the well is located on non-Federal land overlying a non-Federal mineral estate, but some portion of the wellbore enters and produces from the Federal mineral estate subject to the lease; or
+b1942	    (3) the well is located on non-Federal land overlying a non-Federal mineral estate, but some portion of the wellbore traverses but does not produce from the Federal mineral estate subject to the lease.
+b1943	  (b) Notification.--For each State permit to drill or drilling plan that would impact or extract oil and gas owned by the Federal Government--
+b1944	    (1) each lessee of Federal minerals in the unit, or designee of a lessee, shall--
+b1945	      (A) notify the Secretary of the Interior of the submission of a State application for a permit to drill or drilling plan on submission of the application; and
+b1946	      (B) provide a copy of the application described in subparagraph (A) to the Secretary of the Interior not later than 5 days after the date on which the permit or plan is submitted; and
+b1947	    (2) each lessee, designee of a lessee, or applicable State shall notify the Secretary of the Interior of the approved State permit to drill or drilling plan not later than 45 days after the date on which the permit or plan is approved.
+b1948	  (c) Nonapplicability to Indian Lands.--Subsection (a) shall not apply to--
+b1949	    (1) any land located within the boundaries of an Indian reservation, pueblo, or rancheria; or
+b1950	    (2) any land not located within the boundaries of an Indian reservation, pueblo, or rancheria, the title to which is held--
+b1951	      (A) in trust by the United States for the benefit of an Indian Tribe or an individual Indian;
+b1952	      (B) by an Indian Tribe or an individual Indian, subject to restriction against alienation under laws of the United States; or
+b1953	      (C) by a dependent Indian community.
+b1954	  (d) Effect.--Nothing in this section affects--
+b1955	    (1) other authorities of the Secretary of the Interior under the Federal Oil and Gas Royalty Management Act of 1982 (30 U.S.C. 1701 et seq.); or
+b1956	    (2) the amount of royalties due to the Federal Government from the production of the Federal minerals within the oil and gas drilling or spacing unit.
+b1957	  (e) Authority on Non-Federal Land.--Section 17(g) of the Mineral Leasing Act (30 U.S.C. 226(g)) is amended--
+b1958	    (1) by striking the subsection designation and all that follows through "Secretary of the Interior, or" in the first sentence and inserting the following:
+b1959	  "(g)(1) The Secretary of the Interior, or"; and
+b1960	    (2) by adding at the end the following:
+b1961	  "(2)(A) In the case of an oil and gas lease under this Act on land described in subparagraph (B) located within an oil and gas drilling or spacing unit, nothing in this Act authorizes the Secretary of the Interior--
+b1962	    "(i) to require a bond to protect non-Federal land;
+b1963	    "(ii) to enter non-Federal land without the consent of the applicable landowner;
+b1964	    "(iii) to impose mitigation requirements; or
+b1965	    "(iv) to require approval for surface reclamation.
+b1966	  "(B) Land referred to in subparagraph (A) is land where--
+b1967	    "(i) the well is located on non-Federal land and the Federal Government owns less than 50 percent of the minerals within the oil and gas drilling or spacing unit;
+b1968	    "(ii) the well is located on non-Federal land overlying a non-Federal mineral estate, but some portion of the wellbore enters and produces from the Federal mineral estate subject to the lease; or
+b1969	    "(iii) the well is located on non-Federal land overlying a non-Federal mineral estate, but some portion of the wellbore traverses but does not produce from the Federal mineral estate subject to the lease.".
+b1970	SEC. 2212. RIGHTS-OF-WAY ACROSS INDIAN LAND.
+b1971	  The Act of February 5, 1948 (62 Stat. 17, chapter 45), is amended--
+b1972	    (1) in the first section (62 Stat. 17, chapter 45; 25 U.S.C. 323), by striking "That the Secretary of the Interior be, and he is hereby, empowered to" and inserting the following:
+b1973	  "SECTION 1. RIGHTS-OF-WAY FOR ALL PURPOSES ACROSS INDIAN LAND.
+b1974	  "The Secretary of the Interior may";
+b1975	    (2) in section 2 (62 Stat. 18, chapter 45; 25 U.S.C. 324), by striking "organized under the Act of June 18, 1934 (48 Stat. 984), as amended; the Act of May 1, 1936 (49 Stat. 1250); or the Act of June 26, 1936 (49 Stat. 1967),"; and
+b1976	    (3) by adding at the end the following:
+b1977	  "SEC. 8. TRIBAL GRANTS OF RIGHTS-OF-WAY.
+b1978	  "(a) Rights-of-Way.--
+b1979	    "(1) In general.--Subject to paragraph (2), an Indian tribe may grant a right-of-way over and across the Tribal land of the Indian tribe for any purpose.
+b1980	    "(2) Authority.--A right-of-way granted under paragraph (1) shall not require the approval of the Secretary of the Interior or a grant by the Secretary of the Interior under section 1 if the right-of-way granted under that paragraph is executed in accordance with a Tribal regulation approved by the Secretary of the Interior under subsection (b).
+b1981	  "(b) Review of Tribal Regulations.--
+b1982	    "(1) Tribal regulation submission and approval.--
+b1983	      "(A) Submission.--An Indian tribe seeking to grant a right-of-way under subsection (a) shall submit for approval a Tribal regulation governing the granting of rights-of-way over and across the Tribal land of the Indian tribe.
+b1984	      "(B) Approval.--Subject to paragraph (2), the Secretary of the Interior shall have the authority to approve or disapprove any Tribal regulation submitted under subparagraph (A).
+b1985	    "(2) Considerations for approval.--
+b1986	      "(A) In general.--The Secretary of the Interior shall approve a Tribal regulation submitted under paragraph (1)(A), if the Tribal regulation--
+b1987	        "(i) is consistent with any regulations (or successor regulations) issued by the Secretary of the Interior under section 6; and
+b1988	        "(ii) provides for an environmental review process that includes--
+b1989	          "(I) the identification and evaluation of any significant impacts the proposed action may have on the environment; and
+b1990	          "(II) a process for ensuring--
+b1991	            "(aa) that the public is informed of, and has a reasonable opportunity to comment on, any significant environmental impacts of the proposed action identified by the Indian tribe under subclause (I); and
+b1992	            "(bb) the Indian tribe provides a response to each relevant and substantive public comment on the significant environmental impacts identified by the Indian tribe under subclause (I) before the Indian tribe approves the right-of-way.
+b1993	      "(B) Applicable laws.--The Secretary of the Interior, in making a decision to approve a Tribal regulation under this subsection, shall not be subject to--
+b1994	        "(i) the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.);
+b1995	        "(ii) section 306108 of title 54, United States Code; or
+b1996	        "(iii) the Endangered Species Act of 1973 (16 U.S.C. 1531 et seq.).
+b1997	    "(3) Review process.--
+b1998	      "(A) In general.--Not later than 180 days after the date on which the Indian tribe submits a Tribal regulation to the Secretary of the Interior under paragraph (1)(A), the Secretary of the Interior shall--
+b1999	        "(i) review the Tribal regulation;
+b2000	        "(ii) approve or disapprove the Tribal regulation; and
+b2001	        "(iii) notify the Indian tribe that submitted the Tribal regulation of the approval or disapproval.
+b2002	      "(B) Written documentation.--If the Secretary of the Interior disapproves a Tribal regulation submitted under paragraph (1)(A), the Secretary of the Interior shall include with the disapproval notification under subparagraph (A)(iii) written documentation describing the basis for the disapproval.
+b2003	      "(C) Extension.--The Secretary of the Interior may, after consultation with the Indian tribe that submitted a Tribal regulation under paragraph (1)(A), extend the 180-day period described in subparagraph (A).
+b2004	    "(4) Federal environmental review.--Notwithstanding paragraphs (2) and (3), if an Indian tribe carries out a project or activity funded by a Federal agency, the Indian tribe may rely on the environmental review process of the applicable Federal agency rather than any Tribal environmental review process required under this subsection.
+b2005	  "(c) Documentation.--An Indian tribe granting a right-of-way under subsection (a) shall provide to the Secretary of the Interior--
+b2006	    "(1) a copy of the right-of-way, including any amendments or renewals; and
+b2007	    "(2) if the right-of-way allows for compensation to be made directly to the Indian tribe, documentation of payments that are sufficient, as determined by the Secretary of the Interior, as to enable the Secretary of the Interior to discharge the trust responsibility of the United States under subsection (d).
+b2008	  "(d) Trust Responsibility.--
+b2009	    "(1) In general.--The United States shall not be liable for losses sustained by any party to a right-of-way granted under subsection (a).
+b2010	    "(2) Authority of the secretary.--
+b2011	      "(A) In general.--Pursuant to the authority of the Secretary of the Interior to fulfill the trust obligation of the United States to the applicable Indian tribe under Federal law (including regulations), the Secretary of the Interior may, on reasonable notice from the applicable Indian tribe and at the discretion of the Secretary of the Interior, enforce the provisions of, or cancel, any right-of-way granted by the Indian tribe under subsection (a).
+b2012	      "(B) Authority.--The enforcement or cancellation of a right-of-way under subparagraph (A) shall be conducted using regulatory procedures issued under section 6.
+b2013	  "(e) Compliance.--
+b2014	    "(1) In general.--An interested party, after exhaustion of any applicable Tribal remedies, may submit a petition to the Secretary of the Interior, at such time and in such form as determined by the Secretary of the Interior, to review the compliance of an applicable Indian tribe with a Tribal regulation approved by the Secretary of the Interior under subsection (b).
+b2015	    "(2) Violations.--If the Secretary of the Interior determines that a Tribal regulation was violated after conducting a review under paragraph (1), the Secretary of the Interior may take any action the Secretary of the Interior determines to be necessary to remedy the violation, including rescinding the approval of the Tribal regulation and reassuming responsibility for approving rights-of-way through the trust land of the applicable Indian tribe.
+b2016	    "(3) Documentation.--If the Secretary of the Interior determines that a Tribal regulation was violated after conducting a review under paragraph (1), the Secretary of the Interior shall--
+b2017	      "(A) provide written documentation, with respect to the Tribal regulation that has been violated, to the appropriate interested party and Indian tribe;
+b2018	      "(B) provide the applicable Indian tribe with a written notice of the alleged violation; and
+b2019	      "(C) prior to the exercise of any remedy, including rescinding the approval for the applicable Tribal regulation or reassuming responsibility for approving rights-of-way through the trust land of the applicable Indian tribe, provide the applicable Indian tribe with--
+b2020	        "(i) a hearing that is on the record; and
+b2021	        "(ii) a reasonable opportunity to cure the alleged violation.
+b2022	  "(f) Savings Clause.--Nothing in this section affects the application of any Tribal regulations issued under Federal environmental law.
+b2023	  "(g) Effect of Tribal Regulations.--An approved Tribal regulation under subsection (b) shall not preclude an Indian tribe from, in the discretion of the Indian tribe, consenting to the grant of a right-of- way by the Secretary of the Interior under section 1.
+b2024	  "(h) Terms of Right-of-Way.--The compensation for, and terms of, a right-of-way granted under subsection (a) will be determined by--
+b2025	    "(1) negotiations by the Indian tribe; or
+b2026	    "(2) the regulations of the Indian tribe.
+b2027	  "(i) Jurisdiction.--The grant of a right-of-way under subsection (a) does not waive the sovereign immunity of the Indian tribe or diminish the jurisdiction of that Indian tribe over the Tribal land subject to the right-of-way, unless otherwise provided in--
+b2028	    "(1) the grant of the right-of-way; or
+b2029	    "(2) the regulations of the Indian tribe.".
+b2030	SEC. 2213. ACCELERATING RENEWABLE ENERGY PERMITTING.
+b2031	  (a) Definitions.--In this section:
+b2032	    (1) Eligible project.--The term "eligible project" has the meaning given the term in section 3101 of the Energy Act of 2020 (43 U.S.C. 3001) (as amended by subsection (d)).
+b2033	    (2) Previously disturbed or developed.--The term "previously disturbed or developed" has the meaning given the term in section 1021.410(g)(1) of title 10, Code of Federal Regulations (as in effect on July 2, 2025).
+b2034	  (b) Deadline for Consideration of Applications for Rights-of-Way.--
+b2035	    (1) Completeness of review.--
+b2036	      (A) In general.--Not later than 30 days after the date on which the Secretary of the Interior or the Secretary of Agriculture, as applicable, receives an application for a right-of-way under section 501 of the Federal Land Policy and Management Act of 1976 (43 U.S.C. 1761) for an eligible project, the applicable Secretary shall--
+b2037	        (i) notify the applicant that the application is complete; or
+b2038	        (ii) notify the applicant that information is missing from the application and specify any information that is required to be submitted for the application to be complete.
+b2039	      (B) Environmental impact statement.--For an eligible project that requires an environmental impact statement for an application submitted under subparagraph (A), the Secretary of the Interior or the Secretary of Agriculture, as applicable, shall issue a notice of intent not later than 90 days after the date on which the applicable Secretary determines that an application is complete under subparagraph (A).
+b2040	    (2) Cost recovery and issuance or deferral.--
+b2041	      (A) In general.--Not later than 30 days after the date on which an applicant submits a complete application for a right-of-way under paragraph (1), the Secretary of the Interior or the Secretary of Agriculture, as applicable, shall, if a cost recovery agreement is required under section 2804.14 of title 43, Code of Federal Regulations (or successor regulations), or section 251.58 of title 36, Code of Federal Regulations (or successor regulations), issue a cost recovery agreement.
+b2042	      (B) Decision.--Not later than 30 days after the date on which an applicant submits a complete application for a right-of-way under paragraph (1), the Secretary of the Interior or the Secretary of Agriculture, as applicable, shall--
+b2043	        (i) grant or deny the application, if the requirements under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) and any other applicable law have been completed; or
+b2044	        (ii) defer the decision on the application and provide to the applicant notice--
+b2045	          (I) that specifies steps that the applicant can take for the decision on the application to be issued; and
+b2046	          (II) of a list of actions that need to be taken by the agency in order to comply with applicable law, and timelines and deadlines for completing those actions.
+b2047	  (c) Low Disturbance Activities for Renewable Energy Projects.--
+b2048	    (1) In general.--Not later than 180 days after the date of enactment of this Act, to facilitate timely permitting of eligible projects, the Secretary of the Interior and the Secretary of Agriculture shall each develop or adopt 1 or more categorical exclusions, including allowing for extraordinary circumstances under which the categorical exclusion shall not be available, under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) for low disturbance activities necessary for renewable energy projects.
+b2049	    (2) Activities described.--Low disturbance activities referred to in paragraph (1) are the following:
+b2050	      (A) Individual surface disturbances of less than 5 acres that have undergone site-specific analysis in a document prepared pursuant to the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) that has been previously completed.
+b2051	      (B) Activities at a location at which the same type of activity has previously occurred within 5 years prior to the date of commencement of the activity.
+b2052	      (C) Activities on previously disturbed or developed land for which an approved land use plan or any environmental document prepared pursuant to the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) analyzed such activity as reasonably foreseeable, so long as such plan or document was approved within 5 years prior to the date of the activity.
+b2053	      (D) The installation, modification, operation, or removal of commercially available solar photovoltaic systems located on--
+b2054	        (i) a building or other structure (such as a rooftop, parking lot, or facility, or mounted to signage, lighting, gates, or fences); or
+b2055	        (ii) previously disturbed or developed land comprising less than 10 acres.
+b2056	      (E) Maintenance of a minor activity, other than any construction or major renovation, or a building or facility.
+b2057	      (F) Preliminary geotechnical investigations.
+b2058	      (G) The construction and removal of meteorological evaluation towers.
+b2059	  (d) Definition of Eligible Project.--Paragraph (4) of section 3101 of the Energy Act of 2020 (43 U.S.C. 3001) is amended by inserting "or store" after "generate".
+b2060	  (e) Renewable Energy Project Review Standards.--Section 3102 of the Energy Act of 2020 (43 U.S.C. 3002) is amended--
+b2061	    (1) by redesignating subsection (f) as subsection (g); and
+b2062	    (2) by inserting after subsection (e) the following:
+b2063	  "(f) Renewable Energy Project Review Standards.--Not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, for the purpose of encouraging standardized reviews and facilitating the permitting of eligible projects, the National Renewable Energy Coordination Office of the Bureau of Land Management shall promulgate renewable energy project review standards to be adopted by regional renewable energy coordination offices.".
+b2064	SEC. 2214. ELECTRIC GRID PROJECTS.
+b2065	  (a) Definition of Previously Disturbed or Developed.--In this section, the term "previously disturbed or developed" has the meaning given the term in section 1021.410(g)(1) of title 10, Code of Federal Regulations (or successor regulations).
+b2066	  (b) Rulemaking.--Not later than 180 days after the date of enactment of this Act, to facilitate timely permitting, the Secretary of the Interior and the Secretary of Agriculture shall each develop or adopt 1 or more categorical exclusions, including allowing for extraordinary circumstances under which the categorical exclusion shall not be available, under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) for the following activities:
+b2067	    (1) Placement of an electric transmission or distribution facility in an approved right-of-way corridor, including a corridor designated under section 368 of the Energy Policy Act of 2005 (42 U.S.C. 15926).
+b2068	    (2) Any repair, maintenance, replacement, upgrade, modification, optimization, or minor relocation of, or addition to, an existing electric transmission or distribution facility or associated infrastructure, including electrical substations, within an existing right-of-way or on otherwise previously disturbed or developed land, including reconductoring and installation of grid-enhancing technologies.
+b2069	    (3) Construction, operation, upgrade, or decommissioning of a battery or other energy storage technology on previously disturbed or developed land.
+b2070	SEC. 2215. HARDROCK MINING MILL SITES.
+b2071	  (a) Multiple Mill Sites.--Section 2337 of the Revised Statutes (30 U.S.C. 42) is amended by adding at the end the following:
+b2072	  "(c) Additional Mill Sites.--
+b2073	    "(1) Definitions.--In this subsection:
+b2074	      "(A) Mill site.--The term `mill site' means a location of public land that is reasonably necessary for waste rock or tailings disposal or other operations reasonably incident to mineral development on, or production from land included in a plan of operations.
+b2075	      "(B) Operations; operator.--The terms `operations' and `operator' have the meanings given those terms in section 3809.5 of title 43, Code of Federal Regulations (as in effect on the date of enactment of this subsection).
+b2076	      "(C) Plan of operations.--The term `plan of operations' means a plan of operations that an operator must submit and the Secretary of the Interior or the Secretary of Agriculture, as applicable, must approve before an operator may begin operations, in accordance with, as applicable--
+b2077	        "(i) subpart 3809 of part 3800 of title 43, Code of Federal Regulations (or successor regulations establishing application and approval requirements); and
+b2078	        "(ii) part 228 of title 36, Code of Federal Regulations (or successor regulations establishing application and approval requirements).
+b2079	      "(D) Public land.--The term `public land' means land owned by the United States that is open to location under sections 2319 through 2344 of the Revised Statutes (30 U.S.C. 22 et seq.), including--
+b2080	        "(i) land that is mineral-in-character (as defined in section 3830.5 of title 43, Code of Federal Regulations (as in effect on the date of enactment of this subsection));
+b2081	        "(ii) nonmineral land (as defined in section 3830.5 of title 43, Code of Federal Regulations (as in effect on the date of enactment of this subsection)); and
+b2082	        "(iii) land where the mineral character has not been determined.
+b2083	    "(2) Authorization.--Notwithstanding subsections (a) and (b), where public land is needed by the proprietor of a lode or placer claim for operations in connection with any lode or placer claim within the proposed plan of operations, the proprietor may--
+b2084	      "(A) locate and include within the plan of operations as many mill site claims under this subsection as are reasonably necessary for its operations; and
+b2085	      "(B) use or occupy public land in accordance with an approved plan of operations.
+b2086	    "(3) Mill sites convey no mineral rights.--A mill site under this subsection does not convey mineral rights to the locator.
+b2087	    "(4) Size of mill sites.--A location of a single mill site under this subsection shall not exceed 5 acres.
+b2088	    "(5) Mill site and lode or placer claims on same tracts of public land.--A mill site may be located under this subsection on a tract of public land on which the claimant or operator maintains a previously located lode or placer claim.
+b2089	    "(6) Effect on mining claims.--The location of a mill site under this subsection shall not affect the validity of any lode or placer claim, or any rights associated with such a claim.
+b2090	    "(7) Patenting.--A mill site under this section shall not be eligible for patenting.
+b2091	    "(8) Savings provisions.--Nothing in this subsection--
+b2092	      "(A) diminishes any right (including a right of entry, use, or occupancy) of a claimant;
+b2093	      "(B) creates or increases any right (including a right of exploration, entry, use, or occupancy) of a claimant on land that is not open to location under the general mining laws;
+b2094	      "(C) modifies any provision of law or any prior administrative action withdrawing land from location or entry;
+b2095	      "(D) limits the right of the Federal Government to regulate mining and mining-related activities (including requiring claim validity examinations to establish the discovery of a valuable mineral deposit) in areas withdrawn from mining, including under--
+b2096	        "(i) the general mining laws;
+b2097	        "(ii) the Federal Land Policy and Management Act of 1976 (43 U.S.C. 1701 et seq.);
+b2098	        "(iii) the Wilderness Act (16 U.S.C. 1131 et seq.);
+b2099	        "(iv) sections 100731 through 100737 of title 54, United States Code;
+b2100	        "(v) the Endangered Species Act of 1973 (16 U.S.C. 1531 et seq.);
+b2101	        "(vi) division A of subtitle III of title 54, United States Code (commonly referred to as the `National Historic Preservation Act'); or
+b2102	        "(vii) section 4 of the Act of July 23, 1955 (commonly known as the `Surface Resources Act of 1955') (69 Stat. 368, chapter 375; 30 U.S.C. 612);
+b2103	      "(E) restores any right (including a right of entry, use, or occupancy, or right to conduct operations) of a claimant that--
+b2104	        "(i) existed prior to the date on which the land was closed to, or withdrawn from, location under the general mining laws; and
+b2105	        "(ii) that has been extinguished by such closure or withdrawal; or
+b2106	      "(F) modifies section 404 of division E of the Consolidated Appropriations Act, 2024 (Public Law 118- 42).".
+b2107	  (b) Claim Maintenance Fee for Additional Mill Sites.--Section 10101(a)(1) of the Omnibus Budget Reconciliation Act of 1993 (30 U.S.C. 28f(a)(1)) is amended, in the first sentence, by inserting ", except the holders of each mill site located under subsection (c) of section 2337 of the Revised Statutes (30 U.S.C. 42) shall pay to the Secretary of the Interior, on or before September 1 of each year, to the extent provided in advance in appropriations Acts, a claim maintenance fee of $400 per site" after "respectively".
+b2108	  (c) Application of Mineral Leasing Act for Acquired Lands to Hardrock Minerals.--
+b2109	    (1) Hardrock minerals.--Section 2 of the Mineral Leasing Act for Acquired Lands (30 U.S.C. 351) is amended--
+b2110	      (A) in the sixth sentence, by striking "The term" and all that follows through "embrace" and inserting the following:
+b2111	    "(5) Oil.--The term `oil' means";
+b2112	      (B) in the fifth sentence, by striking "`Lease"' and inserting the following:
+b2113	    "(3) Lease.--The term `lease"';
+b2114	      (C) by striking the fourth sentence and inserting the following:
+b2115	    "(4) Mineral leasing laws.--The term `mineral leasing laws' means--
+b2116	      "(A) the Mineral Leasing Act (30 U.S.C. 181 et seq.);
+b2117	      "(B) the Act of April 17, 1926 (44 Stat. 301, chapter 158; 30 U.S.C. 271 et seq.);
+b2118	      "(C) the Act of February 7, 1927 (44 Stat. 1057, chapter 66; 30 U.S.C. 281 et seq.); and
+b2119	      "(D) all Acts amendatory or supplementary to any of the Acts described in subparagraphs (A) through (C).";
+b2120	      (D) in the third sentence, by striking "`Secretary"' and inserting the following:
+b2121	    "(6) Secretary.--The term `Secretary"';
+b2122	      (E) in the second sentence--
+b2123	        (i) by striking "(36 Stat." and all that follows through the period at the end and inserting "(commonly known as the `Weeks Law') (36 Stat. 961, chapter 186; 16 U.S.C. 552 et seq.)."; and
+b2124	        (ii) by striking "`Acquired lands' or `lands acquired by the United States' include" and inserting the following:
+b2125	    "(1) Acquired lands; lands acquired by the united states.--The terms `acquired lands' and `lands acquired by the United States' mean";
+b2126	      (F) in the first sentence, by striking "As used in this Act `United States"' and inserting the following: "In this Act:
+b2127	    "(7) United states.--The term `United States"';
+b2128	      (G) by moving the paragraphs so as to appear in numerical order; and
+b2129	      (H) by inserting after paragraph (1) (as so designated) the following:
+b2130	    "(2) Hardrock mineral.--
+b2131	      "(A) In general.--The term `hardrock mineral' includes deposits of--
+b2132	        "(i) minerals found in sedimentary or other rocks;
+b2133	        "(ii) base metals;
+b2134	        "(iii) precious metals;
+b2135	        "(iv) industrial minerals; and
+b2136	        "(v) precious and semi-precious gemstones.
+b2137	      "(B) Exclusions.--The term `hardrock mineral' does not include deposits of--
+b2138	        "(i) coal;
+b2139	        "(ii) oil;
+b2140	        "(iii) oil shale;
+b2141	        "(iv) gas;
+b2142	        "(v) sodium;
+b2143	        "(vi) potassium;
+b2144	        "(vii) sulfur; or
+b2145	        "(viii) mineral materials subject to disposition under the Act of July 31, 1947 (commonly known as the `Materials Act of 1947') (61 Stat. 681, chapter 406; 30 U.S.C. 601 et seq.).".
+b2146	    (2) Deposits subject to lease.--Section 3 of the Mineral Leasing Act for Acquired Lands (30 U.S.C. 352) is amended, in the first sentence, by striking "and sulfur" and inserting "sulfur, and hardrock minerals".
+b2147	  (d) Abandoned Hardrock Mine Fund.--
+b2148	    (1) Establishment.--There is established in the Treasury of the United States a separate account, to be known as the "Abandoned Hardrock Mine Fund" (referred to in this subsection as the "Fund").
+b2149	    (2) Source of deposits.--
+b2150	      (A) In general.--Any amounts collected by the Secretary of the Interior pursuant to the claim maintenance fee under section 10101(a)(1) of the Omnibus Budget Reconciliation Act of 1993 (30 U.S.C. 28f(a)(1)) on mill sites located under subsection (c) of section 2337 of the Revised Statutes (30 U.S.C. 42) shall be deposited into the Fund.
+b2151	      (B) Hardrock minerals.--Section 6(a) of the Mineral Leasing Act for Acquired Lands (30 U.S.C. 355(a)) is amended by adding at the end the following: "Beginning on the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, any receipts derived from leases of hardrock minerals pursuant to section 3 that would otherwise be paid into the Treasury shall be deposited into the Abandoned Hardrock Mine Fund established by section 205(d) of the Bipartisan American Affordability and Jobs Act of 2026.".
+b2152	    (3) Use.--The Secretary of the Interior may make expenditures from amounts available in the Fund, without further appropriations or fiscal year limitation, only to carry out section 40704 of the Infrastructure Investment and Jobs Act (30 U.S.C. 1245).
+b2153	    (4) Allocation of funds.--Amounts made available under paragraph (3)--
+b2154	      (A) shall be allocated in accordance with section 40704(e)(1) of the Infrastructure Investment and Jobs Act (30 U.S.C. 1245(e)(1));
+b2155	      (B) may be transferred in accordance with section 40704(e)(2) of that Act (30 U.S.C. 1245(e)(2)); and
+b2156	      (C) may be used for the administration of the Fund and section 40704 of the Infrastructure Investment and Jobs Act (30 U.S.C. 1245) in amounts not to exceed 5 percent of amounts deposited into the Fund.
+b2157	  (e) Clerical Amendments.--Section 10101 of the Omnibus Budget Reconciliation Act of 1993 (30 U.S.C. 28f) is amended--
+b2158	    (1) by striking "the Mining Law of 1872 (30 U.S.C. 28- 28e)" each place it appears and inserting "sections 2319 through 2344 of the Revised Statutes (30 U.S.C. 22 et seq.)";
+b2159	    (2) in subsection (a)--
+b2160	      (A) in paragraph (1)--
+b2161	        (i) in the second sentence, by striking "Such claim maintenance fee" and inserting the following:
+b2162	      "(B) Fee.--The claim maintenance fee under subparagraph (A)"; and
+b2163	        (ii) in the first sentence, by striking "The holder of" and inserting the following:
+b2164	      "(A) In general.--The holder of"; and
+b2165	      (B) in paragraph (2)--
+b2166	        (i) in the second sentence--
+b2167	          (I) by striking "the Mining Law of 1872 (30 U.S.C. 28 to 28e)" and inserting "sections 2319 through 2344 of the Revised Statutes (30 U.S.C. 22 et seq.)"; and
+b2168	          (II) by striking "Such claim maintenance fee" and inserting the following:
+b2169	      "(B) Fee.--The claim maintenance fee under subparagraph (A)"; and
+b2170	        (ii) in the first sentence, by striking "The holder of" and inserting the following:
+b2171	      "(A) In general.--The holder of"; and
+b2172	    (3) in subsection (b)--
+b2173	      (A) in the second sentence, by striking "The location fee" and inserting the following:
+b2174	    "(2) Fee.--The location fee"; and
+b2175	      (B) in the first sentence, by striking "The claim main tenance fee" and inserting the following:
+b2176	    "(1) In general.--The claim maintenance fee".
+b2177	Subtitle C--Geothermal Leasing and Permitting
+b2178	SEC. 2221. GEOTHERMAL OBSERVATION TEST PROJECTS.
+b2179	  The Geothermal Steam Act of 1970 (30 U.S.C. 1001 et seq.) is amended by adding at the end the following:
+b2180	  "SEC. 30. GEOTHERMAL OBSERVATION TEST PROJECTS.
+b2181	  "(a) Definitions.--In this section:
+b2182	    "(1) Casual use.--The term `casual use', with respect to a geothermal observation test project, means activities ordinarily resulting in no or negligible disturbance of public land or resources.
+b2183	    "(2) Categorical exclusion.--The term `categorical exclusion' has the meaning given the term in section 3 of the National Environmental Policy Act of 1969.
+b2184	    "(3) Downhole.--The term `downhole' means a well or borehole dug or drilled into the subsurface of the earth for the purposes of resource confirmation or potential use.
+b2185	    "(4) Geothermal observation test project.--The term `geothermal observation test project' means using geothermal technologies to drill a test, monitor, calibration, or other similar type of exploratory drilling process well for geothermal resources on land for which the Secretary concerned has issued a lease under this Act, that--
+b2186	      "(A) causes an allowable amount of total disturbance;
+b2187	      "(B) does not include any permanent roads;
+b2188	      "(C) is developed--
+b2189	        "(i) with the deepest cemented casing string less than 12 inches of downhole size in diameter;
+b2190	        "(ii) in a manner that does not require off-road motorized access other than to and from the well site along an identified off-road route;
+b2191	        "(iii) with temporary road access, if needed to enable access to the geothermal observation test project location, subject to the requirement that--
+b2192	          "(I) construction of the temporary road access is remediated as close as reasonably practicable to original condition following completion of the geothermal observation test project work; or
+b2193	          "(II) the temporary road access, with any additional permanent improvements, is included as part of the full review required under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) if the leaseholder intends to proceed with geothermal energy use for--
+b2194	            "(aa) the production of electricity;
+b2195	            "(bb) industrial processes;
+b2196	            "(cc) agricultural processes;
+b2197	            "(dd) brine mineral extraction;
+b2198	            "(ee) direct heating and cooling uses; or
+b2199	            "(ff) any combination of items (aa) through (ee); and
+b2200	        "(iv) with the use of rubber-tired digging or drilling equipment vehicles;
+b2201	      "(D) is completed in less than 1 year--
+b2202	        "(i) including the removal of any surface infrastructure from the site, unless--
+b2203	          "(I) the party conducting the geothermal observation test project submits to the Secretary concerned by not later than 60 days after the date of first exploration drilling an extension request for additional time to complete the observation project, in which the request provides justification indicating why granting an extension is necessary; and
+b2204	          "(II) the Secretary concerned grants an extension under subclause (I), if requested; or
+b2205	        "(ii) not including removal of any surface infrastructure from the site so long as the geothermal developer intends to proceed with resource development directly following the test phase of the project and into processes required under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.); and
+b2206	      "(E) requires the restoration of the project site as part of any new review required under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) within 3 years of the date of first exploration drilling to approximately the condition that existed at the time the project began, unless the site is subsequently used as part of energy development under the lease.
+b2207	    "(5) Geothermal technology.--The term `geothermal technology' means technology designed to extract heat from the subsurface of the earth and that is used to drill--
+b2208	      "(A) hydrothermal project test wells;
+b2209	      "(B) enhanced geothermal system monitoring wells;
+b2210	      "(C) closed loop geothermal system calibration wells; and
+b2211	      "(D) similar types of subsurface disturbances through non-production wells to assess the viability of the heat resources of the earth.
+b2212	    "(6) Secretary concerned.--The term `Secretary concerned' means--
+b2213	      "(A) the Secretary of Agriculture, with respect to National Forest System land; and
+b2214	      "(B) the Secretary, with respect to public lands.
+b2215	    "(7) Surface infrastructure.--The term `surface infrastructure' means all equipment, materials, facilities, and other items used in the drilling of a geothermal observation test project.
+b2216	    "(8) Total disturbance.--
+b2217	      "(A) In general.--The term `total disturbance' means a geothermal observation test project that causes not more than 10 acres of disturbance from--
+b2218	        "(i) soil or vegetation disruption at the location of each geothermal observation test project; and
+b2219	        "(ii) soil or vegetation disruption during access or egress to the geothermal observation test project site.
+b2220	      "(B) Allowance.--
+b2221	        "(i) Multiple projects.--For instances of multiple geothermal observation test projects, the acres of total disturbance allowed shall--
+b2222	          "(I) be equal to the total number of geothermal observation test projects multiplied by 10 acres; and
+b2223	          "(II) not exceed 100 total acres.
+b2224	        "(ii) Access or egress.--For soil or vegetation disruption during access or egress to a geothermal observation test project site, the acres of total soil or vegetation disruption allowed shall be equal to the acres of total disturbance allowed minus the acres of soil or vegetation disruption caused by the geothermal observation test project.
+b2225	  "(b) Categorical Exclusion.--
+b2226	    "(1) In general.--Not later than 1 year after the date of enactment of this section, the Secretary concerned shall develop a categorical exclusion for geothermal observation test projects.
+b2227	    "(2) Administration.--In developing and administering the categorical exclusion under paragraph (1), the Secretary concerned shall--
+b2228	      "(A) comply with the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.); and
+b2229	      "(B) apply any applicable extraordinary circumstance under section 46.215 of title 43, Code of Federal Regulations (or a successor regulation), in determining whether to use the categorical exclusion.
+b2230	  "(c) Non-Major Federal Action.--
+b2231	    "(1) In general.--Activities that are casual use shall not be considered a major Federal action under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.).
+b2232	    "(2) Notice of intent.--A party wishing to conduct activities that are casual use shall provide to the Secretary a notice of intent to carry out those activities at least 30 days before the start of the activities.".
+b2233	SEC. 2222. GEOTHERMAL ROYALTIES.
+b2234	  (a) Definitions.--
+b2235	    (1) In general.--Section 2 of the Geothermal Steam Act of 1970 (30 U.S.C. 1001) is amended--
+b2236	      (A) in the matter preceding subsection (a), by striking "As used in this Act, the term--" and inserting "In this Act:";
+b2237	      (B) in each of subsections (a) through (d), by striking the semicolon at the end and inserting a period;
+b2238	      (C) in subsection (e), by striking "geothermal steam or associated";
+b2239	      (D) in subsection (f)--
+b2240	        (i) in the matter preceding paragraph (1), by striking "Significant" and inserting "significant"; and
+b2241	        (ii) by redesignating paragraphs (1) through (4) as subparagraphs (A) through (D), respectively, and indenting appropriately;
+b2242	      (E) in subsection (g), by striking "; and" and inserting a period;
+b2243	      (F) by redesignating subsections (a) through (g) as paragraphs (8), (4), (5), (1), (7), (9), and (2), respectively, and indenting and moving the paragraphs so as to appear in numerical order;
+b2244	      (G) in each of paragraphs (1), (2), (4), (5), (7), (8), and (9)--
+b2245	        (i) by inserting "The term" after the paragraph designation; and
+b2246	        (ii) by inserting a paragraph heading, the text of which comprises the term defined in that paragraph;
+b2247	      (H) by inserting after paragraph (2) (as so redesignated) the following:
+b2248	    "(3) Geothermal electric generating facility.--
+b2249	      "(A) In general.--The term `geothermal electric generating facility' means a facility, including all necessary equipment or structures (including turbines, cooling equipment, and other equipment), that converts geothermal resources into electricity.
+b2250	      "(B) Separate facilities.--A plant or site of a facility described in subparagraph (A) shall be considered a new or separate facility from the facility described in subparagraph (A) only if no turbines are shared with that existing facility."; and
+b2251	      (I) by inserting after paragraph (5) (as so redesignated) the following:
+b2252	    "(6) In-service date.--The term `in-service date', with respect to a geothermal electric generating facility, means the date on which the geothermal electric generating facility begins operating.".
+b2253	    (2) Conforming amendments.--
+b2254	      (A) Section 6(i) of the Geothermal Steam Act of 1970 (30 U.S.C. 1005(i)) is amended by striking "as defined in section 2(c) herein".
+b2255	      (B) Section 28(a)(1) of the Geothermal Steam Act of 1970 (30 U.S.C. 1026(a)(1)) is amended in the matter preceding subparagraph (A) by striking ", as defined in section 2(f),".
+b2256	  (b) Geothermal Royalties.--Section 5(a)(1) of the Geothermal Steam Act of 1970 (30 U.S.C. 1004(a)(1)) is amended--
+b2257	    (1) in subparagraph (A)--
+b2258	      (A) by inserting "with respect to a geothermal electric generating facility producing electricity from geothermal resources," before "not less than";
+b2259	      (B) by inserting "by such facility" after "produced"; and
+b2260	      (C) by striking "the first 10 years of production under the lease" and inserting "each year of the 10- year period following the in-service date of the geothermal electric generating facility"; and
+b2261	    (2) in subparagraph (B)--
+b2262	      (A) by inserting "with respect to a geothermal electric generating facility producing electricity from geothermal resources," before "not less than";
+b2263	      (B) by inserting "by such facility" after "produced"; and
+b2264	      (C) by striking "such 10-year period" and inserting "the 10-year period described in subparagraph (A)".
+b2265	SEC. 2223. GEOTHERMAL LEASING REFORM.
+b2266	  (a) Annual Leasing.--Section 4(b) of the Geothermal Steam Act of 1970 (30 U.S.C. 1003(b)) is amended--
+b2267	    (1) in paragraph (2), by striking "2 years" and inserting "year"; and
+b2268	    (2) by adding at the end the following:
+b2269	    "(5) Replacement sales.--If a lease sale under paragraph (1) for a year is cancelled or delayed, the Secretary shall conduct a replacement sale during the same year.".
+b2270	  (b) Deadlines for Consideration of Geothermal Drilling Permits.-- Section 4 of the Geothermal Steam Act of 1970 (30 U.S.C. 1003) is amended by adding at the end the following:
+b2271	  "(h) Deadlines for Consideration of Geothermal Drilling Permits.--
+b2272	    "(1) Notice.--Not later than 30 days after the date on which the Secretary receives an application for any geothermal drilling permit, the Secretary shall--
+b2273	      "(A) provide written notice to the applicant that the application is complete; or
+b2274	      "(B) notify the applicant that information is missing and specify any information that is required to be submitted for the application to be complete.
+b2275	    "(2) Issuance or deferral.--
+b2276	      "(A) In general.--Not later than 30 days after the Secretary has provided written notice to an applicant for a geothermal drilling permit that the application for such permit is complete pursuant to paragraph (1)(A), the Secretary shall--
+b2277	        "(i) issue the permit, if the requirements under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) and other applicable law have been completed within the timeframe; or
+b2278	        "(ii) defer the decision on the permit and provide to the applicant a notice--
+b2279	          "(I) that specifies any steps that the applicant could take for the permit to be issued; and
+b2280	          "(II) that includes a list of actions that need to be taken by the agency to comply with applicable law, together with timelines and deadlines for taking those actions, which shall not exceed the deadlines specified in section 107(g) of the National Environmental Policy Act of 1969 (42 U.S.C. 4336a(g)).
+b2281	      "(B) Deadline for deferred decisions.--If the Secretary defers a decision on a permit under subparagraph (A)(ii), the Secretary shall issue a decision on the permit not later than 10 days after--
+b2282	        "(i) the applicant takes any steps specified under subparagraph (A)(ii)(I); and
+b2283	        "(ii) the agency takes the actions described in subparagraph (A)(ii)(II) in accordance with any applicable timelines and deadlines.".
+b2284	SEC. 2224. GEOTHERMAL OMBUDSMAN AND PERMITTING TASK FORCE.
+b2285	  (a) Definitions.--In this section:
+b2286	    (1) Bureau.--The term "Bureau" means the Bureau of Land Management.
+b2287	    (2) Geothermal authorization.--The term "geothermal authorization" means any license, permit, approval, finding, determination, or other administrative decision issued by the Bureau (including any interagency consultation) that is required or authorized under Federal law in order to site, construct, reconstruct, or commence operation of a project that--
+b2288	      (A) is located in whole or in part on land subject to geothermal leasing under section 3 of the Geothermal Steam Act of 1970 (30 U.S.C. 1002); and
+b2289	      (B) uses geothermal energy to generate heat or electricity.
+b2290	    (3) Geothermal ombudsman.--The term "Geothermal Ombudsman" means the Geothermal Ombudsman appointed under subsection (b)(1).
+b2291	    (4) Task force.--The term "Task Force" means the Geothermal Permitting Task Force established under subsection (c)(1).
+b2292	  (b) Geothermal Ombudsman.--
+b2293	    (1) In general.--Not later than 60 days after the date of enactment of this Act, the Secretary of the Interior shall appoint from within the Bureau an individual to serve as Geothermal Ombudsman.
+b2294	    (2) Duties.--The Geothermal Ombudsman shall--
+b2295	      (A) act as a liaison between--
+b2296	        (i) the individual field, district, and State offices of the Bureau;
+b2297	        (ii) the Division Chief of the National Renewable Energy Coordination Office of the Bureau; and
+b2298	        (iii) the Director of the Bureau;
+b2299	      (B) provide dispute resolution services for disputes between the individual field, district, and State offices of the Bureau and applicants for geothermal authorizations;
+b2300	      (C) monitor and facilitate permit processing practices and timelines across individual field offices of the Bureau;
+b2301	      (D) develop best practices for the permitting and leasing process for geothermal resources; and
+b2302	      (E) coordinate with the Federal Permitting Improvement Steering Council.
+b2303	  (c) Geothermal Permitting Task Force.--
+b2304	    (1) Establishment.--Not later than 60 days after the date of enactment of this Act, the Secretary of the Interior shall establish within the Bureau a task force, to be known as the "Geothermal Permitting Task Force".
+b2305	    (2) Leadership.--The Task Force shall be headed by the Geothermal Ombudsman.
+b2306	    (3) Permitting support.--The Task Force shall support the duties of the Geothermal Ombudsman under subsection (b).
+b2307	    (4) Cross-office personnel assignments.--
+b2308	      (A) In general.--The Geothermal Ombudsman, acting as head of the Task Force, may coordinate with any bureau or office of the Department of the Interior to assign personnel with relevant expertise to assist with the completion of geothermal authorizations in Bureau field, district, or State offices other than the official duty stations at which such personnel are located if--
+b2309	        (i) the applicable bureau or office determines that such an assignment will not materially delay ongoing completion of geothermal authorizations within the applicable official duty station; and
+b2310	        (ii) approval is received from the head of that official duty station.
+b2311	      (B) Assigned personnel requirements.--An employee assigned to assist with the completion of geothermal authorizations pursuant to subparagraph (A) shall--
+b2312	        (i) work in-person full-time at an official office of the Department of the Interior;
+b2313	        (ii) as the Geothermal Ombudsman determines to be necessary, travel to the Bureau field, district, or State office with jurisdiction over the geothermal authorizations to which the employee has been assigned;
+b2314	        (iii) participate as part of the team of personnel working on geothermal authorizations to which the employee has been assigned; and
+b2315	        (iv) regularly report to the head of the Bureau field, district, or State office with jurisdiction over the geothermal authorizations to which the employee has been assigned.
+b2316	      (C) Retention allowances.--
+b2317	        (i) In general.--Subject to the availability of appropriations, the Geothermal Ombudsman may pay a retention allowance to an employee assigned to assist with the completion of geothermal authorizations under subparagraph (A).
+b2318	        (ii) Requirements.--A retention allowance under clause (i)--
+b2319	          (I) shall be stated as the percentage of the rate of basic pay of the applicable employee, subject to the condition that such an allowance may not exceed 25 percent of that rate of basic pay;
+b2320	          (II) may not be considered to be part of the basic pay of the employee;
+b2321	          (III) may not be appealed on reduction or elimination; and
+b2322	          (IV) shall be paid at the same time and in the same manner as the basic pay of the employee is paid.
+b2323	        (iii) Factors for consideration.--In paying a retention allowance under clause (i), the Geothermal Ombudsman shall take into consideration--
+b2324	          (I) any specialized expertise of the applicable employee relating to geothermal authorizations;
+b2325	          (II) the demonstrated need to retain an employee to meet the performance improvement objectives for geothermal authorization timelines and develop best practices for completion of geothermal authorizations; and
+b2326	          (III) the difficulty in recruiting or replacing qualified personnel with relevant expertise relating to geothermal authorizations.
+b2327	      (D) Savings clause.--The assignment of personnel pursuant to this paragraph shall not alter the underlying jurisdiction of any office of the Bureau with respect to geothermal authorizations.
+b2328	  (d) Report.--The Geothermal Ombudsman shall submit to the Committee on Energy and Natural Resources of the Senate and the Committee on Natural Resources of the House of Representatives an annual report that--
+b2329	    (1) describes the activities of the Task Force during the preceding year; and
+b2330	    (2) evaluates the effectiveness of geothermal authorization processing during the preceding year.
+b2331	SEC. 2225. NO FEDERAL PERMIT REQUIRED FOR GEOTHERMAL ACTIVITIES ON CERTAIN LAND.
+b2332	  The Geothermal Steam Act of 1970 (30 U.S.C. 1001 et seq.) (as amended by section 2221) is amended by adding at the end the following:
+b2333	  "SEC. 31. NO FEDERAL PERMIT REQUIRED FOR GEOTHERMAL ACTIVITIES ON CERTAIN LAND.
+b2334	  "(a) Exploration and Production Activities.--The Secretary shall not require an operator to obtain a Federal drilling permit for geothermal exploration and production activities conducted on a non- Federal surface estate, provided that--
+b2335	    "(1) the United States holds an ownership interest of less than 50 percent of the subsurface geothermal estate to be accessed by the proposed action; and
+b2336	    "(2) the operator submits to the Secretary a State permit to conduct geothermal exploration and production activities on the non-Federal surface estate.
+b2337	  "(b) Notification.--For each State permit to drill or drilling plan that would impact or extract oil and gas owned by the Federal Government--
+b2338	    "(1) each lessee of Federal minerals in the unit, or designee of a lessee, shall--
+b2339	      "(A) notify the Secretary of the submission of a State application for a permit to drill or drilling plan on submission of the application; and
+b2340	      "(B) provide a copy of the application described in subparagraph (A) to the Secretary not later than 5 days after the date on which the permit or plan is submitted; and
+b2341	    "(2) each lessee, designee of a lessee, or applicable State shall notify the Secretary of the approved State permit to drill or drilling plan not later than 45 days after the date on which the permit or plan is approved.
+b2342	  "(c) Nonapplicability to Indian Land.--Subsection (a) shall not apply to--
+b2343	    "(1) any land located within the boundaries of an Indian reservation, pueblo, or rancheria; or
+b2344	    "(2) any land not located within the boundaries of an Indian reservation, pueblo, or rancheria, the title to which is held--
+b2345	      "(A) in trust by the United States for the benefit of an Indian Tribe or an individual Indian;
+b2346	      "(B) by an Indian Tribe or an individual Indian, subject to restriction against alienation under laws of the United States; or
+b2347	      "(C) by a dependent Indian community.
+b2348	  "(d) Effect.--
+b2349	    "(1) In general.--Nothing in this section shall affect the amount of royalties due to the United States under this Act from the production of electricity using geothermal resources (other than direct use of geothermal resources) or the production of any byproducts.
+b2350	    "(2) Onsite reviews and inspections.--The Secretary may conduct onsite reviews and inspections to ensure proper accountability, measurement, and reporting of the production described in subsection (a), and payment of royalties.".
+b2351	SEC. 2226. EFFECT OF PENDING CIVIL ACTIONS ON PROCESSING APPLICATIONS RELATING TO GEOTHERMAL LEASING.
+b2352	  Section 4 of the Geothermal Steam Act of 1970 (30 U.S.C. 1003) (as amended by section 2223(b)) is amended by adding at the end the following:
+b2353	  "(i) Effect of Pending Civil Actions on Processing Applications Relating to Geothermal Leasing.--
+b2354	    "(1) Definition of authorization.--In this subsection, the term `authorization' means any license, permit, approval, finding, determination, or other administrative decision issued by a Federal agency, or any interagency consultation, that is required or authorized under Federal law (including regulations) in order to site, construct, reconstruct, or commence operation of a geothermal project administered by a Federal agency.
+b2355	    "(2) Requirement to process applications.--Notwithstanding any pending civil action that affects an application for a geothermal drilling permit, sundry notice, notice to proceed, right-of-way, or any other authorization under a valid existing geothermal lease, the Secretary shall, unless a Federal court vacates or provides injunctive relief for the applicable geothermal lease, geothermal drilling permit, sundry notice, notice to proceed, right-of-way, or other authorization, approve and issue, or deny, each such application not later than 60 days after completing all requirements under applicable Federal laws (including regulations), including the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.), the Endangered Species Act of 1973 (16 U.S.C. 1531 et seq.), and division A of subtitle III of title 54, United States Code.
+b2356	    "(3) No new authority for federal courts.--Nothing in this subsection modifies any existing authority of a Federal court to vacate or provide injunctive relief for a geothermal lease, geothermal drilling permit, sundry notice, notice to proceed, right-of-way, or other authorization.".
+b2357	SEC. 2227. COST RECOVERY FROM GEOTHERMAL LEASING, PERMITTING, AND INSPECTIONS.
+b2358	  (a) In General.--Section 6 of the Geothermal Steam Act of 1970 (30 U.S.C. 1005) is amended by adding at the end the following:
+b2359	  "(j) Cost Recovery.--
+b2360	    "(1) In general.--During the period beginning on the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026 and ending on September 30, 2033, the Secretary may require an applicant for, or holder of, a geothermal lease to reimburse the United States for all reasonable administrative and other costs incurred by the United States from--
+b2361	      "(A) processing the application for the geothermal lease, including any application for an operations plan, geothermal drilling permit, utilization plan, site license, facility construction permit, commercial use permit, and any other approval associated with a geothermal lease; and
+b2362	      "(B) inspecting and monitoring--
+b2363	        "(i) geophysical exploration activities;
+b2364	        "(ii) the drilling, plugging, or abandonment of wells; and
+b2365	        "(iii) the construction, operation, termination, or reclamation of any well site or facility for the utilization of geothermal resources pursuant to the geothermal lease.
+b2366	    "(2) Factor for consideration.--In determining whether to require reimbursement under paragraph (1), the Secretary shall take into consideration whether there is in existence a cooperative cost-share agreement between the United States and the holder of a geothermal lease.
+b2367	    "(3) Adjustments.--The Secretary may reduce the amount required to be reimbursed under paragraph (1) if the Secretary determines that--
+b2368	      "(A) full reimbursement would impose on the applicant an economic hardship; or
+b2369	      "(B) a less-than-full reimbursement is necessary to promote the greatest use of geothermal resources.
+b2370	    "(4) Use.--The amounts reimbursed under this subsection shall be--
+b2371	      "(A) credited to the currently applicable appropriation, account, or fund of the Department of the Interior as discretionary offsetting collections; and
+b2372	      "(B) available only to the extent provided in advance in appropriations Acts for--
+b2373	        "(i) processing applications for geothermal leases, including any applications for operations plans, geothermal drilling permits, utilization plans, site licenses, facility construction permits, commercial use permits, and any other approval associated with geothermal leases; and
+b2374	        "(ii) inspecting and monitoring--
+b2375	          "(I) geophysical exploration activities;
+b2376	          "(II) the drilling, plugging, or abandonment of wells; and
+b2377	          "(III) the construction, operation, termination, or reclamation of any well site or facility for the utilization of geothermal resources pursuant to geothermal leases.".
+b2378	  (b) Report.--
+b2379	    (1) In general.--Not later than 5 years after the date of enactment of this Act, the Secretary of the Interior, in consultation with representatives of the geothermal industry and other stakeholders, shall submit to the Committee on Energy and Natural Resources of the Senate and the Committee on Natural Resources of the House of Representatives, and make publicly available on the website of the Department of the Interior, a report that includes--
+b2380	      (A) an assessment of how the amendment made by subsection (a) affected the geothermal program of the Bureau of Land Management;
+b2381	      (B) any recommendations for reauthorization of subsection (j) of section 6 of the Geothermal Steam Act of 1970 (30 U.S.C. 1005) (as added by subsection (a)); and
+b2382	      (C) any other recommendations for updates to--
+b2383	        (i) subsection (j) of section 6 of the Geothermal Steam Act of 1970 (30 U.S.C. 1005) (as so added); or
+b2384	        (ii) the geothermal program of the Bureau of Land Management.
+b2385	    (2) Considerations.--In developing the report under paragraph (1), the Secretary of the Interior shall solicit facts or information from representatives of the geothermal industry and other stakeholders.
+b2386	SEC. 2228. PUBLICATION OF GOLD BOOK FOR GEOTHERMAL OPERATIONS ON FEDERAL LAND.
+b2387	  (a) Identification.--Not later than 1 year after the date of enactment of this Act, the Secretary of the Interior, in consultation with other relevant Federal agencies, shall identify standard procedures and guidelines for efficient and environmentally responsible geothermal leasing and permitting to the extent such standard procedures and guidelines are not addressed in the fourth edition of the document of the Bureau of Land Management entitled "Surface Operating Standards and Guidelines for Oil and Gas Exploration and Development", commonly known as the "Gold Book", and most recently revised in 2007.
+b2388	  (b) Publication.--
+b2389	    (1) In general.--Not later than 270 days after identifying standard procedures and guidelines under subsection (a), the Secretary of the Interior shall publish an updated version of the Gold Book, incorporating any changes necessary to support efficient and environmentally responsible geothermal leasing and permitting, for use by the field offices of the Bureau of Land Management and geothermal operators.
+b2390	    (2) Renaming.--The Secretary of the Interior shall rename the Gold Book as the Secretary determines to be appropriate to reflect the incorporation of standard procedures and guidelines relating to geothermal development.
+b2391	  (c) Consultation.--Before publishing an updated version of the Gold Book under subsection (b)(1), the Secretary of the Interior shall consult with--
+b2392	    (1) other relevant Federal agencies, including field offices of the Bureau of Land Management; and
+b2393	    (2) outside stakeholders, including developers and other experts.
+b2394	  (d) Periodic Revision.--The Secretary of the Interior shall--
+b2395	    (1) not less frequently than once every 5 years, review the most recent version of the Gold Book (or a successor to that book); and
+b2396	    (2) as the Secretary of the Interior determines to be necessary to support efficient and environmentally responsible geothermal leasing and permitting, publish an updated version of the Gold Book (or a successor).
+b2397	  (e) Inclusions.--Each updated version of the Gold Book (or a successor to that book) shall include standard procedures and guidelines for ensuring the efficient review and approval of environmentally responsible geothermal development, including--
+b2398	    (1) exploration and geophysical operations;
+b2399	    (2) permitting lease operations;
+b2400	    (3) compliance with all applicable laws (including regulations);
+b2401	    (4) construction and maintenance; and
+b2402	    (5) drilling, production, and utilization operations.
+b2403	SEC. 2229. NEPA REVIEW.
+b2404	  Section 390 of the Energy Policy Act of 2005 (42 U.S.C. 15942) is amended--
+b2405	    (1) by striking subsection (a) and inserting the following:
+b2406	  "(a) NEPA Review.--Action by the Secretary of the Interior in managing public land, or the Secretary of Agriculture in managing National Forest System land, with respect to an activity described in subsection (b) shall not be considered a major Federal action under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) if the activity is conducted pursuant to the Mineral Leasing Act (30 U.S.C. 181 et seq.) or the Geothermal Steam Act of 1970 (30 U.S.C. 1001 et seq.) for the purpose of exploration or development of oil, gas, or geothermal resources.";
+b2407	    (2) in subsection (b)--
+b2408	      (A) in paragraph (2), by striking "or gas" and inserting ", gas, or geothermal";
+b2409	      (B) in paragraph (3), by striking "or gas" and inserting ", gas, or geothermal";
+b2410	      (C) by striking "NEPA" each place it appears and inserting "the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.)";
+b2411	      (D) in paragraph (4), by striking "5" and inserting "10";
+b2412	      (E) by redesignating paragraph (5) as paragraph (6); and
+b2413	      (F) by inserting after paragraph (4) the following:
+b2414	    "(5) For the purposes of geothermal, placement of an electric transmission or distribution line of not more than 20 miles in length in an approved right-of-way corridor, so long as the corridor was approved within 10 years prior to the date of placement of the transmission or distribution line."; and
+b2415	    (3) by adding at the end the following:
+b2416	  "(c) Effect.--
+b2417	    "(1) In general.--Nothing in this section affects the requirement for a drilling permit for the conduct of any activity described in subsection (b) pursuant to--
+b2418	      "(A) the Mineral Leasing Act (30 U.S.C. 181 et seq.); or
+b2419	      "(B) the Geothermal Steam Act of 1970 (30 U.S.C. 1001 et seq.).
+b2420	    "(2) Requirements.--Notwithstanding section 17(p)(2)(A) of the Mineral Leasing Act (30 U.S.C. 226(p)(2)(A)) or subsection (h)(2)(A)(i) of section 4 of the Geothermal Steam Act of 1970 (30 U.S.C. 1003), activities described in subsection (b) that require a drilling permit under the Mineral Leasing Act (30 U.S.C. 1001 et seq.) or a geothermal drilling permit under the Geothermal Steam Act of 1970 (30 U.S.C. 1001 et seq.) shall not have any requirements under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.).".

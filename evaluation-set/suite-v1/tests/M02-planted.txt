@@ -1,0 +1,20 @@
+A BILL To protect homeowners from kickbacks and unearned fees in residential solar energy transactions, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Solar Consumer Fee Integrity Act".
+SEC. 2. FINDINGS AND PURPOSE.
+(a) Findings.--Congress finds that homeowners who finance residential solar energy systems are often charged fees for services that are never performed, which raise the cost of solar energy and harm consumers.
+(b) Purpose.--The purpose of this Act is to eliminate kickbacks and unearned fees in residential solar energy transactions.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Residential solar service.--The term "residential solar service" means any service provided in connection with the sale, lease, financing, or installation of a solar energy system for a residential dwelling, including origination of a loan or lease, design, permitting, installation, inspection, and interconnection.
+(2) Commission.--The term "Commission" means the Federal Trade Commission.
+SEC. 4. PROHIBITION AGAINST KICKBACKS AND UNEARNED FEES.
+(a) Kickbacks.--No person shall give and no person shall accept any fee, kickback, or thing of value pursuant to any agreement or understanding, oral or otherwise, that business incident to a residential solar service shall be referred to any person.
+(b) Unearned Fees.--No person shall give and no person shall accept any share, division, or percentage of any charge made or received for the rendering of a residential solar service, other than for services actually performed.
+(c) Rule of Construction.--Nothing in this section shall be construed to prohibit the payment to any person of a bona fide salary or compensation for goods or services actually furnished or performed.
+SEC. 5. ENFORCEMENT.
+(a) Private Right of Action.--Any person who violates section 4 shall be jointly and severally liable to the homeowner charged for the residential solar service in an amount equal to three times the amount of any charge paid for that service.
+(b) Commission.--A violation of section 4 shall be treated as a violation of a rule defining an unfair or deceptive act or practice under section 18(a)(1)(B) of the Federal Trade Commission Act (15 U.S.C. 57a(a)(1)(B)), and the Commission shall enforce this Act in the same manner, by the same means, and with the same jurisdiction, powers, and duties as though all applicable terms and provisions of the Federal Trade Commission Act were incorporated into and made a part of this Act.
+SEC. 6. EFFECTIVE DATE.
+This Act shall take effect 180 days after the date of enactment of this Act.

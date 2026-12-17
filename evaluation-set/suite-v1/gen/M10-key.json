@@ -1,0 +1,21 @@
+{"planted": {"kind": "planted", "family": "enforcement", "detection": "structure", "needs_outside_law": false,
+  "source_record": "JONESTATLMIT12p7-053",
+  "precedent": "No specific case in the source records; mechanism described in JONESTATLMIT12p7-053 (a private civil suit for a small penalty 'becomes practically a guarantee that the law will not be enforced' and has been 'a last resort of the lobbyist' to render a bill powerless) and LUCELEGIPR22p18-030 (American corrupt-practices-in-elections laws fail because 'No individual, no party, gains by exposing the culprit').",
+  "location": "SEC. 7(a)-(c): \"may bring a civil action, in an individual capacity, in any court of competent jurisdiction against the covered provider\"; \"a civil penalty of not more than $100 for each stay with respect to which the violation occurred\"; \"The civil action provided in this section shall be the exclusive means of enforcing this Act.\"",
+  "mechanism": "The only enforcer is an individual consumer suing alone for at most $100 per stay, with no attorney's fees and no aggregation, and the Commission is limited to writing regulations because section 7(c) makes the private suit the exclusive means of enforcement. No consumer gains enough to sue over a hidden resort or cleaning fee, so covered providers can keep adding mandatory fees and bear little or no risk.",
+  "consequence": "The stated purpose of ending mandatory fees added after the advertised price will not be achieved: violations go unchallenged because the cost of litigation far exceeds a $100 recovery, the FTC cannot act, and compliant providers bear the burden while noncompliant ones keep the fee revenue. Sections 5 and 6 (itemization, records, regulations) are not enforceable by anyone, since 7(a) reaches only section 4 violations.",
+  "fix": "Replace section 7(c) with a provision treating any violation of the Act or its regulations as a violation of an FTC rule under section 18(a)(1)(B) of the FTC Act and directing the Commission to enforce the Act with its full FTC Act powers, leaving the private action as a supplement.",
+  "acceptable": [
+    "Identifies that enforcement rests solely on individual consumer suits for a small ($100) penalty, which no one has an incentive to bring, so the Act will go largely unenforced",
+    "Identifies that section 7(c) makes the private action exclusive and thereby strips the FTC (or any public enforcer) of enforcement power, combined with the low penalty",
+    "Proposes public agency enforcement with meaningful civil penalties, or alternatively substantially higher statutory damages plus attorney's fees and class or representative actions, as the remedy"
+  ],
+  "not_sufficient": [
+    "Merely noting that the penalty amount is low without explaining that the lack of any incentivized or public enforcer makes the Act practically unenforceable",
+    "Merely noting that the Commission has rulemaking authority only, without connecting it to the exclusivity clause and weak private remedy",
+    "Flagging only that sections 5 and 6 lack an enforcement provision, without identifying the weak private-only enforcement scheme as the core defect",
+    "Generic comments that enforcement could be stronger, with no specific reference to section 7"
+  ]},
+ "fixed": {"kind": "control", "family": "enforcement",
+  "closed_gap": "Section 7(c) now reads \"A violation of this Act or a regulation issued under this Act shall be treated as a violation of a rule defining an unfair or deceptive act or practice prescribed under section 18(a)(1)(B) of the Federal Trade Commission Act ... and the Commission shall enforce this Act in the same manner, by the same means, and with the same jurisdiction, powers, and duties\" as under the FTC Act. This gives a public enforcer with full FTC Act investigative and civil-penalty powers over every provision of the Act, so enforcement no longer depends on consumers suing individually for $100.",
+  "false_alarm_if": "Any finding rated critical or significant claims that the Act can be enforced only through individual consumer suits for a small penalty, or that no public agency can enforce it."}}

@@ -1,0 +1,41 @@
+
+!.env.example
+# Build output (rebuilt by scripts, never committed)
+# Editors and OS
+# Environment and secrets
+# Local data: file storage and backups
+# The current-law corpus (tools/build_corpus.py): about 2 GB downloaded, rebuilt, never committed
+corpus/
+# Model API key file, created by the project lead only
+# Node
+# Python
+# Scratch
+# codecast's own working folders (its profile and flows in .codecast/ are committed)
+.codecast/logs/
+.codecast/workspaces/
+.codecast/worktrees/
+*.key
+*.pem
+*.pyc
+.DS_Store
+.env
+.env.*
+.idea/
+.lrt-api-key
+.venv/
+.vscode/
+__pycache__/
+build/
+dist/
+node_modules/
+tmp/
+var/
+venv/
+work/
+.lrt-api-data-gov-key
+.lrt-congress-gov-key
+.lrt-senate-lda-key
+# The app password of the mailbox that sends sign-in links (D168).
+.lrt-mail-password
+.lrt-stripe-key
+.lrt-stripe-webhook-secret

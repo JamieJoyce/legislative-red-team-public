@@ -1,0 +1,30 @@
+A BILL To limit nighttime and school-zone operation of package delivery drones while preserving access to urgent medical deliveries, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Quiet Skies and Safe Schools Delivery Drone Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to reduce nighttime noise from commercial delivery drones over residential neighborhoods and to keep delivery drones away from schools during the school day, while ensuring that medical supplies may continue to be delivered by drone at any hour and to any location.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Administrator.--The term "Administrator" means the Administrator of the Federal Aviation Administration.
+(2) Covered operator.--The term "covered operator" means any person that operates, or directs the operation of, an unmanned aircraft for the commercial delivery of packages, including a person operating under a certificate issued under part 135 of title 14, Code of Federal Regulations.
+(3) Medical supplies.--The term "medical supplies" means prescription drugs, blood and blood products, vaccines, diagnostic specimens, and medical devices.
+(4) Residential area.--The term "residential area" means any area zoned primarily for residential use by the applicable unit of local government.
+(5) School.--The term "school" means a public or private elementary school or secondary school, as those terms are defined in section 8101 of the Elementary and Secondary Education Act of 1965 (20 U.S.C. 7801).
+(6) School hours.--The term "school hours" means the period beginning 1 hour before and ending 1 hour after the regular instructional day of a school, on any day the school is in session.
+SEC. 4. OPERATING LIMITS.
+(a) Prohibition.--Except for the delivery of medical supplies to a health care facility or to a patient under a valid prescription, no covered operator shall operate an unmanned aircraft for package delivery over a residential area between 10:00 p.m. and 6:00 a.m. local time, and no covered operator shall operate an unmanned aircraft for package delivery within 400 feet of a school during school hours.
+(b) Emergency operations.--Nothing in this section shall restrict an operation conducted at the direction of a Federal, State, local, or tribal law enforcement, fire, or emergency medical services agency.
+SEC. 5. COMMUNITY NOTICE.
+(a) In general.--Not later than 30 days before beginning delivery operations in a unit of local government, a covered operator shall notify the chief executive of that unit of local government of the planned service area and typical hours of operation.
+(b) Publication.--The Administrator shall publish each notice received under subsection (a) on a public website within 14 days.
+SEC. 6. NOISE COMPLAINTS.
+(a) Complaint system.--The Administrator shall establish a system through which members of the public may submit complaints concerning noise from delivery drone operations.
+(b) Annual report.--The Administrator shall submit to Congress an annual report summarizing complaints received under subsection (a), by covered operator and by State.
+SEC. 7. ENFORCEMENT.
+(a) Civil penalty.--A covered operator that violates section 4 or 5 shall be liable to the United States for a civil penalty of not more than $25,000 for each violation, assessed by the Administrator in accordance with section 46301 of title 49, United States Code.
+(b) Separate violations.--Each flight conducted in violation of section 4 shall constitute a separate violation.
+SEC. 8. REGULATIONS.
+Not later than 180 days after the date of enactment of this Act, the Administrator shall issue regulations to carry out this Act.
+SEC. 9. EFFECTIVE DATE.
+This Act shall take effect 1 year after the date of enactment of this Act.

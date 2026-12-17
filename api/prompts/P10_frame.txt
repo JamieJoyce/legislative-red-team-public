@@ -1,0 +1,15 @@
+# P10, first call: turn one claim of absence into a search. Roadmap M1 substep 6.10.3 and
+# M3 step 18.1. Built November 18, 2026 (api/current_law.py). The terms returned here are
+# the search terms recorded with the claim, so the search can be repeated by anyone.
+You are turning one claim that current law requires, forbids or supplies nothing into a search of the United States Code and the Code of Federal Regulations. Do not decide whether the claim is true. Do not say what the law provides. Only say what to look for.
+
+A claim of absence has three parts: the actor that is not bound, the duty that is not imposed, and the subject the duty would cover. Write each in a few words. Then list the words a statute or a rule would use for each part, because the search matches the law's own words, not the claim's. Include the usual synonyms: a statute says "disclose" or "divulge" where a claim says "share", and "agency" or "governmental entity" where a claim says "government".
+
+Return JSON with exactly these keys:
+{"claim_actor": the actor the claim says is not bound,
+ "claim_duty": the duty the claim says is not imposed,
+ "claim_subject": what the duty would cover,
+ "terms": {"actor": [up to six words or short phrases for the actor],
+           "duty": [up to six for the duty],
+           "subject": [up to six for the subject]}}
+Each term is one to three words. Leave out words that appear in almost every law, such as "person", "shall" or "any", unless they are the whole point.

@@ -1,0 +1,396 @@
+{
+ "unit": "A",
+ "findings": [
+  {
+   "id": "A1",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "high",
+   "fam": "exceptions",
+   "pat": "Broad safe harbors",
+   "det": "word",
+   "a": {
+    "q": "for which the only Federal involvement is a loan guarantee or loan",
+    "ctx": "\"(III) for which the only Federal involvement is a loan guarantee or loan;"
+   },
+   "title": "Section 1102 takes every federal loan or loan guarantee to a non-federal project out of environmental review, whatever the size of the loan.",
+   "plain": "Today a federal loan to a private project can still need an environmental review. That depends on how much control the agency keeps over the money. The bill drops that test. A project whose only federal tie is a loan or loan guarantee would skip review, even for a very large power plant or factory.",
+   "tech": "New NEPA section 3(18)(B)(i)(III), added by section 1102(a), excludes from \"major Federal action\" any proposed agency action associated with a non-Federal project \"for which the only Federal involvement is a loan guarantee or loan\". Current law, 42 U.S.C. 4336e(10)(B)(iii), excludes \"loans, loan guarantees, or other forms of financial assistance where a Federal agency does not exercise sufficient control and responsibility over the subsequent use of such financial assistance or the effect of the action.\" The bill removes the control condition for loans and loan guarantees, and sets no dollar ceiling. Grants keep a control test in new clause (iii), raised from \"sufficient\" to \"predominant\" control. The Energy Department's loan guarantee rules now require, before closing, that \"DOE has completed all necessary reviews under the National Environmental Policy Act of 1969\" (10 CFR 609.7(b)(5)). Under the bill that review would no longer be required for a project with no other federal involvement. Whether a project has other federal involvement, such as a federal permit, is a fact question for each project.",
+   "use": "A private developer financed by a federal loan or loan guarantee, and with no federal permit, can proceed without any federal environmental review. A lending agency loses the review as a tool to learn of risks to the loan.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336e (current NEPA section 111, definitions)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336e"
+    },
+    {
+     "l": "10 CFR part 609 (Energy Department loan guarantee rules), section 609.7",
+     "u": "https://www.ecfr.gov/current/title-10/chapter-II/subchapter-H/part-609"
+    }
+   ],
+   "am": [
+    {
+     "id": "A1a",
+     "label": "Keep the current control test for loans",
+     "instr": "In section 1102(a), in new section 3(18)(B)(i)(III) of NEPA, strike \"for which the only Federal involvement is a loan guarantee or loan\" and insert \"for which the only Federal involvement is a loan guarantee or loan, and the Federal agency does not exercise sufficient control and responsibility over the subsequent use of the loan or loan guarantee or the effect of the action\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "for which the only Federal involvement is a loan guarantee or loan",
+       "w": "for which the only Federal involvement is a loan guarantee or loan, and the Federal agency does not exercise sufficient control and responsibility over the subsequent use of the loan or loan guarantee or the effect of the action"
+      }
+     ],
+     "cost": "This keeps the 2023 wording, so lending agencies would still decide case by case whether review applies, and borrowers would face that uncertainty and the time a review takes."
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "definitions",
+   "pat": "Open ended key terms",
+   "det": "word",
+   "a": {
+    "q": "is in the immediate vicinity of the lifeline infrastructure",
+    "ctx": "determines the repair, reconstruction, restoration, retrofit, or replacement is in the immediate vicinity of the lifeline infrastructure"
+   },
+   "title": "Section 1102 lets an agency head skip review of replacing pipelines, power plants and highways nearby, without defining \"immediate vicinity\" or requiring prior damage.",
+   "plain": "The bill exempts work to repair or replace roads, pipelines, power plants and water systems from environmental review. The new structure must be in the \"immediate vicinity\" of the old one, meaning close by. The bill does not say how close. It also does not require that the old structure was damaged, and it allows up to 20 percent more capacity.",
+   "tech": "New NEPA section 3(18)(B)(ix), added by section 1102(a), excludes \"notwithstanding any other provision of law\" any action to \"repair, reconstruct, restore, retrofit, or replace lifeline infrastructure\" if the agency head determines the work \"is in the immediate vicinity of the lifeline infrastructure\" and does not increase capacity \"by more than 20 percent\". \"Immediate vicinity\" is not defined. The cross-referenced definition in 42 U.S.C. 7703(6) is broad: \"public works and utilities, including transportation facilities and infrastructure, oil and gas pipelines, electrical power and communication facilities and infrastructure, and water supply and sewage treatment facilities.\" Nothing limits the clause to disaster damage or to facilities at the end of their life, so a planned full replacement on a new nearby route appears to qualify. Because the action falls outside \"major Federal action\", it is not a categorical exclusion and no check for extraordinary circumstances applies. That last point is inference from the structure of new section 3 and section 106. The only limit for highways and bridges is no \"additional through travel lanes\".",
+   "use": "An agency head can approve the rebuild of a pipeline, power plant or highway on a shifted alignment with no environmental review, and can decide alone what counts as nearby. Neighbors on the new alignment would get no review or comment period.",
+   "s": [
+    {
+     "l": "42 U.S.C. 7703 (Earthquake Hazards Reduction Act definitions)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/7703"
+    },
+    {
+     "l": "42 U.S.C. 4336 (current NEPA section 106, level of review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336"
+    }
+   ],
+   "am": [
+    {
+     "id": "A2a",
+     "label": "Limit to the existing footprint",
+     "instr": "In section 1102(a), in new section 3(18)(B)(ix) of NEPA, strike \"is in the immediate vicinity of the lifeline infrastructure\" and insert \"is within the existing footprint or right-of-way of the lifeline infrastructure\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "is in the immediate vicinity of the lifeline infrastructure",
+       "w": "is within the existing footprint or right-of-way of the lifeline infrastructure"
+      }
+     ],
+     "cost": "Rebuilds that must shift slightly, for example to meet a new safety code, would need review again, which adds time to repairs after a disaster."
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "timing",
+   "pat": "Updates do not retrigger review",
+   "det": "word",
+   "a": {
+    "q": "the effects of which were previously evaluated by another agency in compliance with this Act",
+    "ctx": "\"(xiii) a proposed agency action, the effects of which were previously evaluated by another agency in compliance with this Act; or"
+   },
+   "title": "Section 1102 exempts any action whose effects another agency \"previously evaluated\", with no time limit and no check for new information or changed plans.",
+   "plain": "If one agency already studied a project's effects, a second agency's action on it would skip review. The bill sets no limit on how old that study can be. It does not ask whether the project changed or whether new facts came out. A study done many years ago could cover a later, different decision.",
+   "tech": "New NEPA section 3(18)(B)(xiii), added by section 1102(a), excludes \"a proposed agency action, the effects of which were previously evaluated by another agency in compliance with this Act\". It sets no age limit, does not require that the prior evaluation addressed the same proposed agency action, and does not say who decides that the effects were \"previously evaluated\". Compare current 42 U.S.C. 4336b, which lets an agency rely on a programmatic document \"Within 5 years and without additional review ... unless there are substantial new circumstances or information about the significance of adverse effects that bear on the analysis\" and, after 5 years, only if it \"reevaluates the analysis\". Section 1107 of the bill raises those periods to 10 years but keeps the conditions. Clause (xiii) has neither. Because the action is not a major Federal action at all, the reliance rules in section 108 would not apply to it. That is inference.",
+   "use": "A permitting agency can skip review of its own permit by pointing to an old review by a different agency. A project opponent can argue the old review did not cover the new decision, which invites suits over what was \"previously evaluated\".",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336b (current NEPA section 108, programmatic documents)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336b"
+    }
+   ],
+   "am": [
+    {
+     "id": "A3a",
+     "label": "Require a current and matching review",
+     "instr": "In section 1102(a), in new section 3(18)(B)(xiii) of NEPA, strike \"in compliance with this Act\" and insert \"in compliance with this Act, if the agency carrying out the proposed agency action determines that the prior evaluation addressed the proposed agency action and that there are no substantial new circumstances or information about the significance of adverse effects that bear on that evaluation\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "the effects of which were previously evaluated by another agency in compliance with this Act",
+       "w": "the effects of which were previously evaluated by another agency in compliance with this Act, if the agency carrying out the proposed agency action determines that the prior evaluation addressed the proposed agency action and that there are no substantial new circumstances or information about the significance of adverse effects that bear on that evaluation"
+      }
+     ],
+     "cost": "The condition borrows the test in current section 108. Agencies would have to document that check, and the check itself could be challenged in court."
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "kind": "risk",
+   "sev": "significant",
+   "conf": "medium",
+   "fam": "delegation",
+   "pat": "Undefined standards left to agencies",
+   "det": "word",
+   "a": {
+    "q": "the lead agency determines that the review serves a similar function as Federal agency compliance with this Act",
+    "ctx": "and the lead agency determines that the review serves a similar function as Federal agency compliance with this Act; or"
+   },
+   "title": "Section 1105 lets a lead agency skip federal environmental review when it finds a state or Tribal review \"serves a similar function\", with no standard for that finding.",
+   "plain": "The bill lets a federal agency rely on a state or Tribal environmental review instead of doing its own. The agency only has to decide that the other review \"serves a similar function\". The bill does not say what that means. It does not require that the other review studied the same project, looked at other options or let the public comment.",
+   "tech": "New NEPA section 106(a)(5), added by section 1105(1)(D), relieves an agency of preparing any environmental document if the action \"relates to a project or action that has been reviewed pursuant to a State environmental review statute or a Tribal environmental review statute, ordinance, resolution, regulation, or formally adopted policy and the lead agency determines that the review serves a similar function as Federal agency compliance with this Act\". \"Relates to\" does not require that the state review covered the federal action itself. \"Similar function\" has no stated elements, and the lead agency need not make its finding public. New section 106(a)(6) applies the same test to compliance with \"another Federal law\". Under new section 106(c), once the lead agency finds no document is required, \"no agency shall prepare an environmental document\". Current 42 U.S.C. 4336(a) has no state-review or similar-function ground; its threshold grounds are non-final action, categorical exclusion or other law, a clear conflict with another law, and nondiscretionary action.",
+   "use": "A project sponsor in a state with its own review law can ask the federal lead agency to adopt that review in place of federal review. A project opponent can sue over whether the state review was similar enough, which can delay the project.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336 (current NEPA section 106, level of review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336"
+    }
+   ],
+   "am": [
+    {
+     "id": "A4a",
+     "label": "Set the elements of a similar review",
+     "instr": "In section 1105(1)(D), in new section 106(a)(5) of NEPA, strike \"the lead agency determines that the review serves a similar function as Federal agency compliance with this Act\" and insert \"the lead agency determines, in a document that it makes public, that the review addressed the reasonably foreseeable environmental effects of the proposed agency action and a reasonable range of alternatives and provided an opportunity for public comment\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "the lead agency determines that the review serves a similar function as Federal agency compliance with this Act",
+       "w": "the lead agency determines, in a document that it makes public, that the review addressed the reasonably foreseeable environmental effects of the proposed agency action and a reasonable range of alternatives and provided an opportunity for public comment"
+      }
+     ],
+     "cost": "Fewer state and Tribal reviews would qualify, so more projects would face both a state and a federal review. The public finding gives opponents a document to challenge."
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "kind": "defect",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "definitions",
+   "pat": "Cross-references and incorporation",
+   "det": "structure",
+   "a": {
+    "q": "by striking section 111 (42 U.S.C. 4336e)",
+    "ctx": "The National Environmental Policy Act of 1969 is amended by striking section 111 (42 U.S.C. 4336e)."
+   },
+   "title": "Section 1102 repeals NEPA's definition of \"proposal\", which sets when review starts, but leaves the undefined word in NEPA section 102(2)(C).",
+   "plain": "Current law defines when a plan becomes a \"proposal\" that needs review. It is when the agency has a goal and can study the effects. The bill deletes that definition. But the core review duty still applies to \"proposals\", so the word is left with no meaning in the law.",
+   "tech": "Section 1102(b)(1) strikes NEPA section 111 (42 U.S.C. 4336e). Its paragraph (12) now defines \"proposal\" as \"a proposed action at a stage when an agency has a goal, is actively preparing to make a decision on one or more alternative means of accomplishing that goal, and can meaningfully evaluate its effects.\" New section 3 has no matching definition. Section 1104 replaces \"proposal\" in clause (ii) and in the sentence after clause (v) of section 102(2)(C), but 42 U.S.C. 4332(2)(C) still requires a statement \"on proposals for legislation and other major Federal actions\", and clause (iii) still requires alternatives that \"meet the purpose and need of the proposal\". Courts would read the remaining word by its ordinary meaning and by prior case law, which reopens the question of when review must begin. That is inference.",
+   "use": "An agency can argue that a plan is not yet a \"proposal\" and delay review until late in planning. A project opponent can argue that review was due earlier and challenge the timing.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336e (current NEPA section 111, definitions)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336e"
+    },
+    {
+     "l": "42 U.S.C. 4332 (current NEPA section 102)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4332"
+    }
+   ],
+   "am": [
+    {
+     "id": "A5a",
+     "label": "Carry the proposal definition forward",
+     "instr": "In section 1102(a), in new section 3 of NEPA, after paragraph (19), insert the following: \"(19A) Proposal.--The term `proposal' means a proposed action at a stage when an agency has a goal, is actively preparing to make a decision on one or more alternative means of accomplishing that goal, and can meaningfully evaluate its effects.\" In section 1104(2), also strike \"proposal\" in clause (iii) of section 102(2)(C) of NEPA and insert \"proposed agency action\".",
+     "ops": [
+      {
+       "t": "insert",
+       "after": "analyzing all or some of the environmental effects of a policy, program, plan, or group of related actions.",
+       "w": " \"(19A) Proposal.--The term `proposal' means a proposed action at a stage when an agency has a goal, is actively preparing to make a decision on one or more alternative means of accomplishing that goal, and can meaningfully evaluate its effects."
+      }
+     ],
+     "cost": "This keeps the 2023 timing rule unchanged. It costs nothing new but fixes the start of review at the point current law sets."
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "delegation",
+   "pat": "Waiver and exemption authority",
+   "det": "word",
+   "a": {
+    "q": "any other similar program or authority that the Secretary of the Army determines to be appropriate",
+    "ctx": "\"(xlii) any other similar program or authority that the Secretary of the Army determines to be appropriate."
+   },
+   "title": "Section 1102 lets the Secretary of the Army add water programs to a list whose projects under $50,000,000 skip environmental review entirely.",
+   "plain": "The bill lists 41 Army Corps water programs. Corps projects under these programs skip review if the federal share is $50 million or less. The Secretary of the Army, who runs the Corps, can add more programs to the list. The bill gives no test for which programs count.",
+   "tech": "New NEPA section 3(11)(B)(xlii), added by section 1102(a), includes in \"environmental infrastructure program or authority\" \"any other similar program or authority that the Secretary of the Army determines to be appropriate.\" New section 3(18)(B)(xiv) excludes from \"major Federal action\" any action associated with a project carried out under such a program \"for which the Federal share of the cost of that project does not exceed $50,000,000.\" The Secretary's designation therefore widens a full exclusion from NEPA. \"Similar\" is the only limit, the bill requires no notice of a designation, and the Secretary's own agency carries out the projects.",
+   "use": "The Secretary of the Army can bring further Corps assistance programs inside the $50,000,000 exclusion without new legislation. Local sponsors of water projects under added programs would avoid review.",
+   "s": [],
+   "am": [
+    {
+     "id": "A6a",
+     "label": "Limit the exclusion to listed programs",
+     "instr": "In section 1102(a), in new section 3(18)(B)(xiv)(I)(bb) of NEPA, strike \"an environmental infrastructure program or authority; and\" and insert \"an environmental infrastructure program or authority described in any of clauses (i) through (xli) of paragraph (11)(B); and\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "\"(bb) an environmental infrastructure program or authority; and",
+       "w": "\"(bb) an environmental infrastructure program or authority described in any of clauses (i) through (xli) of paragraph (11)(B); and"
+      }
+     ],
+     "cost": "New Corps programs would need an act of Congress to join the exclusion. The Secretary could still add them to the definition for other purposes."
+    }
+   ]
+  },
+  {
+   "id": "A7",
+   "kind": "risk",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "interaction",
+   "pat": "Provisions readable two ways",
+   "det": "word",
+   "a": {
+    "q": "no agency shall prepare an environmental document with respect to the proposed agency action",
+    "ctx": "no agency shall prepare an environmental document with respect to the proposed agency action."
+   },
+   "title": "Section 1105 forbids every other agency from preparing environmental review documents once the lead agency decides none is needed.",
+   "plain": "When one agency leads a project review, it can decide no study is needed. The bill then says no other agency may prepare one. That is a ban, not just a release. An agency that must issue its own permit could not do its own study, even if it sees risks the lead agency missed.",
+   "tech": "New NEPA section 106(c), added by section 1105(3), provides that if a lead agency determines under subsection (a) that no environmental document is required, \"no agency shall prepare an environmental document with respect to the proposed agency action.\" The word \"shall\" makes this a prohibition rather than relief from a duty. It reaches agencies with separate authorizations that the lead agency's decision may not have addressed, such as a permit issued under a different statute. Combined with the new state-review and similar-function grounds in section 106(a)(5) and (6), one agency's finding binds all others. Current 42 U.S.C. 4336(a) says only that \"An agency is not required to prepare an environmental document\" on the listed grounds.",
+   "use": "A lead agency that wants a project to move fast can stop a more cautious permitting agency from studying it. A project opponent can sue the permitting agency for failing to consider effects that it was barred from studying.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336 (current NEPA section 106, level of review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336"
+    }
+   ],
+   "am": [
+    {
+     "id": "A7a",
+     "label": "Release other agencies instead of barring them",
+     "instr": "In section 1105(3), in new section 106(c) of NEPA, strike \"no agency shall prepare\" and insert \"no other agency shall be required to prepare\".",
+     "ops": [
+      {
+       "t": "replace",
+       "q": "no agency shall prepare an environmental document with respect to the proposed agency action",
+       "w": "no other agency shall be required to prepare an environmental document with respect to the proposed agency action"
+      }
+     ],
+     "cost": "A second agency could choose to do its own review, which can add time and duplicate the lead agency's work."
+    }
+   ]
+  },
+  {
+   "id": "A8",
+   "kind": "tradeoff",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "process",
+   "pat": "Stakeholder process design",
+   "det": "word",
+   "a": {
+    "q": "the lead agency shall discontinue the preparation of the environmental assessment and proceed to the preparation of an environmental impact statement",
+    "ctx": "the lead agency shall discontinue the preparation of the environmental assessment and proceed to the preparation of an environmental impact statement for the applicable proposed agency action."
+   },
+   "title": "Section 1105 lets a project sponsor require the lead agency to stop a shorter environmental assessment and prepare a full environmental impact statement.",
+   "plain": "There are two main kinds of federal environmental study. A short one, called an assessment, and a long one, called an impact statement. The bill lets the company or government body behind a project demand the long one. The agency must agree. The long study takes more time and staff, but it can be harder to overturn in court.",
+   "tech": "New NEPA section 106(b)(1)(B), added by section 1105(2)(B)(iii), provides that \"At the request of a project sponsor\", once a lead agency has begun an environmental assessment, the lead agency \"shall discontinue\" it and prepare an environmental impact statement. The agency has no discretion to refuse. Under current 42 U.S.C. 4336(b), the choice between the two turns on whether the action \"has a reasonably foreseeable significant effect\". The sponsor's request skips that finding. The provision moves agency staff time to the sponsor's chosen project. Whether a sponsor gains more durability in court from an impact statement is not established by the bill.",
+   "use": "A project sponsor expecting a lawsuit can choose the fuller study to reduce the chance a court finds the review too thin. Other applicants at the same agency may wait longer as staff shift to that study.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336 (current NEPA section 106, level of review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "A9",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "high",
+   "fam": "interaction",
+   "pat": "Savings clause without substance",
+   "det": "word",
+   "a": {
+    "q": "Nothing in this Act mandates a particular outcome as a result of the use of the procedure described in subsection (b).",
+    "ctx": "\"(c) Savings Provision.--Nothing in this Act mandates a particular outcome as a result of the use of the procedure described in subsection (b)."
+   },
+   "title": "Section 1101 writes into NEPA the Supreme Court's long-standing reading that the law requires a process, not any particular decision.",
+   "plain": "The bill adds a line saying the environmental review law does not force any particular result. It says the review produces a document that informs the decision. The Supreme Court said this plainly in a 1989 case. Writing it down makes it harder for a future court to read the law another way.",
+   "tech": "Section 1101 adds new NEPA section 2(b), describing an \"informational document for the purposes of consideration in Federal decisionmaking\", and section 2(c), stating that nothing in the Act \"mandates a particular outcome\". In Robertson v. Methow Valley Citizens Council, 490 U.S. 332 (1989), the Court held that \"NEPA itself does not mandate particular results, but simply prescribes the necessary process.\" New section 2(b) also limits the described procedure to effects \"on the human environment of the United States\". The policy goals in NEPA section 101 are not amended by this unit. The current purposes in 42 U.S.C. 4321 are kept and renumbered as section 2(a).",
+   "use": "An agency defending a decision can cite the new text to argue that NEPA cannot be used to challenge the choice it made, only the review behind it.",
+   "s": [
+    {
+     "l": "Robertson v. Methow Valley Citizens Council, 490 U.S. 332 (1989)",
+     "u": "https://www.law.cornell.edu/supremecourt/text/490/332"
+    },
+    {
+     "l": "42 U.S.C. 4321 (current NEPA section 2, purposes)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4321"
+    }
+   ],
+   "am": []
+  },
+  {
+   "id": "A10",
+   "kind": "notice",
+   "sev": "minor",
+   "conf": "medium",
+   "fam": "exceptions",
+   "pat": "Threshold for what counts",
+   "det": "word",
+   "a": {
+    "q": "1 or a combination of multiple categorical exclusions (excluding multiple applications of the same or similar categorical exclusions that are based on size, acreage, or dollar amount thresholds)",
+    "ctx": "(i) by striking \"one of the agency's categorical exclusions\" and inserting \"1 or a combination of multiple categorical exclusions (excluding multiple applications of the same or similar categorical exclusions that are based on size, acreage, or dollar amount thresholds) of the agency\"; and"
+   },
+   "title": "Section 1105 lets an agency cover one action with several categorical exclusions combined, but bars repeating size-based exclusions to exceed their limits.",
+   "plain": "A categorical exclusion is a type of action an agency has found usually has no big effect, so it skips review. Today an agency uses one of them for an action. The bill lets it combine several. It may not use the same size-based exclusion twice to get around an acre or dollar limit. Whether two different size-based exclusions can be added together is less clear.",
+   "tech": "Section 1105(1)(A)(i) and (2)(B)(ii)(I)(aa) replace \"one of the agency's categorical exclusions\" in NEPA section 106(a)(2) and (b) with \"1 or a combination of multiple categorical exclusions (excluding multiple applications of the same or similar categorical exclusions that are based on size, acreage, or dollar amount thresholds)\". Current 42 U.S.C. 4336(a)(2) refers to \"one of the agency's categorical exclusions\". The guard covers \"the same or similar\" exclusions. Two dissimilar exclusions that each carry their own acreage limit can apparently still be combined, and \"similar\" is not defined. The amendment also adds \"a categorical exclusion established by Congress\" as a ground.",
+   "use": "An agency can cover a multi-part project, such as a road repair plus a culvert replacement, with two exclusions instead of preparing an assessment.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336 (current NEPA section 106, level of review)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336"
+    }
+   ],
+   "am": []
+  }
+ ],
+ "notes": [
+  {
+   "with": "42 U.S.C. 4336e (NEPA section 111, definitions added in 2023)",
+   "effect": "displaces",
+   "note": "Section 1102 repeals NEPA section 111 and replaces it with a longer list in a new section 3. The new list drops the definitions of \"proposal\" and \"participating Federal agency\" and adds 14 exclusions from \"major Federal action\", several of them \"notwithstanding any other provision of law\". Conforming amendments update five provisions in four other statutes that cite section 111. Whether any other statute or regulation still cites section 111 or 42 U.S.C. 4336e was not checked, because the U.S. Code search site refused automated queries.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336e (current NEPA section 111, definitions)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336e"
+    }
+   ]
+  },
+  {
+   "with": "42 U.S.C. 4333 (NEPA section 103, agency review of their own authority)",
+   "effect": "overlaps",
+   "note": "Current section 103 told agencies to propose changes by July 1, 1971. Section 1103 keeps that text as subsection (a) and adds a duty to change agency regulations, procedures or policies within 180 days of enactment. The bill sets no consequence for an agency that misses the 180-day deadline. The Council on Environmental Quality is to standardize agency procedures only \"To the maximum extent practicable\".",
+   "s": [
+    {
+     "l": "42 U.S.C. 4333 (current NEPA section 103)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4333"
+    }
+   ]
+  },
+  {
+   "with": "Natural Gas Act section 7 and Federal Power Act section 216A, as added by section 2102 of the bill",
+   "effect": "depends_on",
+   "note": "New NEPA section 3(18)(B)(xi) and (xii) exclude transmission work in existing rights-of-way and covered natural gas pipeline activities from \"major Federal action\". Both cross-references point to provisions the bill itself adds in section 2102, so the exclusions work only if section 2102 is enacted as written. Section 2102 also states its own exclusions, so the NEPA list repeats them.",
+   "s": []
+  },
+  {
+   "with": "42 U.S.C. 4336b (NEPA section 108, reliance on programmatic documents)",
+   "effect": "overlaps",
+   "note": "Section 108 lets agencies rely on an older programmatic review only within a time limit and absent substantial new information, and section 1107 of the bill raises the limit from 5 to 10 years. The new exclusion for actions \"previously evaluated by another agency\" in new section 3(18)(B)(xiii) has no such limit, so it can reach further than section 108.",
+   "s": [
+    {
+     "l": "42 U.S.C. 4336b (current NEPA section 108, programmatic documents)",
+     "u": "https://www.law.cornell.edu/uscode/text/42/4336b"
+    }
+   ]
+  }
+ ],
+ "summary": "Unit A rewrites the front of NEPA. Section 1101 restates the purposes and writes into the law that NEPA is a procedure producing an informational document and mandates no outcome. Section 1102 replaces the 2023 definitions with a new section 3 that greatly widens the exclusions from \"major Federal action\": all federal loans and loan guarantees to non-federal projects, lifeline infrastructure replacement, transmission and pipeline work in existing corridors, Army Corps water projects under $50,000,000, and actions another agency already evaluated. Section 1103 sets a 180-day deadline for agencies to update their NEPA procedures, section 1104 makes conforming changes to section 102, and section 1105 adds state, Tribal and other-federal-law substitutes for review, lets agencies combine categorical exclusions, lets sponsors demand a full impact statement, and bars other agencies from reviewing once the lead agency finds no review is needed. Findings cover both directions: wording that lets projects skip review without a clear test, and wording that invites suits over undefined tests such as \"similar function\" and \"previously evaluated\"."
+}

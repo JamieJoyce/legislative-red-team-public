@@ -1,0 +1,53 @@
+# The tool on Fly.io (D191): one always-on server for the pages and the analysis
+# server at one address (api/serve.py, started by tools/start_hosted.sh), built from
+# the Dockerfile. Claude deploys it from this computer with `fly deploy`; Fly is
+# never given access to GitHub (the project lead, December 12, 2026).
+#
+# Made once, outside this file, with the Fly command line tool:
+#   fly volumes create lrt_data --size 20 --region iad   the disk for var/
+#   fly mpg create (Developer plan, region iad)           the database; attaching it
+#                                                        sets DATABASE_URL
+#   fly secrets set ...                                  the keys, typed by the project
+#                                                        lead; never in this repository
+#
+# Sizes are Claude's choice from measured needs, and prices Fly's own list, both read
+# December 12, 2026: a shared-cpu-2x machine with 2 GB ($13.39 a month), a 20 GB volume
+# ($0.15 per GB, $3), the Developer database ($4). The disk holds the current-law corpus
+# (5.2 GB with its downloads; a rebuild writes the new file beside the old one), stored
+# official texts and the object store, and survives deploys.
+app = "legislative-red-team"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  LRT_STORE = "postgres"
+  LRT_COOKIE_SECURE = "1"
+  PORT = "8080"
+  # The address sign-in emails link to: the public address since launch (D192, D205).
+  LRT_APP_URL = "https://legislation.societylibrary.org"
+
+[mounts]
+  source = "lrt_data"
+  destination = "/srv/lrt/var"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  # Analyses run for many minutes in worker threads inside this server, so it is never
+  # stopped for being idle, and there is exactly one machine (the disk belongs to it).
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [[http_service.checks]]
+    grace_period = "30s"
+    interval = "30s"
+    timeout = "5s"
+    method = "GET"
+    path = "/api/health"
+
+[[vm]]
+  size = "shared-cpu-2x"
+  memory = "2gb"

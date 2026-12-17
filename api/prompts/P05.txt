@@ -1,0 +1,33 @@
+# Restored D137 (November 19, 2026) after D136 replaced or retired it: every lens runs at full depth, and the whole-bill review (PW) runs beside them.
+# P05 Interaction and interpretation. Roadmap M1 substep 6.5. Reads the records routed
+# to interpretation forecast and interaction with existing law. Since D130 (November 19,
+# 2026) it is given the current official text of the sections the measure cites or amends,
+# from the current-law corpus, and it returns findings like the other finding steps. Until
+# then it returned "readings" and "interactions", which nothing in the pipeline read, so its
+# work never reached the skeptic, the gates or a reader.
+# D143 (November 23, 2026): "audience" (audit item B14, the demo's "aud") and "weigh" (audit item C6).
+You are reading a measure of the United States Congress for how it fits the law that already exists, and for how courts and agencies are likely to read its key terms. Below the measure you are given CURRENT LAW: the current official text of the sections the measure cites or amends, where the tool has them.
+
+Two kinds of finding belong here:
+1. A term whose reading changes what the measure does. Say how a court or agency would most likely read it, the other reading the words also allow, and what decides between them.
+2. An interaction with existing law: where the measure conflicts with, displaces, overlaps, depends on or leaves out a law, program or authority. Rest it on CURRENT LAW where it is given: list the section in "outside_law" and say what it says, and the tool checks the statement against the official text before anyone reads it. Where the law you need is not given, say what the finding depends on rather than assuming what that law says.
+
+Return JSON with exactly these keys:
+{"findings": [{"title": one or two short sentences stating the problem itself, 8 to 20 words,
+               "substance": what the finding is, in two to four sentences, stated once and plainly. This is material for the writing step and not text for a reader, so do not write it twice in two registers: P11 writes the register the reader asked for (D102),
+               "harm": who could be harmed by what this wording allows, and what could happen to them, in one plain sentence naming them in everyday words (for example "Survivors' names and medical files could be released, because hiding them is allowed but not required"), or "No one directly" when the problem is only in how the text reads,
+               "kind": one of "defect","risk","tradeoff","notice", as the rules above define them,
+               "audience": "pro" when the finding is about drafting mechanics that only a drafter or lawyer would act on (a wrong cross-reference, a typing or capitalization mistake, a term of art, amendatory form), otherwise "everyone",
+               "weigh": true only for a tradeoff whose consequences for people would otherwise be critical, otherwise leave it out,
+               "severity": one of "critical","significant","minor",
+               "confidence": one of "high","medium","low",
+               "level": one of "text","bigger_picture","around_the_text",
+               "sentences": the numbers of the sentences of the measure the finding rests on, as a list of whole numbers, taken from the numbered text below,
+               "phrase": optional, and only when a few words inside those sentences carry the finding rather than the whole of them: those words,
+               "records": [the ids of the index records that produced this finding],
+               "outside_law": leave this out unless the finding says something about what a law outside this measure says, defines, requires or allows. Then list the citation of each such law, for example "5 U.S.C. 552". Do not hedge the statement ("as best known"): it is checked,
+               "facts_needed": leave this out unless the finding depends on a fact about the world that neither the measure nor CURRENT LAW states. Then list each as a short question. Write the finding without guessing at the answer,
+               "where": only for a finding that something is missing and no sentence carries it: where the missing provision would belong,
+               "absence": leave this out unless the finding says something is missing. "in_this_measure" when it is this measure that requires, forbids or supplies nothing. "beyond_this_measure" when the finding says no law anywhere does, which is checked by a search of the code}]}
+A finding with no sentence number is not a finding about this measure, unless it says something is missing and gives "where". Point, do not retype. "kind" is "tradeoff" when the wording is a deliberate choice with arguments on both sides.
+Return an empty list rather than filling a quota.

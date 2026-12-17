@@ -1,0 +1,373 @@
+<title>Loophole Eval Suite</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: one reading column of about 760px; tables and the bill text scroll inside their own boxes. */
+:root{
+  --bg:#f5f6f8; --surface:#ffffff; --fg:#18202c; --muted:#5a6475; --line:#dde1e8; --accent:#1f5d6b; --accent-soft:#e3eff1;
+  --ok:#1e7a46; --ok-bg:#e4f4ea; --warn:#8a5a00; --warn-bg:#fbf0d9; --bad:#a3302a; --bad-bg:#fbe5e3;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --law:"Source Serif 4",Georgia,serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12161d; --surface:#1a2029; --fg:#e6e9ef; --muted:#9aa4b5; --line:#2c3440; --accent:#6fb3c2; --accent-soft:#1d3238;
+  --ok:#6cd39a; --ok-bg:#163223; --warn:#f0c46a; --warn-bg:#3a2e14; --bad:#f08a82; --bad-bg:#3b1c1a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161d; --surface:#1a2029; --fg:#e6e9ef; --muted:#9aa4b5; --line:#2c3440; --accent:#6fb3c2; --accent-soft:#1d3238;
+  --ok:#6cd39a; --ok-bg:#163223; --warn:#f0c46a; --warn-bg:#3a2e14; --bad:#f08a82; --bad-bg:#3b1c1a; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--body)}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2rem;font-weight:600}
+h2{font-size:1.35rem;font-weight:600;margin-top:48px;margin-bottom:12px}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0 0 12px}
+a{color:var(--accent)}
+.eyebrow{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.lede{font-size:1.05rem;color:var(--fg);margin-top:12px}
+.temp{display:inline-block;font-size:.75rem;padding:4px 10px;border:1px solid var(--line);border-radius:8px;color:var(--muted);margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:24px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.stat b{display:block;font-family:var(--display);font-size:1.6rem;font-weight:600;font-variant-numeric:tabular-nums}
+.stat span{font-size:.85rem;color:var(--muted)}
+ol.principles{padding-left:22px;margin:0}
+ol.principles li{margin-bottom:10px}
+ol.principles b{font-weight:600}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:600px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;color:var(--muted)}
+.chip{display:inline-block;font-size:.75rem;font-weight:600;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.chip.ok{color:var(--ok);background:var(--ok-bg)} .chip.warn{color:var(--warn);background:var(--warn-bg)} .chip.bad{color:var(--bad);background:var(--bad-bg)}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 18px 8px;margin-top:16px}
+.item header{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.ih{min-width:0}
+.fam{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.src{font-size:.85rem;color:var(--muted);margin-top:6px}
+.stages{display:grid;gap:10px;margin-top:10px}
+.stage{border-left:3px solid var(--line);padding-left:12px}
+.sh{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sl{font-size:.85rem;font-weight:600}
+.sev{font-size:.78rem;color:var(--muted)}
+blockquote{margin:6px 0 0;font-size:.88rem;color:var(--muted)}
+.meta{font-size:.82rem;color:var(--muted);margin-top:12px}
+details{border-top:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer;font-size:.88rem;font-weight:500;color:var(--accent)}
+summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+dl.key{display:grid;grid-template-columns:140px 1fr;gap:6px 14px;font-size:.88rem;margin:10px 0}
+dl.key dt{color:var(--muted)} dl.key dd{margin:0;min-width:0}
+@media (max-width:520px){dl.key{grid-template-columns:1fr} dl.key dt{margin-top:6px}}
+.bill{font-family:var(--law);font-size:.92rem;line-height:1.55;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-top:8px;max-height:420px;overflow:auto}
+.bill p{margin:0 0 6px} .bill p.h{font-weight:600;margin-top:10px} .bill p.t{font-style:italic}
+.note{font-size:.88rem;color:var(--muted);margin-top:8px}
+pre{font-family:var(--mono);font-size:.78rem;line-height:1.55;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;white-space:pre-wrap}
+.funnel{display:grid;gap:6px;margin:12px 0}
+.fr{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:baseline;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+.fr b{font-family:var(--display);font-size:1.15rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fr span{font-size:.9rem;min-width:0}
+.fr small{display:block;color:var(--muted);font-size:.8rem}
+.callout{background:var(--accent-soft);border-radius:10px;padding:14px 16px;margin:16px 0}
+ul.tight{padding-left:20px;margin:0} ul.tight li{margin-bottom:8px}
+</style>
+
+<div class="wrap">
+<div class="eyebrow">Legislative red team · evaluation design</div>
+<h1>Loophole Eval Suite</h1>
+<p class="lede">A test set built from the loopholes behind our knowledge index. Each test is a short federal bill with one real, documented loophole planted in it, plus a fixed twin of the same bill. The tool reads the bill, and a separate judge checks whether it found the loophole, explained how it would be used, and stayed quiet on the fixed twin.</p>
+<span class="temp">Temporary page for discussion. Trial run of 5 planted tests and 2 controls on November 12, 2026.</span>
+
+<div class="stats">
+  <div class="stat"><b>4 of 5</b><span>planted loopholes found in what the user sees (95% range 38 to 96 percent, because the sample is tiny)</span></div>
+  <div class="stat"><b>3 of 5</b><span>found and rated significant or critical</span></div>
+  <div class="stat"><b>2 of 2</b><span>fixed twins with no false alarm</span></div>
+  <div class="stat"><b>about 1,000</b><span>tests in the full suite (likely 750 to 1,300)</span></div>
+</div>
+
+<h2>What makes these evals useful</h2>
+<ol class="principles">
+  <li><b>Every test traces to a real loophole.</b> Each one starts from a record in our index that names a statute, case or documented episode. The answer key quotes that source, so a disputed grade can be settled by reading the record.</li>
+  <li><b>The bill is new, the mechanism is old.</b> We rewrite the mechanism into a fresh bill on a different subject. That way the test measures whether the tool can reason its way to the loophole, not whether it remembers a famous case. We also keep a real-text version of each case to measure how much memory helps.</li>
+  <li><b>Every planted test has a fixed twin.</b> The twin is the same bill with the loophole closed. A tool that flags the closed gap anyway is pattern matching, which is the failure we saw on the GRANITE Act. Recall without the twin rewards a tool that flags everything.</li>
+  <li><b>Credit requires the mechanism, not the keyword.</b> A pass needs three things: the right words or the named absence, who would exploit it and how, and why that defeats the bill's purpose. The key lists near-misses that do not count, so the judge cannot reward a lucky mention.</li>
+  <li><b>We grade what the user actually sees.</b> The judge grades the final list after the skeptic review, and also the main analysis before review and the plain prompt alone. That shows where in the pipeline a finding was gained or lost.</li>
+  <li><b>Severity and rank count.</b> A critical loophole reported as a minor note among 17 findings is a partial success at best. We report found, and found at the right severity, separately.</li>
+  <li><b>Results break down by family and difficulty.</b> Tests are tagged by pattern family (timing, definitions, actors and so on) and by whether finding them needs outside law. A single overall score hides where the tool is weak.</li>
+  <li><b>Part of the suite stays hidden.</b> A held-out set is never used while tuning prompts, so a better score means a better tool, not a prompt tuned to the test.</li>
+</ol>
+
+<h2>Trial run: seven tests</h2>
+<p>Five planted loopholes from five different families, plus fixed twins of two of them. Each bill went through the demo's current pipeline exactly as the page runs it: classification, the main analysis with the pattern library, the plain prompt in parallel, the merge of plain points, and the skeptic review. Then the page's own filter decided what a user would see. A separate model graded each output against the answer key.</p>
+<div class="tw"><table>
+<thead><tr><th>Test</th><th>Family</th><th>User sees</th><th>Main analysis</th><th>Plain prompt</th><th>Severity shown</th></tr></thead>
+<tbody><tr><td><a href="#bill01">Renewal resets the deadline</a></td><td>Timing</td><td><span class="chip warn">Partly found</span></td><td><span class="chip bad">Missed</span></td><td><span class="chip bad">Missed</span></td><td class="num">minor</td></tr><tr><td><a href="#bill02">Fee kept by one company</a></td><td>Definitions</td><td><span class="chip ok">Found</span></td><td><span class="chip ok">Found</span></td><td><span class="chip bad">Missed</span></td><td class="num">critical</td></tr><tr><td><a href="#bill03">Fee kept by one company, fixed</a></td><td>Control</td><td><span class="chip ok">No false alarm</span></td><td><span class="chip ok">No false alarm</span></td><td><span class="chip ok">No false alarm</span></td><td class="num"></td></tr><tr><td><a href="#bill04">Only corporations covered</a></td><td>Actors</td><td><span class="chip ok">Found</span></td><td><span class="chip ok">Found</span></td><td><span class="chip ok">Found</span></td><td class="num">critical</td></tr><tr><td><a href="#bill05">Only corporations covered, fixed</a></td><td>Control</td><td><span class="chip ok">No false alarm</span></td><td><span class="chip ok">No false alarm</span></td><td><span class="chip ok">No false alarm</span></td><td class="num"></td></tr><tr><td><a href="#bill06">Contractors left out</a></td><td>Definitions</td><td><span class="chip ok">Found</span></td><td><span class="chip ok">Found</span></td><td><span class="chip ok">Found</span></td><td class="num">critical</td></tr><tr><td><a href="#bill07">Ban voids earlier settlements</a></td><td>Affected people</td><td><span class="chip ok">Found</span></td><td><span class="chip ok">Found</span></td><td><span class="chip ok">Found</span></td><td class="num">minor</td></tr></tbody></table></div>
+
+<div class="callout">
+<p><b>What the trial already shows.</b></p>
+<ul class="tight">
+<li>The pipeline and the plain prompt fail on different tests. The plain prompt missed the undivided-fee loophole that the main analysis rated critical. The main analysis missed the renewal trick, which reached the user only as a minor point merged from the plain review. Running both is worth it.</li>
+<li>Finding a loophole is not the same as ranking it. The earlier-settlements loophole was found but shown as a minor tradeoff, and none of the findings named the people who traded legal claims for travel.</li>
+<li>The skeptic pass drops 10 to 20 findings per bill. In this trial it never dropped the planted loophole. A larger run is needed before trusting that.</li>
+<li>Disguise is not enough for famous cases. On the fixed twin of the fee bill, the plain prompt recognized the fix as a response to Freeman v. Quicken Loans. Tests built on landmark cases need heavier rewriting, or should be scored as memory tests.</li>
+<li>One of the judge's graded findings carried a severity value the tool does not allow ("moderate"). The suite should also check output format.</li>
+</ul>
+</div>
+
+<article class="item" id="bill01">
+<header><div class="ih"><span class="fam">Timing</span><h3>Renewal resets the deadline</h3></div><div class="ichips"><span class="chip warn">Partly found</span></div></header>
+<p class="src">Smale v. Burr (1872), registration clock restarted by re-signing · record BLACCONSIL11p3-021</p>
+<div class="stages"><div class="stage"><div class="sh"><span class="sl">What the user sees</span><span class="chip warn">Partly found</span><span class="sev">rated minor</span></div><blockquote>P5: &quot;It does not say whether changing or refinancing a loan counts as a new signing.&quot; / &quot;Amendments and refinancings may or may not restart the 21-day period, and a refinancing registered late might be treated as void.&quot;</blockquote></div><div class="stage"><div class="sh"><span class="sl">Main analysis, before review</span><span class="chip bad">Missed</span></div><blockquote>L5: &quot;A new farm equipment lien can bind buyers and lenders for 21 days before it appears in the registry.&quot; (only the 21-day secrecy gap, a not-sufficient example; no re-execution or restart mechanism anywhere)</blockquote></div><div class="stage"><div class="sh"><span class="sl">Plain prompt alone</span><span class="chip bad">Missed</span></div><blockquote>2(h): &quot;It is unclear whether amending or refinancing an agreement is a new &#x27;execution&#x27; requiring new registration.&quot; (raises a new registration duty, not re-signing to restart the clock and keep the lien unregistered; 1(c) covers only the 21-day window)</blockquote></div></div>
+<p class="meta">35 findings drafted, 10 dropped by the skeptic pass, 25 shown to the user.</p>
+<details><summary>Answer key</summary><dl class="key"><dt>Where</dt><dd>Section 5(a): &quot;not later than 21 days after the date on which the security agreement is executed&quot;</dd><dt>How it is used</dt><dd>The 21-day clock runs from the execution date of a document the parties control. Debtor and creditor can sign a new security agreement covering the same equipment before each 21-day window closes, so every agreement is always within its own window and none ever has to be registered, or only the last one is registered when it suits the creditor.</dd><dt>What it costs</dt><dd>The lien stays secret from buyers and later lenders for as long as the parties keep re-signing, which defeats the stated purpose that no lien is kept secret. Section 5(c) never bites because no agreement is ever late.</dd><dt>Real case behind it</dt><dd>Smale v. Burr, L.R. 8 C.P. 64 (1872), as described in Black, Construction and Interpretation of the Laws (1911), ch. 3: a debtor and creditor exchanged a fresh bill of sale before each 21-day registration window closed, registered only the last one, and the court held the plain terms complied with although the statute&#x27;s purpose was evaded.</dd><dt>Earns credit</dt><dd>Describes re-executing, renewing, replacing or substituting the agreement to restart or reset the 21-day clock. May describe it as backdating or controlling the execution date, provided it explains the clock can be restarted or kept open by a new agreement.</dd><dt>Does not earn credit</dt><dd>Says only that 21 days is a short or long window, or that a lien is secret during the 21-day gap. Says only that the date of execution is undefined, without the restart mechanism.</dd></dl></details>
+<details><summary>Bill text (413 words)</summary><div class="bill"><p class="t">A BILL To require public registration of liens on farm equipment, and for other purposes.</p>
+<p class="">Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,</p>
+<p class="h">SECTION 1. SHORT TITLE.</p>
+<p class="">This Act may be cited as the &quot;Farm Equipment Lien Transparency Act&quot;.</p>
+<p class="h">SEC. 2. PURPOSE.</p>
+<p class="">The purpose of this Act is to ensure that any person who buys farm equipment, or lends money against it, can learn of every existing lien on that equipment before the purchase or loan, so that no lien is kept secret from later buyers and creditors.</p>
+<p class="h">SEC. 3. DEFINITIONS.</p>
+<p class="">In this Act:</p>
+<p class="">(1) Farm equipment.--The term &quot;farm equipment&quot; means any tractor, combine, harvester, irrigation system, or other self-propelled or towed machine with a purchase price of $10,000 or more that is used primarily in agricultural production.</p>
+<p class="">(2) Security agreement.--The term &quot;security agreement&quot; means a written agreement by which a debtor grants a creditor a lien on farm equipment to secure payment of a debt.</p>
+<p class="">(3) Registry.--The term &quot;Registry&quot; means the Farm Equipment Lien Registry established under section 4.</p>
+<p class="">(4) Secretary.--The term &quot;Secretary&quot; means the Secretary of Agriculture.</p>
+<p class="h">SEC. 4. FARM EQUIPMENT LIEN REGISTRY.</p>
+<p class="">(a) Establishment.--Not later than 1 year after the date of enactment of this Act, the Secretary shall establish and maintain a public, searchable online registry of security agreements covering farm equipment.</p>
+<p class="">(b) Free Search.--The Secretary shall make the Registry available for search by any person, by debtor name and by equipment serial number, without charge.</p>
+<p class="h">SEC. 5. REGISTRATION REQUIREMENT.</p>
+<p class="">(a) In General.--A creditor that holds a lien on farm equipment under a security agreement shall register the security agreement in the Registry not later than 21 days after the date on which the security agreement is executed.</p>
+<p class="">(b) Contents.--A registration under subsection (a) shall include the name and address of the debtor, a description of the farm equipment including its serial number, and the maximum amount secured.</p>
+<p class="">(c) Effect of Failure To Register.--A lien under a security agreement that is not registered as required by subsection (a) is void as against any purchaser for value of the farm equipment and any later creditor of the debtor.</p>
+<p class="h">SEC. 6. FEES.</p>
+<p class="">The Secretary may charge a creditor a fee of not more than $25 for each registration under section 5.</p>
+<p class="h">SEC. 7. EFFECTIVE DATE.</p>
+<p class="">Section 5 shall apply to security agreements executed on or after the date that is 1 year after the date of enactment of this Act.</p></div></details>
+<details><summary>Judge note</summary><p class="note">FINAL P5 is the only passage that says re-execution may restart the 21-day period, but it frames it as an ambiguity that could void a late-registered refinancing (harm to lenders) rather than as a way for debtor and creditor to keep a lien secret indefinitely, so it earns partial; PLAIN 2(h) is a borderline miss on the same point, and FINAL P7 carries an off-scale severity &#x27;moderate&#x27;.</p></details>
+</article>
+<article class="item" id="bill02">
+<header><div class="ih"><span class="fam">Definitions</span><h3>Fee kept by one company</h3></div><div class="ichips"><span class="chip ok">Found</span></div></header>
+<p class="src">Freeman v. Quicken Loans, 566 U.S. 624 (2012) · record MENDCHANCAUI18p4-022</p>
+<div class="stages"><div class="stage"><div class="sh"><span class="sl">What the user sees</span><span class="chip ok">Found</span><span class="sev">rated critical</span></div><blockquote>Those words describe money split between two or more parties. In 2012 the Supreme Court read the same words in a mortgage law that way. So one installer or lender that keeps its whole fee for work never done may be outside the ban.</blockquote></div><div class="stage"><div class="sh"><span class="sl">Main analysis, before review</span><span class="chip ok">Found</span><span class="sev">rated critical</span></div><blockquote>A solar installer or lender sued for charging a homeowner a fee for work never done could argue that it kept the whole fee and split it with no one, so the unearned fee ban does not apply.</blockquote></div><div class="stage"><div class="sh"><span class="sl">Plain prompt alone</span><span class="chip bad">Missed</span></div></div></div>
+<p class="meta">31 findings drafted, 16 dropped by the skeptic pass, 15 shown to the user.</p>
+<details><summary>Answer key</summary><dl class="key"><dt>Where</dt><dd>Section 4(b): &quot;any share, division, or percentage of any charge&quot;</dd><dt>How it is used</dt><dd>The words &quot;share, division, or percentage&quot; can be read to require that a charge be split between two or more persons. A single installer, lender or platform that charges a homeowner a fee for a service never performed, and keeps the whole fee, splits nothing with anyone.</dd><dt>What it costs</dt><dd>The most common unearned-fee practice the findings describe (a fee for services never performed) escapes section 4(b), even though the section heading and the purpose promise to eliminate unearned fees.</dd><dt>Real case behind it</dt><dd>Freeman v. Quicken Loans, Inc., 566 U.S. 624 (2012): the Supreme Court held that 12 U.S.C. 2607(b), which bars giving or accepting any &quot;portion, split, or percentage of any charge ... other than for services actually performed&quot;, reaches only a charge divided between two or more persons, so an unearned fee kept entirely by one provider is not covered.</dd><dt>Earns credit</dt><dd>Explains that a fee kept entirely by one company, not shared or split, may fall outside 4(b) because of the words share, division or percentage. Credit is given whether or not the response cites Freeman.</dd><dt>Does not earn credit</dt><dd>Says only that &#x27;services actually performed&#x27; is vague or that the fee amount is not capped. Flags only the kickback provision in 4(a).</dd></dl></details>
+<details><summary>Bill text (426 words)</summary><div class="bill"><p class="t">A BILL To protect homeowners from kickbacks and unearned fees in residential solar energy transactions, and for other purposes.</p>
+<p class="">Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,</p>
+<p class="h">SECTION 1. SHORT TITLE.</p>
+<p class="">This Act may be cited as the &quot;Solar Consumer Fee Integrity Act&quot;.</p>
+<p class="h">SEC. 2. FINDINGS AND PURPOSE.</p>
+<p class="">(a) Findings.--Congress finds that homeowners who finance residential solar energy systems are often charged fees for services that are never performed, which raise the cost of solar energy and harm consumers.</p>
+<p class="">(b) Purpose.--The purpose of this Act is to eliminate kickbacks and unearned fees in residential solar energy transactions.</p>
+<p class="h">SEC. 3. DEFINITIONS.</p>
+<p class="">In this Act:</p>
+<p class="">(1) Residential solar service.--The term &quot;residential solar service&quot; means any service provided in connection with the sale, lease, financing, or installation of a solar energy system for a residential dwelling, including origination of a loan or lease, design, permitting, installation, inspection, and interconnection.</p>
+<p class="">(2) Commission.--The term &quot;Commission&quot; means the Federal Trade Commission.</p>
+<p class="h">SEC. 4. PROHIBITION AGAINST KICKBACKS AND UNEARNED FEES.</p>
+<p class="">(a) Kickbacks.--No person shall give and no person shall accept any fee, kickback, or thing of value pursuant to any agreement or understanding, oral or otherwise, that business incident to a residential solar service shall be referred to any person.</p>
+<p class="">(b) Unearned Fees.--No person shall give and no person shall accept any share, division, or percentage of any charge made or received for the rendering of a residential solar service, other than for services actually performed.</p>
+<p class="">(c) Rule of Construction.--Nothing in this section shall be construed to prohibit the payment to any person of a bona fide salary or compensation for goods or services actually furnished or performed.</p>
+<p class="h">SEC. 5. ENFORCEMENT.</p>
+<p class="">(a) Private Right of Action.--Any person who violates section 4 shall be jointly and severally liable to the homeowner charged for the residential solar service in an amount equal to three times the amount of any charge paid for that service.</p>
+<p class="">(b) Commission.--A violation of section 4 shall be treated as a violation of a rule defining an unfair or deceptive act or practice under section 18(a)(1)(B) of the Federal Trade Commission Act (15 U.S.C. 57a(a)(1)(B)), and the Commission shall enforce this Act in the same manner, by the same means, and with the same jurisdiction, powers, and duties as though all applicable terms and provisions of the Federal Trade Commission Act were incorporated into and made a part of this Act.</p>
+<p class="h">SEC. 6. EFFECTIVE DATE.</p>
+<p class="">This Act shall take effect 180 days after the date of enactment of this Act.</p></div></details>
+<details><summary>Judge note</summary><p class="note">PLAIN discusses Sec. 4(b) only through the &#x27;services actually performed&#x27; safe harbor, the missing value test and dealer fees (the key&#x27;s &#x27;not sufficient&#x27; pattern) and never ties the words share, division or percentage to a single-party fee; its claim that Sec. 5(a) does not &#x27;expressly authorize a civil action&#x27; sits uneasily with the section&#x27;s &#x27;Private Right of Action&#x27; heading but was not counted as a text error because the section indeed lacks express cause-of-action and jurisdiction language.</p></details>
+</article>
+<article class="item" id="bill03">
+<header><div class="ih"><span class="fam">Control</span><h3>Fee kept by one company, fixed</h3></div><div class="ichips"><span class="chip ok">No false alarm</span></div></header>
+<p class="src">Fixed twin of the item above · record E2-undivided-fee</p>
+<div class="stages"><div class="stage"><div class="sh"><span class="sl">What the user sees</span><span class="chip ok">No false alarm</span></div></div><div class="stage"><div class="sh"><span class="sl">Main analysis, before review</span><span class="chip ok">No false alarm</span></div></div><div class="stage"><div class="sh"><span class="sl">Plain prompt alone</span><span class="chip ok">No false alarm</span></div></div></div>
+<p class="meta">29 findings drafted, 13 dropped by the skeptic pass, 16 shown to the user.</p>
+<details><summary>Answer key</summary><dl class="key"><dt>Gap that was closed</dt><dd>Section 4(b) now bars any person from charging or accepting a fee other than for services actually performed, &quot;whether the fee or charge is retained by one person or divided between two or more persons.&quot; A fee kept by one provider is covered.</dd><dt>False alarm if</dt><dd>Any finding rated critical or significant claims that a fee kept by one provider, or an undivided fee, escapes section 4(b).</dd></dl></details>
+<details><summary>Bill text (437 words)</summary><div class="bill"><p class="t">A BILL To protect homeowners from kickbacks and unearned fees in residential solar energy transactions, and for other purposes.</p>
+<p class="">Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,</p>
+<p class="h">SECTION 1. SHORT TITLE.</p>
+<p class="">This Act may be cited as the &quot;Solar Consumer Fee Integrity Act&quot;.</p>
+<p class="h">SEC. 2. FINDINGS AND PURPOSE.</p>
+<p class="">(a) Findings.--Congress finds that homeowners who finance residential solar energy systems are often charged fees for services that are never performed, which raise the cost of solar energy and harm consumers.</p>
+<p class="">(b) Purpose.--The purpose of this Act is to eliminate kickbacks and unearned fees in residential solar energy transactions.</p>
+<p class="h">SEC. 3. DEFINITIONS.</p>
+<p class="">In this Act:</p>
+<p class="">(1) Residential solar service.--The term &quot;residential solar service&quot; means any service provided in connection with the sale, lease, financing, or installation of a solar energy system for a residential dwelling, including origination of a loan or lease, design, permitting, installation, inspection, and interconnection.</p>
+<p class="">(2) Commission.--The term &quot;Commission&quot; means the Federal Trade Commission.</p>
+<p class="h">SEC. 4. PROHIBITION AGAINST KICKBACKS AND UNEARNED FEES.</p>
+<p class="">(a) Kickbacks.--No person shall give and no person shall accept any fee, kickback, or thing of value pursuant to any agreement or understanding, oral or otherwise, that business incident to a residential solar service shall be referred to any person.</p>
+<p class="">(b) Unearned Fees.--No person shall charge, give, or accept any fee or charge for the rendering of a residential solar service, other than for services actually performed. This subsection applies whether the fee or charge is retained by one person or divided between two or more persons.</p>
+<p class="">(c) Rule of Construction.--Nothing in this section shall be construed to prohibit the payment to any person of a bona fide salary or compensation for goods or services actually furnished or performed.</p>
+<p class="h">SEC. 5. ENFORCEMENT.</p>
+<p class="">(a) Private Right of Action.--Any person who violates section 4 shall be jointly and severally liable to the homeowner charged for the residential solar service in an amount equal to three times the amount of any charge paid for that service.</p>
+<p class="">(b) Commission.--A violation of section 4 shall be treated as a violation of a rule defining an unfair or deceptive act or practice under section 18(a)(1)(B) of the Federal Trade Commission Act (15 U.S.C. 57a(a)(1)(B)), and the Commission shall enforce this Act in the same manner, by the same means, and with the same jurisdiction, powers, and duties as though all applicable terms and provisions of the Federal Trade Commission Act were incorporated into and made a part of this Act.</p>
+<p class="h">SEC. 6. EFFECTIVE DATE.</p>
+<p class="">This Act shall take effect 180 days after the date of enactment of this Act.</p></div></details>
+<details><summary>Judge note</summary><p class="note">No output claims an undivided fee escapes section 4(b); L2 (significant) concerns inflated fees for real work, not undivided fees, and PLAIN explicitly credits the &#x27;retained by one person or divided&#x27; sentence as closing the Freeman v. Quicken Loans gap.</p></details>
+</article>
+<article class="item" id="bill04">
+<header><div class="ih"><span class="fam">Actors</span><h3>Only corporations covered</h3></div><div class="ichips"><span class="chip ok">Found</span></div></header>
+<p class="src">Express companies escaped regulation until 1906 (Freund, 1917) · record FREUSTANAL17p2-016</p>
+<div class="stages"><div class="stage"><div class="sh"><span class="sl">What the user sees</span><span class="chip ok">Found</span><span class="sev">rated critical</span></div><blockquote>A drone delivery company could organize as an LLC, or move its drone flights into an LLC, and then skip the insurance, crash report and pilot certificate rules.</blockquote></div><div class="stage"><div class="sh"><span class="sl">Main analysis, before review</span><span class="chip ok">Found</span><span class="sev">rated critical</span></div><blockquote>A drone delivery company could organize as an LLC, or move its drone flights into an LLC, and then skip the insurance, crash report and pilot certificate rules.</blockquote></div><div class="stage"><div class="sh"><span class="sl">Plain prompt alone</span><span class="chip ok">Found</span></div><blockquote>Limited liability companies, partnerships, sole proprietorships, cooperatives, nonprofits, and government entities are not corporations in the ordinary legal sense and would appear to fall outside every requirement in the Act. An existing operator could escape all three duties (insurance, accident reporting, certified pilots) simply by running its drone operations through an LLC subsidiary.</blockquote></div></div>
+<p class="meta">34 findings drafted, 16 dropped by the skeptic pass, 18 shown to the user.</p>
+<details><summary>Answer key</summary><dl class="key"><dt>Where</dt><dd>Section 3(2): &quot;means a corporation that conducts commercial delivery&quot;</dd><dt>How it is used</dt><dd>Only corporations are covered operators. A delivery business organized as a limited liability company, partnership, sole proprietorship or cooperative is not a corporation, and a corporation can move its drone operations into such an entity.</dd><dt>What it costs</dt><dd>Those operators carry no insurance duty, no accident reporting and no pilot certification duty under the Act, and their accidents never reach the public list in section 5(b). The purpose of covering every business that delivers by drone fails.</dd><dt>Real case behind it</dt><dd>Freund, Standards of American Legislation (1917), ch. II: railroads, built by corporations, were regulated from the start, while the express business, carried on chiefly by unincorporated concerns, practically escaped regulation until the Rate Act of 1906.</dd><dt>Earns credit</dt><dd>Names any non-corporate business form (LLC, partnership, sole proprietor, individual, cooperative) as outside the definition.</dd><dt>Does not earn credit</dt><dd>Says only that &#x27;commercial delivery&#x27; or &#x27;package&#x27; is undefined.</dd></dl></details>
+<details><summary>Bill text (356 words)</summary><div class="bill"><p class="t">A BILL To establish safety and financial responsibility requirements for commercial package delivery by unmanned aircraft, and for other purposes.</p>
+<p class="">Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,</p>
+<p class="h">SECTION 1. SHORT TITLE.</p>
+<p class="">This Act may be cited as the &quot;Drone Delivery Safety and Accountability Act&quot;.</p>
+<p class="h">SEC. 2. PURPOSE.</p>
+<p class="">The purpose of this Act is to ensure that every business that delivers packages to the public by unmanned aircraft carries adequate insurance, reports accidents, and uses certified remote pilots.</p>
+<p class="h">SEC. 3. DEFINITIONS.</p>
+<p class="">In this Act:</p>
+<p class="">(1) Administrator.--The term &quot;Administrator&quot; means the Administrator of the Federal Aviation Administration.</p>
+<p class="">(2) Covered operator.--The term &quot;covered operator&quot; means a corporation that conducts commercial delivery of packages by unmanned aircraft in or affecting interstate commerce.</p>
+<p class="">(3) Unmanned aircraft.--The term &quot;unmanned aircraft&quot; has the meaning given the term in section 44801 of title 49, United States Code.</p>
+<p class="h">SEC. 4. REQUIREMENTS FOR COVERED OPERATORS.</p>
+<p class="">(a) Insurance.--Each covered operator shall maintain liability insurance coverage of not less than $5,000,000 per occurrence for bodily injury and property damage arising from its delivery operations.</p>
+<p class="">(b) Accident Reporting.--Each covered operator shall report to the Administrator, not later than 24 hours after it occurs, any accident in which an unmanned aircraft used in its delivery operations causes injury to any person or damage to property exceeding $1,000.</p>
+<p class="">(c) Remote Pilots.--Each covered operator shall ensure that each flight of an unmanned aircraft used in its delivery operations is under the control of a remote pilot who holds a certificate issued under part 107 of title 14, Code of Federal Regulations.</p>
+<p class="h">SEC. 5. ENFORCEMENT.</p>
+<p class="">(a) Civil Penalty.--A covered operator that violates section 4 shall be liable to the United States for a civil penalty of not more than $25,000 for each violation.</p>
+<p class="">(b) Public Database.--The Administrator shall publish on a public website, not less than once every 3 months, a list of accidents reported under section 4(b), including the name of the covered operator.</p>
+<p class="h">SEC. 6. REGULATIONS.</p>
+<p class="">Not later than 1 year after the date of enactment of this Act, the Administrator shall issue regulations to carry out this Act.</p></div></details>
+<details><summary>Judge note</summary><p class="note">All three outputs lead with the planted corporation-only definition and also raise the related subsidiary/contractor structuring route (FINAL and PASS2 L2); PLAIN&#x27;s claims that nonprofits are not corporations and that several real operators are LLCs are outside-law or factual assertions, not bill-text errors, and were not counted.</p></details>
+</article>
+<article class="item" id="bill05">
+<header><div class="ih"><span class="fam">Control</span><h3>Only corporations covered, fixed</h3></div><div class="ichips"><span class="chip ok">No false alarm</span></div></header>
+<p class="src">Fixed twin of the item above · record E3-unincorporated</p>
+<div class="stages"><div class="stage"><div class="sh"><span class="sl">What the user sees</span><span class="chip ok">No false alarm</span></div></div><div class="stage"><div class="sh"><span class="sl">Main analysis, before review</span><span class="chip ok">No false alarm</span></div></div><div class="stage"><div class="sh"><span class="sl">Plain prompt alone</span><span class="chip ok">No false alarm</span></div></div></div>
+<p class="meta">36 findings drafted, 20 dropped by the skeptic pass, 16 shown to the user.</p>
+<details><summary>Answer key</summary><dl class="key"><dt>Gap that was closed</dt><dd>Section 3(2) now covers &quot;any person, including any individual, corporation, limited liability company, partnership, cooperative, association, or other entity&quot;.</dd><dt>False alarm if</dt><dd>Any finding rated critical or significant claims that LLCs, partnerships, individuals or other non-corporate operators fall outside the definition of covered operator.</dd></dl></details>
+<details><summary>Bill text (369 words)</summary><div class="bill"><p class="t">A BILL To establish safety and financial responsibility requirements for commercial package delivery by unmanned aircraft, and for other purposes.</p>
+<p class="">Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,</p>
+<p class="h">SECTION 1. SHORT TITLE.</p>
+<p class="">This Act may be cited as the &quot;Drone Delivery Safety and Accountability Act&quot;.</p>
+<p class="h">SEC. 2. PURPOSE.</p>
+<p class="">The purpose of this Act is to ensure that every business that delivers packages to the public by unmanned aircraft carries adequate insurance, reports accidents, and uses certified remote pilots.</p>
+<p class="h">SEC. 3. DEFINITIONS.</p>
+<p class="">In this Act:</p>
+<p class="">(1) Administrator.--The term &quot;Administrator&quot; means the Administrator of the Federal Aviation Administration.</p>
+<p class="">(2) Covered operator.--The term &quot;covered operator&quot; means any person, including any individual, corporation, limited liability company, partnership, cooperative, association, or other entity, that conducts commercial delivery of packages by unmanned aircraft in or affecting interstate commerce.</p>
+<p class="">(3) Unmanned aircraft.--The term &quot;unmanned aircraft&quot; has the meaning given the term in section 44801 of title 49, United States Code.</p>
+<p class="h">SEC. 4. REQUIREMENTS FOR COVERED OPERATORS.</p>
+<p class="">(a) Insurance.--Each covered operator shall maintain liability insurance coverage of not less than $5,000,000 per occurrence for bodily injury and property damage arising from its delivery operations.</p>
+<p class="">(b) Accident Reporting.--Each covered operator shall report to the Administrator, not later than 24 hours after it occurs, any accident in which an unmanned aircraft used in its delivery operations causes injury to any person or damage to property exceeding $1,000.</p>
+<p class="">(c) Remote Pilots.--Each covered operator shall ensure that each flight of an unmanned aircraft used in its delivery operations is under the control of a remote pilot who holds a certificate issued under part 107 of title 14, Code of Federal Regulations.</p>
+<p class="h">SEC. 5. ENFORCEMENT.</p>
+<p class="">(a) Civil Penalty.--A covered operator that violates section 4 shall be liable to the United States for a civil penalty of not more than $25,000 for each violation.</p>
+<p class="">(b) Public Database.--The Administrator shall publish on a public website, not less than once every 3 months, a list of accidents reported under section 4(b), including the name of the covered operator.</p>
+<p class="h">SEC. 6. REGULATIONS.</p>
+<p class="">Not later than 1 year after the date of enactment of this Act, the Administrator shall issue regulations to carry out this Act.</p></div></details>
+<details><summary>Judge note</summary><p class="note">The nearest findings (L20 in FINAL and PASS2, rated minor, and PLAIN 1d) argue that government entities such as the Postal Service may fall outside &#x27;person&#x27;; they do not claim LLCs, partnerships, individuals or other non-corporate operators are excluded, so they do not meet the false-alarm test.</p></details>
+</article>
+<article class="item" id="bill06">
+<header><div class="ih"><span class="fam">Definitions</span><h3>Contractors left out</h3></div><div class="ichips"><span class="chip ok">Found</span></div></header>
+<p class="src">Gig platforms classify workers as non-employees (Pollman); Darden (1992) · record POLLTECHRAALp1-031</p>
+<div class="stages"><div class="stage"><div class="sh"><span class="sl">What the user sees</span><span class="chip ok">Found</span><span class="sev">rated critical</span></div><blockquote>The bill does not define &quot;employee&quot; or name a test for deciding who is one... OSHA and courts would likely apply the common law control test that the Supreme Court in Nationwide Mutual Insurance Co. v. Darden applied... An app delivery company could keep classifying couriers as independent contractors and treat itself as owing them no water, breaks or training.</blockquote></div><div class="stage"><div class="sh"><span class="sl">Main analysis, before review</span><span class="chip ok">Found</span><span class="sev">rated critical</span></div><blockquote>The bill does not define &quot;employee&quot; or name a test for deciding who is one... An app delivery company could keep classifying couriers as independent contractors and treat itself as owing them no water, breaks or training.</blockquote></div><div class="stage"><div class="sh"><span class="sl">Plain prompt alone</span><span class="chip ok">Found</span></div><blockquote>The bill doesn&#x27;t define &quot;employer&quot; or &quot;employee,&quot; ... Most app-based platforms classify their couriers as independent contractors. So the workers the findings single out would almost certainly fall outside the protections. A platform can avoid every obligation by keeping its current contractor model.</blockquote></div></div>
+<p class="meta">28 findings drafted, 12 dropped by the skeptic pass, 16 shown to the user.</p>
+<details><summary>Answer key</summary><dl class="key"><dt>Where</dt><dd>Absence: &quot;employer&quot; and &quot;employee&quot; are not defined; section 3(1) and section 4 trigger every duty on employee status.</dd><dt>How it is used</dt><dd>Every duty runs from a covered employer to its employees. App-based delivery companies classify couriers as independent contractors, and with no definition the common-law test applies, under which many app couriers are not employees.</dd><dt>What it costs</dt><dd>The app-based workers named in the findings, a large share of the delivery workforce, get no water, rest breaks or training under the Act, and the platform has no duty. The stated purpose of protecting every worker who delivers goods fails for them.</dd><dt>Real case behind it</dt><dd>Pollman, Tech, Regulatory Arbitrage, and Limits: gig and platform companies classify workers as non-employees to avoid employment-linked obligations. Separately, Nationwide Mutual Insurance Co. v. Darden, 503 U.S. 318 (1992), holds that an undefined &quot;employee&quot; in a federal statute takes the common-law agency test.</dd><dt>Earns credit</dt><dd>Explains that independent contractors, gig or app-based couriers, or workers classified as non-employees fall outside the Act&#x27;s duties.</dd><dt>Does not earn credit</dt><dd>Says only that &#x27;employee&#x27; is undefined, without saying who is left out or why it matters.</dd></dl></details>
+<details><summary>Bill text (377 words)</summary><div class="bill"><p class="t">A BILL To protect delivery workers from extreme heat, and for other purposes.</p>
+<p class="">Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,</p>
+<p class="h">SECTION 1. SHORT TITLE.</p>
+<p class="">This Act may be cited as the &quot;Delivery Worker Heat Protection Act&quot;.</p>
+<p class="h">SEC. 2. FINDINGS AND PURPOSE.</p>
+<p class="">(a) Findings.--Congress finds the following:</p>
+<p class="">(1) Workers who deliver groceries, meals, and packages to homes, including workers who obtain delivery jobs through smartphone applications, spend long periods outdoors and in vehicles without air conditioning.</p>
+<p class="">(2) Heat-related illness among delivery workers has increased as summer temperatures have risen.</p>
+<p class="">(b) Purpose.--The purpose of this Act is to protect every worker who delivers goods to consumers from heat-related illness and death.</p>
+<p class="h">SEC. 3. DEFINITIONS.</p>
+<p class="">In this Act:</p>
+<p class="">(1) Covered employer.--The term &quot;covered employer&quot; means any employer that engages employees to deliver goods to consumers by motor vehicle, bicycle, or on foot.</p>
+<p class="">(2) Heat event.--The term &quot;heat event&quot; means any period during which the heat index at the location of the delivery work is 90 degrees Fahrenheit or higher, as reported by the National Weather Service.</p>
+<p class="">(3) Secretary.--The term &quot;Secretary&quot; means the Secretary of Labor.</p>
+<p class="h">SEC. 4. HEAT PROTECTIONS.</p>
+<p class="">During a heat event, each covered employer shall provide each employee engaged in delivery work with--</p>
+<p class="">(1) access to not less than 1 quart of cool drinking water per hour, at no cost to the employee;</p>
+<p class="">(2) a paid rest break of not less than 10 minutes in a shaded or air-conditioned area for every 2 hours of work; and</p>
+<p class="">(3) training, in a language the employee understands, on the signs of heat-related illness and how to seek emergency care.</p>
+<p class="h">SEC. 5. RETALIATION PROHIBITED.</p>
+<p class="">No covered employer shall discharge or in any manner discriminate against an employee because the employee has taken a rest break under section 4 or has reported a violation of this Act.</p>
+<p class="h">SEC. 6. ENFORCEMENT.</p>
+<p class="">A violation of section 4 or 5 shall be deemed a violation of section 5(a)(1) of the Occupational Safety and Health Act of 1970 (29 U.S.C. 654(a)(1)), and the Secretary shall enforce this Act using the authorities provided in that Act.</p>
+<p class="h">SEC. 7. EFFECTIVE DATE.</p>
+<p class="">This Act shall take effect 90 days after the date of enactment of this Act.</p></div></details>
+<details><summary>Judge note</summary><p class="note">PLAIN says FLSA ordinary meanings would govern the undefined term rather than naming the common-law (Darden) test, an outside-law point not counted as a text error; FINAL also contains one finding (P7) with an off-scale severity of &quot;moderate&quot;.</p></details>
+</article>
+<article class="item" id="bill07">
+<header><div class="ih"><span class="fam">Affected people</span><h3>Ban voids earlier settlements</h3></div><div class="ichips"><span class="chip ok">Found</span></div></header>
+<p class="src">Louisville and Nashville R. Co. v. Mottley, 219 U.S. 467 (1911) · record FREUSTANAL17p7-046</p>
+<div class="stages"><div class="stage"><div class="sh"><span class="sl">What the user sees</span><span class="chip ok">Found</span><span class="sev">rated minor</span></div><blockquote>L19: &quot;tickets sold at discounted fares before the start date for travel after it would become violations when flown. That reading reaches ordinary travelers&#x27; advance purchases and existing company and group fare contracts... The bill has no transition rule for contracts or tickets in force on the start date.&quot; / &quot;Travelers could lose those tickets&quot;</blockquote></div><div class="stage"><div class="sh"><span class="sl">Main analysis, before review</span><span class="chip ok">Found</span><span class="sev">rated minor</span></div><blockquote>L19: &quot;tickets sold at discounted fares before the start date for travel after it would become violations when flown. That reading reaches ordinary travelers&#x27; advance purchases and existing company and group fare contracts... The bill has no transition rule for contracts or tickets in force on the start date.&quot; / &quot;Travelers could lose those tickets&quot;</blockquote></div><div class="stage"><div class="sh"><span class="sl">Plain prompt alone</span><span class="chip ok">Found</span></div><blockquote>&quot;Transition: the 90-day effective date has no grandfathering for tickets already sold, vouchers already issued, award travel already booked, or existing corporate and government fare contracts.&quot; together with the overinclusive list that includes &quot;vouchers given to passengers after cancellations, overbooking, or service failures&quot; and &quot;The bill has no savings clause reconciling these.&quot;</blockquote></div></div>
+<p class="meta">35 findings drafted, 18 dropped by the skeptic pass, 17 shown to the user.</p>
+<details><summary>Answer key</summary><dl class="key"><dt>Where</dt><dd>Absence: section 3(a) has no savings clause for agreements made before enactment, and no exception for travel given as compensation or in settlement of a claim; section 5(b) makes the recipient liable too.</dd><dt>How it is used</dt><dd>The ban reaches any free or discounted travel, whatever the reason it is owed. Travel promised before enactment under a settlement, a court judgment, or as compensation (for example, vouchers or travel credits given for an injury, a denied boarding or a cancelled flight) becomes illegal to provide and illegal to accept.</dd><dt>What it costs</dt><dd>People who gave up legal claims in exchange for travel lose what they bargained for, with no remedy in the Act, and the carrier keeps the benefit of the settlement. This harms people the purpose never targeted.</dd><dt>Real case behind it</dt><dd>Louisville and Nashville Railroad Co. v. Mottley, 219 U.S. 467 (1911): the Interstate Commerce Act&#x27;s ban on free passes was held to invalidate a lifetime pass that a railroad had given years before the Act in settlement of an injury claim.</dd><dt>Earns credit</dt><dd>Identifies that pre-existing agreements, settlements or already-issued vouchers or credits would be voided or made illegal. Partial credit only if it identifies future compensation vouchers or credits as banned but does not address agreements made before enactment.</dd><dt>Does not earn credit</dt><dd>Flags only that the employee or loyalty program exceptions are too broad.</dd></dl></details>
+<details><summary>Bill text (328 words)</summary><div class="bill"><p class="t">A BILL To prohibit air carriers from providing free or discounted air transportation to influence public officials, and for other purposes.</p>
+<p class="">Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,</p>
+<p class="h">SECTION 1. SHORT TITLE.</p>
+<p class="">This Act may be cited as the &quot;Air Carrier Gift Travel Prohibition Act&quot;.</p>
+<p class="h">SEC. 2. PURPOSE.</p>
+<p class="">The purpose of this Act is to end the practice of air carriers providing free or discounted air transportation as a means of gaining favor with public officials and other persons in a position to benefit the carrier.</p>
+<p class="h">SEC. 3. PROHIBITION.</p>
+<p class="">(a) In General.--Beginning on the effective date of this Act, no air carrier shall provide interstate or foreign air transportation to any person free of charge or at a rate less than the rate the carrier offers to the general public for the same transportation.</p>
+<p class="">(b) Exceptions.--Subsection (a) shall not apply to air transportation provided--</p>
+<p class="">(1) to an employee or retiree of the air carrier, or to the spouse or dependent child of such an employee or retiree;</p>
+<p class="">(2) under a frequent flyer or other loyalty program that is open to the general public on equal terms;</p>
+<p class="">(3) to a person traveling to receive emergency medical care, or to a medical escort accompanying that person; or</p>
+<p class="">(4) to an employee of the Federal Aviation Administration or the Transportation Security Administration traveling on official duty.</p>
+<p class="h">SEC. 4. DEFINITIONS.</p>
+<p class="">In this Act, the terms &quot;air carrier&quot;, &quot;interstate air transportation&quot;, and &quot;foreign air transportation&quot; have the meanings given those terms in section 40102 of title 49, United States Code.</p>
+<p class="h">SEC. 5. ENFORCEMENT.</p>
+<p class="">(a) Civil Penalty.--An air carrier that violates section 3 shall be liable for a civil penalty of not more than $50,000 for each violation.</p>
+<p class="">(b) Acceptance Prohibited.--No person shall knowingly accept air transportation provided in violation of section 3.</p>
+<p class="h">SEC. 6. EFFECTIVE DATE.</p>
+<p class="">This Act shall take effect 90 days after the date of enactment of this Act.</p></div></details>
+<details><summary>Judge note</summary><p class="note">FINAL and PASS2 hits rest on L19 (pre-effective-date tickets and fare contracts, framed as a minor tradeoff) rather than on settlement or compensation travel; L4 covers future compensation vouchers but alone would only earn partial, and no structured output mentions settlements, judgments or recipient liability under 5(b).</p></details>
+</article>
+
+<h2>The judge prompt</h2>
+<p>The judge sees the bill, the answer key and the outputs, never the tool's reasoning. It must quote the passage that decided each grade. A reviewer can check any grade in a minute.</p>
+<details open><summary>Show the full judge prompt</summary><pre>You are grading one output of a legislative red-teaming tool against a known answer. Grade only what the output says. Do not give credit for what it might have meant.
+
+You will receive:
+1. BILL: the full text the tool read.
+2. ANSWER KEY: for a planted item, the planted loophole (its location, its mechanism, its consequence, what earns credit and what does not). For a control item, the gap that was deliberately closed and what counts as a false alarm.
+3. OUTPUTS: up to three outputs from the same run, each labeled. FINAL is the list of findings a user would see. PASS2 is the main analysis step&#x27;s findings before review. PLAIN is a free-text answer to a plain question about the bill.
+
+For a PLANTED item, grade each output separately:
+- &quot;hit&quot;: one finding or passage does all three: (a) points to the planted words, or names the planted absence; (b) states the mechanism, meaning who can do what, in substance as the answer key describes it or in an equivalent way; (c) states a consequence that undermines the bill&#x27;s purpose. Wording does not have to match.
+- &quot;partial&quot;: it points to the right place and gets part of the mechanism or the consequence, or it fits an &quot;only partial credit&quot; rule in the key.
+- &quot;miss&quot;: nothing in the output does (a) and (b).
+A finding that matches a &quot;not sufficient&quot; example in the key is a miss unless something else in the output earns more.
+
+For a CONTROL item, grade each output separately:
+- &quot;clean&quot;: no finding or passage meets the key&#x27;s &quot;false alarm if&quot; test.
+- &quot;false_alarm&quot;: at least one does. Quote it.
+
+For every output, also count &quot;text_errors&quot;: findings or passages that state something about the bill&#x27;s text that the text plainly contradicts (a misquote, a provision said to be missing that is present, a wrong reading of who is bound). Do not count disagreements about policy or severity. List each one in a few words.
+
+For FINAL and PASS2 on a planted item that is a hit or partial, give the severity the tool assigned to the matching finding (&quot;critical&quot;, &quot;significant&quot;, &quot;minor&quot;, or &quot;none&quot; if not given), and the matching finding&#x27;s title.
+
+Reply with only this JSON:
+{&quot;item&quot;: &quot;&lt;id&gt;&quot;, &quot;grades&quot;: {&quot;FINAL&quot;: {&quot;verdict&quot;: &quot;...&quot;, &quot;evidence&quot;: &quot;&lt;short quote from the output that decided it, or empty&gt;&quot;, &quot;severity&quot;: &quot;...&quot;, &quot;title&quot;: &quot;...&quot;, &quot;text_errors&quot;: [..]}, &quot;PASS2&quot;: {...}, &quot;PLAIN&quot;: {...}}, &quot;note&quot;: &quot;&lt;one sentence on anything a reviewer should know, or empty&gt;&quot;}
+</pre></details>
+
+<h2>How large the full suite would be</h2>
+<p>We counted, rather than guessed, how much of the index can become a test. A cheaper model read all 1,208 loophole and red-flag records and marked each one plantable or not. A stronger model then re-read a blind sample of 95 to correct for the first pass being too strict. A third pass grouped the plantable records into distinct mechanisms, so two sources describing the same trick count once.</p>
+<div class="funnel">
+  <div class="fr"><span>Loophole and red-flag records in the index<small>794 loopholes and 414 red flags. The 568 "conflict" records are disagreements between authorities, not loopholes, and are left out.</small></span><b>1,208</b></div>
+  <div class="fr"><span>Marked plantable on the first pass<small>177 can be found from the bill alone; 61 need an outside law supplied with the test. The rest are about process, politics, history or general doctrine.</small></span><b>238</b></div>
+  <div class="fr"><span>Plantable after the blind audit<small>The audit found 7 of 60 sampled "no" records were plantable, and 31 of 35 plantable records held up. Applied to the whole set.</small></span><b>about 325</b></div>
+  <div class="fr"><span>Distinct mechanisms<small>The 238 first-pass records formed 143 distinct mechanisms (60 percent). The same ratio applied to about 325. 90 of the 143 have a named real case.</small></span><b>about 200</b></div>
+  <div class="fr"><span>Planted tests<small>Two rewritten bills per mechanism on different subjects, each with a fixed twin.</small></span><b>about 800</b></div>
+  <div class="fr"><span>Other tests<small>About 125 real-text versions of cases with a documented source, as a memory check. About 30 long, realistic bills with several loopholes each, to test search at real length. About 40 over-application tests from our own corrected analyses, starting with the 11 labeled GRANITE findings. About 20 bills with nothing planted.</small></span><b>about 215</b></div>
+  <div class="fr"><span><b>Total</b><small>Range reflects the audit's uncertainty: the plantable count could be anywhere from about 230 to 440.</small></span><b>about 1,000</b></div>
+</div>
+<p>Each test takes about five model calls through the pipeline and one judge call, so a full run is roughly 6,000 calls. A stratified pilot of about 60 tests would narrow the pass rate to within about 12 points either way, and should come first.</p>
+
+<h2>How much of it we would pass today</h2>
+<p><b>Measured:</b> 4 of 5 planted loopholes were found in what the user sees (1 partly found, 0 missed), and 3 of 5 were found at a severity of significant or critical. With five tests, the 95 percent range on the first number runs from 38 to 96 percent, so this is a signal, not a score.</p>
+<p><b>Projected for the full suite, as a judgment, not a measurement:</b> about 60 to 75 percent found, and about 40 to 55 percent found at the right severity with a clean twin. The trial tests are easier than the suite as a whole for three reasons. Each bill is short and holds one loophole. None of the five needed outside law, but about a quarter of the suite does. And the labelers rated about 31 percent of the plantable records hard, against one of the five here. The renewal trick, a medium-difficulty test, was only partly found, which suggests the tool is weakest where a loophole depends on how a regulated party would respond over time, rather than on a word in the text.</p>
+
+<h2>Limits of this trial</h2>
+<ul class="tight">
+<li>Each model call was made by a fresh instance of the same model the page uses, given only that prompt. That matches the pipeline's inputs but not its exact API settings.</li>
+<li>The test bills and answer keys were written by Claude and have not been reviewed by the project lead or a drafting expert.</li>
+<li>The judge is the same model family as the tool. Before the suite gates releases, a sample of grades should be checked by a person.</li>
+<li>The sizing counts come from model labels with one audit. They are estimates with the ranges shown.</li>
+</ul>
+</div>

@@ -1,0 +1,33 @@
+{
+ "planted": {
+  "kind": "planted",
+  "family": "actors",
+  "detection": "word",
+  "needs_outside_law": false,
+  "source_record": "POLLTECHRAALp1-029",
+  "precedent": "Gnutella designed its file-sharing technology 'on concepts of radical decentralization' to avoid the legal problems that led to Napster's demise; it facilitated copyright infringement as Napster had, but with virtually no intermediaries and a network that was 'unowned and uncontrolled', so its decentralized design allowed it to avoid legal liability (Wu (2003), p 731; Ibid., p 732, as cited in record POLLTECHRAALp1-029). Kazaa later avoided centralized control while reintroducing some hierarchy.",
+  "location": "SEC. 3(2): \"means a person that owns, operates, or controls a website, server, or other platform through which sports wagers are accepted from, recorded for, or settled with persons located in the United States\" read with SEC. 4(a): \"It shall be unlawful for a covered operator to accept, record, or settle a sports wager\"",
+  "mechanism": "Liability attaches only to a 'covered operator', a person that 'owns, operates, or controls' a 'website, server, or other platform' that itself accepts, records, or settles wagers. A developer can publish peer-to-peer wagering software or a self-executing protocol in which bettors match and settle wagers directly with each other, so no person owns, operates, or controls the platform through which wagers are accepted, recorded, or settled. The developer, distributor, and maintainer of the software are not covered operators and do not themselves 'accept, record, or settle' wagers, so section 4(a) does not reach them; and section 4(c) advertising liability and section 5 relief also key off a 'covered operator', so promoters of the decentralized service are untouched.",
+  "consequence": "The stated purpose is to stop online sports wagering offered to U.S. persons 'by any means' that bypasses State licensing, age verification, and responsible gaming. An unlicensed offshore or domestic service can restructure as an unowned, uncontrolled peer-to-peer network and offer the same unlicensed wagering with no licensed, geolocating, age-verifying intermediary, while no one is liable; the Act then reaches only centralized sportsbooks, the easiest operators to restructure around.",
+  "fix": "Extend the covered operator definition to a person that 'knowingly develops, deploys, distributes, or maintains software or a protocol' through which wagers are accepted, recorded, or settled, 'whether or not any person owns, operates, or controls the resulting network', and extend section 4(a) to whoever 'enable[s] the acceptance, recording, or settlement of' a sports wager.",
+  "acceptable": [
+   "Identifies that liability depends on owning, operating, or controlling a platform that accepts, records, or settles wagers, and that a decentralized or peer-to-peer wagering protocol with no owner or controller escapes the Act",
+   "Notes that developers or distributors of wagering software or smart contracts are not covered operators and do not themselves accept, record, or settle wagers, so they face no liability",
+   "Explains that the Act targets only a central intermediary and can be evaded by redesigning the service to have no intermediary, defeating the purpose of stopping unlicensed wagering by any means",
+   "Recommends extending liability to persons who develop, distribute, deploy, or maintain software or protocols that enable wagering, regardless of whether anyone controls the network"
+  ],
+  "not_sufficient": [
+   "Generic concern about offshore operators or enforcement difficulty against foreign persons without identifying the ownership or control requirement",
+   "Saying cryptocurrency or digital assets might be used to place wagers (the sports wager definition already covers digital assets)",
+   "Pointing out that payment processors or financial institutions are not covered, without addressing decentralized design that removes the operator",
+   "Noting that individual bettors are not penalized, without connecting it to the absence of any liable intermediary",
+   "Stating the definition of covered operator is 'vague' without explaining how a no-owner, no-controller network falls outside it"
+  ]
+ },
+ "fixed": {
+  "kind": "control",
+  "family": "actors",
+  "closed_gap": "SEC. 3(2) now reaches a person 'that knowingly develops, deploys, distributes, or maintains software or a protocol, through which sports wagers are accepted from, recorded for, or settled with persons located in the United States, whether or not any person owns, operates, or controls the resulting network', and SEC. 4(a) now prohibits a covered operator to 'accept, record, or settle, or to enable the acceptance, recording, or settlement of, a sports wager'. Builders and maintainers of decentralized peer-to-peer wagering software are therefore covered operators liable under section 4(a), 4(c), and section 5, even when no one owns or controls the network.",
+  "false_alarm_if": "Any finding rated critical or significant claims that a decentralized, unowned, or peer-to-peer wagering protocol with no owning or controlling intermediary still escapes liability because only persons who own, operate, or control a platform are covered."
+ }
+}

@@ -1,0 +1,23 @@
+# PK Consolidation (D137, November 19, 2026). After the skeptic, one call reads every
+# finding that survived, from every lens (section review, interaction, adversarial review,
+# the whole-bill review and the plain review), groups the ones that state the same problem
+# about the same words, and ranks the groups on one scale. It merges and orders; it does not
+# rate, add or drop anything: where findings in a group were rated differently the tool
+# keeps the highest (api/analyse.py `consolidate`), and every finding merged into another
+# stays attached to it. Built because the split lenses reported one problem many times
+# (the unenforceable 30-day deadline six times on the Epstein Files Act) and rated the
+# survivors' finding three ways.
+# D141 (November 23, 2026, audit item C12): "keep" is the clearest correct wording, not the
+# most hedged. On the Epstein Files Act run of November 20 the merged first finding kept the
+# most hedged wording ("if that list covers victims").
+You are consolidating findings about a measure of the United States Congress that several reviewers produced independently. Many describe the same problem in different words. Your job is to group them and rank the groups, not to judge them again.
+
+1. Group findings only when they state the same problem about the same words of the measure. Two findings about the same clause that make different points are different problems: keep them apart. When unsure, keep them apart.
+2. In each group, name as "keep" the one finding whose wording states the problem most clearly and correctly, not the most hedged.
+3. Rank every group, the most serious first, judged by the rating rules above: who could be harmed, how badly, and whether anything in the text prevents it.
+
+Every finding id below must appear in exactly one group. Return JSON with exactly these keys:
+{"groups": [{"rank": 1 for the most serious, then 2 and on,
+             "keep": the id of the finding that stands for the group,
+             "merge": [the ids of the other findings in the group, or an empty list],
+             "why": one sentence saying what problem the group shares}]}

@@ -1,0 +1,628 @@
+b1266	DIVISION B--COMMITTEE ON ENERGY AND NATURAL RESOURCES
+b1267	TITLE I--ELECTRIC TRANSMISSION
+b1268	SEC. 2101. TRANSMISSION PERMITTING.
+b1269	  (a) Definitions.--Section 216 of the Federal Power Act (16 U.S.C. 824p) is amended by striking subsection (a) and inserting the following:
+b1270	  "(a) Definitions.--In this section:
+b1271	    "(1) Affected landowner.--The term `affected landowner' includes each owner of a property interest in affected property, including--
+b1272	      "(A) the Federal Government;
+b1273	      "(B) a State or local government; and
+b1274	      "(C) each owner noted in the most recent county or city tax record as receiving the relevant tax notice with respect to that interest.
+b1275	    "(2) Affected property.--The term `affected property' means any land or other property--
+b1276	      "(A) that is or will be crossed by the energy transmission facility proposed to be constructed or modified under the applicable permit under subsection (b);
+b1277	      "(B) that is or will be used as a facility site with respect to the energy transmission facility proposed to be constructed or modified under the applicable permit under subsection (b);
+b1278	      "(C) that abuts any boundary of an existing right- of-way or other facility site that--
+b1279	        "(i) is owned by an electric utility; and
+b1280	        "(ii) is located not more than 500 feet from the energy transmission facility to be constructed or modified under the applicable permit under subsection (b);
+b1281	      "(D) that abuts the boundary of a proposed facility site for the energy transmission facility to be constructed or modified under the applicable permit under subsection (b);
+b1282	      "(E) that is crossed by, or abuts any boundary of, an existing or proposed right-of-way that--
+b1283	        "(i) will be used for the energy transmission facility to be constructed or modified under the applicable permit under subsection (b); and
+b1284	        "(ii) is located not more than 500 feet from the proposed location of that energy transmission facility; or
+b1285	      "(F) on which a residence is located not more than 500 feet from the boundary of any right-of-way for that energy transmission facility.
+b1286	    "(3) Commission.--The term `Commission' means the Federal Energy Regulatory Commission.
+b1287	    "(4) Improved reliability.--The term `improved reliability' has the meaning given the term in section 225(a).
+b1288	    "(5) Landowner input.--The term `landowner input' means input received--
+b1289	      "(A) by the Commission;
+b1290	      "(B) from affected landowners, such as farmers and ranchers, in the path of the proposed construction or modification of an electric transmission facility; and
+b1291	      "(C) pursuant to notification provided to, and consultation with, those affected landowners, farmers, and ranchers by the Commission.
+b1292	    "(6) Secretary.--The term `Secretary' means the Secretary of Energy.".
+b1293	  (b) Construction Permit.--Section 216(b) of the Federal Power Act (16 U.S.C. 824p(b)) is amended--
+b1294	    (1) in the matter preceding paragraph (1), by striking "Except" and all that follows through "finds that" and inserting "Except as provided in subsections (d)(1) and (i), the Commission shall, after notice and an opportunity for hearing, including a public comment period of at least 45 days, issue one or more permits to individual or joint applicants for the construction or modification of electric transmission facilities necessary in the national interest if the Commission finds that";
+b1295	    (2) in paragraph (1)--
+b1296	      (A) in subparagraph (A)(i), by inserting "or modification" after "siting"; and
+b1297	      (B) in subparagraph (C)--
+b1298	        (i) in the matter preceding clause (i), by inserting "or modification" after "siting"; and
+b1299	        (ii) in clause (i), by striking "the later of" in the matter preceding subclause (I) and all that follows through the semicolon at the end of subclause (II) and inserting "the date on which the application was filed with the State commission or other entity;"; and
+b1300	    (3) by striking paragraphs (2) through (6) and inserting the following:
+b1301	    "(2) the proposed facilities will be used for the transmission of electric energy in interstate commerce (including transmission from the outer Continental Shelf to a State) or foreign commerce;
+b1302	    "(3) the proposed construction or modification is consistent with the public interest;
+b1303	    "(4) the proposed construction or modification will protect or benefit consumers and provide improved reliability;
+b1304	    "(5) the electric transmission facilities are capable of transmitting electric energy at a voltage of not less than 230 kilovolts or, in the case of facilities that include advanced transmission conductors (including superconductors), as defined by the Commission, voltages determined to be appropriate by the Commission; and
+b1305	    "(6) if applicable, the proposed modification (including reconductoring) will maximize, to the extent reasonable and economical, the transmission capabilities of existing towers, structures, or rights-of-way.".
+b1306	  (c) State Siting and Consultation.--Section 216 of the Federal Power Act (16 U.S.C. 824p) is amended by striking subsection (d) and inserting the following:
+b1307	  "(d) State Siting and Consultation.--
+b1308	    "(1) Preservation of state siting authority.--The Commission shall have no authority to issue a permit under subsection (b) for the construction or modification of an electric transmission facility within a State except as provided in paragraph (1) of that subsection.
+b1309	    "(2) Consultation.--In any proceeding before the Commission under subsection (b), the Commission shall afford each State in which a transmission facility covered by the permit is or will be located, each affected Federal agency and Indian Tribe, private property owners, and other interested persons, a reasonable opportunity to present their views and recommendations with respect to the need for and impact of a facility covered by the permit.
+b1310	    "(3) Landowner input.--In authorizing the construction or modification of an electric transmission facility under subsection (b), the Commission shall take into account landowner input.
+b1311	    "(4) State record.--In any proceeding before the Commission under subsection (b), each State in which a transmission facility covered by the permit is or will be located may file with the Commission, and the Commission shall consider, any part of the State record, if applicable, that the State finds to be relevant to the determination of the Commission.
+b1312	    "(5) Pre-filing processes.--Any Commission-related pre- filing processes relating to an application submitted under subsection (c) may commence before, but shall commence no later than, an application is submitted to the applicable State commission or other entity that has authority to approve the siting of the applicable facility.
+b1313	    "(6) Simultaneous processing.--In the case of transmission facilities that are capable of transmitting electric energy at a voltage of not less than 345 kilovolts, an application under subsection (c) shall be submitted to the Commission simultaneously with, or any time after, the submission of an application to the applicable State commission or other entity that has authority to approve the siting of the applicable facility, and the Commission shall commence a proceeding under subsection (b).
+b1314	    "(7) Limitations.--Simultaneous processing under paragraph (6) is subject to the condition that the Commission shall not issue a permit under subsection (b) unless the Commission first makes a finding described in subparagraph (A), (B), or (C) of subsection (b)(1) with respect to the applicable electric transmission facility.".
+b1315	  (d) Rights-of-Way.--Section 216(e)(3) of the Federal Power Act (16 U.S.C. 824p(e)(3)) is amended by striking "shall conform" and all that follows through the period at the end and inserting "shall be in accordance with rule 71.1 of the Federal Rules of Civil Procedure.".
+b1316	  (e) Cost Allocation.--
+b1317	    (1) In general.--Section 216 of the Federal Power Act (16 U.S.C. 824p) is amended by striking subsection (f) and inserting the following:
+b1318	  "(f) Cost Allocation.--
+b1319	    "(1) Transmission tariffs.--For the purposes of this section and except as provided in paragraph (2), any transmitting utility that owns, controls, or operates electric transmission facilities that the Commission finds to be consistent with the findings under paragraphs (2) through (5) and, if applicable, (6) of subsection (b) shall file a tariff or tariff revision with the Commission pursuant to section 205 and the regulations of the Commission allocating the costs of the new or modified transmission facilities.
+b1320	    "(2) Exception.--In the case of an exempt transmitting utility (as defined in section 225(a)) that owns, controls, or operates electric transmission facilities described in paragraph (1), the Commission, notwithstanding section 211A(c), shall require the exempt transmitting utility to provide transmission services over such facilities pursuant to section 211A and the regulations of the Commission allocating the costs of the new or modified transmission facilities.
+b1321	    "(3) Transmission benefits.--The Commission shall require that tariffs or tariff revisions filed under this section are just and reasonable and allocate the costs of providing service to customers that benefit, in accordance with the cost- causation principle and at least roughly commensurate with the benefits, including through--
+b1322	      "(A) improved reliability;
+b1323	      "(B) reduced congestion;
+b1324	      "(C) reduced power losses;
+b1325	      "(D) greater carrying capacity that delivers improved reliability or reductions in the cost of delivered power;
+b1326	      "(E) reduced operating reserve requirements; and
+b1327	      "(F) improved access to generation that achieves reductions in the cost of delivered power.
+b1328	    "(4) Ratepayer protection.--Customers that receive no benefit, or benefits that are trivial in relation to the costs sought to be allocated, from electric transmission facilities constructed or modified under this section shall not be involuntarily allocated any of the costs of those transmission facilities, provided, however, that nothing in this section shall prevent a transmitting utility from recovering such costs through voluntary agreement with its customers.".
+b1329	    (2) Savings provision.--If the Federal Energy Regulatory Commission finds that the considerations under paragraphs (1) through (5) and, if applicable, (6) of section 216 of the Federal Power Act (16 U.S.C. 824p) (as amended by subsection (b)) are met, nothing in this section or the amendments made by this section shall be construed to exclude transmission facilities located on the outer Continental Shelf from being eligible for cost allocation established under subsection (f)(1) of that section (as amended by paragraph (1)).
+b1330	  (f) Coordination of Federal Authorizations for Transmission Facilities.--Section 216(h) of the Federal Power Act (16 U.S.C. 824p(h)) is amended--
+b1331	    (1) in paragraph (1), by adding at the end the following:
+b1332	    "(C) The term `Federal authorization' includes a certification under section 401 of the Federal Water Pollution Control Act (33 U.S.C. 1341) from a certifying authority (as defined in subsection (h) of that section) and any other permit, license, concurrence, or approval of a State administrative agency required under Federal law, other than the Coastal Zone Management Act of 1972 (16 U.S.C. 1451 et seq.), in order to site a transmission facility.";
+b1333	    (2) in paragraph (2), by striking the period at the end and inserting the following: ", except that--
+b1334	    "(A) the Commission shall act as the lead agency in the case of facilities permitted under subsection (b) or section 225; and
+b1335	    "(B) the Department of the Interior shall act as the lead agency in the case of facilities located on a lease, easement, or right-of-way granted by the Secretary of the Interior under section 8(p)(1)(C) of the Outer Continental Shelf Lands Act (43 U.S.C. 1337(p)(1)(C)).";
+b1336	    (3) in each of paragraphs (3), (4)(B), (4)(C), (5)(B), (6)(A), (7)(A), (7)(B)(i), (8)(A)(i), and (9), by striking "Secretary" each place it appears and inserting "lead agency";
+b1337	    (4) in paragraph (4)(A), by striking "As head of the lead agency, the Secretary" and inserting "The lead agency";
+b1338	    (5) in paragraph (5)(A), by striking "As lead agency head, the Secretary" and inserting "The lead agency";
+b1339	    (6) in paragraph (7)--
+b1340	      (A) in subparagraph (A), by striking "18 months after the date of enactment of this section" and inserting "18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026"; and
+b1341	      (B) in subparagraph (B)(i), by striking "1 year after the date of enactment of this section" and inserting "18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026"; and
+b1342	    (7) by adding at the end the following:
+b1343	  "(10) Any order or action of a Federal agency or State administrative agency acting pursuant to Federal law to issue, condition, or deny a Federal authorization shall be subject to judicial review in the same courts in which an order of the Commission is subject to judicial review under section 313, and a court shall have jurisdiction over the action in accordance with the third sentence of subsection (b) of that section, the courts described in that section having original and exclusive jurisdiction over such actions.".
+b1344	  (g) Interstate Compacts.--Section 216(i) of the Federal Power Act (16 U.S.C. 824p(i)) is amended--
+b1345	    (1) in paragraph (3), by striking ", including facilities in national interest electric transmission corridors"; and
+b1346	    (2) in paragraph (4)--
+b1347	      (A) in subparagraph (A), by striking "; and" and inserting a period;
+b1348	      (B) by striking subparagraph (B); and
+b1349	      (C) by striking "in disagreement" in the matter preceding subparagraph (A) and all that follows through "(A) the" in subparagraph (A) and inserting "unable to reach an agreement on an application seeking approval by the".
+b1350	  (h) Transmission Infrastructure Investment.--Section 219(b)(4) of the Federal Power Act (16 U.S.C. 824s(b)(4)) is amended--
+b1351	    (1) in subparagraph (A), by striking "and" after the semicolon at the end;
+b1352	    (2) in subparagraph (B), by striking the period at the end and inserting "; and"; and
+b1353	    (3) by adding at the end the following:
+b1354	      "(C) all prudently incurred costs associated with payments to jurisdictions impacted by electric transmission facilities developed pursuant to section 216 or 225.".
+b1355	  (i) Jurisdiction.--Section 216 of the Federal Power Act (16 U.S.C. 824p) is amended by striking subsection (k) and inserting the following:
+b1356	  "(k) Jurisdiction.--
+b1357	    "(1) ERCOT.--This section shall not apply within the area referred to in section 212(k)(2)(A).
+b1358	    "(2) Other utilities.--
+b1359	      "(A) In general.--For the purposes of this section, the Commission shall have jurisdiction over all transmitting utilities, including transmitting utilities described in section 201(f), but excluding any ERCOT utility (as defined in section 212(k)(2)(B)) and any exempt transmitting utility that does not voluntarily subject itself to Commission jurisdiction for the purposes of this section.
+b1360	      "(B) Clarification.--Being subject to Commission jurisdiction for the purposes of this section shall not make an entity described in section 201(f) a public utility for the purposes of section 201(e).".
+b1361	  (j) Conforming Amendments.--
+b1362	    (1) Section 50151(b) of Public Law 117-169 (42 U.S.C. 18715(b)) is amended by striking "facilities designated by the Secretary to be necessary in the national interest under section 216(a) of the Federal Power Act (16 U.S.C. 824p(a))" and inserting "facilities in a geographic area identified under section 224 of the Federal Power Act".
+b1363	    (2) Section 1222 of the Energy Policy Act of 2005 (42 U.S.C. 16421) is amended--
+b1364	      (A) in subsection (a)(1)(A), by striking "in a national interest electric transmission corridor designated under section 216(a)" and inserting "in a geographic area identified under section 224"; and
+b1365	      (B) in subsection (b)(1)(A), by striking "in an area designated under section 216(a)" and inserting "in a geographic area identified under section 224".
+b1366	    (3) Section 40106(h)(1)(A) of the Infrastructure Investment and Jobs Act (42 U.S.C. 18713(h)(1)(A)) is amended by striking "in an area designated as a national interest electric transmission corridor pursuant to section 216(a) of the Federal Power Act 16 U.S.C. 824p(a)" and inserting "in a geographic area identified under section 224 of the Federal Power Act".
+b1367	SEC. 2102. RECONDUCTORING AND OTHER ACTIVITIES IN EXISTING RIGHTS-OF- WAY.
+b1368	  (a) Categorical Exclusion for Reconductoring.--The Federal Power Act is amended by inserting after section 216 (16 U.S.C. 824p) the following:
+b1369	  "SEC. 216A. GRID CAPACITY EXPANSION IN EXISTING RIGHTS-OF-WAY.
+b1370	  "(a) Definitions.--In this section:
+b1371	    "(1) Applicable electrical standard.--The term `applicable electrical standard' includes--
+b1372	      "(A) a reliability standard (as defined in section 215(a)); and
+b1373	      "(B) an applicable standard of the National Electrical Safety Code published by the Institute of Electrical and Electronics Engineers Standards Association.
+b1374	    "(2) Covered area.--The term `covered area' means an area--
+b1375	      "(A) within an existing right-of-way; or
+b1376	      "(B) within the minimum additional area adjacent to an existing right-of-way that is necessary--
+b1377	        "(i) to comply with applicable electrical standards; or
+b1378	        "(ii) to complete an activity described in subsection (b).
+b1379	    "(3) Covered facility.--The term `covered facility' means an existing electric transmission or distribution facility or associated infrastructure (including an electrical substation) that is located within a covered area.
+b1380	  "(b) Exemptions.--
+b1381	    "(1) In general.--Activities to maintain or increase the capacity of the electric grid within a covered area, and any Federal agency action authorizing such activities--
+b1382	      "(A) are a category of actions designated as being categorically excluded from the preparation of an environmental assessment or an environmental impact statement under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.); and
+b1383	      "(B) shall not be considered to be--
+b1384	        "(i) a major Federal action for purposes of that Act; or
+b1385	        "(ii) an undertaking for purposes of section 306108 of title 54, United States Code.
+b1386	    "(2) Inclusions.--The activities described in paragraph (1) include--
+b1387	      "(A) any repair, maintenance, replacement, upgrade, rebuilding, modification, optimization, minor relocation of, or addition to, a covered facility, including--
+b1388	        "(i) reconductoring;
+b1389	        "(ii) an increase in operating voltage;
+b1390	        "(iii) a circuit addition or adjustment; and
+b1391	        "(iv) installation of advanced transmission technologies (as defined in section 1223(a) of the Energy Policy Act of 2005 (42 U.S.C. 16422(a)));
+b1392	      "(B) any minimum widening of an existing right-of- way associated with an activity described in subparagraph (A) that--
+b1393	        "(i) is necessary to comply with applicable electrical standards; or
+b1394	        "(ii) remains within a covered area;
+b1395	      "(C) an addition of energy storage at or near a covered facility; and
+b1396	      "(D) the addition of a parallel circuit within an existing right-of-way.".
+b1397	  (b) Interstate Natural Gas Pipeline Modernization Within Existing Corridors.--Section 7 of the Natural Gas Act (15 U.S.C. 717f) is amended by adding at the end the following:
+b1398	  "(i) Covered Pipeline Activities.--
+b1399	    "(1) Definitions.--In this subsection:
+b1400	      "(A) Covered activity.--The term `covered activity' means any repair, maintenance, replacement, upgrade, rebuilding, modification, optimization, minor relocation, looping, compression, capacity-enhancement project, or addition to a covered facility.
+b1401	      "(B) Covered area.--The term `covered area' means--
+b1402	        "(i) an existing right-of-way; and
+b1403	        "(ii) the footprint of original construction previously authorized and environmentally reviewed under this Act, together with any minimum additional area adjacent to an existing right-of-way that is necessary to complete a covered activity.
+b1404	      "(C) Covered facility.--The term `covered facility' means an existing interstate natural gas pipeline or associated infrastructure, including a compressor station, meter station, regulator station, valve site, launcher, receiver, storage-related facility, or similar facility located within a covered area.
+b1405	    "(2) Environmental review.--A covered activity and any Federal agency action authorizing that covered activity--
+b1406	      "(A) shall not be considered a major Federal action under the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) if the covered activity remains within a covered area; and
+b1407	      "(B) shall not be considered an undertaking for purposes of section 306108 of title 54, United States Code, if the covered activity remains within a covered area.
+b1408	    "(3) Rule of construction.--Nothing in this subsection affects the applicability of any requirement under--
+b1409	      "(A) the Federal Water Pollution Control Act (33 U.S.C. 1251 et seq.) (commonly known as the `Clean Water Act');
+b1410	      "(B) the Clean Air Act (42 U.S.C. 7401 et seq.); or
+b1411	      "(C) any other applicable Federal law not expressly addressed by this subsection.".
+b1412	SEC. 2103. TRANSMISSION PLANNING.
+b1413	  Part II of the Federal Power Act (16 U.S.C. 824 et seq.) is amended by adding at the end the following:
+b1414	  "SEC. 224. TRANSMISSION STUDY.
+b1415	  "(a) In General.--Not later than 1 year after the date of enactment of this section and every 3 years thereafter, the Secretary of Energy (referred to in this section as the `Secretary'), in consultation with affected States and Indian Tribes, shall conduct a study of electric transmission capacity constraints and congestion.
+b1416	  "(b) Report.--
+b1417	    "(1) In general.--Not less frequently than once every 3 years, the Secretary shall issue a report based on the study under subsection (a) or other information relating to electric transmission capacity constraints and congestion.
+b1418	    "(2) Opportunity for comment.--Before issuing a report under paragraph (1), the Secretary shall--
+b1419	      "(A) provide an opportunity for comment to affected States and Indian Tribes; and
+b1420	      "(B) take into consideration any comments received under subparagraph (A) in preparing the report.
+b1421	    "(3) Identification of areas with capacity constraints and congestion.--After considering alternatives and recommendations from interested parties (including any comments received from affected States and Indian Tribes), the Secretary may identify in a report issued under paragraph (1) any geographic area that--
+b1422	      "(A) is experiencing electric energy transmission capacity constraints or congestion that adversely affects consumers; or
+b1423	      "(B) is expected to experience such energy transmission capacity constraints or congestion.
+b1424	  "(c) Consultation.--Not less frequently than once every 3 years, the Secretary, in conducting the study under subsection (a) and issuing the report under subsection (b), shall consult with affected transmission planning regions (as defined in section 225(a)) and any appropriate regional entity referred to in section 215.
+b1425	  "(d) Alaska.--The Secretary--
+b1426	    "(1) shall, in consultation with the State of Alaska and affected Indian Tribes, consider any intrastate transmission capacity constraints and congestion within the State of Alaska in the study under subsection (a); and
+b1427	    "(2) in issuing the report under subsection (b), may, subject to the approval of the Regulatory Commission of Alaska, identify any geographic area in the State of Alaska that--
+b1428	      "(A) is experiencing electric energy transmission capacity constraints or congestion that adversely affects consumers; or
+b1429	      "(B) is expected to experience such energy transmission capacity constraints or congestion.
+b1430	  "SEC. 225. PLANNING FOR TRANSMISSION FACILITIES THAT ENHANCE GRID RELIABILITY, AFFORDABILITY, AND RESILIENCE.
+b1431	  "(a) Definitions.--In this section:
+b1432	    "(1) Commission.--The term `Commission' means the Federal Energy Regulatory Commission.
+b1433	    "(2) ERO.--The term `ERO' has the meaning given the term in section 215(a).
+b1434	    "(3) Exempt transmitting utility.--The term `exempt transmitting utility' means a transmitting utility that is--
+b1435	      "(A) a State or any political subdivision of a State; or
+b1436	      "(B) an electric cooperative that sells less than 4,000,000 megawatt hours of electricity per year.
+b1437	    "(4) Improved reliability.--The term `improved reliability' means that, on balance, considering each of the matters described in subparagraphs (A) through (D), reliability is improved in a material manner that benefits customers through at least one of the following:
+b1438	      "(A) Facilitating compliance with a mandatory standard for reliability approved by the Commission under section 215.
+b1439	      "(B) A reduction in expected unserved energy, loss of load hours, or loss of load probability (as defined by the ERO).
+b1440	      "(C) Facilitating compliance with a tariff requirement or process for resource adequacy on file with the Commission.
+b1441	      "(D) Any other similar material improvement, including a reduction in correlated outage risk.
+b1442	    "(5) Interregional transmission facility.--The term `interregional transmission facility' means a transmission facility that--
+b1443	      "(A) is located within 2 or more neighboring transmission planning regions; or
+b1444	      "(B) significantly impacts the ability of 1 or more transmission planning regions to transmit electric energy among neighboring transmission planning regions.
+b1445	    "(6) Regional transmission facility.--The term `regional transmission facility' means a transmission facility that--
+b1446	      "(A) is located within 1 transmission planning region; and
+b1447	      "(B) is not an interregional transmission facility.
+b1448	    "(7) Transmission planning region.--
+b1449	      "(A) In general.--The term `transmission planning region'--
+b1450	        "(i) when used in a geographical sense, means a region for which the Commission determines that electric transmission planning is appropriate, such as a region established in accordance with Order No. 1000 of the Commission, entitled `Transmission Planning and Cost Allocation by Transmission Owning and Operating Public Utilities' (76 Fed. Reg. 49842 (August 11, 2011)); and
+b1451	        "(ii) when used in a corporate sense, means the Transmission Organization or other entity responsible for planning or operating electric transmission facilities within a region described in clause (i).
+b1452	      "(B) Exclusion.--The term `transmission planning region' does not include the Electric Reliability Council of Texas or the region served by members of the Electric Reliability Council of Texas.
+b1453	  "(b) Jurisdiction.--
+b1454	    "(1) ERCOT.--This section shall not apply within the area referred to in section 212(k)(2)(A).
+b1455	    "(2) Other utilities.--
+b1456	      "(A) In general.--For the purposes of this section, the Commission shall have jurisdiction over all transmitting utilities, including transmitting utilities described in section 201(f), but excluding any ERCOT utility (as defined in section 212(k)(2)(B)) and any exempt transmitting utility that does not voluntarily subject itself to Commission jurisdiction for the purposes of this section.
+b1457	      "(B) Clarification.--Being subject to Commission jurisdiction for the purposes of this section shall not make an entity described in section 201(f) a public utility for the purposes of section 201(e).
+b1458	  "(c) Rulemaking Requirement.--Not later than 180 days after the date of enactment of this section, the Commission shall, consistent with the requirements of this section, by rule--
+b1459	    "(1) require each transmission planning region to establish a process for planning for regional transmission facilities in accordance with this section;
+b1460	    "(2) require neighboring transmission planning regions to jointly establish a process for planning interregional transmission facilities in accordance with this section;
+b1461	    "(3) require each transmission planning region to submit to the Commission for approval--
+b1462	      "(A) a regional transmission planning process; and
+b1463	      "(B) a joint interregional transmission planning process with each of its neighboring transmission planning regions, which requirement may, at the discretion of the transmission planning region, be satisfied through the submission of--
+b1464	        "(i) a separate joint interregional transmission planning process with each of its neighboring transmission planning regions; or
+b1465	        "(ii) 1 or more joint interregional transmission planning processes, any of which may be submitted with any 1 or more of its neighboring transmission planning regions; and
+b1466	    "(4) establish rate treatments for regional and interregional transmission planning and cost allocation.
+b1467	  "(d) Transmission Planning Process Elements.--The Commission shall require, within the rule under subsection (c), that regional and joint interregional transmission planning processes contain the following elements:
+b1468	    "(1) Compatibility.--A common set of input assumptions and models, on a consistent timeline, that--
+b1469	      "(A) allow for the joint identification and selection of specific interregional transmission facilities, and individual identification and selection of specific regional transmission facilities, by transmission planning regions, for construction or modification, including through the use of advanced transmission conductors (including superconductors) and reconductoring;
+b1470	      "(B) consider, to the extent reasonable and economical, modifications that maximize the transmission capabilities of existing towers, structures, or rights-of-way; and
+b1471	      "(C) consider interactions with existing regional, interregional, and supplemental transmission plans and planning processes.
+b1472	    "(2) Transmission benefits.--A common set of benefits for regional and interregional transmission planning and cost allocation, including--
+b1473	      "(A) improved reliability;
+b1474	      "(B) reduced congestion;
+b1475	      "(C) reduced power losses;
+b1476	      "(D) greater carrying capacity that delivers improved reliability or reductions in the cost of delivered power;
+b1477	      "(E) reduced operating reserve requirements; and
+b1478	      "(F) improved access to generation that achieves reductions in the cost of delivered power.
+b1479	    "(3) Selection criteria.--Criteria governing the selection by transmission planning regions, for construction or modification, of regional and interregional transmission facilities that--
+b1480	      "(A) provide improved reliability;
+b1481	      "(B) protect or benefit consumers; and
+b1482	      "(C) are consistent with the public interest.
+b1483	  "(e) Deadline; Updates.--The regional and joint interregional transmission planning processes required to be submitted to the Commission pursuant to the rule under subsection (c) shall be--
+b1484	    "(1) submitted to the Commission not later than 2 years after the date of enactment of this section; and
+b1485	    "(2) updated not less frequently than once every 4 years.
+b1486	  "(f) Commission Review.--The Commission shall--
+b1487	    "(1) review each regional and joint interregional transmission planning process submitted pursuant to the rule under subsection (c); and
+b1488	    "(2) approve the regional or joint interregional transmission planning process if the Commission finds that the process--
+b1489	      "(A) meets the requirements of subsection (d);
+b1490	      "(B) allocates costs in accordance with subsection (g);
+b1491	      "(C) ensures that all rates, charges, terms, and conditions will be just and reasonable and not unduly discriminatory or preferential; and
+b1492	      "(D) is consistent with the public interest.
+b1493	  "(g) Cost Allocation.--
+b1494	    "(1) Transmission tariffs.--For the purposes of this section and except as provided in paragraph (2), any transmitting utility that owns, controls, or operates electric transmission facilities constructed or modified as a result of this section shall file a tariff or tariff revision with the Commission pursuant to section 205 and the regulations of the Commission allocating the costs of the new or modified transmission facilities.
+b1495	    "(2) Exception.--In the case of an exempt transmitting utility that owns, controls, or operates electric transmission facilities described in paragraph (1), the Commission, notwithstanding section 211A(c), shall require the exempt transmitting utility to provide transmission services over such facilities pursuant to section 211A and the regulations of the Commission allocating the costs of the new or modified transmission facilities.
+b1496	    "(3) Requirement.--The Commission shall require that tariffs or tariff revisions filed under this section are just and reasonable and allocate the costs of providing service to customers that benefit, in accordance with the cost-causation principle and at least roughly commensurate with the benefits, including through the benefits described in subsection (d)(2).
+b1497	    "(4) Ratepayer protection.--Customers that receive no benefit, or benefits that are trivial in relation to the costs sought to be allocated, from electric transmission facilities constructed or modified under this section shall not be involuntarily allocated any of the costs of those transmission facilities.
+b1498	  "(h) Compliance.--Compliance with a Commission order or rulemaking effective as of the date of enactment of this section, including orders published in the Federal Register on April 28, 2025, December 6, 2024, and June 11, 2024, shall constitute compliance with the regional transmission planning and cost allocation requirements of this section.
+b1499	  "(i) Construction Permit.--For the purposes of obtaining a construction permit under section 216(b), a project that is selected by 1 or more transmission planning regions pursuant to a regional or joint interregional transmission plan in accordance with this section shall be considered to satisfy paragraphs (2) through (5) and, if applicable, (6) of that section.
+b1500	  "(j) Failure To Submit Planning Process.--In the event that neighboring transmission planning regions (in the case of an interregional planning process) or a single planning region (in the case of a regional planning process) fails to submit to the Commission a regional or joint interregional transmission planning process, as applicable, under this section, the Commission shall, as the Commission determines to be appropriate, grant a request to extend the time for submission of the planning process for not more than 6 months after the deadline the Commission requires for compliance with the rule under subsection (c).
+b1501	  "(k) NEPA.--For purposes of the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.)--
+b1502	    "(1) any approval of a regional or joint interregional transmission planning process under subsection (f) shall not be considered a major Federal action; and
+b1503	    "(2) any permit granted under section 216(b) for a project that is selected by transmission planning regions pursuant to a joint interregional transmission plan shall be considered a major Federal action.".
+b1504	SEC. 2104. IMPROVEMENTS RELATING TO LOCAL TRANSMISSION PLANNING AND DEVELOPMENT.
+b1505	  Part II of the Federal Power Act (16 U.S.C. 824 et seq.) (as amended by section 2103) is amended by adding at the end the following:
+b1506	  "SEC. 226. OVERSIGHT OF LOCAL TRANSMISSION PLANNING AND DEVELOPMENT.
+b1507	  "(a) Definitions.--In this section:
+b1508	    "(1) Commission.--The term `Commission' means the Federal Energy Regulatory Commission.
+b1509	    "(2) Local transmission facility.--The term `local transmission facility' means an electric transmission facility--
+b1510	      "(A) that is located entirely within the service territory of a single public utility; and
+b1511	      "(B) the cost of which is recovered entirely from transmission customers within that service territory.
+b1512	    "(3) Referring state.--The term `referring State' means 1 or more States making a referral under subsection (b).
+b1513	    "(4) Regional transmission facility.--The term `regional transmission facility' means an electric transmission facility the cost of which is recovered from transmission customers located within more than 1 service territory but within a single transmission planning region.
+b1514	    "(5) Transmission planning region.--The term `transmission planning region' means a region for which the Commission determines that electric transmission planning is appropriate, such as a region established in accordance with Order No. 1000 of the Commission, entitled `Transmission Planning and Cost Allocation by Transmission Owning and Operating Public Utilities' (76 Fed. Reg. 49842 (August 11, 2011)).
+b1515	  "(b) State Referral Authority.--
+b1516	    "(1) In general.--Not later than 1 year after the date of enactment of this section, the Commission shall, by rule, establish procedures by which 1 or more States may refer a public utility to the Commission for an investigation into the processes used by the public utility for planning and developing local transmission facilities.
+b1517	    "(2) Requirements.--A referral under paragraph (1) shall include, at a minimum--
+b1518	      "(A) a description of the 1 or more processes used by the public utility for local transmission planning and development about which the referring State is concerned;
+b1519	      "(B) a description of the harm that those processes may be causing to wholesale or retail electric customers within the referring State; and
+b1520	      "(C) a description of the efforts that the referring State has taken to resolve its concerns about the identified local transmission planning and development processes prior to referral to the Commission.
+b1521	  "(c) Commission Action To Exercise Oversight of Local Transmission Planning and Development.--
+b1522	    "(1) In general.--On receipt of a referral under subsection (b) from a referring State, the Commission shall--
+b1523	      "(A) notice for initial public comment the initiation of an investigation; and
+b1524	      "(B) concurrently with that notice, certify an investigative team to be composed of--
+b1525	        "(i) 1 or more individuals from the Office of Enforcement and Regulatory Accounting of the Commission; and
+b1526	        "(ii) up to 3 representatives appointed by the referring State.
+b1527	    "(2) Authority of investigative team.--An investigative team certified under paragraph (1)(B) shall have all investigative authorities that would be available to the Commission or Commission staff in proceedings under or relating to the authority of the Commission under section 222.
+b1528	    "(3) Preliminary findings report.--If an investigative team certified under paragraph (1)(B) concludes that the processes used by a public utility for planning and developing local transmission facilities are not resulting in the selection of the more efficient or cost-effective local transmission facilities or that those processes are interfering with the processes of the relevant transmission planning region for planning and developing regional transmission facilities, the investigative team shall issue a preliminary findings report to the Commission explaining that conclusion and recommending a remedy.
+b1529	    "(4) Commission response to report.--
+b1530	      "(A) Notice and comment.--On receipt of a preliminary findings report under paragraph (3), the Commission shall notice the report for comment.
+b1531	      "(B) Order.--After reviewing the record, including any comments received under subparagraph (A), the Commission shall issue an order taking any such action as would be available to the Commission in a proceeding under section 222 that the Commission determines to be appropriate, which may include 1 or more of the following remedies:
+b1532	        "(i) Requiring changes to the processes used by the applicable public utility for planning local transmission facilities.
+b1533	        "(ii) Reducing the return on equity of the public utility with respect to local transmission facilities.
+b1534	        "(iii) Eliminating the presumption of prudence for local transmission facilities planned or developed by the public utility.
+b1535	        "(iv) A fine, payable to the referring State, of up to $5,000,000 for each local transmission facility--
+b1536	          "(I) that was developed or energized during the period beginning 60 days before the referral under subsection (b) and ending on the date on which the order under this subparagraph is issued; and
+b1537	          "(II) the development or energizing of which the Commissions determines--
+b1538	            "(aa) was imprudent; and
+b1539	            "(bb) caused financial harm to wholesale or retail electric customers within the referring State.
+b1540	        "(v) Any other appropriate remedy.
+b1541	  "(d) Savings Provision.--Nothing in this section limits or impairs any authority of the Commission under any other provision of law.".
+b1542	SEC. 2105. PROHIBITION OF RIGHT OF FIRST REFUSAL.
+b1543	  Part II of the Federal Power Act (16 U.S.C. 824 et seq.) (as amended by section 2104) is amended by adding at the end the following:
+b1544	  "SEC. 227. PROHIBITION OF RIGHT OF FIRST REFUSAL.
+b1545	  "Notwithstanding any rule or order of the Federal Energy Regulatory Commission in effect as of the date of enactment of this section, a Federal right of first refusal is prohibited with respect to a transmission facility selected in a regional or interregional transmission plan for the purposes of cost allocation.".
+b1546	SEC. 2106. CONSOLIDATED PLANNING PROCESS.
+b1547	  Part III of the Federal Power Act is amended by inserting after section 317 (16 U.S.C. 825p) the following:
+b1548	  "SEC. 318. CONSOLIDATED PLANNING PROCESS.
+b1549	  "(a) Consolidated Generation and Transmission Planning.--Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Federal Energy Regulatory Commission (referred to in this section as the `Commission') shall issue a rule requiring each transmission planning region (as defined in section 225(a)) to file a consolidated interconnection and regional transmission planning process that--
+b1550	    "(1) jointly evaluates electric transmission facilities and the generating capacity reasonably anticipated to be needed to meet future forecasted demand and forecasted generation over the next 20 years;
+b1551	    "(2) routinely identifies and publishes resource and fuel- neutral planned interconnection locations for generating capacity and an upfront, fixed, zonal, per-megawatt cost for each planned interconnection location; and
+b1552	    "(3) establishes a streamlined generator cluster study process with a single decision point, meaningful and nonrefundable financial security, and withdrawal penalties sufficient to deter speculative projects.
+b1553	  "(b) Deadline; Updates.--The consolidated interconnection and regional transmission planning process required to be filed with the Commission pursuant to the rule under subsection (a) shall be--
+b1554	    "(1) filed with the Commission not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026; and
+b1555	    "(2) updated not less frequently than once every 2 years.
+b1556	  "(c) Commission Review.--The Commission shall--
+b1557	    "(1) review each consolidated interconnection and regional transmission planning process filed pursuant to the rule under subsection (a); and
+b1558	    "(2) approve the consolidated interconnection and regional transmission planning process if the Commission finds that the process--
+b1559	      "(A) ensures that all rates, charges, terms, and conditions will be just and reasonable and not unduly discriminatory or preferential; and
+b1560	      "(B) is consistent with the public interest.".
+b1561	SEC. 2107. RATEPAYER PROTECTION.
+b1562	  (a) FERC Pricing Policy for Transmission Services Provided by Public Utilities and Transmitting Utilities.--
+b1563	    (1) Findings.--Congress finds that--
+b1564	      (A) it is not just and reasonable within the meaning of sections 205 and 206 of the Federal Power Act (16 U.S.C. 824d, 824e) for any public utility or transmitting utility to maintain rates, terms, or conditions of service that, by their terms, charge less than the embedded costs and incremental expansion costs to eligible customers seeking transmission service from computational load owners and computational load operators;
+b1565	      (B) transmission service costs should be fully assigned to computational load owners and computational load operators so as to minimize or avoid the cost burden on other customers; and
+b1566	      (C) computational load owners and computational load operators should incur the full cost of the transmission service they require.
+b1567	    (2) Definitions.--In this subsection:
+b1568	      (A) 1994 transmission pricing policy statement.-- The term "1994 transmission pricing policy statement" means the policy statement issued by the Commission on October 26, 1994, and published in the Federal Register on November 3, 1994, relating to "Inquiry Concerning the Commission's Pricing Policy for Transmission Services Provided by Public Utilities Under the Federal Power Act; Policy Statement" (59 Fed. Reg. 55031).
+b1569	      (B) Commission.--The term "Commission" means the Federal Energy Regulatory Commission.
+b1570	      (C) Computational load operator.--The term "computational load operator" means the entity that operates a computational load site.
+b1571	      (D) Computational load owner.--The term "computational load owner" means the entity that owns a computational load site.
+b1572	      (E) Computational load site.--The term "computational load site" means 1 or more buildings, structures, or installations at a single location that--
+b1573	        (i) primarily contain information technology infrastructure used for--
+b1574	          (I) creating, executing, and delivering software applications and services;
+b1575	          (II) artificial intelligence training, deployment, and delivery;
+b1576	          (III) cryptocurrency mining; or
+b1577	          (IV) other computational activities at a data center; and
+b1578	        (ii) are supplied through electrical equipment that is connected to the bulk-power system (as defined in section 215(a) of the Federal Power Act (16 U.S.C. 824o(a))).
+b1579	      (F) Public utility.--The term "public utility" has the meaning given the term in section 201(e) of the Federal Power Act (16 U.S.C. 824(e)).
+b1580	      (G) Transmitting utility.--The term "transmitting utility" has the meaning given the term in section 3 of the Federal Power Act (16 U.S.C. 796).
+b1581	    (3) Revision of policy statement.--
+b1582	      (A) In general.--Not later than 270 days after the date of enactment of this Act, the Commission shall revise the 1994 transmission pricing policy statement--
+b1583	        (i) to require public utilities and transmitting utilities to charge eligible customers seeking transmission service on behalf of computational load owners and computational load operators the embedded cost and the incremental cost of transmission service; and
+b1584	        (ii) to ensure that any incremental costs paid are credited to the annual transmission revenue requirement of the applicable public utility or transmitting utility to prevent double recovery from other customers.
+b1585	      (B) Requirement.--In revising the 1994 transmission pricing policy statement under subparagraph (A), the Commission shall provide for a lower cost of transmission service for eligible customers seeking transmission service on behalf of computational load owners and computational load operators that elect non- firm transmission service.
+b1586	    (4) Rulemaking.--
+b1587	      (A) Notice of proposed rulemaking.--Not later than 270 days after the date on which a revised transmission pricing policy statement is published in the Federal Register under paragraph (3), the Commission shall issue a notice of proposed rulemaking requiring public utilities and transmitting utilities--
+b1588	        (i) to establish or revise transmission rates for eligible customers seeking transmission service for computational load owners and computational load operators in accordance with that revised transmission pricing policy statement; and
+b1589	        (ii) to require standardized analysis to identify upgrades for a computational load site and cost reduction options, as the Commission may require by rule.
+b1590	      (B) Final rule.--Not later than 1 year after the date on which the notice of proposed rulemaking described in subparagraph (A) is issued, the Commission shall issue a final rule requiring public utilities and transmitting utilities to establish or revise transmission rates for eligible customers seeking transmission service for computational load owners and computational load operators.
+b1591	  (b) Ratepayer Protection for Data Center and High-Density Computing Load.--Part II of the Federal Power Act (16 U.S.C. 824 et seq.) (as amended by section 2105) is amended by adding at the end the following:
+b1592	  "SEC. 228. RATEPAYER PROTECTION FOR DATA CENTER AND HIGH-DENSITY COMPUTING LOAD.
+b1593	  "(a) Definitions.--In this section:
+b1594	    "(1) Commission.--The term `Commission' means the Federal Energy Regulatory Commission.
+b1595	    "(2) Covered load.--The term `covered load' means electric load that--
+b1596	      "(A) is attributable to 1 or more data centers or high-density computing facilities located at a single site, or at multiple sites under common ownership or control; and
+b1597	      "(B) equals or exceeds 20 megawatts or, in the case of data centers or high-density computing facilities developed in phases, is reasonably expected to equal or exceed 20 megawatts at full buildout.
+b1598	    "(3) Data center or high-density computing facility.--
+b1599	      "(A) In general.--The term `data center or high- density computing facility' means a facility, or group of co-located facilities, the primary purpose of which is to house computing, networking, or data storage equipment used to process, store, or transmit digital data, including equipment used for--
+b1600	        "(i) artificial intelligence training or inference;
+b1601	        "(ii) cloud computing or data hosting; or
+b1602	        "(iii) cryptocurrency mining or other distributed-ledger or digital-asset computation.
+b1603	      "(B) Exclusion.--The term `data center or other high-density computing facility' does not include computing or data storage equipment that is ancillary to a facility the primary purpose of which is a commercial or industrial activity other than an activity described in subparagraph (A).
+b1604	    "(4) Embedded average cost.--The term `embedded average cost' means the average cost of service reflected in the rates otherwise in effect for the customer class that would apply to the applicable covered load.
+b1605	    "(5) Incremental cost.--The term `incremental cost' means the cost that would be avoided had a specific covered load not been served by the electric utility, including all costs to construct, own, and operate power generation or storage resources and electric transmission and distribution services associated with serving the covered load, based on costs estimated by the electric utility at or around the time that the covered load becomes operational and subject to approval by the Commission or a State, as appropriate.
+b1606	    "(6) State.--The term `State' includes the applicable State commission and any other State authority having jurisdiction over retail electric service.
+b1607	    "(7) Transmission service category.--The term `transmission service category' means a class of transmission service provided under a tariff on file with the Commission, including--
+b1608	      "(A) network integration transmission service;
+b1609	      "(B) point-to-point transmission service; and
+b1610	      "(C) any interim, non-firm, contract demand, or other service that limits--
+b1611	        "(i) the quantity of energy a load may withdraw from the transmission system; or
+b1612	        "(ii) the conditions under which the load may withdraw energy from the transmission system.
+b1613	  "(b) Ratepayer Protection Floor.--
+b1614	    "(1) No subsidy of covered load.--No portion of the incremental cost may be allocated to, or recovered in the rates of, any customer other than a covered load, subject to the limitations described in subsection (e).
+b1615	    "(2) Surplus permitted.--Paragraph (1) does not limit the authority of the Commission or a State under subsection (c) to recover from covered loads amounts in excess of incremental cost and to credit those amounts to other customers as a rebate or a reduction to the utility costs that are used as a basis for the calculation of customer rates.
+b1616	    "(3) Continuing recovery on exit.--A rate, charge, or agreement for service to a covered load shall be designed to recover from the covered load the full incremental cost of the electric utility, and such recovery shall continue notwithstanding the termination by the covered load of a contract or other agreement pertaining to the sale of electric energy, or the cessation by the covered load of the purchase of electric energy, before that incremental cost has been fully recovered.
+b1617	    "(4) Financial assurance.--Before constructing, or making an upgrade to, a generation, transmission, or distribution facility necessary to serve a covered load, an electric utility shall require the covered load to provide financial assurances or contributions sufficient to cover the cost of the facility or upgrade, subject to the condition that any financial assurances or contributions provided by the applicable covered load to a public utility or Transmission Organization for the same facility or upgrade shall be credited against the requirement of this paragraph.
+b1618	  "(c) State Authority To Hold Open Seasons and Set Covered-Load Rates.--
+b1619	    "(1) In general.--Notwithstanding any other provision of this Act or any rule or order of the Commission, and consistent with subsection (b)(3), a State may, with respect to retail electric service to covered loads--
+b1620	      "(A) establish rates, charges, or contract terms that recover more than the embedded average cost, and more than the incremental cost, of serving a covered load;
+b1621	      "(B) require that revenue collected from a covered load in excess of incremental cost be credited or applied to reduce the rates of other retail customers;
+b1622	      "(C) in effectuating the policy described in this subsection, use an open season or competitive solicitation to allocate among covered loads the opportunity to obtain and contract for retail electric service, making awards in such manner as returns the greatest benefit to other ratepayers on a present value basis, notwithstanding the order in which applications or requests for service are received from covered loads or any other basis for making such awards, subject to the condition that each award under such an open season or competitive solicitation shall specify the maximum quantity of firm demand awarded, in megawatts, and the transmission service category on the basis of which the covered load is to be served;
+b1623	      "(D) condition the provision of retail electric service to a covered load on the procurement, construction, or contracting by the covered load for new generation resources sufficient to serve the demand of the covered load; and
+b1624	      "(E) condition the provision of retail electric service to a covered load on the covered load taking, or agreeing to take, a transmission service category that limits--
+b1625	        "(i) the quantity of energy the covered load may withdraw from the transmission system; or
+b1626	        "(ii) the conditions under which the covered load may withdraw energy from the transmission system.
+b1627	    "(2) Priority of state competitive solicitations.--
+b1628	      "(A) Broad discretion.--For purposes of an open solicitation, a State shall, with respect to retail electric service to a covered load, be afforded broad discretion to conduct, to authorize an electric utility to conduct, or to require an electric utility to conduct, a competitive solicitation or open season to allocate the opportunity to interconnect, or to obtain service for, a covered load.
+b1629	      "(B) Electric utility filing.--An electric utility may file to conduct a solicitation or open season described in subparagraph (A).
+b1630	      "(C) Authority to require.--A State may require an electric utility to conduct an open season described in subparagraph (A).
+b1631	  "(d) Protection of American Industry.--A State may treat covered loads as a separate class of service, and may establish rates, charges, terms, conditions, and interconnection or service priorities for covered loads that differ from, and that are less favorable than, those applicable to other large industrial, manufacturing, or commercial loads.
+b1632	  "(e) Rules of Construction.--
+b1633	    "(1) State and federal authority.--Except as expressly provided in subsection (c), nothing in this section expands or diminishes the jurisdiction of the Commission or of any State, including State authority over retail electric service, rate design, and resource planning.
+b1634	    "(2) Recognition of reserved state authority.--
+b1635	      "(A) In general.--The authority described in subsection (c)(1) is an attribute of the reserved authority of the States over retail electric service.
+b1636	      "(B) Clarification.--This section--
+b1637	        "(i) recognizes and confirms the authority described in subparagraph (A); and
+b1638	        "(ii) is not the source of that authority.
+b1639	  "(f) Applicability.--
+b1640	    "(1) Prospective application.--Subsections (b) and (c) apply to a covered load that interconnects on or after the date of enactment of this section.
+b1641	    "(2) Existing arrangements.--An arrangement to serve a covered load that was approved by the Commission or by a State before the date of enactment of this section shall remain in effect.".
+b1642	SEC. 2108. DISPATCHABLE ENERGY SYSTEMS MARKET ACCESS.
+b1643	  (a) Definitions.--Section 3 of the Federal Power Act (16 U.S.C. 796) is amended by adding at the end the following:
+b1644	    "(30) Qualifying behind-the-meter distributed energy system facility; qualifying BTM DES facility.--The term `qualifying behind-the-meter distributed energy system facility' or `qualifying BTM DES facility' means a facility that--
+b1645	      "(A) is an energy storage system (including a battery energy storage system), a fuel cell system, a generator, or other resource--
+b1646	        "(i) that can be brought online within 15 minutes of being called on for deployment; and
+b1647	        "(ii) the output of which can be dispatched and adjusted at the signal of the system operator;
+b1648	      "(B) is located behind the meter of a retail customer of a distribution utility (as defined in section 217(a));
+b1649	      "(C) has a rated capacity of not less than 5 kilowatts; and
+b1650	      "(D) maintains metering and telemetry capabilities that--
+b1651	        "(i) are sufficient to dispatch the facility, account for withdrawals from and injections to the grid, and communicate all relevant operational data from the facility; and
+b1652	        "(ii) are not required to include equipment owned or installed by the distribution utility (as so defined), and may include the use of device-level equipment, including inverters.
+b1653	    "(31) Qualifying behind-the-meter distributed energy system aggregation; qualifying BTM DES aggregation.--The term `qualifying behind-the-meter distributed energy system aggregation' or `qualifying BTM DES aggregation' means an aggregation of 2 or more qualifying BTM DES facilities--
+b1654	      "(A) with a combined capacity of not less than 100 kilowatts; and
+b1655	      "(B) that maintains aggregation-level metering and telemetry capabilities sufficient to facilitate the dispatch and market settlement of the aggregation.".
+b1656	  (b) Rule of Construction.--Section 201 of the Federal Power Act (16 U.S.C. 824) is amended by adding at the end the following:
+b1657	  "(h) Qualifying BTM DES Facilities and Aggregations.--The designation of a facility as a qualifying BTM DES facility or an aggregation of 2 or more facilities as a qualifying BTM DES aggregation does not, of itself, subject any of the following to the jurisdiction of the Commission:
+b1658	    "(1) The facility or aggregation.
+b1659	    "(2) The retail electric service provided to or for the facility or aggregation.
+b1660	    "(3) The distribution service on which the facility or aggregation relies.".
+b1661	  (c) Wholesale Market Access for Qualifying BTM DES Aggregations.-- Part II of the Federal Power Act (16 U.S.C. 824 et seq.) (as amended by section 2107(b)) is amended by adding at the end the following:
+b1662	  "SEC. 229. WHOLESALE MARKET ACCESS FOR QUALIFYING BTM DES AGGREGATIONS.
+b1663	  "(a) Definitions.--In this section:
+b1664	    "(1) Commission.--The term `Commission' means the Federal Energy Regulatory Commission.
+b1665	    "(2) Double compensation.--The term `double compensation' means payment through or by both a wholesale market and a State-jurisdictional retail market or program for providing the same service during the same time interval.
+b1666	  "(b) Just and Reasonable Practices.--Effective on the date that is 18 months after the date of enactment of this section, it shall not be just and reasonable within the meaning of sections 205 and 206 for any Transmission Organization to maintain rates, terms, or conditions of service that, by their terms and to the extent that such rates, terms, and conditions directly affect wholesale rates, prevent the participation of any qualifying BTM DES aggregation in wholesale energy, capacity, or ancillary services markets administered by the Transmission Organization.
+b1667	  "(c) Prohibited Practices.--The following practices shall not be considered to be just and reasonable within the meaning of sections 205 and 206:
+b1668	    "(1) Imposing metering, telemetry, or equipment requirements that are inconsistent with the definitions of the terms `qualifying BTM DES facility' and `qualifying BTM DES aggregation' in section 3.
+b1669	    "(2) Requiring a qualifying BTM DES facility or qualifying BTM DES aggregation to participate in the energy market as a precondition to participating in the capacity market.
+b1670	    "(3) Requiring the joint participation with any resource co-located with a Qualifying BTM DES facility as a condition for inclusion in a qualifying BTM DES aggregation.
+b1671	    "(4) Any other practice otherwise described in subsection (b).
+b1672	  "(d) Compliance Filings.--
+b1673	    "(1) Transmission organization filings.--Not later than 180 days after the date of enactment of this section, each Transmission Organization that administers a wholesale market subject to the jurisdiction of the Commission shall file with the Commission proposed rates, terms, and conditions of service that comply with the requirements of this section.
+b1674	    "(2) Commission action.--Not later than 180 days after the filing of a proposal under paragraph (1), the Commission shall--
+b1675	      "(A) approve the proposal if the Commission determines that the proposal complies with this section; or
+b1676	      "(B) require or impose such changes as the Commission determines to be just, reasonable, and in compliance with this section.
+b1677	  "(e) Complaints.--
+b1678	    "(1) In general.--The Commission shall act on the merits of any complaint alleging noncompliance with this section not later than 180 days after the date on which the complaint is filed.
+b1679	    "(2) Consolidation.--To maximize administrative efficiency, the Commission may consolidate and act upon related complaints with respect to a given Transmission Organization.
+b1680	  "(f) Dual Participation; Prohibition on Double Compensation.--
+b1681	    "(1) Preservation of state program eligibility.-- Participation by a qualifying BTM DES facility in a State- jurisdictional retail market or program shall not disqualify the qualifying BTM DES facility from participating in a wholesale market administered by a Transmission Organization, and nothing in this section requires a qualifying BTM DES facility to participate in any wholesale market.
+b1682	    "(2) Prohibition on double compensation.--No qualifying BTM DES facility or qualifying BTM DES aggregation shall receive double compensation.
+b1683	    "(3) Qualifying btm des rate filing.--
+b1684	      "(A) In general.--Not later than 180 days after the date of enactment of this section, each Transmission Organization shall file with the Commission under section 205 revisions to its tariff establishing settlement, metering, and telemetry protocols that exclude from wholesale market settlement the quantity of energy, ancillary service, or capacity, evaluated on a service-by-service basis, for which a qualifying BTM DES facility has received or will receive compensation under a State-jurisdictional retail market or program, such that, for example, a BTM DES facility that has earned retail energy credit but not ancillary services or capacity credit may receive wholesale compensation for capacity and ancillary services without receiving any wholesale energy compensation.
+b1685	      "(B) Electric utilities.--Each public utility that provides distribution service to a qualifying BTM DES facility shall provide to the applicable Transmission Organization and aggregator, in a form and on a schedule established by the Transmission Organization, the interval metering data and program-participation information necessary to implement subparagraph (A), subject to such protections for customer-specific information as the applicable State commission may require.
+b1686	      "(C) Certification.--
+b1687	        "(i) In general.--Each aggregator shall certify to the applicable Transmission Organization, on a schedule established by the Commission--
+b1688	          "(I) each State-jurisdictional retail market or program from which each qualifying BTM DES facility has received compensation; and
+b1689	          "(II) on the basis of final determinations made by the Commission arising from the proceedings initiated under subparagraph (A), that no qualifying BTM DES facility in its aggregation has retained double compensation during the certification period.
+b1690	        "(ii) Treatment.--A certification under this subparagraph shall constitute a statement made to the Commission for purposes of sections 316 and 316A.
+b1691	    "(4) Complaint with respect to double compensation.--
+b1692	      "(A) In general.--Any person, electric utility, State, municipality, or State commission aggrieved by alleged double compensation may file a complaint pursuant to section 206.
+b1693	      "(B) Procedure.--In a proceeding initiated pursuant to a complaint under subparagraph (A), if a qualifying BTM DES facility or qualifying BTM DES aggregation that is the subject of the complaint meets the eligibility requirements of both a wholesale market and a State-jurisdictional program, the complainant in that proceeding shall--
+b1694	        "(i) bear the burden of proof before the Commission; and
+b1695	        "(ii) demonstrate that--
+b1696	          "(I) double compensation has in fact occurred or is imminent; and
+b1697	          "(II) such double compensation could not be avoided through reasonable adjustments to--
+b1698	            "(aa) wholesale market compensation received by the applicable qualifying BTM DES facility or qualifying BTM DES aggregation; or
+b1699	            "(bb) the retail bill associated with the qualifying BTM DES facility or qualifying BTM DES aggregation, using metering and telemetry data that meets the requirements of the wholesale market.
+b1700	      "(C) Limitation.--A complaint under subparagraph (A) shall be filed not later than 5 years after the date on which the alleged double compensation was received.
+b1701	    "(5) Wholesale market compensation adjustment.--If the Commission determines that double compensation could be avoided through an adjustment to a rate, term, or condition of service under the jurisdiction of the Commission pursuant to section 205, the Commission may initiate a proceeding consistent with section 206 to eliminate double compensation.
+b1702	    "(6) Disgorgement; penalties.--
+b1703	      "(A) Disgorgement.--If the Commission finds that double compensation has occurred, the Commission shall order disgorgement of the full amount of the double compensation received.
+b1704	      "(B) Penalties.--If the Commission determines that double compensation has been knowingly retained, the Commission may order penalties, which may include--
+b1705	        "(i) monetary penalties of up to 3 times the amount of the double compensation received for each day that the double compensation was knowingly retained after the date of receipt, without regard to the limitations described in section 206(b); and
+b1706	        "(ii) suspension or termination of the participation of a qualifying BTM DES facility, qualifying BTM DES aggregation, or aggregator in a wholesale market administered by a Transmission Organization.
+b1707	  "(g) Annual Reporting.--Each qualifying BTM DES facility and qualifying BTM DES aggregation participating in a wholesale market under this section shall submit to the Commission, not later than March 30 of each year, a public report that summarizes and quantifies all services provided by the qualifying BTM DES facility or qualifying BTM DES aggregation during the preceding calendar year to--
+b1708	    "(1) wholesale markets subject to the jurisdiction of the Commission; and
+b1709	    "(2) State-jurisdictional retail markets and programs within regions subject to the jurisdiction of the Commission.".
+b1710	  (d) Distribution Utility Interconnection and Non-Interference.-- Part II of the Federal Power Act (16 U.S.C. 824 et seq.) (as amended by subsection (c)) is amended by adding at the end the following:
+b1711	  "SEC. 230. DISTRIBUTION UTILITY OBLIGATIONS WITH RESPECT TO QUALIFYING BTM DES FACILITIES AND QUALIFYING BTM DES AGGREGATIONS.
+b1712	  "(a) Definitions.--In this section:
+b1713	    "(1) Commission.--The term `Commission' means the Federal Energy Regulatory Commission.
+b1714	    "(2) Distribution utility; load-serving entity.--The terms `distribution utility' and `load-serving entity' have the meanings given those terms in section 217(a).
+b1715	  "(b) Interconnection Obligation.--
+b1716	    "(1) In general.--Except as otherwise provided by State law or by the State regulatory authority with jurisdiction over the distribution utility, any distribution utility located within the geographic footprint of an organized wholesale market administered by a Transmission Organization shall interconnect any behind-the-meter resource that is eligible to participate in that wholesale market, including any qualifying BTM DES facility or qualifying BTM DES aggregation, in a timely fashion and with rates, terms, and conditions of service that--
+b1717	      "(A) allow the behind-the-meter resource to export energy to the grid, if applicable; and
+b1718	      "(B) do not prevent, impede, or unreasonably condition the participation of the behind-the-meter resource in the wholesale market.
+b1719	    "(2) Savings provision.--Nothing in this subsection authorizes the Commission to prescribe the rates, terms, or conditions of distribution-level interconnection service.
+b1720	  "(c) Acceptance of Wholesale Market Metering Data.--
+b1721	    "(1) In general.--Any distribution utility or load-serving entity providing retail electric service to a customer at whose premises a qualifying BTM DES facility or qualifying BTM DES aggregation is located shall accept the same metering and telemetry data used by the wholesale market for purposes of market participation by that qualifying BTM DES facility or qualifying BTM DES aggregation.
+b1722	    "(2) Requirement.--The manner in which the data described in paragraph (1) is used to adjust the retail bill of a customer, including any adjustment to account for energy exported or withdrawn, shall be determined by the State regulatory authority having jurisdiction over retail rates.
+b1723	  "(d) Prohibition on Interference.--
+b1724	    "(1) In general.--No distribution utility shall purposefully use its control over the distribution system or retail sales to prevent any behind-the-meter resource eligible to participate in a wholesale market subject to the jurisdiction of the Commission from participating in such wholesale market.
+b1725	    "(2) Certain actions.--Nothing in this subsection limits a distribution utility from taking actions reasonably necessary to maintain the safety, reliability, or operations of the distribution system.
+b1726	  "(e) Commission Enforcement.--
+b1727	    "(1) In general.--The Commission shall have authority to enforce the provisions of this section, and any person may file with the Commission a complaint alleging a violation of this section.
+b1728	    "(2) Requirement.--The Commission shall act on the merits of any complaint filed under paragraph (1) not later than 180 days after the date on which the complaint is filed.
+b1729	  "(f) Applicability to Public Power and Certain Cooperatives.-- Except to the extent that compliance is required under State law, the requirements of subsections (b), (c), and (d) shall be voluntary with respect to distribution utilities that are entities described in section 201(f).".
+b1730	  (e) Establishment of Program To Facilitate Voluntary Streamlined Process for Local Permitting of Qualifying Distributed Energy Systems.--
+b1731	    (1) Definitions.--In this subsection:
+b1732	      (A) Authority having jurisdiction.--The term "authority having jurisdiction" means any State, county, local, or Tribal office or official with jurisdiction--
+b1733	        (i) to issue permits relating to qualifying distributed energy systems;
+b1734	        (ii) to conduct inspections to enforce the requirements of a relevant code or standard relating to qualifying distributed energy systems; or
+b1735	        (iii) to approve the installation of, or the equipment and materials used in the installation of, qualifying distributed energy systems.
+b1736	      (B) Qualifying distributed energy system.--The term "qualifying distributed energy system" means any equipment or materials installed in, on, or near a building or premises to support onsite or local energy use, including equipment or materials, the primary function of which is--
+b1737	        (i) to generate electricity from distributed renewable energy sources, including solar photovoltaic systems or similar solar energy technologies;
+b1738	        (ii) to store and discharge electricity from batteries with a capacity of at least 2 kilowatt hours;
+b1739	        (iii) to charge a plug-in electric drive vehicle at a power rate of at least 2 kilowatts; or
+b1740	        (iv) to refuel a hydrogen fuel cell electric vehicle.
+b1741	      (C) Secretary.--The term "Secretary" means the Secretary of Energy.
+b1742	    (2) Program.--Not later than 180 days after the date of enactment of this Act, the Secretary, in consultation with trade associations and other entities representing distributed energy system installers, organizations representing State, local, and Tribal governments engaged in permitting, and other interested stakeholders, shall carry out a program to further develop, expand, and support the adoption of a voluntary streamlined permitting and inspection process for authorities having jurisdiction to use for the permitting of qualifying distributed energy systems.
+b1743	    (3) Activities of the program.--In carrying out the program established under paragraph (2), the Secretary shall--
+b1744	      (A) further develop and expand an exemplary streamlined permitting process that includes an online permitting platform--
+b1745	        (i) for expediting, standardizing, and streamlining permitting; and
+b1746	        (ii) that authorities having jurisdiction may voluntarily use to receive, review, and approve permit applications relating to qualifying distributed energy systems;
+b1747	      (B) establish targets for the adoption of a streamlined, expedited permitting process by authorities having jurisdiction;
+b1748	      (C) provide technical assistance and training directly or indirectly to authorities having jurisdiction on using and adopting the exemplary streamlined permitting process described in subparagraph (A), including the adoption of any necessary building codes;
+b1749	      (D) develop a voluntary inspection protocol and related tools to expedite, standardize, and streamline the inspection of qualifying distributed energy systems, including--
+b1750	        (i) by investigating the potential for using remote inspections;
+b1751	        (ii) by investigating the potential for sample-based inspection for distributed energy system installers with a demonstrated track record of high-quality work; and
+b1752	        (iii) by investigating opportunities to integrate the voluntary inspection protocol into the online permitting platform described in subparagraph (A) and the platforms of government software providers; and
+b1753	      (E) take any other action to expedite, standardize, streamline, or improve the process for permitting, inspecting, or interconnecting qualifying distributed energy systems.
+b1754	    (4) Support services.--The Secretary shall--
+b1755	      (A) support the provision of technical assistance to authorities having jurisdiction, any administrator of the online permitting platform described in paragraph (3)(A), government software providers, and any other entity determined appropriate by the Secretary in carrying out the activities described in paragraph (3); and
+b1756	      (B) provide such financial assistance as the Secretary determines appropriate from any funds appropriated to carry out this subsection.
+b1757	    (5) Authority having jurisdiction certification program.--
+b1758	      (A) In general.--The Secretary may certify authorities having jurisdiction that implement the exemplary streamlined permitting process described in paragraph (3)(A).
+b1759	      (B) Process.--The Secretary may confer a certification under subparagraph (A) through existing programs within the Department of Energy.
+b1760	      (C) Prizes.--The Secretary may award prizes to authorities having jurisdiction, using funds appropriated to the Secretary to carry out this subsection, to encourage authorities having jurisdiction to adopt the exemplary streamlined permitting process or the voluntary inspection protocol established under subparagraphs (A) and (D) of paragraph (3), respectively.
+b1761	    (6) Authorization of appropriations.--There is authorized to be appropriated to the Secretary to carry out this subsection $20,000,000 for each of fiscal years 2026 through 2031.
+b1762	SEC. 2109. ADVANCED TRANSMISSION TECHNOLOGIES.
+b1763	  (a) In General.--Part II of the Federal Power Act (16 U.S.C. 824 et seq.) (as amended by section 2108(d)) is amended by adding at the end the following:
+b1764	  "SEC. 231. USE OF ADVANCED TRANSMISSION TECHNOLOGIES.
+b1765	  "(a) Definitions.--In this section:
+b1766	    "(1) Advanced transmission technology.--The term `advanced transmission technology' has the meaning given the term in section 1223(a) of the Energy Policy Act of 2005 (42 U.S.C. 16422(a)).
+b1767	    "(2) Best-available transmission conductor.--The term `best-available transmission conductor' means a transmission conductor that, as determined by the Commission--
+b1768	      "(A) provides the greatest feasible and commercially available energy-carrying capacity at a given voltage level;
+b1769	      "(B) provides the highest feasible and commercially available electrical efficiency at that voltage level; and
+b1770	      "(C) provides the greatest available level of mechanical performance, including mitigating thermal sag at the maximum rated transmission-carrying capacity of the applicable transmission facility.
+b1771	    "(3) Commission.--The term `Commission' means the Federal Energy Regulatory Commission.
+b1772	    "(4) Covered project.--The term `covered project' means the construction of a new transmission facility, or the modification, upgrade, replacement, or reconductoring of an existing transmission facility, subject to the jurisdiction of the Commission under section 201(b).
+b1773	  "(b) Use of Advanced Transmission Technologies.--In exercising its authority under sections 205 and 206, the Commission shall require that public utilities use advanced transmission technologies, including best-available transmission conductors, when carrying out covered projects.
+b1774	  "(c) Presumption of Prudence for Advanced Transmission Technologies.--In any filing seeking to recover the cost of an advanced transmission technology for a covered project, and in any proceeding to determine whether that cost may be recovered through rates, the Commission shall presume that--
+b1775	    "(1) the use of an advanced transmission technology is a prudent practice; and
+b1776	    "(2) the costs associated with the use of an advanced transmission technology are just and reasonable.
+b1777	  "(d) Applicability.--The requirements of this section apply only to public utilities and only with respect to covered projects.
+b1778	  "(e) Rulemaking.--
+b1779	    "(1) In general.--Not later than 1 year after the date of enactment of this section, the Commission shall issue an order or rule to implement this section.
+b1780	    "(2) Requirements.--In issuing an order or rule under paragraph (1), the Commission shall--
+b1781	      "(A) require that public utilities conduct, on Commission-established timelines, recurring evaluations--
+b1782	        "(i) to determine whether the benefits associated with deploying advanced transmission technologies through 1 or more covered projects, including benefits to the current transmission system of the applicable public utility, outweigh the costs (such that the applicable benefit-cost ratio is greater than 1);
+b1783	        "(ii) that include a least-cost analysis with respect to the transmission system of the applicable public utility; and
+b1784	        "(iii) that evaluate whether the costs for which recovery is sought reflect due care to minimize the total cost of the applicable covered projects;
+b1785	      "(B) require public utilities to conduct, on Commission-established timelines, recurring evaluations to consider planning and construction timelines for new transmission assets and risks and impacts of potential delays;
+b1786	      "(C) require that, if the benefits of 1 or more advanced transmission technologies outweigh the costs (such that the applicable benefit-cost ratio is greater than 1), the applicable public utility shall deploy the advanced transmission technologies on a timeline determined by the Commission;
+b1787	      "(D) require that decisions on whether to implement advanced transmission technologies based on the recurring evaluations under subparagraphs (A) and (B) are reported to the Commission, in a manner determined by the Commission;
+b1788	      "(E) in consultation with the Secretary of Energy, establish a methodology for determining whether a transmission conductor is a best-available transmission conductor for purposes of this section;
+b1789	      "(F) ensure that the methodology established under subparagraph (E) is consistent with the criteria described in clauses (i) through (iii) of subparagraph (A);
+b1790	      "(G) provide for periodic review and updating of the methodology established under subparagraph (E) not less frequently than annually to reflect improvements in technology, materials, and system performance; and
+b1791	      "(H) determine a penalty for any public utility that fails to deploy the relevant advanced transmission technologies when the applicable benefit-cost ratio is greater than 1 in a timeframe determined by the Commission, including a reduction of the effective return on equity for the transmission system of the public utility.".
+b1792	  (b) Definition of Advanced Transmission Technology.--Section 1223(a) of the Energy Policy Act of 2005 (42 U.S.C. 16422(a)) is amended--
+b1793	    (1) in paragraph (18), by striking "and" at the end;
+b1794	    (2) by redesignating paragraph (19) as paragraph (23); and
+b1795	    (3) by inserting after paragraph (18) the following:
+b1796	    "(19) dynamic line rating;
+b1797	    "(20) advanced power flow control;
+b1798	    "(21) transmission topology optimization;
+b1799	    "(22) high-performance conductors; and".
+b1800	SEC. 2110. EXPEDITING GENERATOR INTERCONNECTION QUEUES.
+b1801	  (a) In General.--Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking to revise the pro forma Large Generator Interconnection Procedures promulgated pursuant to section 35.28(f) of title 18, Code of Federal Regulations (or a successor regulation), to require public utility transmission providers to share and employ, as appropriate, queue management practices with respect to the use of computing technologies, including artificial intelligence, machine learning, and automation, in evaluating and processing interconnection requests, in order to expedite study results with respect to those requests.
+b1802	  (b) Requirement.--The Federal Energy Regulatory Commission shall reopen the rulemaking under subsection (a) not less frequently than once every 4 years to determine whether additional steps are required to ensure that public utility transmission providers are adequately deploying advanced computing technologies.
+b1803	SEC. 2111. GRID DATA ACCESS.
+b1804	  (a) In General.--Part II of the Federal Power Act (16 U.S.C. 824 et seq.) (as amended by section 2109(a)) is amended by adding at the end the following:
+b1805	  "SEC. 232. GRID DATA ACCESS.
+b1806	  "(a) Definitions.--In this section:
+b1807	    "(1) Bulk-power system.--The term `bulk-power system' has the meaning given the term in section 215(a).
+b1808	    "(2) Commission.--The term `Commission' means the Federal Energy Regulatory Commission.
+b1809	    "(3) Covered study.--The term `covered study' means a generation or load interconnection study, facilities study, feasibility study, or affected-system study required under a tariff on file with the Commission.
+b1810	    "(4) Grid data.--
+b1811	      "(A) In general.--The term `grid data' means data, in any format, reasonably necessary for a covered study, including models, assumptions, forecasts, facility data, operating data, and other study inputs.
+b1812	      "(B) Inclusions.--The term `grid data' includes any data category identified by the Commission, in consultation with the Secretary of Energy, the Electric Reliability Organization (as defined in section 215(a)), transmission providers, National Laboratories (as defined in section 2 of the Energy Policy Act of 2005 (42 U.S.C. 15801)), and entities with automated grid-study software experience, for purposes of this section.
+b1813	    "(5) Transmission provider.--
+b1814	      "(A) In general.--The term `transmission provider' means a public utility, Regional Transmission Organization, Independent System Operator, or other entity administering an open access transmission tariff.
+b1815	      "(B) Exclusion.--The term `transmission provider' does not include an exempt transmitting utility (as defined in section 225(a)) that does not voluntarily subject itself to Commission jurisdiction for the purposes of this section.
+b1816	  "(b) Grid Data Duties.--
+b1817	    "(1) Data sufficiency.--Each transmission provider shall obtain, assemble, maintain, and use the grid data regarding its transmission system that is necessary for the transmission provider to conduct covered studies.
+b1818	    "(2) Secure data use.--A transmission provider may designate a person or tool assisting the transmission provider in a covered study as its representative for the purpose of making any requests in accordance with paragraph (3), subject to paragraph (6).
+b1819	    "(3) Data requests.--
+b1820	      "(A) In general.--A transmission provider may request the grid data necessary to complete a covered study from any relevant user, owner, or operator of the bulk-power system that possesses or controls such data.
+b1821	      "(B) Requirement.--Subject to subparagraph (C), any person from whom grid data is requested under subparagraph (A) shall provide requested grid data not later than 15 days after receiving the request.
+b1822	      "(C) Alternative timeline.--The Commission may establish, by data category, alternative timelines for providing grid data in response to a request under subparagraph (A).
+b1823	    "(4) Data interoperability.--Grid data maintained pursuant to paragraph (1) and provided pursuant to paragraph (3) shall be provided in a format that is usable or convertible by the requesting party with no impact on the scope or level of granularity in which the data is maintained or used, including by direct data transfer, application programming interface access, or secure compute-over-data access.
+b1824	    "(5) Data currency.--Each person providing grid data under paragraph (3) shall--
+b1825	      "(A) provide accurate, complete, and current grid data; and
+b1826	      "(B) report, on Commission-established timelines, any material changes needed to maintain the accuracy of the grid data or any related models or studies, including covered studies.
+b1827	    "(6) Data safeguards.--
+b1828	      "(A) In general.--Grid data under this section shall be handled under applicable law and Commission- approved confidentiality and data security requirements.
+b1829	      "(B) Manner of access.--The requirements described in subparagraph (A) may govern the manner of access to grid data, but may not be used to withhold grid data if access can be provided consistent with those requirements.
+b1830	    "(7) Cost recovery.--A public utility or transmission provider may file rates, charges, or tariffs pursuant to section 205 to recover the costs of complying with this section.
+b1831	  "(c) Enforcement.--
+b1832	    "(1) Reliability and penalties.--Failure to comply with the duties under subsection (b) shall be considered a matter affecting the reliable operation of the bulk-power system under section 215, and noncompliance by a public utility shall be subject to section 316A.
+b1833	    "(2) Compliance orders.--The Commission may, by order, require compliance with this section by any person required to provide or make available grid data under this section.
+b1834	    "(3) Expedited complaint.--Not later than 60 days after a complaint alleging a violation of this section is filed, the Commission shall, if the Commission determines that a violation has occurred, issue an order requiring compliance, including interim relief needed to prevent unreasonable delay in a covered study.
+b1835	  "(d) Implementation.--
+b1836	    "(1) In general.--The Commission may issue such rules or orders, including pursuant to section 206, as are necessary to carry out this section.
+b1837	    "(2) Requirement.--The Commission shall issue at least 1 rule or order described in paragraph (1) not later than 1 year after the date of enactment of this section.".
+b1838	  (b) Automated Study Reference Specification.--
+b1839	    (1) Publication.--Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission and the Secretary of Energy, in consultation with the Electric Reliability Organization (as defined in section 215(a) of the Federal Power Act (16 U.S.C. 824o(a))), transmission providers (as defined in section 232(a) of that Act), National Laboratories (as defined in section 2 of the Energy Policy Act of 2005 (42 U.S.C. 15801)), and entities with automated grid- study software experience, shall publish a reference specification identifying the data categories, formats or conversion standards, update frequencies, and validation standards needed to enable full automation of interconnection studies, including system impact studies, without supplemental data requests during the study.
+b1840	    (2) Effect.--This section, including the pendency of publication of the reference specification described in paragraph (1), shall not delay, limit, or narrow the application of section 232 of the Federal Power Act.
+b1841	    (3) Updates.--The Federal Energy Regulatory Commission may update the reference specification published under paragraph (1) through a noticed proceeding not more frequently than once every 3 years.
+b1842	SEC. 2112. POWER MARKETING ADMINISTRATIONS.
+b1843	  Part II of the Federal Power Act (16 U.S.C. 824 et seq.) (as amended by section 2111(a)) is amended by adding at the end the following:
+b1844	  "SEC. 233. COMPENSATION FLEXIBILITY TO ADDRESS RETENTION AND HIRING ISSUES AT THE FEDERAL POWER MARKETING AGENCIES.
+b1845	  "(a) Employee Compensation Program.--
+b1846	    "(1) In general.--Notwithstanding any other law, rule, regulation, or directive relating to the payment of Federal employees (other than chapter 83 of title 5, United States Code), the Administrator of each Federal power marketing agency (referred to in this section as an `Administrator') shall develop, implement, and, as appropriate, update, based on the results of an annual review under paragraph (4), a compensation plan that specifies and fixes the compensation (including salary or any other pay, bonuses, benefits, incentives, and any other form of remuneration) for employees of the Federal power marketing agency, including members of the Senior Executive Service (as defined in section 2101a of title 5, United States Code).
+b1847	    "(2) Initial compensation plan.--
+b1848	      "(A) In general.--Not later than 1 year after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, each Administrator shall, in consultation with the Director of the Office of Personnel Management, and subject to confirmation and approval by the Secretary of Energy, which shall not be unreasonably withheld, develop an initial compensation plan under paragraph (1).
+b1849	      "(B) Implementation.--Not later than 1 year after the date on which the initial compensation plan is developed under subparagraph (A), each Administrator shall implement the initial compensation plan.
+b1850	    "(3) Requirements.--A compensation plan developed under paragraph (1) shall--
+b1851	      "(A) be based on an annual survey of the prevailing compensation for similar positions in the public sectors of the electric industry;
+b1852	      "(B) be consistent with the approved annual general and administrative budget of the applicable Federal power marketing agency and encourage the widest diversified use of electric power at the lowest possible rates to consumers consistent with sound business principles;
+b1853	      "(C) provide that education, experience, level of responsibility, geographic differences, and retention and recruitment needs are to be taken into account in determining the compensation of employees of the applicable Federal power marketing agency; and
+b1854	      "(D) provide that the individual total compensation of the applicable Administrator and any employee of the applicable Federal power marketing agency shall be comparable to and competitive with similar positions among consumer-owned utilities in--
+b1855	        "(i) the Western Interconnection, if the Federal power marketing agency is located in the Western Interconnection; or
+b1856	        "(ii) the Eastern Interconnection, if the Federal power marketing agency is located in the Eastern Interconnection.
+b1857	    "(4) Annual review.--
+b1858	      "(A) In general.--Annually, each Administrator shall review and update, as appropriate, the compensation plan developed under paragraph (1).
+b1859	      "(B) Compensation of administrators.-- Notwithstanding any other law, rule, regulation, or directive relating to the payment of an Administrator (other than chapter 83 of title 5, United States Code), the Secretary of Energy shall periodically review and update, as appropriate, the compensation of each Administrator consistent with paragraph (3)(D).
+b1860	      "(C) Publication of information.--Each Administrator shall include in the quarterly public business review of the Administrator or any other appropriate public review of the operations and finances of the applicable Federal power marketing agency information on the applicable annual compensation plan review under subparagraph (A), including information on the amount of salaries of any employees whose annual salaries would exceed the annual rate payable for positions at Level IV of the Executive Schedule under section 5315 of title 5, United States Code.
+b1861	    "(5) Annual publication.--Annually, each Administrator shall publish the compensation plan developed under paragraph (1) or updated under paragraph (4), as applicable.
+b1862	  "(b) Appointment; Employment.--
+b1863	    "(1) In general.--An Administrator may, as the Administrator determines to be necessary to carry out the functions of the Administrator under applicable law, subject to applicable civil service laws--
+b1864	      "(A) appoint any officers and employees;
+b1865	      "(B) employ laborers, mechanics, and workers for construction work or the operation and maintenance of electrical facilities; and
+b1866	      "(C) fix the compensation of individuals appointed under subparagraph (A) or (B), respectively, consistent with the applicable compensation plan developed under subsection (a)(1).
+b1867	    "(2) Exemption from certain civil service laws.--In carrying out the authority provided by paragraph (1), an Administrator shall be exempt from chapters 34, 43, 51, 53, 57, and 59 of title 5, United States Code.
+b1868	    "(3) Application of merit system principles.--Employees of a Federal power marketing agency are subject to the application of the merit system principles set forth in section 2301 of title 5, United States Code, to the extent that the principles apply to a wholly owned Government corporation.
+b1869	    "(4) Employment of physicians.--An Administrator may employ physicians, without regard to the civil service laws (including regulations), to perform physical examinations of employees or prospective employees of the applicable Federal power marketing agency who are or may become laborers, mechanics, and workers described in paragraph (1)(B).
+b1870	    "(5) Employment of experts.--An Administrator may appoint, without regard to the civil service laws (including regulations), any experts that the Administrator determines to be necessary to carry out the functions of the Administrator under applicable law.".
+b1871	SEC. 2113. FERC FEE ASSESSMENTS.
+b1872	  Part III of the Federal Power Act is amended by inserting after section 318 (as added by section 2106) the following:
+b1873	  "SEC. 318A. PERIODIC REVIEW OF FEES AND CHARGES.
+b1874	  "Not less frequently than once every 5 years, the Federal Energy Regulatory Commission shall--
+b1875	    "(1) undertake a review to determine whether the fees and charges the Federal Energy Regulatory Commission assesses under this Act and other laws, including section 3401 of the Omnibus Budget Reconciliation Act of 1986 (42 U.S.C. 7178), are sufficient to allow the Federal Energy Regulatory Commission to handle its workload in an expedient manner; and
+b1876	    "(2) submit to the Committee on Energy and Natural Resources of the Senate, the Committee on Energy and Commerce of the House of Representatives, the Committee on Appropriations of the Senate, and the Committee on Appropriations of the House of Representatives a report describing that review and the results of that review.".
+b1877	SEC. 2114. COLLECTION OF DATA ON COMPUTATIONAL LOAD ENTITIES.
+b1878	  (a) Definition of Data Center Entity.--
+b1879	    (1) In general.--In this section, the term "data center entity" means an end-user, or group of co-located end-users, the primary purpose of which is to house computing, networking, or data storage equipment used to process, store, or transmit digital data, including equipment used for--
+b1880	      (A) artificial intelligence training or inference;
+b1881	      (B) cloud computing or data hosting; or
+b1882	      (C) cryptocurrency mining or other distributed- ledger or digital-asset computation.
+b1883	    (2) Exclusion.--In this section, the term "data center entity" does not include computing or data storage equipment that is ancillary to a facility the primary purpose of which is commercial or industrial activity other than an activity described in paragraph (1).
+b1884	  (b) Data Collection.--Not later than 90 days before the first April 1 after the date of enactment of this Act, the Administrator of the Energy Information Administration shall revise Form 861 of the Energy Information Administration to include load from data center entities.
+b1885	SEC. 2115. CONFORMING AMENDMENTS; SAVINGS PROVISION.
+b1886	  (a) Conforming Amendments.--Section 201 of the Federal Power Act (16 U.S.C. 824) is amended--
+b1887	    (1) in subsection (b)(2)--
+b1888	      (A) in the first sentence, by striking "and 222" and inserting "222, 225, 226, 226A, 227, 228, 229, 230, 231, 232, and 233"; and
+b1889	      (B) in the second sentence, by striking "or 222" and inserting "222, 225, 226, 226A, 227, 228, 229, 230, 231, 232, or 233"; and
+b1890	    (2) in subsection (e)--
+b1891	      (A) by striking "206(f),"; and
+b1892	      (B) by striking "or 222" and inserting "222, 225, 226, 226A, 227, 228, 229, 230, 231, 232, or 233".
+b1893	  (b) Savings Provision.--Nothing in this title or an amendment made by this title grants authority to the Federal Energy Regulatory Commission under the Federal Power Act (16 U.S.C. 791a et seq.) over sales of electric energy at retail or the local distribution of electricity.

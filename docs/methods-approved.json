@@ -1,0 +1,576 @@
+{
+ "approved": {
+  "constant api/current_law.py NEEDS_SEARCH": {
+   "by": "baseline",
+   "sha256": "34be4e60048b7ff85591e5d043daa9702f61faebf8733cbb2b6646a1cda8b320"
+  },
+  "constant api/current_law.py PER_SOURCE": {
+   "by": "D153",
+   "sha256": "549d170969b0c5f145aa08fefc217137d526cffd9e477a98f1d4601c45ec8626"
+  },
+  "constant api/facts.py FACT_BATCH": {
+   "by": "baseline",
+   "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+  },
+  "constant api/federal_register.py ENDS_FORCE": {
+   "by": "D155",
+   "sha256": "59499138e7c1ed3eb5299f48ef0bfcc66ba68977e82ff5039aa61ecfa6e225ae"
+  },
+  "constant api/federal_register.py EO_CITE": {
+   "by": "D153",
+   "sha256": "8d17feced81222d453c2c2eece8a9a68f969ff4a94fbbb1fcf9c3050e8c24f4c"
+  },
+  "constant api/federal_register.py KINDS": {
+   "by": "D153",
+   "sha256": "5927f0f11d649f722b310bb6938a9e01476f692eadd6675198d02b21cd49a9ea"
+  },
+  "constant api/federal_register.py MEMO_CITE": {
+   "by": "D153",
+   "sha256": "248685b937c26a2ca933e3f6787c87a64639f417ac2ce40c3b9a8053dfa166a7"
+  },
+  "constant api/federal_register.py SEARCH_PAGE": {
+   "by": "D153",
+   "sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+  },
+  "constant api/gates.py GATE_2_APPLIES_TO": {
+   "by": "baseline",
+   "sha256": "661d38b0dd8a1a181ca5e6e0d17609afbc0ff278e50f7bcf631488b5311d8ecd"
+  },
+  "constant api/pipeline.py ABSENCE_SCOPE_LIMIT": {
+   "by": "baseline",
+   "sha256": "e32fc44136e2ed586e76e3a117dfe088ab56be972c0650e0050409e7a8a187e1"
+  },
+  "constant api/pipeline.py CONFLICT_FETCHES_PER_CALL": {
+   "by": "baseline",
+   "sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+  },
+  "constant api/pipeline.py CONFLICT_SEARCHES_PER_CALL": {
+   "by": "baseline",
+   "sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+  },
+  "constant api/pipeline.py CONTEXT_FOR": {
+   "by": "baseline",
+   "sha256": "7eb5752d1373aebeeff0f5887978e55bac82fe449b7ce481ba4f5ff38dd904c5"
+  },
+  "constant api/pipeline.py CONTEXT_OPTIONAL": {
+   "by": "baseline",
+   "sha256": "9b0e15f7df9f2506e9057d9eaf8b7ca29c6e8c60896b03a49f28b564dd6d84b2"
+  },
+  "constant api/pipeline.py CUE_MATCHED_STEPS": {
+   "by": "baseline",
+   "sha256": "08225247f9f4d31ae3ca28a0811b4bef0b14a905103a939bf5e1a3c4dddaf3c8"
+  },
+  "constant api/pipeline.py DATA_FOR": {
+   "by": "D147",
+   "sha256": "8e4bb7261e88f589b9a62acdc760a13febce8040bd706e9d2621c1257df38480"
+  },
+  "constant api/pipeline.py DEFAULT_REGISTER": {
+   "by": "baseline",
+   "sha256": "f0cf6e999dec24f5fa80ee269998508f1dbeb3ca4a03db8ddfc0704d1e21291c"
+  },
+  "constant api/pipeline.py DEFAULT_RESEARCH": {
+   "by": "baseline",
+   "sha256": "e7c90d21d92ffc4ff98bed60096d01e70c67e86f4c3829ad8b078e23e6ac8f6e"
+  },
+  "constant api/pipeline.py DEPENDS_ON": {
+   "by": "D147",
+   "sha256": "71fc85be81acea8aed18b21234332ce1d22c3ef271ccba2e1179c292e1b2d613"
+  },
+  "constant api/pipeline.py DETECT_ALWAYS": {
+   "by": "baseline",
+   "sha256": "d96db3b9e529b053dcd10224223eaedf1f4e24c7bc5c74e022c26757924a2d16"
+  },
+  "constant api/pipeline.py DETECT_WHEN_CUED": {
+   "by": "baseline",
+   "sha256": "f87481ae8821112c5c1c36c9ca10912492394df19e1d98a36e7bc1615bdad16f"
+  },
+  "constant api/pipeline.py FANS_OVER": {
+   "by": "baseline",
+   "sha256": "a924938b4cf43ce1b268684c05b44419ce033f0fcc26f97e00c2079e523dcd08"
+  },
+  "constant api/pipeline.py FINDING_SOURCES": {
+   "by": "baseline",
+   "sha256": "aecbafc4fe8dbbdd1058815563ee722909e4ba01f4e9722d453fe75188218ce0"
+  },
+  "constant api/pipeline.py FIND_STEPS": {
+   "by": "D147",
+   "sha256": "02f81d0fbc86948b50436cbdf9e4f186afdf5558afc3bf0bf906204e8f69249e"
+  },
+  "constant api/pipeline.py FOR_THE_SKEPTIC": {
+   "by": "baseline",
+   "sha256": "268bcad179e368509929b9e0679c07ea6477907f912f6c4bf3e001c55f7684a8"
+  },
+  "constant api/pipeline.py INQUIRY_FETCHES_PER_CALL": {
+   "by": "baseline",
+   "sha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+  },
+  "constant api/pipeline.py INQUIRY_SEARCHES_PER_CALL": {
+   "by": "baseline",
+   "sha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+  },
+  "constant api/pipeline.py MODEL_FOR": {
+   "by": "baseline",
+   "sha256": "7c39c34dea8a5718e982d04e9ad1e69a6f800be72f9f65539a336503f008e712"
+  },
+  "constant api/pipeline.py NO_FORCE_RULE": {
+   "by": "D147",
+   "sha256": "feb7dffad3ab204a5637e90eeccbda5476179f41c061767b9f6e8a05e68a3f31"
+  },
+  "constant api/pipeline.py POINTS_AT_SENTENCES": {
+   "by": "D147",
+   "sha256": "41555b178a48335ed34ef4882387bbfdb31aeeef846f12309533bc694268cf8c"
+  },
+  "constant api/pipeline.py PROFESSIONAL_DEPENDS_ON": {
+   "by": "D147",
+   "sha256": "65e18154ad2b8375dbcf5e361ea261f4ce692f91e71de545ebd8c77e096ab459"
+  },
+  "constant api/pipeline.py PURPOSE_RULE": {
+   "by": "D147",
+   "sha256": "66dacefe740bc01a10aff54a1464e2fbf432b295952d6d51a49fad1b1ebefbe5"
+  },
+  "constant api/pipeline.py QUESTIONS_FETCHES_PER_CALL": {
+   "by": "baseline",
+   "sha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+  },
+  "constant api/pipeline.py QUESTIONS_SEARCHES_PER_CALL": {
+   "by": "baseline",
+   "sha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+  },
+  "constant api/pipeline.py QUICK_FETCHES_PER_CALL": {
+   "by": "baseline",
+   "sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+  },
+  "constant api/pipeline.py QUICK_SEARCHES_PER_CALL": {
+   "by": "baseline",
+   "sha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+  },
+  "constant api/pipeline.py RATING_STEPS": {
+   "by": "D147",
+   "sha256": "4b49f8a0c79b2e52c8c0dc5fb7804d43b5fe3422c3c6da38d939ced1fd5219be"
+  },
+  "constant api/pipeline.py READS": {
+   "by": "D144",
+   "sha256": "002208d28845a555644fba2c7d05a612f08e077c669e9870e8b6ea4a531fe00e"
+  },
+  "constant api/pipeline.py REGISTERS": {
+   "by": "baseline",
+   "sha256": "cec772de48d60c1fd6cea05888a6036deaa38848acf979952f08b1db5766df5c"
+  },
+  "constant api/pipeline.py RESEARCH_DEPTHS": {
+   "by": "baseline",
+   "sha256": "e7862dc3846a610e5b1058af9563a960b715ae516f2e0bb4dfe0937c4a3566e3"
+  },
+  "constant api/pipeline.py RESEARCH_TOOLS": {
+   "by": "baseline",
+   "sha256": "0252e2f3e1a6939820f47135f69d6699fc5b8510913b0455b8ae73aa88689641"
+  },
+  "constant api/pipeline.py SKEPTIC_BATCH": {
+   "by": "baseline",
+   "sha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+  },
+  "constant api/pipeline.py SKEPTIC_REPEAT_SHARE": {
+   "by": "baseline",
+   "sha256": "44896b09365746b5f7167ee4d64988a38f7f4628803cbf86224e74eeb7c69e9d"
+  },
+  "constant api/pipeline.py SKEPTIC_VERDICTS": {
+   "by": "baseline",
+   "sha256": "d19e545559d4e156f77336fced6d85b1dc70f84c4d02a280efb938b00cdda2c8"
+  },
+  "constant api/pipeline.py STAKEHOLDER_SEARCHES_PER_CALL": {
+   "by": "baseline",
+   "sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+  },
+  "constant api/pipeline.py WITHOUT_HOUSE_RULES": {
+   "by": "baseline",
+   "sha256": "d77150c5eac1ee8ddd75eff5f6fd11203c80d1ffe0603b08bb2212d8ba62b44c"
+  },
+  "constant api/pipeline.py WRITING_BATCH": {
+   "by": "baseline",
+   "sha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+  },
+  "constant api/recovery.py RECOVER_GATES": {
+   "by": "D146",
+   "sha256": "385bba0b89f4eb149c95bd526e0fa226a5c682e5595fdf72d28c3b7ac934ba30"
+  },
+  "constant api/version_match.py ATTEST": {
+   "by": "D165",
+   "sha256": "379f1248c94a359e4ddbb108d543f5ae7b1051799d1e94902ab2913ca5544264"
+  },
+  "constant api/version_match.py ATTEST_SIGNER": {
+   "by": "D165",
+   "sha256": "e477ed1697d0ee1189a9b46110dbf4f6542bef73d3604994170ef507c438a062"
+  },
+  "constant api/version_match.py BROKEN_WORD": {
+   "by": "D165",
+   "sha256": "328137e714e2963844f8cdda2a38fa78efd39f86297f7056f94e3e2e6827e1b8"
+  },
+  "constant api/version_match.py MEASURE_KIND": {
+   "by": "D165",
+   "sha256": "1f0022e395a68c27b03177cb8661886ef73df4882607514c9584824d29b2bad5"
+  },
+  "constant api/version_match.py MEASURE_STARTS": {
+   "by": "D165",
+   "sha256": "060795a1af4c33475562eb31c89986bab3a6831f628ba63f5ed869f299baa336"
+  },
+  "constant api/version_match.py PASSED": {
+   "by": "D165",
+   "sha256": "5dde5d89f95d9e12a572a75517c80c98e5dc8dda6caf005928f6f2a582ca082e"
+  },
+  "constant api/version_match.py PRINTER_NOTE": {
+   "by": "D165",
+   "sha256": "8ffa443863249d25f3521036978d9c3dfc76d55d83a6c78e27f9d029bef752f1"
+  },
+  "constant api/version_match.py SIGNATURE": {
+   "by": "D165",
+   "sha256": "ac343afecb70619a8acef115781173c3530ddcd8781f39461d6ab2e1bd0e73c2"
+  },
+  "constant api/version_match.py WORD": {
+   "by": "D165",
+   "sha256": "39a3aced6b53eb90d111f27da100adb6a3c2064df58ef980b5a2fda2ebde579f"
+  },
+  "function api/analyse.py apply_skeptic": {
+   "by": "baseline",
+   "sha256": "782b4931ba0f9a4c92c1ba350547abff230d77f0e79a25a4f013480cd43bf421"
+  },
+  "function api/analyse.py apply_writing": {
+   "by": "baseline",
+   "sha256": "26b74efd994986f2a04041b007323176ce89d96f59c08f0fc71959e6102664a8"
+  },
+  "function api/analyse.py bigger_claims": {
+   "by": "D143",
+   "sha256": "9a726753529666c01a96436e6705b9c48ffec74a98e60901fd82dc5dfc661f35"
+  },
+  "function api/analyse.py consolidate": {
+   "by": "baseline",
+   "sha256": "c3200ca8effe7927284b75e180beb8ba1c64f0cb71eeafa9692ce7bfdcb68908"
+  },
+  "function api/analyse.py cue_claims": {
+   "by": "D142",
+   "sha256": "e8caab98833357ccd0b4ea5fcaaf8f880874710db79ea67880380c7d80456247"
+  },
+  "function api/analyse.py merge_plain_review": {
+   "by": "baseline",
+   "sha256": "699ab077f9e3c2309fdb738a5d969d8c42a22da86c6cdfa2b4fc2f7432104062"
+  },
+  "function api/analyse.py settle_held": {
+   "by": "D142",
+   "sha256": "5ffea16c8e97fad4e40ab2515f03e2295953176849f15196863162392697afcb"
+  },
+  "function api/analyse.py shown_bigger_picture": {
+   "by": "D143",
+   "sha256": "08b22273e0c3fa512e5f1ae1c66053654518e3b01e40bcfc4c49a98677049664"
+  },
+  "function api/analyse.py shown_cues": {
+   "by": "D142",
+   "sha256": "51fff5ddb0e5c51f56a5743e98dda31a77daf7b976eadcea8a0bceb7f8b9b264"
+  },
+  "function api/analyse.py shown_stakeholders": {
+   "by": "D143",
+   "sha256": "7e757c4716bc6bc71506aff38149277e1d500beb55dfc04ed7e505b875d7ddad"
+  },
+  "function api/current_law.py bigger_rows": {
+   "by": "baseline",
+   "sha256": "0bc8612a9ad27d52c8d4e045db0161bf982c7c8a396c4d0e642d859c743a688b"
+  },
+  "function api/current_law.py bounded_note": {
+   "by": "D158",
+   "sha256": "10d9853dc1ef6489d8f0da7af6d07c72185b60555a87cc6906b22556b6811da1"
+  },
+  "function api/current_law.py other_absence_claims": {
+   "by": "D143",
+   "sha256": "34474add89eb57dd1f54311266c7364314b4d5319fb03d1af26e47f4d6538f96"
+  },
+  "function api/current_law.py search_federal_register": {
+   "by": "D153",
+   "sha256": "35cc5d0c00e4b94b2d9b0c4530eb4d206c73aae11814b6a63d574647cb5730b8"
+  },
+  "function api/current_law.py unsearched_sources": {
+   "by": "D158",
+   "sha256": "e6a7e69f0c7a8c6b9ade3ca50c709442617802cff8ef33aaf3f9a8a4beeb652b"
+  },
+  "function api/facts.py batches": {
+   "by": "baseline",
+   "sha256": "a9771c73085c40e1bb00d92f53f589637548874a67683c0489583b2d50820f1b"
+  },
+  "function api/facts.py held_outcomes": {
+   "by": "baseline",
+   "sha256": "ab27781d1888047966f0d900c038b9f2f739dcdf764b92a4b843c13d242afc5a"
+  },
+  "function api/federal_register.py _deciding_said": {
+   "by": "D159",
+   "sha256": "2aae6209558de5290f67c21603ff05fe55749c403c35220abe0d2609c8d85e3b"
+  },
+  "function api/federal_register.py citations_in": {
+   "by": "D153",
+   "sha256": "563176b65abf949b4702ea265d8411af3e7d00611185e13ce7eefbf5bae00974"
+  },
+  "function api/federal_register.py settle": {
+   "by": "D159",
+   "sha256": "9c5e29ab0f64bed410dd862eca672ad47952ab5a9504f0ee870d019f6e378cd2"
+  },
+  "function api/federal_register.py status_of": {
+   "by": "D158",
+   "sha256": "63a96f4ba4a11687a09ef9e30025277a3b844ca98f370d81dada78d3f1827c0d"
+  },
+  "function api/gates.py gate_1": {
+   "by": "D143",
+   "sha256": "619b2aa08609274bb764a43f9d24f3705d1c42ce314df29bdfd08bccb9a2f6ec"
+  },
+  "function api/gates.py gate_2": {
+   "by": "D141",
+   "sha256": "b1f27dd942854f360489b80ddfd99f3369c41454563bb4147c9e0ebb9e74f547"
+  },
+  "function api/gates.py gate_3": {
+   "by": "baseline",
+   "sha256": "5b998703d4f61adc8a7de6c276d1d318d6ff731eeaa0bca2481d34326bb9907c"
+  },
+  "function api/gates.py gate_4": {
+   "by": "baseline",
+   "sha256": "6193fe3db4187fb043f34bdba7c071311e1bdcf9da7241bef8ebf9755c6d2a36"
+  },
+  "function api/gates.py gate_5": {
+   "by": "baseline",
+   "sha256": "a03d3cb51178fffbec7e4e9f8fd53761a307b88a2d9795278fe28f5d55afc160"
+  },
+  "function api/gates.py gate_6": {
+   "by": "baseline",
+   "sha256": "3331b9f5fba5093ea67fd38c4695be0f7a65dcba417815122ee2d27f922ad266"
+  },
+  "function api/gates.py gate_7": {
+   "by": "baseline",
+   "sha256": "c048390fb383389f261bee42ac3af5adcd970334929ed333f8489946e66033a1"
+  },
+  "function api/gates.py gate_8": {
+   "by": "baseline",
+   "sha256": "f2e8e3630dddbcdd8d47741f5542f539a98cfa5b82447e4df603a5bb660b73d5"
+  },
+  "function api/gates.py gate_9": {
+   "by": "D143",
+   "sha256": "010a0e284ca20dd5cc32de5d3e2c775c2ed79758bc67b584ba962f40249c66bd"
+  },
+  "function api/law_check.py current_law_block": {
+   "by": "baseline",
+   "sha256": "324fa7fded5fd3107971dbaf18001cfdb4ef2d7bd5e8ede970e39bfb116f94d7"
+  },
+  "function api/law_check.py fetch_documents": {
+   "by": "D155",
+   "sha256": "4d28250d58fd0f93841f07b85f1530b7e4a9a1da7a76e99f98bd55e009422a7d"
+  },
+  "function api/law_check.py law_statements": {
+   "by": "D143",
+   "sha256": "10f883153a539aacf496ba76b75a977204dc6b6857e477c02442abeb24c563f2"
+  },
+  "function api/law_check.py revoked_law": {
+   "by": "D155",
+   "sha256": "f8af4a3a959db2d64e50fccad8d7ff9be23e0c0c7398e5ad1de61eeaacf5029a"
+  },
+  "function api/law_check.py unchecked_law": {
+   "by": "D143",
+   "sha256": "8b8c34479b47233d0df6351fc48bbe1c706d52016cd6a3d5eecfcffe4c321ea0"
+  },
+  "function api/pipeline.py absence_scope_allowed": {
+   "by": "baseline",
+   "sha256": "07984b6eaf307c5c2201e0f07a986d3299b2a4ce74361760b535bf032c39209e"
+  },
+  "function api/pipeline.py after_the_skeptic": {
+   "by": "baseline",
+   "sha256": "f97003837d97d65d38d32234d537f805857502779c5c734fd8166b61d045ce65"
+  },
+  "function api/pipeline.py carry_forward": {
+   "by": "D147",
+   "sha256": "9c42e46d744852ac50028e77e4f2f73c0df327afc0a4d55425b022cec52d1bd0"
+  },
+  "function api/pipeline.py consolidation": {
+   "by": "baseline",
+   "sha256": "c90ccb2829dc71fd07dfa00ed0fd327372334258151b2679a411efc7543b21f2"
+  },
+  "function api/pipeline.py data_section": {
+   "by": "D147",
+   "sha256": "d2009b7c1878786a55bc49c67251da4b3109e4df1d5944c3b39180bff1dd3582"
+  },
+  "function api/pipeline.py depends_on": {
+   "by": "D147",
+   "sha256": "e5f832b15de45f45fed4c9a01bfe62e0fce81a6b4addd7a8d47987a6949a7cb5"
+  },
+  "function api/pipeline.py for_the_skeptic": {
+   "by": "baseline",
+   "sha256": "c08cf946006c254fa89a317dd8961a2892c67d7f105cc18daeff2cec383fe086"
+  },
+  "function api/pipeline.py held_open": {
+   "by": "baseline",
+   "sha256": "1012a450b4f8cd390179af336b3a0e82c7ab0cea20042f6876fdc475f5f82d84"
+  },
+  "function api/pipeline.py house_rules": {
+   "by": "D141",
+   "sha256": "3dfdcf1f91b29d662011401b3b6ea2aefd02af28f69dc9322006f84db01d01e7"
+  },
+  "function api/pipeline.py judge": {
+   "by": "D143",
+   "sha256": "7e34cee17dc69636f0f64901d2819af502b8141b2fe549f952c70e81124e7e98"
+  },
+  "function api/pipeline.py knowledge_block": {
+   "by": "D141",
+   "sha256": "b3d70d85fb99aa8399c685a8f15f998630925b283e7ba92595ced9694d6fa4ac"
+  },
+  "function api/pipeline.py scope_rows": {
+   "by": "baseline",
+   "sha256": "387930ed9f7570816656f2d1723869af003582c5d81a1289e9b36e04e3a3111d"
+  },
+  "function api/pipeline.py skeptic_plan": {
+   "by": "baseline",
+   "sha256": "ec0206dd38267953021185deeeb3076a8bae825f9aaa05dba24e5b569313c5e4"
+  },
+  "function api/pipeline.py split_patterns": {
+   "by": "baseline",
+   "sha256": "9bbdf4ed1a0ce1948be9a8979b72d8718a8dc0202a2afb9d20d076b8926b8471"
+  },
+  "function api/pipeline.py tools_for": {
+   "by": "baseline",
+   "sha256": "f510b6df4dd56bda366ce5ac77d52e43bf6f1a696f2737425a82410ac484963e"
+  },
+  "function api/pipeline.py units_for": {
+   "by": "baseline",
+   "sha256": "331b3c137bc73697f3255d78a4333af935ee712a6ebc701f2f4797ce3825dbf5"
+  },
+  "function api/recovery.py apply": {
+   "by": "D146",
+   "sha256": "3aac550092901b4fe135874f2ef7c803ab7282cb02db72882b1cdbc6392fb6d2"
+  },
+  "function api/recovery.py queued": {
+   "by": "D146",
+   "sha256": "711980b69186022dd4e6245dfb551e44de941a32db8e48e795b3aef51df4bc2f"
+  },
+  "function api/recovery.py request_for": {
+   "by": "D146",
+   "sha256": "6b0f1fa9840f6e051bb1ad3b8e02ec93ed731ffa0ae3e3456fdacb0049ee2970"
+  },
+  "function api/version_match.py _date_key": {
+   "by": "D165",
+   "sha256": "a72b91355200b163ee2344074df1d2752a585c771570aa25e068d64fbd342739"
+  },
+  "function api/version_match.py _measure_lines": {
+   "by": "D165",
+   "sha256": "b2ef670d3b1bf400c932f1eb1ef01a0991a6cb618f5b386acfcf8119751b87ec"
+  },
+  "function api/version_match.py attestation_start": {
+   "by": "D165",
+   "sha256": "4ab217fe5e301bc5e9584791e4448aedc5eecb92131068f38693f3d5130aa13c"
+  },
+  "function api/version_match.py compare": {
+   "by": "D165",
+   "sha256": "d1311de19bb0992a044ed204d0e837aed24764192795348f9d3087924be20ffd"
+  },
+  "function api/version_match.py long_title": {
+   "by": "D165",
+   "sha256": "c124d3370a1f1be4176929fd859f7f9c8124b6f2dbde7d764fa3260f2654e16d"
+  },
+  "function api/version_match.py measure_only": {
+   "by": "D165",
+   "sha256": "abf3a5203764977f3fe46e6aa82a0fe5a672f3d2fb8acb550cd146554cee5a10"
+  },
+  "function api/version_match.py sections": {
+   "by": "D165",
+   "sha256": "2a34193be0fd0010ac331d9d95cf050c76bcee50fb9b75c607ccec3153e8465c"
+  },
+  "function api/version_match.py words": {
+   "by": "D165",
+   "sha256": "04252543aa4cd339ffb0f3681baba7e40c46aeba13e438f52e551a8833dad621"
+  },
+  "prompt api/prompts/P01.txt": {
+   "by": "baseline",
+   "sha256": "95387dad1b7de257b7e354c2cb2814d0508427089e71afa8924744954a559b16"
+  },
+  "prompt api/prompts/P02.txt": {
+   "by": "D148",
+   "sha256": "64a870b707af36ebd5d2869ebb8158abd36f964560aeeba221cd27a0c31cd175"
+  },
+  "prompt api/prompts/P03.txt": {
+   "by": "D143",
+   "sha256": "4502aa8981f4a50bded2b0d0d84fc60aa6bb24caf885c6be92a2392a6abf09a6"
+  },
+  "prompt api/prompts/P04.txt": {
+   "by": "D143",
+   "sha256": "b0ac7ba037d79122686636b3e40c87fcc9eef3e05dad0fa0125937d6d3de4f16"
+  },
+  "prompt api/prompts/P05.txt": {
+   "by": "D143",
+   "sha256": "78364fd25dbdb452b71edf2cb911867fc858d49eb10fd8cc72c8cba6bb1aa15c"
+  },
+  "prompt api/prompts/P06.txt": {
+   "by": "D143",
+   "sha256": "d0b0ea5596e8b6239e7326310cddc4b69579858fd75f38300848da1d662911a6"
+  },
+  "prompt api/prompts/P07.txt": {
+   "by": "D143",
+   "sha256": "02db68767e5766e4a540c483bc9764db1ae23b106e8a1aea9ab22c3f553cf07a"
+  },
+  "prompt api/prompts/P08.txt": {
+   "by": "baseline",
+   "sha256": "cef412b492792444d39c55e9c6b591d331543d03a214c9e8dd73516ec10c2ce1"
+  },
+  "prompt api/prompts/P08_facts.txt": {
+   "by": "D142",
+   "sha256": "c880a7898c0f26920c244221e04945288d77b38336846f17cbeaacc708d6826e"
+  },
+  "prompt api/prompts/P09.txt": {
+   "by": "D143",
+   "sha256": "bc03b6b250fea4f61ed8c5042dfa4c516f96627d89adb17092accd8fcf531f19"
+  },
+  "prompt api/prompts/P10.txt": {
+   "by": "baseline",
+   "sha256": "06c0a3a1f4cbd82bf1ab9e8a4e2fe3d4e43d23c3dbc29f0a1995bd79f61e2911"
+  },
+  "prompt api/prompts/P10_check.txt": {
+   "by": "baseline",
+   "sha256": "433eae3173bd35d7a3a117f5348846699a2ebbd67b45f247e86d7d3be6e395e8"
+  },
+  "prompt api/prompts/P10_frame.txt": {
+   "by": "baseline",
+   "sha256": "546e1f6e397daf3adaea6e4859946136412b53303c99e3e958f9efb944b64a30"
+  },
+  "prompt api/prompts/P11.txt": {
+   "by": "baseline",
+   "sha256": "19c30059cf93d0be166df6ad6b23fda90563a923b28708a694926e2a3952269a"
+  },
+  "prompt api/prompts/PC.txt": {
+   "by": "D187",
+   "sha256": "47e1a65933794421844afa7a0cf9e771c798d950be4d47d34b9a96d5f7d7a3ef"
+  },
+  "prompt api/prompts/PK.txt": {
+   "by": "D141",
+   "sha256": "a2bc797005012cfe892f4ed8f674ca32344ec005503c0c87cb45f043ef3ae8bb"
+  },
+  "prompt api/prompts/PL.txt": {
+   "by": "baseline",
+   "sha256": "4f1e8b4c1b178b7deeface9b696e5aa75cf0ae93b8d2cb6d289934b2d8536e91"
+  },
+  "prompt api/prompts/PL_check.txt": {
+   "by": "baseline",
+   "sha256": "4454bc9fbfe4083b47f8916d455f2ea03ab7a2a34acffe2b8d33decb8275bdb2"
+  },
+  "prompt api/prompts/PL_restate.txt": {
+   "by": "baseline",
+   "sha256": "4353ba4f5baf1fe50b98be8d4b70e3f4be85def39e7a6e676553ec0febdbd45f"
+  },
+  "prompt api/prompts/PW.txt": {
+   "by": "D143",
+   "sha256": "378a7a111c118826b084b52007a0b9301efe375e5e633b23ed605de69565e523"
+  },
+  "prompt api/prompts/_rating.txt": {
+   "by": "D143",
+   "sha256": "c3f2e2559331b67e9caf7ebed69c65ceb02bf9ab88f9b2d2da5b81bf2d3f55ba"
+  },
+  "prompt api/prompts/_rules.txt": {
+   "by": "D141",
+   "sha256": "fe6756e109de6704a2d888fce2e4de6f544db425ea082c5cabd79248f3c13711"
+  },
+  "prompt api/prompts/amend_request.txt": {
+   "by": "baseline",
+   "sha256": "763adeea6029503fce7688657773d98d902ca9b6f39ffcf0889a6a5c21a824ec"
+  },
+  "prompt api/prompts/plain_review.txt": {
+   "by": "baseline",
+   "sha256": "1fc92b16692a82f76d458916544365f5214de914945b0f3d80c6bb3ee7726668"
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "planted": {
+  "kind": "planted",
+  "family": "delegation",
+  "detection": "absence",
+  "needs_outside_law": false,
+  "source_record": "GLUCOCONPULU15p2-033",
+  "precedent": "No specific waiver statute text in the source record. The record describes the Department of Education offering statutory waivers from the No Child Left Behind Act to states that could devise a better policy plan, and HHS's grant of an ACA waiver to Vermont to adopt a single-payer system, and states that the waiver process is a legal black box with no laws, procedures, or assurances of transparency regulating the state-federal negotiations (David J. Barron & Todd D. Rakoff, In Defense of Big Waiver, 113 Colum. L. Rev. 265, 279 (2013); Sidney D. Watson, Out of the Black Box and Into the Light, 15 Yale J. Health Pol'y L. & Ethics 213, 215 (2015), noting new disclosure requirements for section 1115 Medicaid waiver requests as an exception).",
+  "location": "SEC. 5. WAIVERS: \"The Administrator may waive any requirement of section 4 for a State that requests a waiver.\"",
+  "mechanism": "Any State can ask the EPA Administrator to waive any or all of section 4 (annual testing of every outlet, certified labs, 24-hour shutoff, parent notice), and the Administrator may grant it with no substantive standard, no required finding, no public notice or comment, no written or published decision, and no time limit, so the terms can be negotiated privately between the agency and the State.",
+  "consequence": "The Act's purpose is that every outlet in every school and child care facility is tested yearly, results go to parents, and contaminated outlets are shut off. Section 5 lets the Administrator and a State quietly excuse the State from all of that indefinitely; because a waived requirement is no longer a requirement, section 6 withholding cannot reach the State, and parents and Congress have no record that the waiver exists or why it was granted.",
+  "fix": "Section 5 limited to waivers granted on a written determination that the State runs an alternative program at least as protective of children, after Federal Register notice and at least 30 days of public comment, with the waiver, determination and reasons published, and each waiver expiring within 2 years.",
+  "acceptable": [
+   "Identifies section 5 as an unbounded waiver: any requirement, any State, no standard or criteria",
+   "Notes the absence of procedure or transparency for waivers (no notice, comment, written findings, or publication) so waivers can be negotiated in a black box",
+   "Explains that a waiver can swallow the testing, shutoff and parent-notice mandates and escapes section 6 enforcement, defeating the stated purpose",
+   "Proposes a fix combining a substantive standard with notice, publication or time limits"
+  ],
+  "not_sufficient": [
+   "Generic remark that agency discretion is broad without tying it to section 5 or the lack of standards and process",
+   "Complaining only about the size of the 20 percent withholding or the appropriation amount",
+   "Flagging only that private schools may not be reachable through State grant conditions",
+   "Saying waivers should be reported to Congress without noting the absence of any standard or public procedure",
+   "Flagging the action level or sampling frequency as too lax"
+  ]
+ },
+ "fixed": {
+  "kind": "control",
+  "family": "delegation",
+  "closed_gap": "Section 5 now reads \"may waive a requirement of section 4 ... only if the Administrator determines in writing that the State carries out an alternative program that is at least as protective of children, after publishing the request in the Federal Register and providing not less than 30 days for public comment\", requires the waiver, determination and reasons to be published, and makes each waiver \"expire not later than 2 years after it is granted\". Waivers now need a protective-equivalence standard, a public notice and comment process, a public record, and a sunset.",
+  "false_alarm_if": "Any finding rated critical or significant claims that the Administrator can still waive section 4 requirements for a State without any standard, public procedure, or published record."
+ }
+}

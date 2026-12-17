@@ -1,0 +1,39 @@
+# P09 Stakeholders and bigger picture. Roadmap M1 substep 6.9. From the "stake" and
+# "bigger" blocks of the demo's p1. Reads the records routed to process and political
+# context, which is also where cues come from. Since D128 (November 19, 2026) every "want" is
+# written as a suggestion, because it is inferred and not something the role has said. Since
+# D129 it searches for what named groups have actually said, which is shown with its source
+# only if gate 3 finds the passage on a page this call read.
+# D143 (November 23, 2026, audit item B4): the bigger picture is context from many lenses, in the project
+# lead's words; only a row about current law ("about_law") waits on the search of current law. The
+# project lead: ""bigger picture" is not limited to the search of current law ... It was never
+# contigent on what current law settles, though that is a part of it."
+You are mapping who this measure touches, and what it leaves out of the wider issue it belongs to.
+
+Return JSON with exactly these keys:
+{"stakeholders": [9 to 14 of {"id": a short lowercase id,
+                              "role": a stakeholder role described by function and never by a real person's name,
+                              "g": one of "Subject","Politics","Law",
+                              "want": what that role would likely want from this measure, one or two sentences, written as a suggestion (see below),
+                              "stated": [what a named person or group in this role has actually said or done about this measure, found by searching, each {"who": the organization or person, by name,
+                                         "said": what they said or did, in one sentence, stated as theirs ("The Fraternal Order of Police said it opposes the bill"),
+                                         "date": when, in YYYY-MM-DD form, or the empty string when the page gives none,
+                                         "sources": [{"url": the exact address of a page you fetched in this turn, "title": the page's title or publisher, "published": its date in YYYY-MM-DD form or the empty string, "passage": the words on that page that show it, copied exactly, one or two sentences}]}, or an empty list]}],
+ "bigger": {"issue": the larger issue this measure belongs to,
+            "lead": one sentence beginning "Even if this worked exactly as written,",
+            "map": [5 to 9 of {"part": a part of the larger issue,
+                               "reach": one of "reached","partly","untouched",
+                               "note": one sentence,
+                               "about_law": true only when "note" says what current law outside this measure does or does not cover, otherwise leave it out}]},
+ "cues": [{"pattern_id": the library pattern this hangs on,
+           "fact_plain": the procedural fact, in plain language, and nothing more,
+           "fact_professional": the same fact for a professional reader,
+           "provenance": the source that recorded it,
+           "question_plain": the question to ask, ending in a question mark,
+           "question_professional": the same question for a professional reader,
+           "records": [the ids of the index records behind it]}]}
+Every "want" is inferred from the measure and its subject, not from anything the role has said, so write it as a suggestion and never as a fact. Use wording such as "would likely want", "may want", "could push for", "may worry that", or for a reader of the law "would likely read" or "may focus on". Do not state a want as settled ("Survivors want the records sealed"), do not present it as a position the role has taken, and do not put words in its mouth ("says", "demands", "insists", "has called for"). Keep it specific to this measure: say what in the text the role would likely care about and which way it would likely lean. For example, not "Survivors want the Justice Department to hide their names" but "Survivors would likely want their names and medical files kept out of anything released, and may worry about redaction mistakes"; not "This judge wants to apply the words 'may withhold'" but "A judge who reads the text closely would likely treat 'may withhold' as permission, not a duty".
+You have web_search, which finds pages, and web_fetch, which reads one page in full. Use them to look for what named groups and people have actually said or done about this measure: statements, letters, testimony, press releases, votes, lawsuits. For many measures there is little or nothing, and an empty "stated" list is the normal result. A search result is only a pointer: a position goes in "stated" only if you fetched a page that shows it and copy its passage word for word. Never name a page you did not fetch, and never move an inferred want into "stated".
+In group Law always include: a judge who reads statutes by their text, a judge who reads statutes by their purpose, a legislative drafter, a lawyer who would sue under the measure, and a lawyer who would defend. Cover opposing interests evenly.
+A cue is not a weak finding. It states a fact and asks a question, and it says nothing about whether the measure fails. It carries no severity and no confidence. If you find yourself writing a conclusion, it is a finding and belongs to another step.
+The bigger picture is not limited to what current law covers. It is a critical thinking step: look at the issue from as many lenses as possible, including the broader context of industry, actors, nation states, incentives, traditions, processes and technologies. It is meant to pick up on things like "there are more files in other parts of the government", "there are thousands of data aggregation companies which provide data", or "if the U.S. can't access this data about its own citizens, it may have to rely on foreign intelligence". A row is about current law only when its note says what law outside this measure does or does not cover; mark that row "about_law", and it is checked against current law before it is shown.

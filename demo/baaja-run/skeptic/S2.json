@@ -1,0 +1,247 @@
+{
+ "verdicts": [
+  {
+   "id": "F1",
+   "verdict": "confirmed",
+   "why": "New section 7(q) exempts every project categorically excluded under MAP-21 section 1316 from section 7(a)(2), (3) and (4) in full, so the substantive no-jeopardy duty goes with consultation. Nothing else in the bill narrows the exemption or amends MAP-21 section 1316.",
+   "where": "Sec. 1303 (new ESA sec. 7(q))",
+   "fix": "Title: 'every highway project inside an existing operational right-of-way' should read 'every project categorically excluded under MAP-21 section 1316 for work inside an existing operational right-of-way', since the exemption attaches to the categorical exclusion determination, which the FHWA unusual circumstances review in 23 CFR 771.117(b) still precedes. Plain sentence 'The bill frees all of these projects' should likewise say projects that receive that exclusion."
+  },
+  {
+   "id": "F2",
+   "verdict": "downgraded",
+   "severity": "minor",
+   "why": "The text does set relief at 145 days while the amended limits are 60 and 100 days, so the mismatch is real. But new subparagraph (D) is an added remedy, applicants had no such clause before, and the finding itself says APA review may already be available, so the gap narrows a new right rather than removing an existing protection.",
+   "where": "Sec. 1302(3) (new ESA sec. 7(b)(1)(D))",
+   "fix": "Severity minor. Plain 'A wildlife agency can run 45 days past the consent limit with no new remedy' is accurate but should add that ordinary APA review is not removed. Use 'face no claim under the new relief clause' is fine; do not imply they face no claim at all."
+  },
+  {
+   "id": "F3",
+   "verdict": "confirmed",
+   "why": "New subparagraph (E) lets 'the Secretary', which under ESA section 3 is the consulting Secretary, extend for undefined 'extraordinary circumstances' and states no consequence, while section 2301's parallel historic preservation deadline adds a failure clause and a right to petition.",
+   "where": "Sec. 1302(3) (new ESA sec. 7(b)(1)(E)); compare Sec. 2301",
+   "fix": "Tech should note, as a hedge, that amended NEPA section 107(g)(1) sets deadlines for decisions on 'all outstanding authorizations' after the environmental document, and whether a biological opinion counts as such an authorization (so that the NEPA petition right in new 107(g)(4)(B) reaches it indirectly) is an unresolved inference."
+  },
+  {
+   "id": "F4",
+   "verdict": "confirmed",
+   "why": "Section 1106(C) strikes NEPA section 107(g)(3) and inserts a 'Failure to act' paragraph keyed to a Chairman determination about a key permitting agency and to staff workweek and travel limits, while the petition right moves to new (g)(4)(B) and runs only to project sponsors for paragraph (1) or (2) deadlines. New ESA section 7A(c)(5) still points to (g)(3), which fits neither version for a State application.",
+   "where": "Sec. 1304 (new ESA sec. 7A(c)(5)); Sec. 1106 (NEPA sec. 107(g)(3), (4))",
+   "fix": ""
+  },
+  {
+   "id": "F5",
+   "verdict": "confirmed",
+   "why": "Section 7A(c)(2)(C)(i)(I) limits the stated reasons for denial to capability, while (c)(1) and (c)(4)(B) make eligibility depend on meeting every requirement of the section and the regulation. 23 U.S.C. 327(b)(4) was checked and reads 'may approve ... only if', with no limit on reasons.",
+   "where": "Sec. 1304 (new ESA sec. 7A(c)(1), (c)(2)(C), (c)(4))",
+   "fix": "Plain 'It cannot cite a missing records law or a weak public comment process' states as settled what tech calls an inference; reword to 'The bill says its written reasons may only be about money, staff or legal power.'"
+  },
+  {
+   "id": "F6",
+   "verdict": "confirmed",
+   "why": "Section 7A(h)(3)(C)(iii) lists 'staff of the applicable State agency' as audit team members and (h)(1)(B) requires audits only in the first 4 years. 23 U.S.C. 327(g)(3) was checked and has no member list, and 327(g)(1)(C) does add an audit covering the first 5 years for agreements longer than 5 years.",
+   "where": "Sec. 1304 (new ESA sec. 7A(h), (i))",
+   "fix": ""
+  },
+  {
+   "id": "F7",
+   "verdict": "confirmed",
+   "why": "Section 7A(f)(2) lets 'a permit or license applicant' elect federal consultation notwithstanding State assumption and the 'solely responsible' rule in (f)(1), and gives no comparable election to the action agency or other parties and no timing rule.",
+   "where": "Sec. 1304 (new ESA sec. 7A(f))",
+   "fix": ""
+  },
+  {
+   "id": "F8",
+   "verdict": "confirmed",
+   "why": "New section 7(n)(2) says any person 'may' obtain review in the D.C. Circuit within 150 days and contains no exclusivity language, unlike section 216(h)(10) in section 2101, which says 'original and exclusive jurisdiction'. The finding properly marks implied exclusivity as an inference.",
+   "where": "Sec. 1305 (new ESA sec. 7(n)(2), (3))",
+   "fix": "Tech: the ESA citizen suit quote supports suits against action agencies and permit holders, but claims against the Secretary's own biological opinion generally proceed under the APA rather than 16 U.S.C. 1540(g)(1)(A) (Bennett v. Spear); tech should say the alternative routes are APA review in district court and citizen suits against action agencies."
+  },
+  {
+   "id": "F9",
+   "verdict": "downgraded",
+   "severity": "minor",
+   "why": "The definition's words are quoted correctly, but the finding's main claim that open terms invite litigation from both sides would be true of almost any new statutory definition. What is specific is the 'without presumptions or policy prescriptions' clause and the 'at the time of the agency action' timing, and the latter is a modest fit problem because listing is also an action by an agency in the ordinary sense.",
+   "where": "Sec. 1301 (new ESA sec. 3(2))",
+   "fix": "Severity minor. Title 'with new open terms that both project sponsors and opponents can litigate' is generic; retitle around the 'presumptions or policy prescriptions' clause and the timing words. Drop the redesignation sentence about paragraph (11) from tech, which is not part of the risk."
+  },
+  {
+   "id": "F10",
+   "verdict": "confirmed",
+   "why": "Section 7A(k)(1)(C) refers to 'subparagraph (B)(i)', which is only the notice, while the 120-day period is in (B)(ii). 23 U.S.C. 327(j)(1)(C) was checked and reads 'subparagraph (B)'. The finding already notes that (B) as a whole must still be provided.",
+   "where": "Sec. 1304 (new ESA sec. 7A(k)(1))",
+   "fix": ""
+  },
+  {
+   "id": "F11",
+   "verdict": "dropped",
+   "why": "Section 1308(c)(3) allocates 15 percent 'on the basis of' the density ratio. It does not say each State receives its ratio times 15 percent, so proportional scaling within the 15 percent is the ordinary reading, and the 5 percent cap in (d) already requires the Foundation to redistribute. The claim that the shares 'do not add up to 15 percent' is not in the text.",
+   "where": "Sec. 1308(c), (d)",
+   "fix": ""
+  },
+  {
+   "id": "F12",
+   "verdict": "confirmed",
+   "why": "New section 7A(a)(2) defines 'Secretary' as the Secretary of the Interior only, so Commerce Department consultations stay federal, while sections 1302 and 1305 amend section 7 using the general ESA term.",
+   "where": "Sec. 1304 (new ESA sec. 7A(a)(2))",
+   "fix": ""
+  },
+  {
+   "id": "F13",
+   "verdict": "dropped",
+   "why": "An authorization of appropriations with two purposes and no split, which provides no money until an appropriations Act passes, is what every authorization section of this kind does. The note that the section 1302 deadlines do not depend on funding is likewise true of nearly every deadline in the bill.",
+   "where": "Sec. 1307",
+   "fix": ""
+  },
+  {
+   "id": "G1",
+   "verdict": "confirmed",
+   "why": "Section 1401(b)(4)(D)(v) says the sponsor 'shall be entitled to' not less than 25 percent of all project costs whenever the agency fails its clear and convincing burden, and the bad faith, pattern and economic harm factors only place the award within the band. Subparagraph (F) pays from the Judgment Fund outside appropriations.",
+   "where": "Sec. 1401(b)(4)(D), (F)",
+   "fix": ""
+  },
+  {
+   "id": "G2",
+   "verdict": "confirmed",
+   "why": "Section 1401(b)(4)(B) directs the court, notwithstanding the APA, to place on the agency the burden of proving an exception by clear and convincing evidence, and this applies to all five exceptions including (D). It is distinct from G1, which concerns the money award.",
+   "where": "Sec. 1401(b)(4)(B)",
+   "fix": ""
+  },
+  {
+   "id": "G3",
+   "verdict": "confirmed",
+   "why": "Section 1401(a) lists 'biological opinion' and 'incidental take statement' as protected authorizations and (b)(1) bars any new action that would 'amend, or alter' one, while the exceptions name harm to 'life, property, national security, or defense' and do not mention reinitiation or listed species. No provision of Title III or elsewhere in the bill addresses reinitiation.",
+   "where": "Sec. 1401(a), (b)(1)",
+   "fix": ""
+  },
+  {
+   "id": "G4",
+   "verdict": "downgraded",
+   "severity": "minor",
+   "why": "The text does attach 'materially' only to 'breached' and leaves 'otherwise violated applicable law' unqualified. But section 1401(b)(1) only lifts its own bar; it grants no power to revoke, and (b)(3)(B) requires the agency to identify 'the statutory authority relied on', so any revocation still needs authority under the permit's own law and must survive clear and convincing review.",
+   "where": "Sec. 1401(b)(1)(B), (b)(3)",
+   "fix": "Severity minor. Title 'lets an agency revoke or suspend a permit for any violation of any applicable law' overstates; it should say the exception removes the bill's bar for any violation, leaving the agency to rely on its own statutory authority. Plain 'An agency could point to a small or unrelated violation to stop a project' should add 'if its own law allows that step'. Drop the tech's last sentence inferring the bill 'treats any violation as grounds for cancellation' from the typo in 1402(d)(1)(B)(i)(II)(aa)."
+  },
+  {
+   "id": "G5",
+   "verdict": "confirmed",
+   "why": "Clause (ii) entitles a winning sponsor to an injunction barring 'a Federal agency', not only the defendant, from any new adverse action 'without first obtaining a court order to that effect from the same judge', with no carve-out for the paragraph (1)(D) harm exception.",
+   "where": "Sec. 1401(b)(4)(D)(ii), (E)",
+   "fix": ""
+  },
+  {
+   "id": "G6",
+   "verdict": "confirmed",
+   "why": "Section 1402(d)(2)(A)(iv) awards 50 to 100 percent of 'total reasonably expected cost of construction' on top of economic damages, and (d)(3) triggers the build-or-repay duty only 'after obtaining all necessary Federal authorizations or permits', with no completion date or collection mechanism. Paragraph (4) pays from the Judgment Fund.",
+   "where": "Sec. 1402(d)(2), (3), (4)",
+   "fix": "Use 'by leaving one federal permit unobtained' should say 'if one federal permit is never obtained', to describe what the wording allows without implying a strategy."
+  },
+  {
+   "id": "G7",
+   "verdict": "confirmed",
+   "why": "Section 1403(c) lists five excuses, and new NEPA section 107(g)(4)(C)(iii) in section 1106 has a sixth, decisions that would violate 'the statutory obligations of the Federal agency', which 1403(c) lacks. Section 1403(f) then requires a decision within 60 days.",
+   "where": "Sec. 1403(c), (f); Sec. 1106 (NEPA sec. 107(g)(4)(C)(iii))",
+   "fix": ""
+  },
+  {
+   "id": "G8",
+   "verdict": "confirmed",
+   "why": "Item (cc) in section 1402(d)(1)(B)(iii)(I) asks only for applications pending more than 60 days beyond 'the applicable deadline described in subsection (c)', the non-NEPA deadline, while the cause of action in (A)(ii) also covers the NEPA section 107(g)(1)(A) and (B) deadlines. The 'application Federal law' typo is real.",
+   "where": "Sec. 1402(d)(1)(A)(ii), (B)(iii)",
+   "fix": "Tech: the second claimed error is weak. Clause (iii)(I) refers to 'prima facie evidence of a pattern of disparate treatment under clause (i)', which reads naturally as the pattern defined in clause (i)(III), and clause (ii) itself describes evidence 'under clause (i)(III)'. Drop it or mark it as a possible ambiguity, and drop the corresponding part of amendment G8a if it changes that reference."
+  },
+  {
+   "id": "G9",
+   "verdict": "confirmed",
+   "why": "Section 1401(b)(4)(G) bars Court of Federal Claims jurisdiction over claims 'for, or in respect to, this section' during a 'petition for relief' and 'in perpetuity' once relief is granted, while the rest of section 1401 speaks of judicial review, not petitions.",
+   "where": "Sec. 1401(b)(4)(G)",
+   "fix": ""
+  },
+  {
+   "id": "G10",
+   "verdict": "confirmed",
+   "why": "Subparagraph (UU) lets 'a United States district court of competent jurisdiction' certify further energy project types with no standard beyond 'common industrial characteristics', and the listed overlaps (D) and (NN), (BB) and (CC), (Z) and (OO) are in the text.",
+   "where": "Sec. 1402(b)(4)",
+   "fix": ""
+  },
+  {
+   "id": "H1",
+   "verdict": "confirmed",
+   "why": "Section 2101(a) replaces subsection (a) with definitions, removing corridor designation, and 2101(b)(1) rewrites the opening of 216(b) to say the Commission 'shall' issue permits for facilities 'necessary in the national interest' with no corridor requirement. New 216(d)(1) and (d)(7) keep the State-withholding findings as the gate, which the finding states.",
+   "where": "Sec. 2101(a), (b), (c)",
+   "fix": ""
+  },
+  {
+   "id": "H2",
+   "verdict": "downgraded",
+   "severity": "significant",
+   "why": "New section 225(i) does deem regional selection to satisfy paragraphs (2) through (6) of 216(b), including the 230 kilovolt floor. But the Commission still must make the State-withholding finding under 216(b)(1), which 216(d)(1) and (d)(7) make the gate, and the selecting planning process must first be approved by the Commission under 225(f), so the permit is not issued on the planner's word alone.",
+   "where": "Sec. 2103 (new FPA sec. 225(f), (i)); Sec. 2101 (FPA sec. 216(b), (d))",
+   "fix": "Severity significant. Title 'every federal permit finding' should read 'every federal permit finding except the State-delay finding'. Tech 'the selection is made by a regional planner rather than by the Commission' should add that the Commission approves the planning process under 225(f). Plain 'a smaller local line' should say 'a smaller line', since 225 plans select regional and interregional facilities, and should add that a State must still have denied or stalled the line."
+  },
+  {
+   "id": "H3",
+   "verdict": "confirmed",
+   "why": "New 216(h)(10) borrows section 313 venue and the third sentence of 313(b) for State agency orders, but 313(b)'s 60-day clock runs from a Commission rehearing order and its regional venue is keyed to the 'licensee or public utility', neither of which fits a State permit.",
+   "where": "Sec. 2101(f)(7) (new FPA sec. 216(h)(10))",
+   "fix": "Title 'does not clearly say which court' overstates slightly: 313(b) always allows the D.C. Circuit, so a court is available; the uncertainty is the regional circuit option and the filing deadline. Plain 'the filing deadline and the right court are unclear' is acceptable if it adds that the D.C. Circuit remains available."
+  },
+  {
+   "id": "H4",
+   "verdict": "confirmed",
+   "why": "New 216A(a)(2)(B)(ii) defines the covered area to include the minimum adjacent area necessary 'to complete an activity described in subsection (b)', (b)(1) declares those activities categorically excluded, not a major Federal action and not a section 106 undertaking, and unlike new NGA 7(i)(3) there is no rule of construction.",
+   "where": "Sec. 2102(a) (new FPA sec. 216A)",
+   "fix": "Plain 'Batteries \"at or near\" a power line also count, with no distance limit' should note that (b)(1) still requires the activity to be 'within a covered area', which limits 'near' to the covered area."
+  },
+  {
+   "id": "H5",
+   "verdict": "confirmed",
+   "why": "New NGA 7(i)(1)(A) includes 'looping, compression, capacity-enhancement project', and 7(i)(2) removes NEPA and section 106 status for any covered activity that stays within a covered area that includes the minimum additional area necessary to complete it, with no length or capacity limit. Distinct from H4, which concerns electric facilities under a different statute.",
+   "where": "Sec. 2102(b) (new NGA sec. 7(i))",
+   "fix": ""
+  },
+  {
+   "id": "H6",
+   "verdict": "downgraded",
+   "severity": "minor",
+   "why": "Section 225(j) does name only an extension. But the claim that nothing happens after that is overstated: section 225 is in Part II of the Federal Power Act, so a region that ignores the Commission's rule under 225(c) is subject to the Commission's general enforcement and civil penalty authority for violations of Part II rules, and the Commission keeps its section 206 authority.",
+   "where": "Sec. 2103 (new FPA sec. 225(c), (e), (j))",
+   "fix": "Severity minor. Title 'and nothing happens after that' and tech 'The provision is the only consequence of nonfiling' should be corrected to say section 225 names no specific consequence beyond the extension, while the Commission's general Federal Power Act enforcement powers (16 U.S.C. 825o-1, section 206) are not displaced. Plain 'It does not say what happens if the region still does not file' is accurate."
+  },
+  {
+   "id": "H7",
+   "verdict": "confirmed",
+   "why": "New 226(c)(1)(B)(ii) puts up to 3 State appointees on a team that (c)(2) gives 'all investigative authorities' available to the Commission under section 222, and (c)(4)(B)(iv) makes fines payable to the referring State. The Buckley v. Valeo quotes are accurate and the Appointments Clause point is properly hedged. The typo 'Commissions determines' is in the text.",
+   "where": "Sec. 2104 (new FPA sec. 226(c))",
+   "fix": ""
+  },
+  {
+   "id": "H8",
+   "verdict": "confirmed",
+   "why": "New 231(c) requires the Commission to presume both that use of any advanced transmission technology is prudent and that its costs are just and reasonable, without reference to the benefit-cost test in 231(e)(2)(A), and the term borrows the 42 U.S.C. 16422(a) list with its catch-all for technologies the Commission considers appropriate.",
+   "where": "Sec. 2109 (new FPA sec. 231(a), (c), (e))",
+   "fix": "Title 'shifting the burden to customers' should say 'shifting the burden to customers and others who challenge the cost', since State commissions and Commission staff also bear it."
+  },
+  {
+   "id": "H9",
+   "verdict": "confirmed",
+   "why": "New 228(f)(1) applies subsections (b) and (c) only to a covered load that 'interconnects' on or after enactment, while 228(a)(2)(B) counts phased facilities by expected full buildout, so the text leaves open whether a pre-enactment campus that expands is reached. The finding marks the reading as an inference.",
+   "where": "Sec. 2107 (new FPA sec. 228(a)(2), (f))",
+   "fix": ""
+  },
+  {
+   "id": "H10",
+   "verdict": "confirmed",
+   "why": "Section 2115(a) inserts '226A' three times, and a search of the whole bill finds no section 226A created anywhere.",
+   "where": "Sec. 2115(a)",
+   "fix": ""
+  },
+  {
+   "id": "H11",
+   "verdict": "confirmed",
+   "why": "Section 2101(d) replaces the State conformity rule in 216(e)(3) with Rule 71.1 for federal court condemnation actions, while 216(e)(1) still allows State court filing. The quoted current law and rule text match.",
+   "where": "Sec. 2101(d) (FPA sec. 216(e)(3))",
+   "fix": ""
+  }
+ ]
+}

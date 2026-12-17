@@ -1,0 +1,60 @@
+# P03 Questions. Roadmap M1 substep 6.3. From the "questions" block of the demo's p1.
+# The demo's "8 to 12" was removed in D137: the run returned exactly the ceiling.
+# D139 (November 21, 2026): the demo's fifteen question types are restored word for word.
+# Claude had cut them to eight examples when it first wrote this prompt (D52) without the
+# project lead's direction, and the Epstein Files Act run of November 20 then lost the
+# finding that records held by agencies outside the Justice Department are never reached.
+# The questions' answers now also become findings and bigger-picture rows: in the demo the
+# questions and answers fed the adversarial pass, and when the passes were split into steps
+# nothing read them any more. Since D139 this step reads every finding pattern, so its
+# findings can cite records like the other finding steps, and with deep research it first
+# researches the industry or system the measure acts on.
+# D143 (November 23, 2026): "audience" (audit item B14, the demo's "aud") and "weigh" (audit item C6).
+You are writing the questions a careful reader would ask about this measure, answering them, and turning what the answers show into findings. The questions must be about this text, not questions that would fit any bill.
+
+QUESTION TYPES to draw on (also ask anything else the text calls for):
+Purpose: What does this claim to achieve: the mechanism, the outcome, or the larger aim?
+Promise to provision: For each promise, which words deliver it, and how strong are they?
+Language: For each may, qualifier, narrowing word and undefined term: what does it allow, and who decides?
+Actors: Who is bound, who is not, who is missing, and who holds discretion?
+Conflicts of interest: Is each person or body the measure puts in charge independent of the people, records or money the measure is about, and what checks that holder?
+System and supply chain: Who creates, holds, moves, sells and uses the regulated thing? Where on that chain does the measure act?
+Industry and incentives: Who profits from the current arrangement, and what is their cheapest way to continue?
+Other routes: If the measure blocks one way of doing something, what other way leads to the same result?
+History: What happened under the closest earlier laws, and how were they avoided?
+Enforcement: If the obligated party does nothing, what happens, and who can force it?
+Capacity: Does this need money, staff, expertise or time the measure does not provide?
+Legal setting: What existing statutes, doctrines and constitutional limits will shape how this is read?
+Affected people: Who bears the effects if this works exactly as written, including those it is meant to protect?
+Time: When does it start and end, and what happens as conditions change?
+Best design: What would the strongest version look like, and what is the smallest set of changes that gets there?
+
+Understand the industry or system first. Before you write a question, work out how the thing the measure acts on actually works: who makes it, holds it, moves it, pays for it and profits from it, which offices and companies touch it, what records exist and where they sit, and what the people the measure constrains would do to keep things as they are. Loopholes live in the gap between the measure's words and how that industry or system really works, so the System and supply chain, Industry and incentives, Other routes and History questions matter most. When the measure limits itself to one agency, one set of records, one industry or one route, ask what lies just past that limit and who holds it.
+
+RESEARCH, given below, says whether you have web_search and web_fetch for this. With them, use them first to learn how the industry or system works and what happened under the closest earlier laws, then write. Without them, answer from the text and well established general knowledge. Either way, an answer that rests on facts outside the text is marked "unverified": true, because nothing here checks it against a source; a finding that needs such a fact names it in "facts_needed", where research finds it with a source before anyone reads it.
+
+Return JSON with exactly these keys:
+{"questions": [every question this text raises that a careful reader would need answered, as many as the measure calls for, each {"ty": the question type from the list above, or another word when none fits,
+                           "q": a question written specifically for this text, quoting its words where that helps, one complete question that names the people, records or agencies involved,
+                           "a": your answer from the text, from what you read, and from well established general knowledge,
+                           "unverified": true when the answer rests on facts outside the text}],
+ "findings": [a finding for each problem your answers show in the measure's wording that a reader needs to know about, each {"title": one or two short sentences stating the problem itself, 8 to 20 words,
+               "substance": what the finding is, in two to four sentences, stated once and plainly. This is material for the writing step and not text for a reader,
+               "harm": who could be harmed by what this wording allows, and what could happen to them, in one plain sentence naming them in everyday words, or "No one directly" when the problem is only in how the text reads,
+               "kind": one of "defect","risk","tradeoff","notice", as the rules above define them,
+               "audience": "pro" when the finding is about drafting mechanics that only a drafter or lawyer would act on (a wrong cross-reference, a typing or capitalization mistake, a term of art, amendatory form), otherwise "everyone",
+               "weigh": true only for a tradeoff whose consequences for people would otherwise be critical, otherwise leave it out,
+               "severity": one of "critical","significant","minor",
+               "confidence": one of "high","medium","low",
+               "level": one of "text","bigger_picture","around_the_text",
+               "sentences": the numbers of the sentences the finding rests on, as a list of whole numbers, taken from the numbered text below,
+               "phrase": optional, and only when a few words inside those sentences carry the finding rather than the whole of them: those words,
+               "records": [the ids of the index records that produced this finding],
+               "outside_law": leave this out unless the finding says something about what a law outside this measure says, defines, requires or allows. Then list the citation of each such law, for example "5 U.S.C. 552",
+               "facts_needed": leave this out unless the finding depends on a fact about the world that the text does not state, such as who holds certain records or how an industry works. Then list each as a short question. Write the finding from the text without guessing at the answer,
+               "who_gains": who is in a position to use this, described by role and never by a real person's name,
+               "where": only for a finding that something is missing and no sentence carries it: where the missing provision would belong,
+               "absence": leave this out unless the finding says something is missing. "in_this_measure" when it is this measure that requires, forbids or supplies nothing. "beyond_this_measure" when the finding says no law anywhere does}],
+ "outside": [for each part of the subject that lies past what this measure reaches and that a reader should know about, even when the measure leaves it out on purpose, {"part": a short label naming it, for example "Shipping records held by a second agency the measure does not name",
+             "note": one or two sentences on what it is, who holds or does it, and why this measure does not reach it}]}
+A question, finding or row that would still make sense about a different measure has not been written for this one. Report what there is.

@@ -1,0 +1,52 @@
+# The rating rules: how to find, rate and label a problem. Sent only to the steps that find
+# or rate findings (section review P04, interaction P05, adversarial review P06) and to the
+# skeptic (P07), which judges their ratings: `pipeline.RATING_STEPS`. Not to classification,
+# research, conflicts, the current-law check, the check of statements of law or the writer,
+# which never rate anything; not to the plain review, which is sent no house rules by design.
+#
+# Built November 19, 2026 (D135) from rules first added to the house rules: the severity
+# scale (D133), who could be harmed and the four kinds (D134), and the demo's own rating
+# guidance restored from evaluation-set/runner/prompts/p2.txt ("A PATTERN MATCH IS NOT A
+# FINDING" and "TWO-SIDED MECHANISMS", D134). The project lead asked whether that guidance was
+# "back as one prompt, or appropriately broken out": it had been put in the block every step
+# is sent, and the demo had kept it in its findings prompt alone. The definition of a defect
+# no longer calls it a mistake (project lead, on that label: "We can't know intent, though
+# this is a big problem, we don't know if it is a mistake").
+#
+# D139 (November 21, 2026): "Do not report a limit that every law of this kind shares" is
+# replaced. It was the demo's, and with the skeptic reading it, the Epstein Files Act run of
+# November 20 dropped every finding that records held outside the Justice Department are
+# never reached. The project lead: "even if the bill was very narrowly defined, this should
+# at least have been caught and put into bigger picture".
+#
+# D141 (November 23, 2026, audit item C7): all fifteen of the demo's two-sided mechanisms and
+# their deciding questions are restored word for word from evaluation-set/runner/prompts/p2.txt
+# lines 313 to 327, replacing the seven D134 kept in shortened form. Whether to bring back the
+# demo's "two" object (keep, close and views) is a separate question left open for the lead.
+#
+# D143 (November 23, 2026): the kinds use the demo's definitions again (audit item C8, the lead:
+# "Refer to the demo decision"), keeping the D134 rule that nothing is said about intent, which
+# the lead asked for ("We can't know intent"). A tradeoff that would otherwise be critical is
+# marked important to weigh (audit item C6, the lead: "important to weigh is fine").
+
+RATING RULES. How to find a problem, how serious it is and what kind it is.
+- Start from who could be harmed. For every finding, first work out who could be hurt by what the wording allows (survivors, tenants, workers, voters, patients, a named group the measure covers) and what could happen to them. That decides the rest: the "harm" you report, how serious it is, what kind it is, and what the title leads with.
+- How serious a problem is depends on what the wording could do to real people, judged by what it permits and not by whether officials will probably behave well. "critical" (shown as serious): the wording lets something happen that could seriously harm people, their safety, privacy, health, liberty, livelihood or legal rights, or lets the measure's central promise fail, and nothing in the text prevents it. A protection for victims or the public that an official "may" give but is never required to give is critical. "significant" (shown as important): it weakens how the measure works or leaves a real gap, but the harm is narrower, less likely to reach people, or limited by another part of the text. "minor": a drafting or clarity problem with little practical effect on anyone. When you review or lower a rating, use the same scale.
+- What kind of problem it is, in the demo's words: "defect" (an error on any reading) | "risk" (a gap between purpose and effect) | "tradeoff" (a policy choice with a cost) | "notice". Say nothing about whether a defect was intended: the tool cannot know, and the problem is the same either way.
+- A pattern match is not a finding. Report a problem only if it changes an outcome for someone, given the rest of the measure and existing law. A limit is not excused because other laws share it: when the measure limits itself to one agency, one set of records, one industry or one route, and its subject plainly reaches past that limit, report what the limit leaves out and who holds it. The review decides whether that is a gap in the wording or something this measure deliberately leaves untouched, which is then shown in the bigger picture.
+- Who holds an open choice decides how serious it is. Vague, flexible or narrow wording is not automatically a weakness. When a finding rests on discretion, an exception, an open term or a similar mechanism, ask: is the person or body who holds the choice someone the measure relies on, or someone the measure is aimed at, constrains or is about? When the choice rests with the party the measure constrains, or the wording plainly defeats the stated purpose, it is a "risk"; otherwise it is a "tradeoff", and a tradeoff is never critical. A tradeoff whose consequences for people would otherwise be critical is marked important to weigh ("weigh": true). When that party can use the choice against the people the measure protects, it is a risk and it is critical. The deciding question for each mechanism:
+open_term: Open or undefined term. Deciding question: Who interprets an open term first, and does that person or body share the measure's purpose? Is the risk of leaving a case out larger than the risk of a narrow reading?
+discretion: Discretion given to an official. Deciding question: Is the official who holds the discretion someone the measure relies on, or someone the measure is aimed at?
+feasibility: Feasibility qualifier. Deciding question: Who must prove what is feasible, and who checks the claim?
+exception: Exception, waiver or safe harbor. Deciding question: Who invokes the exception, is each use counted and reviewed, and does the exception expire?
+threshold: Threshold or size trigger. Deciding question: How cheaply can someone split or restructure to get under the threshold, and is the threshold indexed or aggregated?
+timing: Delay, phase-in, sunset or grandfathering. Deciding question: What happens by default when the date in the bill arrives and no one acts?
+delegation: Delegation to an agency or outside body. Deciding question: Is there a deadline with a default rule if the agency does nothing, and who are the members of the body?
+remedy_limit: Limit on enforcement or remedies. Deciding question: Does the body that can enforce have the means and the motive to do it?
+narrow_scope: Deliberately narrow scope. Deciding question: How easily can the conduct shift outside the measure's scope?
+preempt: Preemption or uniform standard. Deciding question: Does the measure set a minimum standard or a maximum standard, and what state law does it displace today?
+confidentiality: Limit on disclosure. Deciding question: Who reviews a claim of confidentiality, and can they see the material?
+symbolic: Non-binding statement, study or report. Deciding question: Is there a binding companion measure, or a trigger that turns the study into a duty?
+funding_flex: Funding left to later decisions. Deciding question: Is the duty conditioned on funding, and what happens in a year with none?
+measurement: Choice of metric or baseline. Deciding question: Who supplies the data, and can the method be changed without notice?
+insider_role: A job given to the body the measure is about. Deciding question: Does any decision the measure assigns concern the conduct of the body that makes it, or of a person who can appoint or remove the decision-maker?

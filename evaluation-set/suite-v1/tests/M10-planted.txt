@@ -1,0 +1,31 @@
+A BILL To require providers of short-term lodging to display the total price of a stay, including all mandatory fees, and for other purposes.
+Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+This Act may be cited as the "Lodging Price Transparency Act".
+SEC. 2. PURPOSE.
+The purpose of this Act is to ensure that consumers booking short-term lodging see the full price of a stay before they commit to it, and to end the practice of adding mandatory fees after the advertised price is shown.
+SEC. 3. DEFINITIONS.
+In this Act:
+(1) Commission.--The term "Commission" means the Federal Trade Commission.
+(2) Consumer.--The term "consumer" means an individual who books or pays for short-term lodging primarily for personal, family, or household purposes.
+(3) Covered provider.--The term "covered provider" means any person that offers, displays, or advertises a price for short-term lodging in or affecting interstate commerce, including a hotel, motel, inn, short-term rental host, and any online booking platform or travel agency.
+(4) Mandatory fee.--The term "mandatory fee" means any fee or charge, however described, that a consumer must pay in order to book or occupy short-term lodging, including a resort fee, destination fee, amenity fee, facility fee, cleaning fee, or service fee.
+(5) Short-term lodging.--The term "short-term lodging" means a room, unit, or dwelling offered for occupancy for a period of fewer than 30 consecutive days.
+(6) Total price.--The term "total price" means the nightly or per-stay rate plus every mandatory fee.
+SEC. 4. TOTAL PRICE DISPLAY.
+(a) In General.--A covered provider that displays or advertises a price for short-term lodging shall display the total price more prominently than any other price component.
+(b) Taxes.--A covered provider may exclude from the total price any tax imposed by a Federal, State, or local government entity, if the covered provider discloses the amount or rate of the tax before the consumer agrees to pay.
+(c) No Later Additions.--A covered provider may not charge a consumer any mandatory fee that was not included in the total price first displayed to the consumer for that stay.
+SEC. 5. ITEMIZATION AND RECORDS.
+(a) Itemization.--Before a consumer agrees to pay, a covered provider shall make available an itemized list of the nightly or per-stay rate and each mandatory fee included in the total price.
+(b) Records.--A covered provider shall retain, for not less than 2 years, records sufficient to show the total price displayed to each consumer and the amount charged.
+SEC. 6. REGULATIONS.
+Not later than 180 days after the date of enactment of this Act, the Commission shall issue regulations to carry out this Act, including regulations on the form and placement of the total price display.
+SEC. 7. ENFORCEMENT.
+(a) Civil Action.--A consumer who is charged an amount in violation of section 4 may bring a civil action, in an individual capacity, in any court of competent jurisdiction against the covered provider.
+(b) Penalty.--In an action under subsection (a), the court may award the consumer a civil penalty of not more than $100 for each stay with respect to which the violation occurred.
+(c) Exclusive Remedy.--The civil action provided in this section shall be the exclusive means of enforcing this Act.
+SEC. 8. RELATION TO STATE LAW.
+Nothing in this Act preempts any State law that provides greater protection to consumers with respect to the display of lodging prices.
+SEC. 9. EFFECTIVE DATE.
+This Act shall take effect 1 year after the date of enactment of this Act.
