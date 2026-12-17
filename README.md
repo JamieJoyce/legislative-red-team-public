@@ -19,15 +19,15 @@ The tool did not start from scratch. It inherits a library of **331 weakness pat
 - **183** patterns from the project's original lists of legislative weaknesses;
 - **133** patterns from a dedicated research pass;
 - **14** kinds of conflict of interest;
-- **1** pattern in a subject pack for bills about artificial intelligence;
+- **1** in subject packs for particular kinds of bill, such as bills about artificial intelligence;
 - **6** measures (bills, resolutions and a pledge) analyzed in full in the demo.
 
 Version 1 then merged the knowledge index into that library: **202 new patterns**, for **533 in all**, and **131** of the originals enriched with **694 new check questions**, **376 new warning signs** and **312 real cases**. None of the 331 originals was removed, and their vetted wording is unchanged.
 
 **The analysis**
 
-- **16 steps** read each bill: section by section, as a whole, against the current law it cites, as an opponent would, with no checklist at all, and through a skeptic that argues against every finding before it is shown.
-- **9 checks** every finding must pass before a reader sees it. One that fails is held back, not shown with a warning.
+- **Up to 16 steps** read each bill. The first decides which of the others run, and one runs only when the reader asks for deep research. Together they read it section by section, as a whole, against the current law it cites, as an opponent would, with no checklist at all, and through a skeptic that argues against every finding before it is shown.
+- **9 checks** run before a reader sees a finding or an amendment. They test whether its grounds are there, not whether it is true: that a quoted passage really is in the bill, that a claim about the world carries a source and a date, and that a statement of law carries a passage found word for word in the law it cites, confirmed by a separate checker. A finding that fails for a missing passage, record or scope is first sent back once to the step that wrote it. Some failures are then held back; others are shown with a label saying what is missing, such as a statement of law the tool could not check. Nothing is held back for how it reads.
 - **About 510,000 sections of federal law** searchable when a statement about existing law is checked: the United States Code, the Code of Federal Regulations, and the Statutes at Large from 1956 to 2024.
 - **24 instruction files**, about **17,816 words**, tell each step what to do. They are all in `api/prompts/`.
 
@@ -36,7 +36,7 @@ Version 1 then merged the knowledge index into that library: **202 new patterns*
 - **199 recorded decisions**, each the project lead's ruling on a question of method, wording or scope, with what it changed. They are all in `docs/decisions.md`.
 - **About 2,540 automated tests** and twelve checks run on every change in the private repository before it reaches the live site. See "Running the tests" below for what runs in this copy.
 - **37,436 lines of code** in the analysis, the server and the website.
-- **321 saved versions** in the private repository since November 12, 2026.
+- **322 saved versions** in the private repository since November 12, 2026.
 
 ## What this repository is
 
@@ -62,7 +62,7 @@ Two things are left out, so the analysis does not run from this copy alone:
 
 ## Running the tests
 
-In this copy, **602 Python tests** and **330 website tests** run and pass:
+In this copy, **553 Python tests** and **330 website tests** run and pass:
 
 ```
 pip install -r api/requirements.txt
@@ -70,7 +70,7 @@ python -m unittest discover -s tests -t .
 cd app && npm ci && npx vitest run
 ```
 
-**49 test files, about 1,330 tests, are skipped here**, each with a one-line reason. They check the analysis against the knowledge index or the current-law data, which this copy does not include (see above). They run, and pass, on every change in the private repository.
+**49 test files, about 1,497 tests, are skipped here**, each with a one-line reason. They check the analysis against the knowledge index or the current-law data, which this copy does not include (see above). They run, and pass, on every change in the private repository.
 
 ## Where to start reading
 
